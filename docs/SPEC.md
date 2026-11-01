@@ -57,7 +57,7 @@ The design must not preclude:
 | Entity | Purpose | Key fields |
 |---|---|---|
 | CatalogTrack | A recording as known by a music catalog | catalog id, title, artist, album, duration, ISRC, catalog rank |
-| Candidate | A CatalogTrack scored against a query | track, text score, popularity score, listeners, variant penalty, total score |
+| Candidate | A CatalogTrack scored against a query | track, text score, popularity score, listeners, variant penalty, total score, AudioRef (only for catalog-miss choices, which are YouTube videos) |
 | SearchResult | Outcome of resolving a query | ranked candidates, chosen candidate (or none if low confidence), confident flag |
 | AudioRef | A playable source for a track | source URL (YouTube/YouTube Music/other), title, uploader, duration |
 | Track | What gets queued and played | display title, artist, duration, AudioRef, CatalogTrack (optional; absent for direct URLs), alternatives (remaining candidates) |

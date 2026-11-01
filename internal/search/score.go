@@ -5,6 +5,7 @@ import (
 	"math"
 	"slices"
 	"strings"
+	"time"
 )
 
 // weights holds every scoring constant (SPEC §7.1 steps 4, 6, 7; §13 starting values).
@@ -25,6 +26,9 @@ type weights struct {
 
 	threshold float64 // best total below threshold*max is not confident
 	margin    float64 // a different song within margin*max of the best is not confident
+
+	durationTolerance time.Duration // audio must be within this of the catalog duration
+	audioMatch        float64       // share of the song name + artist tokens audio title + uploader must match
 }
 
 // defaultWeights returns the current tuning (a func, so there is no package-level mutable state).
@@ -45,6 +49,9 @@ func defaultWeights() weights {
 
 		threshold: 0.6,
 		margin:    0.05,
+
+		durationTolerance: 3 * time.Second,
+		audioMatch:        0.8,
 	}
 }
 
@@ -130,11 +137,10 @@ func scoreCandidate(q Query, t CatalogTrack, listeners int64, w weights) Candida
 		w.listeners*logScale(float64(listeners), w.listenersCap)
 	// A variant the query didn't ask for, or one it asked for that the track lacks (SPEC §5).
 	// Only the title's qualifier counts, so Oasis "Live Forever" is not a live version, and a
-	// query word that is part of the song's name ("live forever") is not a variant request.
+	// query word that is part of the song's name or artist ("live forever", the band Live) is
+	// not a variant request.
 	base, qual := splitTitle(t.Title)
-	inName := DetectVariants(Normalize(base).Tokens)
-	want := slices.DeleteFunc(slices.Clone(q.Variants), func(v string) bool { return slices.Contains(inName, v) })
-	if !slices.Equal(DetectVariants(Normalize(qual).Tokens), want) {
+	if !slices.Equal(DetectVariants(Normalize(qual).Tokens), minus(q.Variants, variantsIn(base+" "+t.Artist))) {
 		c.VariantPenalty = w.variant
 	}
 	c.TotalScore = w.text*c.TextScore + c.PopularityScore - c.VariantPenalty
@@ -181,4 +187,12 @@ func splitTitle(title string) (base, qualifier string) {
 		}
 	}
 	return title[:cut], title[cut:]
+}
+
+// variantsIn returns the variant words in s.
+func variantsIn(s string) []string { return DetectVariants(Normalize(s).Tokens) }
+
+// minus returns a without the elements of b, keeping a's order.
+func minus(a, b []string) []string {
+	return slices.DeleteFunc(slices.Clone(a), func(v string) bool { return slices.Contains(b, v) })
 }

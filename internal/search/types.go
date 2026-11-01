@@ -22,6 +22,7 @@ type Candidate struct {
 	Listeners       int64
 	VariantPenalty  float64
 	TotalScore      float64
+	Audio           *AudioRef // set only for catalog-miss choices, which are YouTube videos
 }
 
 // SearchResult is the outcome of resolving a query.
