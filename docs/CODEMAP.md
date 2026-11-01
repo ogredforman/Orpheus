@@ -34,6 +34,7 @@ Nothing else is wired yet; dependencies get constructed here as they are impleme
 
 ## Tests and fixtures
 
+- Golden set: `testdata/search/golden.json` (`baseline` + `queries[{query, artist, title, kind}]`); `TestGolden` in `internal/search/golden_test.go` logs first-pick accuracy, skips queries without a Deezer fixture, fails below `baseline`.
 - Search fixtures: `testdata/search/fixtures/` (format and hand-written list in its `README.md`). Fake `Dir` is that root; from a package: `../../testdata/search/fixtures` (or `../../../` under `internal/search/*`).
 - Fakes: `clock.Fake`, `deezer.Fake`, `lastfm.Fake`, `audio.FakeSearch` (exported); `fakeStreamer`/`fakeVoice`/`fakeConn` in `internal/player/fake_test.go`; `fakeValidator`/`fakeInstaller` in `internal/setup/fake_test.go`.
 - Search pipeline tests that use the fakes must be `package search_test` (the fake packages import `search`).
