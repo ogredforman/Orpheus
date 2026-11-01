@@ -354,7 +354,7 @@ type ToolInstaller interface {
 
 ## 13. Open questions
 
-- Does dave-go work with disgo and stay accepted by Discord? Blocks the no-cgo decision; the [P] voice spike answers it. Assumption for now: it works, with godave behind a build tag as the fallback.
+- Resolved 2026-11-01: dave-go (v0.5.1) works with disgo (v0.19.6). The voice spike (PLAN 0.2) completed the DAVE MLS handshake and played audible audio in a real channel, so no cgo fallback is needed. Still to watch: whether Discord keeps accepting it as DAVE evolves; godave behind a build tag remains the fallback.
 - What are Deezer's API terms and rate limits (reportedly around 50 requests per 5 s per IP)? Blocks relying on Deezer as the only catalog and sizing the cache. Assumption: allowed for non-commercial use, with caching keeping usage low.
 - Is shipping a public Last.fm key in open-source code within Last.fm's terms? Blocks the built-in default key. Assumption: allowed. Fallback: require a user key, with search degrading to Deezer-only without one.
 - What are the confidence threshold, runner-up margin, and score weights? Blocks final search behavior; tuned against the golden set during the prototype. Assumption: start with the threshold at 0.6 of the maximum score and the margin at 5%.
