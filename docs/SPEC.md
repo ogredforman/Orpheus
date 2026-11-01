@@ -1,0 +1,381 @@
+# Orpheus — System Specification
+
+> **Audience:** the project owner and AI coding agents. Source of truth for *what* the system is
+> and *why*. For *how and in what order* to build it, see [`PLAN.md`](./PLAN.md).
+>
+> **Status:** Pre-prototype
+
+## 1. Summary
+
+Orpheus is an open-source (AGPL-3.0) Discord music bot built to be self-hosted by anyone: a Windows exe, a Linux/macOS binary, or a Docker image, configured with nothing but a bot token. A first-run wizard walks the user through creating the Discord app.
+
+Its core idea is search that finds the song you meant. Most bots send the query straight to YouTube, which ranks videos, not songs. Orpheus first identifies the canonical recording from a music catalog (Deezer, with Last.fm listener counts as a second popularity signal), penalizes live/remix/cover variants the query didn't ask for, then finds that exact recording's audio on YouTube Music. Users can correct a wrong pick in one click.
+
+## 2. Problem statement
+
+- Existing bots play "Live" versions and unrelated songs because they trust YouTube's video ranking. They often miss very popular songs even when the title and artist are typed exactly.
+- Self-hosting existing bots means running several services (Lavalink + JVM, Python environments) and following guides that assume Discord Developer Portal knowledge.
+- Target users are self-hosters running one bot for one to a handful of servers, on anything from a Windows PC to a headless Linux box. Server members type song names casually and from memory.
+
+## 3. Goals
+
+1. `/play` picks the intended studio recording for ≥90% of the search golden set (about 50 queries), on the first pick.
+2. Self-hosting needs only a bot token. The bot ships as one binary per platform plus a Docker image, and downloads its own helper tools.
+3. The first-run wizard takes a new user from no Discord app to the bot in their server.
+4. All playback and queue control happens through slash commands and Discord components.
+5. No single track, source, or server failure crashes the process or interrupts another server's playback.
+6. Every platform's release binary builds locally with `CGO_ENABLED=0` in seconds.
+
+## 4. Non-goals (for now)
+
+- `/volume` (Discord's per-user volume covers it; loudness normalization replaces it).
+- A web UI.
+- Restoring the queue after a restart.
+- Public-scale hosting: sharding, multi-process, thousands of servers.
+- DJ roles or command permissions.
+
+The design must not preclude:
+- **Sharding later.** Per-guild state lives only in that guild's worker; nothing global and mutable outside the bot adapter.
+- **Prefix commands later.** Command logic is independent of how a command arrived (slash or text).
+- **More catalogs or sources later.** Catalogs and audio sources sit behind interfaces.
+
+## 5. Product principles
+
+- **Studio recording by default.** Search returns the original studio recording unless the query contains a variant word (live, remix, cover, acoustic, karaoke, sped up, slowed, nightcore, instrumental, etc.). A variant the query didn't ask for is a search bug.
+- **Wrong picks are one click from fixed.** Every auto-picked track offers a "Not this one?" control listing the next candidates. Low-confidence searches show choices instead of guessing.
+- **Token is the only required setting.** Every other setting has a working default. Missing helper tools are downloaded automatically, and missing optional keys degrade gracefully.
+- **Failures stay contained.** A failing track is skipped with a message. A failing guild worker is restarted without affecting other guilds. Nothing a user can type crashes the process.
+- **Discord-native interaction.** Everything is controlled through slash commands, autocomplete, buttons, and select menus. No web UI.
+- **Optional services stay optional.** Last.fm improves ranking but is never required. If it fails, search continues on Deezer data alone.
+- **Local builds, no cgo.** Every dependency must be pure Go so all platforms cross-compile from the developer's machine. Adding a cgo dependency needs an explicit SPEC change.
+- **Streams, not files.** Audio streams through yt-dlp → ffmpeg → Discord and is never stored on disk.
+
+## 6. Domain model
+
+### 6.1 Entities
+
+| Entity | Purpose | Key fields |
+|---|---|---|
+| CatalogTrack | A recording as known by a music catalog | catalog id, title, artist, album, duration, ISRC, catalog rank |
+| Candidate | A CatalogTrack scored against a query | track, text score, popularity score, listeners, variant penalty, total score |
+| SearchResult | Outcome of resolving a query | ranked candidates, chosen candidate (or none if low confidence), confident flag |
+| AudioRef | A playable source for a track | source URL (YouTube/YouTube Music/other), title, uploader, duration |
+| Track | What gets queued and played | display title, artist, duration, AudioRef, CatalogTrack (optional; absent for direct URLs), alternatives (remaining candidates) |
+| QueueEntry | A track in a guild's queue | Track, requested by (user id), added at |
+| GuildPlayer | Per-guild playback state, owned by one worker | guild id, voice channel id, now playing, queue, paused, idle timers |
+| HistoryEntry | A completed or skipped play | guild id, title, artist, source URL, catalog id, requested by, played at |
+| GuildSettings | Per-guild overrides | guild id, alone-timeout, idle-timeout |
+| Config | Process-wide settings | bot token, Last.fm key, data dir, tools dir, log level |
+
+### 6.2 Relationships
+
+```
+Guild 1─1 GuildPlayer 1─* QueueEntry *─1 Track 1─1 AudioRef
+Track *─0..1 CatalogTrack
+SearchResult 1─* Candidate 1─1 CatalogTrack
+Guild 1─* HistoryEntry
+Guild 1─0..1 GuildSettings
+```
+
+## 7. Core flows
+
+### 7.1 Search (query → Track)
+
+1. If the input is a URL, skip to step 9 with that URL.
+2. Normalize the query: lowercase, Unicode fold, strip punctuation and apostrophes ("don't" = "dont", "believin'" ≈ "believing"), then tokenize. Detect variant words.
+3. Search Deezer with the raw query (top 25). If Deezer fails or returns nothing, go to step 10.
+4. Compute a text score per candidate: fuzzy token overlap between the query and title + artist. Tolerate small typos and trailing-letter differences.
+5. Fetch Last.fm listener counts for the top 10 candidates by text score, concurrently, with a short timeout and a cache. Skip on error.
+6. Compute the total score: weighted text score + log-scaled Deezer rank + log-scaled Last.fm listeners − variant penalty (variant in candidate but not in query). Weights live in one place and are tuned against the golden set.
+7. If the best total is below the confidence threshold, or within a small margin of the runner-up with a different song, return a non-confident SearchResult (the caller shows choices).
+8. Find audio for the chosen CatalogTrack:
+   1. Search YouTube Music "Songs" for "artist title".
+   2. Pick the first result with duration within ±3 s and a title/artist match.
+   3. If none matches, search regular YouTube with the same query, apply the same duration and match checks, and apply the variant penalty to video titles.
+   4. If still none, try the next candidate (up to 3), then fail with "couldn't find audio".
+9. URL path: resolve metadata through yt-dlp into an AudioRef. Unsupported or failing URLs return a user-facing error.
+10. Catalog-miss fallback: search YouTube directly, rank by text score with the variant penalty on titles, and always return non-confident (show choices).
+
+### 7.2 /play
+
+1. The user must be in a voice channel. If the bot is already playing in a different channel of that guild, reply with an ephemeral error.
+2. Defer the interaction (Discord requires a reply within 3 s).
+3. If the value came from autocomplete (`dz:<id>`), resolve that exact catalog track and go to step 8 of 7.1. Otherwise run search.
+4. Confident: enqueue, then reply with an embed (title, artist, duration, queue position) and a "Not this one?" button.
+5. Non-confident: reply with a select menu of the top 5. Selecting one enqueues it; the menu expires after 60 s.
+6. If nothing is playing, the worker joins voice and starts playback.
+
+### 7.3 "Not this one?"
+
+1. Clicking opens a select menu with the next 4 candidates from Track.alternatives (fetched lazily if needed).
+2. Choosing one replaces that QueueEntry in place. If it's the current track, playback restarts with the replacement.
+3. If the entry was already played or removed, reply ephemerally that it can no longer be changed.
+
+### 7.4 Playback (guild worker)
+
+1. One goroutine per active guild owns the GuildPlayer and processes commands from a channel. No other code mutates its state.
+2. For each track: start yt-dlp → ffmpeg (Opus in Ogg, EBU R128 loudness normalization). Read Opus packets from the Ogg stream and send them to the voice connection at 20 ms per frame.
+3. On track end: write a HistoryEntry, start the next entry, update the now-playing message.
+4. On stream error, including expired source URLs: retry once with a freshly resolved URL. If that fails, post "Skipped <title>: <reason>" and continue.
+5. On voice disconnect: reconnect with backoff up to 3 times, then stop and clear the queue with a message.
+6. A panic inside a worker is recovered and logged. The worker leaves voice, posts an error in the last-used channel, and is recreated on the next command.
+7. Idle rules: leave after the configured alone-timeout (default 2 min) with no non-bot users, or after the idle-timeout (default 5 min) with an empty queue.
+
+### 7.5 First run and startup
+
+1. Load config from environment variables, then `orpheus.env` in the working directory. Environment variables win.
+2. If no token is set and stdin is a terminal, run the setup wizard (7.6). If no token is set and stdin is not a terminal (Docker), exit with a message pointing to the README setup section.
+3. Ensure the helper tools: use yt-dlp, ffmpeg, and Deno from PATH if present. Otherwise download them into the tools dir, verify checksums, and mark them executable.
+4. Check for yt-dlp updates at startup and every 24 h, applying them without restarting the process.
+5. Open SQLite and run migrations, connect to the gateway, and register slash commands globally.
+6. On SIGINT/SIGTERM: stop workers, leave voice, close the DB, exit within 10 s.
+
+### 7.6 Setup wizard
+
+1. Explain what the wizard does. Offer to open the Discord Developer Portal in the browser, and print the URL either way.
+2. Walk through the steps one at a time, waiting for Enter between them: create the application, open Bot, reset/copy the token, and enable the Message Content intent (explained as optional, needed only for prefix commands).
+3. Prompt for the token with masked input, then validate it against the Discord API. On failure, explain the likely cause and re-prompt.
+4. Optionally prompt for a Last.fm key (Enter skips and keeps the built-in key).
+5. Write `orpheus.env` with restrictive permissions. Print and offer to open the invite URL, pre-built with the bot's application id, the `bot` and `applications.commands` scopes, and the required permissions (View Channel, Send Messages, Embed Links, Connect, Speak).
+6. Continue into normal startup.
+
+## 8. Functional requirements
+
+**Search**
+- [P] Query normalization, variant detection, text scoring, and weighted total scoring as in 7.1.
+- [P] Deezer catalog client, Last.fm listener client, and YouTube/YouTube Music search via yt-dlp, each behind an interface (10.3).
+- [P] `orpheus search "<query>"` CLI subcommand prints ranked candidates with score breakdowns and the chosen AudioRef.
+- [P] Golden set: about 50 queries with expected artist + title, run as a test against recorded fixtures, reporting the first-pick accuracy.
+- [M] Golden set passes at ≥90% first-pick accuracy.
+- [M] Confidence threshold and catalog-miss fallback as in 7.1 steps 7 and 10.
+- [M] In-memory TTL cache for Deezer searches and Last.fm listener counts.
+- [M] Direct URLs for any yt-dlp-supported site skip search.
+- [L] Spotify track links resolved through their title and artist into the search pipeline.
+- [L] YouTube/SoundCloud playlist URLs.
+
+**Audio and voice**
+- [P] Spike: join a voice channel through disgo with dave-go DAVE and play one track through yt-dlp → ffmpeg → Ogg demux. Done when audio is heard in a real channel.
+- [M] Per-guild worker owning playback as in 7.4, including retry, skip-on-failure, reconnect, and panic recovery.
+- [M] EBU R128 loudness normalization in ffmpeg.
+- [M] Idle and alone timeouts with defaults of 5 min and 2 min, overridable per guild.
+
+**Commands and interactions**
+- [M] `/play <query>` with autocomplete from Deezer (up to 25 entries, "Title — Artist (m:ss)", value `dz:<id>`), responding within Discord's 3 s autocomplete limit and returning nothing rather than erroring on timeout.
+- [M] "Not this one?" button and the low-confidence choice menu (7.2, 7.3).
+- [M] `/pause`, `/resume`, `/skip`, `/stop` (stops playback, clears the queue, leaves voice).
+- [M] `/queue` shows now playing plus the queue, 10 per page, with previous/next buttons.
+- [M] `/queue move <from> <to>` and `/queue swap <a> <b>`, 1-based positions, validated with clear errors.
+- [M] `/history` shows the last 500 plays per guild, 10 per page, with a select menu to re-queue an entry.
+- [M] A now-playing message with Pause/Resume, Skip, and Stop buttons, updated on track change.
+- [M] Users not in the bot's voice channel get an ephemeral error for playback-changing commands.
+- [L] Optional prefix commands (default off, configurable prefix) mapping to the same command logic.
+- [L] `/queue remove`, `/queue clear`, `/shuffle`, `/loop`.
+- [L] DJ role / permissions.
+
+**Setup and distribution**
+- [M] Config from env vars and `orpheus.env` (7.5 step 1).
+- [M] Setup wizard (7.6).
+- [M] Automatic download and checksum verification of yt-dlp, ffmpeg, and Deno, preferring PATH; yt-dlp auto-update.
+- [M] Built-in maintainer Last.fm key, overridable with `ORPHEUS_LASTFM_KEY`.
+- [M] Dockerfile and docker-compose example with ffmpeg, yt-dlp, and Deno bundled, and a `/data` volume.
+- [M] Build script producing Windows, Linux, and macOS binaries for amd64 and arm64 locally.
+- [M] README: quick start (exe and Docker), Developer Portal walkthrough with screenshots for Docker users, and getting your own Last.fm key.
+- [L] Optional CI that runs tests on PRs (never required to release).
+
+**Persistence**
+- [M] SQLite store for history and guild settings, with migrations applied at startup.
+- [M] History trimmed to the latest 500 entries per guild.
+
+## 9. Non-functional requirements
+
+- **Portability:** `CGO_ENABLED=0 go build` succeeds for windows/linux/darwin × amd64/arm64. CI must never be required for a release.
+- **Build time:** a full cross-platform build on the developer's machine finishes in under 2 minutes.
+- **Latency:** `/play` to first audio in under 5 s for a confident search on a typical home connection. Autocomplete responds within 2.5 s or returns empty.
+- **Footprint:** the bot process (excluding ffmpeg/yt-dlp child processes) stays under 100 MB RSS while playing in one guild.
+- **Resilience:** an injected failure in one guild (stream error, panic) leaves another guild's playback uninterrupted (covered by a test). The process never exits on user input.
+- **Shutdown:** SIGINT/SIGTERM exits cleanly within 10 s.
+- **Secrets:** the token is never logged. `orpheus.env` is written with owner-only permissions where the OS supports it.
+- **Supply chain:** downloaded tool binaries are checksum-verified before use.
+- **Data portability:** all state is in one SQLite file in the data dir.
+
+## 10. Architecture
+
+```
+Discord gateway/voice ──> internal/bot (disgo adapter: commands, components, autocomplete)
+                              │                 │
+                              ▼                 ▼
+                     internal/search      internal/player (guild workers, queue)
+                     │     │      │             │            │
+                 Catalog Popularity AudioSearch  Voice     Streamer (yt-dlp → ffmpeg → Ogg/Opus)
+                 (Deezer) (Last.fm) (yt-dlp)    (disgo+dave-go)
+                                                │
+                                          internal/store (SQLite)
+```
+
+### 10.1 Technology choices
+
+| Concern | Choice | Notes |
+|---|---|---|
+| Language | Go, `CGO_ENABLED=0` | Single binary, low memory, trivial cross-compiling |
+| Discord | disgo | Gateway, interactions, and voice; supports a pluggable DAVE session |
+| Voice encryption (DAVE) | dave-go | Pure Go. Fallback: godave (cgo) behind a build tag, only if dave-go fails |
+| Audio extraction | yt-dlp + Deno | Deno is required for YouTube since late 2025 |
+| Transcoding | ffmpeg → Opus in Ogg | Removes the need for libopus in Go |
+| Ogg demux | pion `oggreader` | Pure Go |
+| Catalog | Deezer public API | No key; provides rank and ISRC |
+| Popularity | Last.fm `track.getInfo` listeners | Optional |
+| Storage | SQLite via `modernc.org/sqlite` | Pure Go, single file |
+| Config | env vars + `orpheus.env` (KEY=value) | Stdlib parsing, Docker-friendly |
+| Logging | `log/slog` | Stdlib |
+| Distribution | Local cross-compile script + Docker image | No CI dependency |
+
+### 10.2 Repository layout
+
+```
+cmd/orpheus/            main: config, startup, subcommands (run, search)
+internal/config/        env + orpheus.env loading
+internal/setup/         first-run wizard, tool installer/updater
+internal/bot/           disgo adapter: command registration, handlers, components, autocomplete
+internal/search/        pipeline, normalization, scoring, golden test
+internal/search/deezer/ Catalog implementation
+internal/search/lastfm/ Popularity implementation
+internal/audio/         yt-dlp AudioSearch + Streamer, ffmpeg args, Ogg demux
+internal/player/        guild worker, queue, player state, idle timers
+internal/store/         SQLite store, migrations
+internal/clock/         Clock interface and fake
+testdata/search/        golden.json, recorded API fixtures
+scripts/                build.sh / build.ps1
+Dockerfile, docker-compose.yml, orpheus.env.example, LICENSE (AGPL-3.0)
+```
+
+### 10.3 Key interfaces
+
+```go
+// internal/search
+type Catalog interface {
+    Search(ctx context.Context, query string, limit int) ([]CatalogTrack, error)
+    Track(ctx context.Context, id string) (CatalogTrack, error) // for autocomplete picks
+}
+
+type Popularity interface {
+    Listeners(ctx context.Context, artist, title string) (int64, error)
+}
+
+type AudioSearch interface {
+    SearchSongs(ctx context.Context, query string, limit int) ([]AudioRef, error) // YouTube Music "Songs"
+    SearchVideos(ctx context.Context, query string, limit int) ([]AudioRef, error) // regular YouTube
+    Resolve(ctx context.Context, url string) (AudioRef, error)
+}
+
+// internal/player
+type Streamer interface {
+    // Open starts extraction + transcoding and yields 20 ms Opus packets.
+    Open(ctx context.Context, ref AudioRef) (OpusSource, error)
+}
+
+type OpusSource interface {
+    NextPacket() ([]byte, error) // io.EOF at end of track
+    Close() error
+}
+
+type Voice interface {
+    Join(ctx context.Context, guildID, channelID snowflake.ID) (VoiceConn, error)
+}
+
+type VoiceConn interface {
+    WriteOpus(packet []byte) error
+    Disconnected() <-chan error
+    Close(ctx context.Context) error
+}
+
+type Store interface {
+    AddHistory(ctx context.Context, e HistoryEntry) error
+    History(ctx context.Context, guildID snowflake.ID, offset, limit int) ([]HistoryEntry, error)
+    GuildSettings(ctx context.Context, guildID snowflake.ID) (GuildSettings, error)
+    SetGuildSettings(ctx context.Context, s GuildSettings) error
+}
+
+// internal/clock
+type Clock interface {
+    Now() time.Time
+    AfterFunc(d time.Duration, f func()) Timer
+}
+
+// internal/setup
+type TokenValidator interface {
+    Validate(ctx context.Context, token string) (appID snowflake.ID, botName string, err error)
+}
+
+type ToolInstaller interface {
+    Ensure(ctx context.Context) (Tools, error) // paths to yt-dlp, ffmpeg, deno
+}
+```
+
+### 10.4 Fakes
+
+- **Catalog (Deezer):** the fake returns CatalogTracks from `testdata/search/fixtures/deezer/<normalized-query>.json`, recorded from the real API by `go test ./internal/search -record`. An unknown query returns empty. The real client is tested against `httptest` serving the same fixtures.
+- **Popularity (Last.fm):** the fake looks up listener counts from fixture files keyed by artist + title, returns 0 for unknown pairs, and can be set to return errors to test degradation. The real client is tested with `httptest`.
+- **AudioSearch (yt-dlp):** the fake returns AudioRefs from recorded `yt-dlp --dump-json` fixtures keyed by query or URL. The real implementation's output parsing is tested on the same fixtures; it is run live only in the voice spike and manual checks.
+- **Streamer:** the fake yields N synthetic Opus packets (or a recorded fixture), then `io.EOF`. It can be set to fail after K packets or on Open.
+- **Voice / VoiceConn (Discord voice):** the fake records written packets and join/close calls, and exposes a method to simulate a disconnect.
+- **Discord gateway / interactions:** not faked as a whole. `internal/bot` stays a thin adapter that translates interactions into calls on `search` and `player`, which are tested directly through their interfaces. Handlers are tested with hand-built disgo interaction structs where practical; the rest is verified manually in a test server.
+- **Clock:** the fake has manually advanced time that fires AfterFunc callbacks deterministically. It is used for idle/alone timeouts and the update schedule.
+- **TokenValidator (Discord REST):** the fake accepts one configured token and returns a fixed app id; the real client is tested with `httptest`.
+- **ToolInstaller (GitHub/ffmpeg downloads):** the fake returns fixed paths. The real installer is tested against `httptest` serving small fake archives, including a checksum mismatch case.
+- **Store (SQLite):** not faked. Tests use a real `modernc.org/sqlite` database in `t.TempDir()`.
+- **Filesystem:** not faked. Paths (data dir, tools dir, config file) are injected, and tests use `t.TempDir()`.
+
+## 11. UI surfaces
+
+**Discord**
+- **Play reply:** embed with title, artist, duration, queue position, and the requester, plus a "Not this one?" button.
+- **Choice menu:** select menu of up to 5 candidates ("Title — Artist (m:ss)"), expiring after 60 s.
+- **Now-playing message:** embed with title, artist, progress, requester, and Pause/Resume, Skip, Stop buttons. One per guild, edited on track change instead of re-posted.
+- **Queue view:** now playing + 10 entries per page, previous/next buttons, total duration.
+- **History view:** 10 entries per page with pagination and a select menu to re-queue.
+- **UX rules:**
+  - Errors that only concern the caller are ephemeral.
+  - Every reply is sent or deferred within 3 s.
+  - Component interactions on stale messages reply ephemerally instead of failing silently.
+
+**Terminal**
+- **Setup wizard:** numbered steps, one at a time, plain language, no assumed Discord knowledge. Token input is masked.
+- **Normal run:** concise `slog` logs; the startup line includes the invite URL.
+
+## 12. Quality and testing
+
+- **Unit tests:** normalization, variant detection, scoring, and queue move/swap edge cases (bounds, same index, single entry).
+- **Golden search test:** `go test ./internal/search -run Golden` runs offline on recorded fixtures and prints first-pick accuracy. It fails below the current baseline, and below 90% from the MVP on. `-record` refreshes fixtures from the live APIs.
+- **Player tests:** fake Streamer, Voice, Clock, and Store cover track transitions, skip-on-failure, retry, reconnect, idle/alone timeouts, panic recovery, and guild isolation.
+- **Store tests:** real SQLite in a temp dir, covering migrations and history trimming.
+- **Setup tests:** config precedence, wizard flow with scripted stdin and a fake validator, installer checksum handling.
+- **Manual checklist** before each release: voice playback in a real server from the Windows exe and from Docker; wizard from scratch; autocomplete; Not-this-one.
+- **Build check:** the build script produces all six targets with `CGO_ENABLED=0`.
+
+## 13. Open questions
+
+- Does dave-go work with disgo and stay accepted by Discord? Blocks the no-cgo decision; the [P] voice spike answers it. Assumption for now: it works, with godave behind a build tag as the fallback.
+- What are Deezer's API terms and rate limits (reportedly around 50 requests per 5 s per IP)? Blocks relying on Deezer as the only catalog and sizing the cache. Assumption: allowed for non-commercial use, with caching keeping usage low.
+- Is shipping a public Last.fm key in open-source code within Last.fm's terms? Blocks the built-in default key. Assumption: allowed. Fallback: require a user key, with search degrading to Deezer-only without one.
+- What are the confidence threshold, runner-up margin, and score weights? Blocks final search behavior; tuned against the golden set during the prototype. Assumption: start with the threshold at 0.6 of the maximum score and the margin at 5%.
+- Where do ffmpeg binaries come from per platform (e.g. BtbN builds for Windows/Linux, another source for macOS)? Blocks the tool installer. Assumption: BtbN for Windows/Linux, and require Homebrew ffmpeg on macOS if no static source with checksums is found.
+- Which golden-set queries (about 50: popular hits, typos, missing apostrophes, non-English titles, queries that ask for live/remix)? Blocks the golden test; drafted in the prototype for the owner to review.
+
+## 14. Guidance for AI agents
+
+Agent instructions live in [`AGENTS.md`](../AGENTS.md) (imported by `CLAUDE.md`), with area-specific
+rules in `.claude/rules/`. If a rule there contradicts this spec, the spec wins and the rule should be fixed.
+
+## 15. Glossary
+
+- **Guild:** Discord's name for a server.
+- **Guild worker:** the single goroutine that owns one guild's playback state.
+- **Catalog:** a music metadata service (Deezer) used to identify the canonical recording.
+- **Candidate:** a catalog track scored against a query.
+- **Variant:** a non-studio version of a song (live, remix, cover, acoustic, karaoke, sped up, slowed, nightcore, instrumental).
+- **Confident / non-confident:** whether the best candidate cleared the threshold and margin. Confident results auto-play; non-confident results show choices.
+- **Golden set:** the curated list of queries with expected results, used to measure search accuracy.
+- **DAVE:** Discord's end-to-end encryption protocol for voice, mandatory since March 2026.
+- **ISRC:** International Standard Recording Code, a unique ID per recording.
+- **YouTube Music "Songs":** the YouTube Music search filter that returns official studio audio uploads.
+- **Ephemeral:** a Discord reply visible only to the user who triggered it.

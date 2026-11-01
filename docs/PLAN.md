@@ -1,0 +1,157 @@
+# Orpheus — Implementation Plan
+
+> Companion to [`SPEC.md`](./SPEC.md). The spec defines *what* and *why*; this plan defines *order*,
+> *scope per stage*, and *exit criteria*. Each stage ends in a runnable, usable state. Don't pull
+> later-stage work forward.
+
+**Current stage: Stage 0 — Foundations**
+
+Task IDs are `<stage>.<task>` (e.g. `1.5`). A stage inserted between two others gets a dotted ID
+(Stage `1.5`, tasks `1.5.1`, ...), and a task inserted after another gets a letter (`1.5.13b`).
+Tick tasks `[x]` as they're finished.
+`/devflow:next-task` picks the first unchecked task in the current stage; `/devflow:park` adds ideas
+to the Parked section at the bottom.
+
+## Background
+
+- Orpheus is an open-source (AGPL-3.0) Discord music bot, built to be self-hosted with nothing but a bot token: a Windows exe, a Linux/macOS binary, or a Docker image.
+- The motivation is search. Existing bots trust YouTube's video ranking and play live versions or unrelated songs. Orpheus identifies the canonical recording first (Deezer, plus Last.fm listener counts as a popularity signal), penalizes variants the query didn't ask for, then finds that recording's audio on YouTube Music.
+- Wrong picks are one click from fixed: `/play` autocomplete, a "Not this one?" menu, and a choice menu when search isn't confident.
+- Stack: Go with `CGO_ENABLED=0`, so every platform builds locally in seconds with no CI dependency. It uses disgo, with dave-go for DAVE (Discord's voice encryption, mandatory since March 2026), and yt-dlp + Deno + ffmpeg for audio (downloaded automatically, never stored to disk). SQLite via `modernc.org/sqlite` holds history and settings.
+- One goroutine per guild owns its playback state. This keeps failures contained and leaves sharding possible later.
+- Out of scope for now: `/volume` (replaced by loudness normalization), web UI, queue restore after restart, public-scale hosting, DJ roles.
+- MVP guardrail: one bot in one server, from the Windows exe and from Docker, with only a token configured. All playback, queue, and history commands work, the setup wizard works from scratch, and the search golden set passes at ≥90% first pick.
+
+---
+
+## Stage 0 — Foundations
+
+**Goal:** an empty but correctly wired app that builds, runs, and tests on every target platform.
+
+- [ ] **0.1** Initialize the project and repo layout (SPEC §10.2): move `cmd/main.go` to `cmd/orpheus/`, delete the old `internal/api`, `internal/media`, `internal/workers`, and `internal/orpheus.go` stubs, and add the AGPL-3.0 `LICENSE`, `.gitignore`, and `git init`. The commands AGENTS.md will list are: build `go build ./...`, test `go test ./...`, lint `go vet ./...` plus `gofmt -l .` (must print nothing), and release build `scripts/build.ps1` / `scripts/build.sh` (stubbed here, completed in 2.20). Verify `CGO_ENABLED=0 GOOS=windows go build ./...` and the same for linux and darwin.
+- [ ] **0.2** Spike real voice as a go/no-go on dave-go (SPEC §8 Audio [P], §13): `cmd/voicespike` connects with disgo + dave-go, joins a given voice channel, and plays one URL through yt-dlp → ffmpeg (Opus in Ogg) → pion oggreader. Done when audio is heard in a real channel. If dave-go fails, record the result and switch the plan to godave behind a build tag before continuing.
+- [ ] **0.3** Add config loading from env vars and `orpheus.env` with env winning (SPEC §7.5 step 1, §10.1), plus a stdlib KEY=value parser, `orpheus.env.example`, and tests for precedence, comments, and quoting. The token must never appear in logs or errors.
+- [ ] **0.4** Declare the domain types (SPEC §6.1) and the interfaces from SPEC §10.3 in their packages (declarations only), plus `internal/clock` with the real Clock. Start `docs/CODEMAP.md` from the devflow template, describing the packages and wiring so far.
+
+**Exit criteria:**
+- `go build ./...`, `go test ./...`, and `go vet ./...` pass, and `gofmt -l .` prints nothing.
+- `CGO_ENABLED=0` builds succeed for windows, linux, and darwin.
+- The voice spike played audible audio in a real Discord channel (or the DAVE fallback decision is recorded in SPEC/PLAN).
+- `docs/CODEMAP.md` exists.
+
+---
+
+## Stage 1 — Prototype (fakes, no real external dependencies)
+
+**Goal:** the complete core loop working end to end, with every external dependency replaced by a
+deterministic fake. Validates the data model, architecture, and UI before real integrations add cost
+and unpredictability.
+
+- [ ] **1.1** Build the fakes from SPEC §10.4 for Catalog, Popularity, AudioSearch, Streamer, Voice/VoiceConn, Clock, TokenValidator, and ToolInstaller. Define the fixture file format under `testdata/search/fixtures/`, with a few hand-written Deezer, Last.fm, and yt-dlp fixtures. Test each fake's documented behavior, including error injection.
+- [ ] **1.2** Implement query normalization and variant detection (SPEC §7.1 step 2, §5 "Studio recording by default"), with table tests for apostrophes, Unicode, punctuation, trailing-letter forms ("believin'"/"believing"), and each variant word.
+- [ ] **1.3** Implement text scoring, total scoring with log-scaled Deezer rank and Last.fm listeners, the variant penalty, and the confidence threshold/margin check, with weights in one place (SPEC §7.1 steps 4, 6, 7; §13 starting values). Include table tests showing a studio track beats its live version unless the query says "live".
+- [ ] **1.4** Implement the search pipeline over the interfaces (SPEC §7.1 steps 1, 3, 5, 8–10): the URL path, Deezer candidates, concurrent Last.fm lookups with timeout, YouTube Music-first audio matching with ±3 s duration, YouTube fallback, next-candidate retry, and the catalog-miss fallback. Test every branch with the fakes, including Last.fm failing (search still succeeds).
+- [ ] **1.5** Add the `orpheus search "<query>"` subcommand (SPEC §8 Search [P]), printing ranked candidates with score breakdowns, the confident flag, and the chosen AudioRef. Wire it to the fakes via a `-fake` flag in this stage, with a test on a fixture query.
+- [ ] **1.6** Draft the golden set `testdata/search/golden.json` (about 50 queries with expected artist + title: popular hits, typos, missing apostrophes, non-English titles, explicit live/remix requests) for owner review, and add the `-run Golden` test that reports first-pick accuracy and fails below a stored baseline (SPEC §8 Search [P], §12). Queries without fixtures yet are reported as skipped.
+
+**Exit criteria:**
+- `orpheus search -fake "<query>"` returns the expected track with a score breakdown for the hand-written fixture queries.
+- The golden test runs and prints first-pick accuracy over the queries that have fixtures.
+- All tests pass.
+
+---
+
+## Stage 2 — MVP (real integrations, actually usable)
+
+**Goal:** swap fakes for real integrations, with just enough polish that the owner uses it for real.
+
+### Real search
+
+- [ ] **2.1** Implement the real Deezer Catalog client (search + track by id) and the `-record` mode that saves live responses as fixtures (SPEC §10.3, §10.4, §12), tested against `httptest` serving fixtures.
+- [ ] **2.2** Implement the real Last.fm Popularity client, with the built-in maintainer key overridable by `ORPHEUS_LASTFM_KEY` (SPEC §8 Setup [M]), tested with `httptest`, including missing-track and error responses.
+- [ ] **2.3** Implement the ToolInstaller (SPEC §7.5 steps 3–4, §8 Setup [M], §9 Supply chain): prefer PATH, otherwise download yt-dlp, ffmpeg, and Deno for the current OS/arch into the tools dir with checksum verification, and run the 24 h yt-dlp update loop on the Clock. Test against `httptest` archives, including a checksum mismatch.
+- [ ] **2.4** Implement the real yt-dlp AudioSearch: YouTube Music "Songs" search, YouTube search, and URL Resolve via `--dump-json` (SPEC §7.1 steps 8–9, §8 Search [M] direct URLs). Unit-test the parsing on recorded fixtures.
+- [ ] **2.5** Implement the real Streamer: yt-dlp piped to ffmpeg with EBU R128 loudness normalization and Opus-in-Ogg output, demuxed by pion oggreader into 20 ms packets, with child processes killed on Close and context cancel (SPEC §7.4 step 2, §8 Audio [M]). Test the packet reading on a small committed Ogg file and the ffmpeg argument building.
+- [ ] **2.6** Add in-memory TTL caches around Catalog and Popularity (SPEC §8 Search [M]), tested with the fake Clock.
+- [ ] **2.7** Record fixtures for the whole golden set with `-record`, tune the weights, threshold, and margin until first-pick accuracy is ≥90%, raise the stored baseline, and switch `orpheus search` to real clients by default (SPEC §3 goal 1, §8 Search [M], §13). Record the final weights in SPEC §13.
+
+### Playback
+
+- [ ] **2.8** Implement the SQLite Store with migrations, history (add, paginate, trim to 500 per guild), and guild settings (SPEC §6, §8 Persistence [M]), tested on a temp-dir database.
+- [ ] **2.9** Implement the queue (enqueue, replace in place, move, swap with 1-based validation) and the guild worker's playback loop: command channel, track transitions, history writes, retry-once with a fresh URL, then skip with a message (SPEC §7.4 steps 1–4). Test with the fake Streamer, Voice, and Store.
+- [ ] **2.10** Add worker resilience: voice reconnect with backoff (3 tries), panic recovery and recreation, alone/idle timeouts read from GuildSettings with SPEC defaults, and a guild-isolation test where one guild's failure doesn't interrupt another (SPEC §7.4 steps 5–7, §9 Resilience). Test with the fake Clock and Voice.
+- [ ] **2.11** Implement the real Voice adapter on disgo + dave-go from the 0.2 spike, replacing the fake in production wiring, and delete `cmd/voicespike` (SPEC §10.1, §10.3).
+
+### Discord
+
+- [ ] **2.12** Build the bot adapter's startup and shutdown (SPEC §7.5 steps 2, 5, 6): gateway connect, global slash-command registration, worker-per-guild dispatch, the invite URL in the startup log, and clean exit within 10 s on SIGINT/SIGTERM. Exit with README guidance when there's no token and no TTY.
+- [ ] **2.13** Implement `/play`: voice-channel checks, defer, search, enqueue, the confident reply embed, and the non-confident 5-choice select menu with 60 s expiry (SPEC §7.2, §11). Test the handler logic with the fakes.
+- [ ] **2.14** Add `/play` autocomplete from Deezer: up to 25 "Title — Artist (m:ss)" entries with `dz:<id>` values, a 2.5 s budget that returns empty on timeout, and exact resolution of `dz:` picks (SPEC §7.2 step 3, §8 Commands [M], §9 Latency).
+- [ ] **2.15** Add the "Not this one?" button and alternatives menu, with in-place replacement, restarting the current track, and a stale-entry message (SPEC §7.3).
+- [ ] **2.16** Add `/pause`, `/resume`, `/skip`, `/stop`, and the per-guild now-playing message with Pause/Resume, Skip, and Stop buttons, edited on track change. Users outside the bot's channel get ephemeral errors (SPEC §8 Commands [M], §11).
+- [ ] **2.17** Add the `/queue` view (now playing + 10 per page, prev/next buttons, total duration) and `/queue move` and `/queue swap` with clear validation errors (SPEC §8 Commands [M], §11).
+- [ ] **2.18** Add `/history` (10 per page, pagination, select menu to re-queue) and `/settings timeouts <alone> <idle>` to set the per-guild overrides (SPEC §8 Commands [M], §8 Audio [M]).
+
+### Setup and distribution
+
+- [ ] **2.19** Implement the real TokenValidator and the setup wizard: step-by-step Developer Portal walkthrough, opening the browser, masked token input with validation and re-prompt, optional Last.fm key, `orpheus.env` written owner-only, and the invite URL with the required scopes and permissions (SPEC §7.6, §8 Setup [M]). Test with scripted stdin and the fake validator.
+- [ ] **2.20** Complete `scripts/build.ps1` and `scripts/build.sh` (6 targets, `CGO_ENABLED=0`, under 2 min), the Dockerfile with ffmpeg, yt-dlp, and Deno bundled, and `docker-compose.yml` with a `/data` volume (SPEC §8 Setup [M], §9 Portability, Build time).
+- [ ] **2.21** Write the README: what Orpheus is, quick start for the exe and Docker, a Developer Portal walkthrough for Docker users (screenshots in 4.2), the config reference, and getting your own Last.fm key (SPEC §8 Setup [M]).
+
+**Exit criteria:**
+- Every MVP scope guardrail item is met: the bot runs from the Windows exe and from Docker with only a token; `/play` with autocomplete and "Not this one?", pause/resume, stop, skip, queue, queue move, queue swap, and history all work in a real server; the wizard takes a new user from nothing to the bot in their server.
+- The golden test passes at ≥90% first-pick accuracy.
+- The owner has tried it in their server and is satisfied it works.
+
+---
+
+## Stage 3 — Refinement (driven by real use)
+
+**Goal:** fix what real use revealed. Priorities come from the friction log and Parked items,
+not from this list. Candidates:
+
+- Search misses found in real use, added to the golden set and fixed.
+- Startup and `/play` latency, and memory under longer sessions.
+- Wording of error messages and wizard steps.
+
+**Exit criteria:** defined at the start of the stage.
+
+---
+
+## Stage 4 — Packaging
+
+**Goal:** easy for someone who isn't the author to install and run.
+
+- [ ] **4.1** Add versioning: the version is injected by `-ldflags` and shown by `orpheus version` and at startup. Add a local release script that builds all targets, archives them, writes SHA-256 checksums, and creates a GitHub release with `gh` (SPEC §9 Portability).
+- [ ] **4.2** Add Developer Portal screenshots to the README walkthrough, plus a troubleshooting section (token rejected, bot can't join or speak, YouTube errors).
+- [ ] **4.3** Build and push the Docker image locally to GHCR (multi-arch amd64/arm64 via buildx), and update the compose example to use it.
+- [ ] **4.4** Run a fresh-machine test on Windows, a headless Linux box, and macOS following only the README, and fix every snag found.
+
+**Exit criteria:** a fresh machine goes from download to music playing in a Discord server in under 10 minutes following only the README, on Windows, Linux, and via Docker.
+
+---
+
+## Later / future (not planned yet)
+
+- Optional prefix commands (default off, configurable prefix) mapped to the same command logic (SPEC §8 [L]).
+- Spotify track links resolved via title and artist (SPEC §8 [L]).
+- YouTube/SoundCloud playlist URLs (SPEC §8 [L]).
+- `/queue remove`, `/queue clear`, `/shuffle`, `/loop` (SPEC §8 [L]).
+- DJ role / command permissions (SPEC §8 [L]).
+- Optional CI running tests on PRs, never required for releases (SPEC §8 [L]).
+- Sharding for public-scale hosting (SPEC §4).
+
+---
+
+## Working agreements
+
+- **One stage at a time.** Finish the exit criteria before starting the next stage.
+- **One task per session, one task per commit.**
+- **Keep docs true.** If implementation changes a decision, update SPEC.md/PLAN.md or add an ADR in the same change.
+- **Definition of done:** code, tests, docs updated if needed, reviewer run, task ticked.
+
+---
+
+## Parked
+
+Ideas and tangents captured mid-work (via `/devflow:park`). Not scheduled. Review them at the start of each stage.
