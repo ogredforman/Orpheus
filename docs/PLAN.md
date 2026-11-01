@@ -48,7 +48,7 @@ deterministic fake. Validates the data model, architecture, and UI before real i
 and unpredictability.
 
 - [x] **1.1** Build the fakes from SPEC §10.4 for Catalog, Popularity, AudioSearch, Streamer, Voice/VoiceConn, Clock, TokenValidator, and ToolInstaller. Define the fixture file format under `testdata/search/fixtures/`, with a few hand-written Deezer, Last.fm, and yt-dlp fixtures. Test each fake's documented behavior, including error injection.
-- [ ] **1.2** Implement query normalization and variant detection (SPEC §7.1 step 2, §5 "Studio recording by default"), with table tests for apostrophes, Unicode, punctuation, trailing-letter forms ("believin'"/"believing"), and each variant word.
+- [x] **1.2** Implement query normalization and variant detection (SPEC §7.1 step 2, §5 "Studio recording by default"), with table tests for apostrophes, Unicode, punctuation, trailing-letter forms ("believin'"/"believing"), and each variant word.
 - [ ] **1.3** Implement text scoring, total scoring with log-scaled Deezer rank and Last.fm listeners, the variant penalty, and the confidence threshold/margin check, with weights in one place (SPEC §7.1 steps 4, 6, 7; §13 starting values). Include table tests showing a studio track beats its live version unless the query says "live".
 - [ ] **1.4** Implement the search pipeline over the interfaces (SPEC §7.1 steps 1, 3, 5, 8–10): the URL path, Deezer candidates, concurrent Last.fm lookups with timeout, YouTube Music-first audio matching with ±3 s duration, YouTube fallback, next-candidate retry, and the catalog-miss fallback. Test every branch with the fakes, including Last.fm failing (search still succeeds).
 - [ ] **1.5** Add the `orpheus search "<query>"` subcommand (SPEC §8 Search [P]), printing ranked candidates with score breakdowns, the confident flag, and the chosen AudioRef. Wire it to the fakes via a `-fake` flag in this stage, with a test on a fixture query.
@@ -157,3 +157,4 @@ not from this list. Candidates:
 Ideas and tangents captured mid-work (via `/devflow:park`). Not scheduled. Review them at the start of each stage.
 
 - **Release build scripts are a bare cross-compile loop** (from 0.1): `scripts/build.{sh,ps1}` have no version stamping, checksums, or archives. Complete in 2.20.
+- **Candidate-side variant scoping** (from 1.2): `DetectVariants` matches whole tokens, so a title like Oasis "Live Forever" reads as a live version. In 1.3, check only the title's qualifier part (brackets, text after " - ") or the Deezer version field.

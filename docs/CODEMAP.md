@@ -23,7 +23,7 @@ Nothing else is wired yet; dependencies get constructed here as they are impleme
 - **cmd/voicespike**: temporary disgo + dave-go playback spike (PLAN 0.2); deleted once `internal/bot` has real voice.
 - **internal/config**: env + `orpheus.env` loading, env wins. `Load(path) (Config, error)`, `Config`, `Secret` (redacts the token in logs/fmt).
 - **internal/clock**: `Clock{Now, AfterFunc}`, `Timer{Stop}`, `Real()`. The only place allowed to call `time.Now`/`time.AfterFunc`. `NewFake(start)` → `*Fake` with `Advance(d)`.
-- **internal/search**: entities `CatalogTrack`, `Candidate`, `SearchResult`, `AudioRef`, `Track`; interfaces `Catalog` (Deezer), `Popularity` (Last.fm), `AudioSearch` (yt-dlp). `FixtureKey(s)` names fixture files.
+- **internal/search**: entities `CatalogTrack`, `Candidate`, `SearchResult`, `AudioRef`, `Track`; interfaces `Catalog` (Deezer), `Popularity` (Last.fm), `AudioSearch` (yt-dlp). `FixtureKey(s)` names fixture files. `Normalize(s) Query{Raw, Tokens, Variants}` (fold, strip punctuation, tokenize) and `DetectVariants(tokens)`; the variant word list is `variantWords` in `normalize.go`.
 - **internal/search/deezer**: `Fake{Dir, Err}` (Catalog over fixtures), `ErrNotFound`. Real client in 2.1.
 - **internal/search/lastfm**: `Fake{Dir, Err}` (Popularity over fixtures). Real client in 2.2.
 - **internal/audio**: `FakeSearch{Dir, Err}` (AudioSearch over yt-dlp fixtures), `ErrNotFound`. Real AudioSearch/Streamer in 2.4/2.5.
