@@ -8,12 +8,19 @@ import (
 	"os/signal"
 	"syscall"
 	"time"
+
+	"github.com/ogredforman/Orpheus/internal/config"
 )
 
 func main() {
-	logger := slog.New(slog.NewTextHandler(os.Stdout, &slog.HandlerOptions{Level: slog.LevelDebug}))
+	cfg, err := config.Load("orpheus.env")
+	if err != nil {
+		slog.Error("Could not load settings.", "error", err)
+		os.Exit(1)
+	}
+	logger := slog.New(slog.NewTextHandler(os.Stdout, &slog.HandlerOptions{Level: cfg.LogLevel}))
 
-	err := run(logger)
+	err = run(logger)
 	if err != nil {
 		switch {
 		case errors.Is(err, context.Canceled):
