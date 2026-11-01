@@ -1,8 +1,12 @@
 package search_test
 
 import (
+	"bytes"
 	"context"
 	"encoding/json"
+	"flag"
+	"io"
+	"net/http"
 	"os"
 	"path/filepath"
 	"strings"
@@ -15,6 +19,8 @@ import (
 	"github.com/ogredforman/Orpheus/internal/search/deezer"
 	"github.com/ogredforman/Orpheus/internal/search/lastfm"
 )
+
+var record = flag.Bool("record", false, "fetch live Deezer responses for the golden queries into the fixtures before checking accuracy (SPEC §10.4)")
 
 type goldenSet struct {
 	Baseline float64 `json:"baseline"` // minimum first-pick accuracy; only ever raised (SPEC §12)
@@ -40,6 +46,12 @@ func TestGolden(t *testing.T) {
 	}
 	if g.Baseline <= 0 {
 		t.Fatal("golden.json has no positive baseline")
+	}
+	if *record {
+		// shortcut: no rate pacing, fine for ~50 queries; add a delay if the golden set nears Deezer's 50 requests per 5 s.
+		for _, q := range g.Queries {
+			recordDeezer(t, q.Query)
+		}
 	}
 	s := &search.Searcher{
 		Catalog:    &deezer.Fake{Dir: sharedFixtures},
@@ -74,5 +86,40 @@ func TestGolden(t *testing.T) {
 	t.Logf("first-pick accuracy: %d/%d (%.0f%%), %d skipped (no fixtures)", hit, ran, acc*100, skipped)
 	if acc < g.Baseline {
 		t.Errorf("accuracy %.2f is below the baseline %.2f", acc, g.Baseline)
+	}
+}
+
+// captureTransport keeps the last response body so -record can save it unchanged.
+type captureTransport struct{ last []byte }
+
+func (c *captureTransport) RoundTrip(req *http.Request) (*http.Response, error) {
+	resp, err := http.DefaultTransport.RoundTrip(req)
+	if err != nil {
+		return nil, err
+	}
+	defer resp.Body.Close()
+	if c.last, err = io.ReadAll(resp.Body); err != nil {
+		return nil, err
+	}
+	resp.Body = io.NopCloser(bytes.NewReader(c.last))
+	return resp, nil
+}
+
+// recordDeezer saves the live Deezer /search response for query as its fixture (only with -record).
+func recordDeezer(t *testing.T, query string) {
+	t.Helper()
+	ct := &captureTransport{}
+	c := &deezer.Client{HTTP: &http.Client{Transport: ct, Timeout: 10 * time.Second}}
+	if _, err := c.Search(context.Background(), query, search.CatalogLimit); err != nil {
+		t.Fatalf("record %q: %v", query, err)
+	}
+	var out bytes.Buffer
+	if err := json.Indent(&out, ct.last, "", "  "); err != nil {
+		t.Fatalf("record %q: %v", query, err)
+	}
+	out.WriteByte('\n')
+	path := filepath.Join(sharedFixtures, "deezer", search.FixtureKey(query)+".json")
+	if err := os.WriteFile(path, out.Bytes(), 0o644); err != nil {
+		t.Fatal(err)
 	}
 }

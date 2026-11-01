@@ -67,7 +67,7 @@ and unpredictability.
 
 ### Real search
 
-- [ ] **2.1** Implement the real Deezer Catalog client (search + track by id) and the `-record` mode that saves live responses as fixtures (SPEC §10.3, §10.4, §12), tested against `httptest` serving fixtures.
+- [x] **2.1** Implement the real Deezer Catalog client (search + track by id) and the `-record` mode that saves live responses as fixtures (SPEC §10.3, §10.4, §12), tested against `httptest` serving fixtures.
 - [ ] **2.2** Implement the real Last.fm Popularity client, with the built-in maintainer key overridable by `ORPHEUS_LASTFM_KEY` (SPEC §8 Setup [M]), tested with `httptest`, including missing-track and error responses.
 - [ ] **2.3** Implement the ToolInstaller (SPEC §7.5 steps 3–4, §8 Setup [M], §9 Supply chain): prefer PATH, otherwise download yt-dlp, ffmpeg, and Deno for the current OS/arch into the tools dir with checksum verification, and run the 24 h yt-dlp update loop on the Clock. Test against `httptest` archives, including a checksum mismatch.
 - [ ] **2.4** Implement the real yt-dlp AudioSearch: YouTube Music "Songs" search, YouTube search, and URL Resolve via `--dump-json` (SPEC §7.1 steps 8–9, §8 Search [M] direct URLs). Unit-test the parsing on recorded fixtures.
@@ -158,3 +158,4 @@ Ideas and tangents captured mid-work (via `/devflow:park`). Not scheduled. Revie
 
 - **Release build scripts are a bare cross-compile loop** (from 0.1): `scripts/build.{sh,ps1}` have no version stamping, checksums, or archives. Complete in 2.20.
 - **Deezer errors are dropped silently** (from 1.4): `Searcher.Search` falls back to YouTube without logging why (`shortcut:` in `internal/search/pipeline.go`). Add slog when search is wired in main.
+- **`-record` has no Deezer rate pacing** (from 2.1): `recordDeezer` in `internal/search/golden_test.go` fires golden queries back to back (`shortcut:`). Add a delay if the golden set grows toward Deezer's ~50 requests per 5 s.

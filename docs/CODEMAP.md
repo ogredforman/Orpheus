@@ -25,7 +25,7 @@ Nothing else is wired yet; dependencies get constructed here as they are impleme
 - **internal/config**: env + `orpheus.env` loading, env wins. `Load(path) (Config, error)`, `Config`, `Secret` (redacts the token in logs/fmt).
 - **internal/clock**: `Clock{Now, AfterFunc}`, `Timer{Stop}`, `Real()`. The only place allowed to call `time.Now`/`time.AfterFunc`. `NewFake(start)` → `*Fake` with `Advance(d)`.
 - **internal/search**: entities `CatalogTrack`, `Candidate`, `SearchResult`, `AudioRef`, `Track`; interfaces `Catalog` (Deezer), `Popularity` (Last.fm), `AudioSearch` (yt-dlp). `FixtureKey(s)` names fixture files. `Normalize(s) Query{Raw, Tokens, Variants}` (fold, strip punctuation, tokenize) and `DetectVariants(tokens)`; the variant word list is `variantWords` in `normalize.go`. Scoring (`score.go`, unexported): `defaultWeights()` holds every weight/threshold/margin; `scoreCandidate(q, track, listeners, w) Candidate`, `decide(cands, w) SearchResult`, `splitTitle` (song name vs version qualifier), `songKey`. Pipeline (`pipeline.go`): `Searcher{Catalog, Popularity, Audio, Clock}`; `Search(ctx, input) (*Track, SearchResult, error)` (URL path, Deezer + Last.fm with timeout, audio retry, catalog-miss fallback; nil Track = show choices); `FindAudio(ctx, CatalogTrack)` (step 8, for picked tracks); `ErrNoAudio`, `ErrBadURL`; limits/timeout consts at its top.
-- **internal/search/deezer**: `Fake{Dir, Err}` (Catalog over fixtures), `ErrNotFound`. Real client in 2.1.
+- **internal/search/deezer**: `Client{HTTP, BaseURL}` (real Catalog on api.deezer.com; zero value works; Deezer error code 800 and bad ids → `ErrNotFound`), `Fake{Dir, Err}` (Catalog over fixtures), `ErrNotFound`.
 - **internal/search/lastfm**: `Fake{Dir, Err}` (Popularity over fixtures). Real client in 2.2.
 - **internal/audio**: `FakeSearch{Dir, Err}` (AudioSearch over yt-dlp fixtures), `ErrNotFound`. Real AudioSearch/Streamer in 2.4/2.5.
 - **internal/player**: `QueueEntry`, unexported `guildPlayer` (worker-owned state); interfaces `Streamer`, `OpusSource`, `Voice`, `VoiceConn`, `Store`. Declarations only. Imports search, store, clock.
@@ -34,6 +34,7 @@ Nothing else is wired yet; dependencies get constructed here as they are impleme
 
 ## Tests and fixtures
 
+- `go test ./internal/search -run Golden -record`: before scoring, fetches each golden query from live Deezer (`recordDeezer` in `golden_test.go`, limit `search.CatalogLimit` from `export_test.go`) into `deezer/<key>.json`. The only live-call path.
 - Golden set: `testdata/search/golden.json` (`baseline` + `queries[{query, artist, title, kind}]`); `TestGolden` in `internal/search/golden_test.go` logs first-pick accuracy, skips queries without a Deezer fixture, fails below `baseline`.
 - Search fixtures: `testdata/search/fixtures/` (format and hand-written list in its `README.md`). Fake `Dir` is that root; from a package: `../../testdata/search/fixtures` (or `../../../` under `internal/search/*`).
 - Fakes: `clock.Fake`, `deezer.Fake`, `lastfm.Fake`, `audio.FakeSearch` (exported); `fakeStreamer`/`fakeVoice`/`fakeConn` in `internal/player/fake_test.go`; `fakeValidator`/`fakeInstaller` in `internal/setup/fake_test.go`.

@@ -2,7 +2,7 @@
 
 Recorded responses that the search fakes (SPEC §10.4) read, and that the real clients'
 parsers and `httptest` servers use. Files hold the upstream format unchanged. Refresh them only with
-`go test ./internal/search -record`; never hand-edit a recorded file to change behavior.
+`go test ./internal/search -run Golden -record` (records Deezer for every golden query; Last.fm and yt-dlp recording come with their real clients); never hand-edit a recorded file to change behavior.
 
 File names come from `search.FixtureKey`: lowercase, with each run of characters that aren't letters or digits
 replaced by `-`. It does no Unicode normalization, so write accented queries in composed form (NFC, `é` not `e`+accent). It is deliberately not the search normalization, so retuning that never renames fixtures.
