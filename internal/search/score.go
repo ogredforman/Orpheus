@@ -1,0 +1,184 @@
+package search
+
+import (
+	"cmp"
+	"math"
+	"slices"
+	"strings"
+)
+
+// weights holds every scoring constant (SPEC §7.1 steps 4, 6, 7; §13 starting values).
+// Tuned against the golden set; change values here only.
+type weights struct {
+	text      float64 // weight of the 0..1 text score
+	rank      float64 // weight of the log-scaled Deezer rank
+	listeners float64 // weight of the log-scaled Last.fm listener count
+	variant   float64 // subtracted once when the candidate's variants differ from the query's
+
+	recallShare float64 // share of the text score from query tokens matched; the rest is candidate tokens matched
+
+	fuzzyMinLen1 int // tokens at least this long tolerate 1 edit
+	fuzzyMinLen2 int // tokens at least this long tolerate 2 edits
+
+	rankCap      float64 // Deezer rank that scores as fully popular
+	listenersCap float64 // Last.fm listener count that scores as fully popular
+
+	threshold float64 // best total below threshold*max is not confident
+	margin    float64 // a different song within margin*max of the best is not confident
+}
+
+// defaultWeights returns the current tuning (a func, so there is no package-level mutable state).
+func defaultWeights() weights {
+	return weights{
+		text:      1.0,
+		rank:      0.25,
+		listeners: 0.25,
+		variant:   0.5,
+
+		recallShare: 0.8,
+
+		fuzzyMinLen1: 4,
+		fuzzyMinLen2: 8,
+
+		rankCap:      1e6,
+		listenersCap: 1e7,
+
+		threshold: 0.6,
+		margin:    0.05,
+	}
+}
+
+func (w weights) maxScore() float64 { return w.text + w.rank + w.listeners }
+
+// textScore is the fuzzy token overlap between the query and the track's title + artist, 0..1.
+func textScore(q Query, t CatalogTrack, w weights) float64 {
+	ct := Normalize(t.Title + " " + t.Artist).Tokens
+	if len(q.Tokens) == 0 || len(ct) == 0 {
+		return 0
+	}
+	return w.recallShare*overlap(q.Tokens, ct, w) + (1-w.recallShare)*overlap(ct, q.Tokens, w)
+}
+
+// overlap is the mean, over from, of each token's best fuzzy match in to.
+func overlap(from, to []string, w weights) float64 {
+	var sum float64
+	for _, a := range from {
+		best := 0.0
+		for _, b := range to {
+			best = max(best, tokenSim(a, b, w))
+		}
+		sum += best
+	}
+	return sum / float64(len(from))
+}
+
+// tokenSim is 1 for equal tokens, partial credit for a near match (typo, trailing letter), else 0.
+func tokenSim(a, b string, w weights) float64 {
+	if a == b {
+		return 1
+	}
+	ra, rb := []rune(a), []rune(b)
+	n := min(len(ra), len(rb))
+	allowed := 0
+	switch {
+	case n >= w.fuzzyMinLen2:
+		allowed = 2
+	case n >= w.fuzzyMinLen1:
+		allowed = 1
+	}
+	d := levenshtein(ra, rb)
+	if d > allowed {
+		return 0
+	}
+	return 1 - float64(d)/float64(max(len(ra), len(rb)))
+}
+
+func levenshtein(a, b []rune) int {
+	prev := make([]int, len(b)+1)
+	cur := make([]int, len(b)+1)
+	for j := range prev {
+		prev[j] = j
+	}
+	for i := 1; i <= len(a); i++ {
+		cur[0] = i
+		for j := 1; j <= len(b); j++ {
+			cost := 1
+			if a[i-1] == b[j-1] {
+				cost = 0
+			}
+			cur[j] = min(prev[j]+1, cur[j-1]+1, prev[j-1]+cost)
+		}
+		prev, cur = cur, prev
+	}
+	return prev[len(b)]
+}
+
+// logScale maps v onto 0..1 logarithmically, reaching 1 at limit.
+func logScale(v, limit float64) float64 {
+	if v <= 0 {
+		return 0
+	}
+	return min(1, math.Log1p(v)/math.Log1p(limit))
+}
+
+// scoreCandidate computes all score parts for t (SPEC §7.1 step 6). listeners is 0 when Last.fm
+// was skipped or failed.
+func scoreCandidate(q Query, t CatalogTrack, listeners int64, w weights) Candidate {
+	c := Candidate{Track: t, Listeners: listeners}
+	c.TextScore = textScore(q, t, w)
+	c.PopularityScore = w.rank*logScale(float64(t.Rank), w.rankCap) +
+		w.listeners*logScale(float64(listeners), w.listenersCap)
+	// A variant the query didn't ask for, or one it asked for that the track lacks (SPEC §5).
+	// Only the title's qualifier counts, so Oasis "Live Forever" is not a live version, and a
+	// query word that is part of the song's name ("live forever") is not a variant request.
+	base, qual := splitTitle(t.Title)
+	inName := DetectVariants(Normalize(base).Tokens)
+	want := slices.DeleteFunc(slices.Clone(q.Variants), func(v string) bool { return slices.Contains(inName, v) })
+	if !slices.Equal(DetectVariants(Normalize(qual).Tokens), want) {
+		c.VariantPenalty = w.variant
+	}
+	c.TotalScore = w.text*c.TextScore + c.PopularityScore - c.VariantPenalty
+	return c
+}
+
+// decide ranks cands best first and decides whether the best is confident (SPEC §7.1 step 7).
+func decide(cands []Candidate, w weights) SearchResult {
+	slices.SortStableFunc(cands, func(a, b Candidate) int { return cmp.Compare(b.TotalScore, a.TotalScore) })
+	res := SearchResult{Candidates: cands}
+	if len(cands) == 0 {
+		return res
+	}
+	best := cands[0]
+	if best.TotalScore < w.threshold*w.maxScore() {
+		return res
+	}
+	for _, c := range cands[1:] {
+		if best.TotalScore-c.TotalScore >= w.margin*w.maxScore() {
+			break
+		}
+		if songKey(c.Track) != songKey(best.Track) {
+			return res
+		}
+	}
+	res.Chosen, res.Confident = &cands[0], true
+	return res
+}
+
+// songKey identifies a song across versions: the artist plus the title without its qualifier,
+// so remasters and live versions share a key.
+func songKey(t CatalogTrack) string {
+	base, _ := splitTitle(t.Title)
+	return strings.Join(Normalize(t.Artist).Tokens, " ") + "\x00" + strings.Join(Normalize(base).Tokens, " ")
+}
+
+// splitTitle splits a title at its first " - ", "(", or "[" into the song name and the
+// version qualifier ("Bohemian Rhapsody", "(Live Aid)"). A hyphen inside a word doesn't split.
+func splitTitle(title string) (base, qualifier string) {
+	cut := len(title)
+	for _, sep := range []string{" - ", "(", "["} {
+		if i := strings.Index(title, sep); i > 0 && i < cut {
+			cut = i
+		}
+	}
+	return title[:cut], title[cut:]
+}

@@ -86,7 +86,7 @@ Guild 1─0..1 GuildSettings
 3. Search Deezer with the raw query (top 25). If Deezer fails or returns nothing, go to step 10.
 4. Compute a text score per candidate: fuzzy token overlap between the query and title + artist. Tolerate small typos and trailing-letter differences.
 5. Fetch Last.fm listener counts for the top 10 candidates by text score, concurrently, with a short timeout and a cache. Skip on error.
-6. Compute the total score: weighted text score + log-scaled Deezer rank + log-scaled Last.fm listeners − variant penalty (variant in candidate but not in query). Weights live in one place and are tuned against the golden set.
+6. Compute the total score: weighted text score + log-scaled Deezer rank + log-scaled Last.fm listeners − variant penalty (variant in candidate but not in query, or asked for in the query but missing from the candidate). Weights live in one place and are tuned against the golden set.
 7. If the best total is below the confidence threshold, or within a small margin of the runner-up with a different song, return a non-confident SearchResult (the caller shows choices).
 8. Find audio for the chosen CatalogTrack:
    1. Search YouTube Music "Songs" for "artist title".
