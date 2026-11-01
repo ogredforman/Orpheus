@@ -22,13 +22,18 @@ Nothing else is wired yet; dependencies get constructed here as they are impleme
 - **cmd/orpheus**: entry point. `main`, `run`.
 - **cmd/voicespike**: temporary disgo + dave-go playback spike (PLAN 0.2); deleted once `internal/bot` has real voice.
 - **internal/config**: env + `orpheus.env` loading, env wins. `Load(path) (Config, error)`, `Config`, `Secret` (redacts the token in logs/fmt).
-- **internal/clock**: `Clock{Now, AfterFunc}`, `Timer{Stop}`, `Real()`. The only place allowed to call `time.Now`/`time.AfterFunc`.
-- **internal/search**: entities `CatalogTrack`, `Candidate`, `SearchResult`, `AudioRef`, `Track`; interfaces `Catalog` (Deezer), `Popularity` (Last.fm), `AudioSearch` (yt-dlp). Declarations only.
+- **internal/clock**: `Clock{Now, AfterFunc}`, `Timer{Stop}`, `Real()`. The only place allowed to call `time.Now`/`time.AfterFunc`. `NewFake(start)` → `*Fake` with `Advance(d)`.
+- **internal/search**: entities `CatalogTrack`, `Candidate`, `SearchResult`, `AudioRef`, `Track`; interfaces `Catalog` (Deezer), `Popularity` (Last.fm), `AudioSearch` (yt-dlp). `FixtureKey(s)` names fixture files.
+- **internal/search/deezer**: `Fake{Dir, Err}` (Catalog over fixtures), `ErrNotFound`. Real client in 2.1.
+- **internal/search/lastfm**: `Fake{Dir, Err}` (Popularity over fixtures). Real client in 2.2.
+- **internal/audio**: `FakeSearch{Dir, Err}` (AudioSearch over yt-dlp fixtures), `ErrNotFound`. Real AudioSearch/Streamer in 2.4/2.5.
 - **internal/player**: `QueueEntry`, unexported `guildPlayer` (worker-owned state); interfaces `Streamer`, `OpusSource`, `Voice`, `VoiceConn`, `Store`. Declarations only. Imports search, store, clock.
 - **internal/store**: `HistoryEntry`, `GuildSettings`. Implements `player.Store` (later).
 - **internal/setup**: interfaces `TokenValidator`, `ToolInstaller`; `Tools{YtDlp, FFmpeg, Deno}` paths.
 
 ## Tests and fixtures
 
-- No shared fakes or fixtures yet (PLAN 1.1 adds the fakes, with fixture files under `testdata/search/fixtures/`).
+- Search fixtures: `testdata/search/fixtures/` (format and hand-written list in its `README.md`). Fake `Dir` is that root; from a package: `../../testdata/search/fixtures` (or `../../../` under `internal/search/*`).
+- Fakes: `clock.Fake`, `deezer.Fake`, `lastfm.Fake`, `audio.FakeSearch` (exported); `fakeStreamer`/`fakeVoice`/`fakeConn` in `internal/player/fake_test.go`; `fakeValidator`/`fakeInstaller` in `internal/setup/fake_test.go`.
+- Search pipeline tests that use the fakes must be `package search_test` (the fake packages import `search`).
 - One package quickly: `go test ./internal/<pkg>/ 2>&1 | tail -30`.

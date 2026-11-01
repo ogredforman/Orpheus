@@ -1,0 +1,7 @@
+{
+  "data": [
+    {"id": 3135556, "title": "Harder, Better, Faster, Stronger", "duration": 224, "rank": 912345, "artist": {"name": "Daft Punk"}, "album": {"title": "Discovery"}},
+    {"id": 3135990, "title": "Harder, Better, Faster, Stronger (Alive 2007)", "duration": 341, "rank": 512000, "artist": {"name": "Daft Punk"}, "album": {"title": "Alive 2007"}}
+  ],
+  "total": 2
+}
