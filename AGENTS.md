@@ -19,8 +19,6 @@ Orpheus is an open-source (AGPL-3.0), self-hostable Discord music bot whose core
 
 ## Commands
 
-These are created in Stage 0 task 0.1. Until then, they don't exist.
-
 - `go test ./...`: all tests. Must pass before a task is finished.
 - `go vet ./...`: lint (static checks). Must pass, and `gofmt -l .` must print nothing.
 - `go build ./...`: build all packages.

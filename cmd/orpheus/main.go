@@ -32,7 +32,7 @@ func run(logger *slog.Logger) error {
 
 	logger.Info("Initializing Orpheus...")
 
-	// TODO: DiscordGo Init
+	// TODO: disgo init
 
 	logger.Info("Bot running. Press Ctrl+C to exit.")
 

@@ -28,7 +28,7 @@ to the Parked section at the bottom.
 
 **Goal:** an empty but correctly wired app that builds, runs, and tests on every target platform.
 
-- [ ] **0.1** Initialize the project and repo layout (SPEC §10.2): move `cmd/main.go` to `cmd/orpheus/`, delete the old `internal/api`, `internal/media`, `internal/workers`, and `internal/orpheus.go` stubs, and add the AGPL-3.0 `LICENSE`, `.gitignore`, and `git init`. The commands AGENTS.md will list are: build `go build ./...`, test `go test ./...`, lint `go vet ./...` plus `gofmt -l .` (must print nothing), and release build `scripts/build.ps1` / `scripts/build.sh` (stubbed here, completed in 2.20). Verify `CGO_ENABLED=0 GOOS=windows go build ./...` and the same for linux and darwin.
+- [x] **0.1** Initialize the project and repo layout (SPEC §10.2): move `cmd/main.go` to `cmd/orpheus/`, delete the old `internal/api`, `internal/media`, `internal/workers`, and `internal/orpheus.go` stubs, and add the AGPL-3.0 `LICENSE`, `.gitignore`, and `git init`. The commands AGENTS.md will list are: build `go build ./...`, test `go test ./...`, lint `go vet ./...` plus `gofmt -l .` (must print nothing), and release build `scripts/build.ps1` / `scripts/build.sh` (stubbed here, completed in 2.20). Verify `CGO_ENABLED=0 GOOS=windows go build ./...` and the same for linux and darwin.
 - [ ] **0.2** Spike real voice as a go/no-go on dave-go (SPEC §8 Audio [P], §13): `cmd/voicespike` connects with disgo + dave-go, joins a given voice channel, and plays one URL through yt-dlp → ffmpeg (Opus in Ogg) → pion oggreader. Done when audio is heard in a real channel. If dave-go fails, record the result and switch the plan to godave behind a build tag before continuing.
 - [ ] **0.3** Add config loading from env vars and `orpheus.env` with env winning (SPEC §7.5 step 1, §10.1), plus a stdlib KEY=value parser, `orpheus.env.example`, and tests for precedence, comments, and quoting. The token must never appear in logs or errors.
 - [ ] **0.4** Declare the domain types (SPEC §6.1) and the interfaces from SPEC §10.3 in their packages (declarations only), plus `internal/clock` with the real Clock. Start `docs/CODEMAP.md` from the devflow template, describing the packages and wiring so far.
@@ -155,3 +155,5 @@ not from this list. Candidates:
 ## Parked
 
 Ideas and tangents captured mid-work (via `/devflow:park`). Not scheduled. Review them at the start of each stage.
+
+- **Release build scripts are a bare cross-compile loop** (from 0.1): `scripts/build.{sh,ps1}` have no version stamping, checksums, or archives. Complete in 2.20.
