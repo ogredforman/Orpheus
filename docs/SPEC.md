@@ -358,7 +358,7 @@ type ToolInstaller interface {
 - What are Deezer's API terms and rate limits (reportedly around 50 requests per 5 s per IP)? Blocks relying on Deezer as the only catalog and sizing the cache. Assumption: allowed for non-commercial use, with caching keeping usage low.
 - Is shipping a public Last.fm key in open-source code within Last.fm's terms? Blocks the built-in default key. Assumption: allowed. Fallback: require a user key, with search degrading to Deezer-only without one.
 - What are the confidence threshold, runner-up margin, and score weights? Blocks final search behavior; tuned against the golden set during the prototype. Assumption: start with the threshold at 0.6 of the maximum score and the margin at 5%.
-- Where do ffmpeg binaries come from per platform (e.g. BtbN builds for Windows/Linux, another source for macOS)? Blocks the tool installer. Assumption: BtbN for Windows/Linux, and require Homebrew ffmpeg on macOS if no static source with checksums is found.
+- Resolved 2026-11-01 (PLAN 2.3): ffmpeg comes from BtbN FFmpeg-Builds (`ffmpeg-master-latest-*-gpl`, verified against its `checksums.sha256`) on Windows and Linux; Linux builds are `.tar.xz`, read with the pure-Go `github.com/ulikunitz/xz`. macOS has no static source with checksums, so the installer asks the user to `brew install ffmpeg`. yt-dlp and Deno come from their GitHub latest releases (`SHA2-256SUMS`, `<asset>.sha256sum`).
 - Which golden-set queries (about 50: popular hits, typos, missing apostrophes, non-English titles, queries that ask for live/remix)? Blocks the golden test; drafted in the prototype for the owner to review.
 
 ## 14. Guidance for AI agents

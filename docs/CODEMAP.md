@@ -30,7 +30,7 @@ Nothing else is wired yet; dependencies get constructed here as they are impleme
 - **internal/audio**: `FakeSearch{Dir, Err}` (AudioSearch over yt-dlp fixtures), `ErrNotFound`. Real AudioSearch/Streamer in 2.4/2.5.
 - **internal/player**: `QueueEntry`, unexported `guildPlayer` (worker-owned state); interfaces `Streamer`, `OpusSource`, `Voice`, `VoiceConn`, `Store`. Declarations only. Imports search, store, clock.
 - **internal/store**: `HistoryEntry`, `GuildSettings`. Implements `player.Store` (later).
-- **internal/setup**: interfaces `TokenValidator`, `ToolInstaller`; `Tools{YtDlp, FFmpeg, Deno}` paths.
+- **internal/setup**: interfaces `TokenValidator`, `ToolInstaller`; `Tools{YtDlp, FFmpeg, Deno}` paths. `Installer{Dir, HTTP, BaseURL, Clock, Log, LookPath, GOOS, GOARCH}` (`install.go`, real ToolInstaller): `Ensure(ctx)` (PATH → Dir → checksum-verified GitHub download; per-platform assets in `assetFor`), `UpdateLoop(ctx)` (yt-dlp check now + every `UpdateInterval`, `RetryInterval` after failure). Tests: `releaseServer` fake GitHub in `install_test.go`.
 
 ## Tests and fixtures
 
