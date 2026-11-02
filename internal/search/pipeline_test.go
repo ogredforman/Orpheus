@@ -341,3 +341,22 @@ func TestArtistExpansionTimeout(t *testing.T) {
 		t.Fatal("Rank did not return after the expansion timeout")
 	}
 }
+
+// songsDown fails YouTube Music searches only.
+type songsDown struct{ *audio.FakeSearch }
+
+func (songsDown) SearchSongs(context.Context, string, int) ([]search.AudioRef, error) {
+	return nil, errors.New("yt music down")
+}
+
+func TestFindAudioSongsFailureTriesVideos(t *testing.T) {
+	dir := writeFixtures(t, map[string]string{
+		videosFile("Artist Song A"): `{"title":"Artist - Song A (Official Video)","uploader":"Artist","duration":202,"webpage_url":"https://yt/a-video"}`,
+	})
+	s := newSearcher(dir, nil, nil)
+	s.Audio = songsDown{&audio.FakeSearch{Dir: dir}}
+	got, err := s.FindAudio(context.Background(), search.CatalogTrack{Artist: "Artist", Title: "Song A", Duration: 200 * time.Second})
+	if err != nil || got.URL != "https://yt/a-video" {
+		t.Fatalf("FindAudio = %v, %v; want the YouTube video", got.URL, err)
+	}
+}

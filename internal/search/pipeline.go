@@ -74,10 +74,8 @@ func (s *Searcher) Search(ctx context.Context, input string) (*Track, SearchResu
 func (s *Searcher) FindAudio(ctx context.Context, t CatalogTrack) (AudioRef, error) {
 	w := defaultWeights()
 	q := t.Artist + " " + t.Title
-	songs, err := s.Audio.SearchSongs(ctx, q, audioLimit)
-	if err != nil {
-		return AudioRef{}, fmt.Errorf("search songs %q: %w", q, err)
-	}
+	// A YouTube Music failure still tries regular YouTube; its error is kept only if that fails too.
+	songs, songsErr := s.Audio.SearchSongs(ctx, q, audioLimit)
 	for _, r := range songs {
 		if audioMatches(t, r, w) {
 			return r, nil
@@ -85,6 +83,9 @@ func (s *Searcher) FindAudio(ctx context.Context, t CatalogTrack) (AudioRef, err
 	}
 	videos, err := s.Audio.SearchVideos(ctx, q, audioLimit)
 	if err != nil {
+		if songsErr != nil {
+			err = errors.Join(fmt.Errorf("search songs: %w", songsErr), err)
+		}
 		return AudioRef{}, fmt.Errorf("search videos %q: %w", q, err)
 	}
 	for _, r := range videos {

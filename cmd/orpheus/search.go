@@ -12,9 +12,11 @@ import (
 
 	"github.com/ogredforman/Orpheus/internal/audio"
 	"github.com/ogredforman/Orpheus/internal/clock"
+	"github.com/ogredforman/Orpheus/internal/config"
 	"github.com/ogredforman/Orpheus/internal/search"
 	"github.com/ogredforman/Orpheus/internal/search/deezer"
 	"github.com/ogredforman/Orpheus/internal/search/lastfm"
+	"github.com/ogredforman/Orpheus/internal/setup"
 )
 
 // runSearch implements `orpheus search [-fake] [-fixtures dir] <query>` (SPEC §8 Search [P]).
@@ -31,10 +33,14 @@ func runSearch(ctx context.Context, args []string, w io.Writer) error {
 	}
 	query := strings.Join(fs.Args(), " ")
 	if strings.TrimSpace(query) == "" {
-		return errors.New(`usage: orpheus search -fake [-fixtures dir] "<song name or link>" (flags go before the query)`)
+		return errors.New(`usage: orpheus search [-fake] [-fixtures dir] "<song name or link>" (flags go before the query)`)
 	}
 	if !*fake {
-		return errors.New("only -fake works for now (flags go before the query); the real music services are connected in a later version")
+		s, err := realSearcher(ctx)
+		if err != nil {
+			return err
+		}
+		return searchAndPrint(ctx, s, query, w)
 	}
 	// The fakes read a missing file as "no results", so a wrong folder would look like an empty search.
 	if _, err := os.Stat(*fixtures); err != nil {
@@ -47,6 +53,29 @@ func runSearch(ctx context.Context, args []string, w io.Writer) error {
 		Audio:      &audio.FakeSearch{Dir: *fixtures},
 		Clock:      clock.Real(),
 	}
+	return searchAndPrint(ctx, s, query, w)
+}
+
+// realSearcher wires the live services: settings from orpheus.env and the
+// environment (no token needed), tools from PATH or the tools dir.
+func realSearcher(ctx context.Context) (*search.Searcher, error) {
+	cfg, err := config.Load("orpheus.env")
+	if err != nil {
+		return nil, err
+	}
+	tools, err := (&setup.Installer{Dir: cfg.ToolsDir}).Ensure(ctx)
+	if err != nil {
+		return nil, fmt.Errorf("tools: %w", err)
+	}
+	return &search.Searcher{
+		Catalog:    &deezer.Client{},
+		Popularity: &lastfm.Client{Key: cfg.LastFMKey.Reveal()},
+		Audio:      &audio.YtDlp{Path: tools.YtDlp, Deno: tools.Deno},
+		Clock:      clock.Real(),
+	}, nil
+}
+
+func searchAndPrint(ctx context.Context, s *search.Searcher, query string, w io.Writer) error {
 	track, res, err := s.Search(ctx, query)
 	if err != nil {
 		return err

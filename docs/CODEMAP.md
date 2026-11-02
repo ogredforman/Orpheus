@@ -15,12 +15,12 @@ Signatures here are summaries; `go doc ./internal/<pkg>` gives the exact ones.
 ## Wiring
 
 `cmd/orpheus/main.go`: `config.Load("orpheus.env")` → slog logger at `cfg.LogLevel` → `run(logger)`, which waits for SIGINT/SIGTERM.
-`orpheus search [-fake] [-fixtures dir] <query>` is dispatched before `config.Load` (needs no token) to `runSearch` in `search.go`, which builds a `search.Searcher` over the fakes (only `-fake` works until Stage 2).
+`orpheus search [-fake] [-fixtures dir] <query>` is dispatched before `config.Load` (needs no token) to `runSearch` in `search.go`: by default `realSearcher` loads `orpheus.env` (no token needed), runs `setup.Installer.Ensure` on `ToolsDir`, and wires `deezer.Client`, `lastfm.Client`, and `audio.YtDlp`; `-fake` uses the fixture fakes instead. No caches (one-shot).
 Nothing else is wired yet; dependencies get constructed here as they are implemented.
 
 ## Packages / modules
 
-- **cmd/orpheus**: entry point. `main`, `run`; `runSearch(ctx, args, w)` + `printResult` (the `search` subcommand, tested in `search_test.go` on the Daft Punk fixture).
+- **cmd/orpheus**: entry point. `main`, `run`; `runSearch(ctx, args, w)`, `realSearcher(ctx)`, `searchAndPrint`, `printResult` (the `search` subcommand, tested in `search_test.go` on the Daft Punk fixture).
 - **cmd/voicespike**: temporary disgo + dave-go playback spike (PLAN 0.2); deleted once `internal/bot` has real voice.
 - **internal/config**: env + `orpheus.env` loading, env wins. `Load(path) (Config, error)`, `Config`, `Secret` (redacts the token in logs/fmt).
 - **internal/clock**: `Clock{Now, AfterFunc}`, `Timer{Stop}`, `Real()`. The only place allowed to call `time.Now`/`time.AfterFunc`. `NewFake(start)` → `*Fake` with `Advance(d)`.

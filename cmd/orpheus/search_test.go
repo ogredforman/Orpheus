@@ -20,7 +20,6 @@ func TestRunSearch(t *testing.T) {
 			args: []string{"-fake", "-fixtures", fixtures, "daft punk harder better faster stronger"},
 			want: []string{"Confident: yes", "Chosen: Daft Punk - Harder, Better, Faster, Stronger", "watch?v=hbfsSong001"},
 		},
-		{name: "no fake flag", args: []string{"daft punk"}, wantErr: true},
 		{name: "missing fixtures folder", args: []string{"-fake", "-fixtures", "no-such-dir", "x"}, wantErr: true},
 		{name: "help", args: []string{"-h"}},
 		{name: "empty query", args: []string{"-fake", "-fixtures", fixtures}, wantErr: true},
