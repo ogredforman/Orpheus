@@ -16,32 +16,56 @@ import (
 // fakeStreamer yields packets synthetic Opus packets per track, then io.EOF (SPEC §10.4).
 // Configure it before use; Open is then safe for concurrent use, but each source belongs to one goroutine.
 type fakeStreamer struct {
-	packets   int
-	openErr   error // when set, Open fails with it
-	failAfter int   // when > 0, NextPacket fails with failErr after this many packets
-	failErr   error
+	packets     int
+	openErr     error // when set, Open fails with it
+	failAfter   int   // when > 0, NextPacket fails with failErr after this many packets
+	failErr     error
+	failSources int           // when > 0, only the first failSources opened sources fail
+	gate        chan struct{} // when set, each packet waits for a receive (or close) from it
+
+	mu    sync.Mutex
+	opens int
 }
 
 var _ Streamer = (*fakeStreamer)(nil)
 
-func (s *fakeStreamer) Open(context.Context, search.AudioRef) (OpusSource, error) {
+func (s *fakeStreamer) Open(ctx context.Context, _ search.AudioRef) (OpusSource, error) {
+	s.mu.Lock()
+	defer s.mu.Unlock()
+	s.opens++
 	if s.openErr != nil {
 		return nil, s.openErr
 	}
-	return &fakeSource{s: s}, nil
+	fail := s.failAfter > 0 && (s.failSources == 0 || s.opens <= s.failSources)
+	return &fakeSource{s: s, ctx: ctx, fail: fail}, nil
+}
+
+func (s *fakeStreamer) openCount() int {
+	s.mu.Lock()
+	defer s.mu.Unlock()
+	return s.opens
 }
 
 type fakeSource struct {
 	s      *fakeStreamer
+	ctx    context.Context
+	fail   bool
 	sent   int
 	closed bool
 }
 
 func (src *fakeSource) NextPacket() ([]byte, error) {
+	if src.s.gate != nil {
+		select {
+		case <-src.s.gate:
+		case <-src.ctx.Done():
+			return nil, src.ctx.Err()
+		}
+	}
 	switch {
 	case src.closed:
 		return nil, errors.New("fake source closed")
-	case src.s.failAfter > 0 && src.sent >= src.s.failAfter:
+	case src.fail && src.sent >= src.s.failAfter:
 		return nil, src.s.failErr
 	case src.sent >= src.s.packets:
 		return nil, io.EOF
@@ -136,13 +160,13 @@ func TestFakeStreamer(t *testing.T) {
 	boom := errors.New("stream died")
 	tests := []struct {
 		name    string
-		s       fakeStreamer
+		s       *fakeStreamer
 		wantN   int
 		wantErr error
 	}{
-		{"plays to EOF", fakeStreamer{packets: 3}, 3, io.EOF},
-		{"empty track", fakeStreamer{}, 0, io.EOF},
-		{"fails after K", fakeStreamer{packets: 5, failAfter: 2, failErr: boom}, 2, boom},
+		{"plays to EOF", &fakeStreamer{packets: 3}, 3, io.EOF},
+		{"empty track", &fakeStreamer{}, 0, io.EOF},
+		{"fails after K", &fakeStreamer{packets: 5, failAfter: 2, failErr: boom}, 2, boom},
 	}
 	for _, tt := range tests {
 		t.Run(tt.name, func(t *testing.T) {

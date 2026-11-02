@@ -61,7 +61,7 @@ The design must not preclude:
 | SearchResult | Outcome of resolving a query | ranked candidates, chosen candidate (or none if low confidence), confident flag |
 | AudioRef | A playable source for a track | source URL (YouTube/YouTube Music/other), title, uploader, duration |
 | Track | What gets queued and played | display title, artist, duration, AudioRef, CatalogTrack (optional; absent for direct URLs), alternatives (remaining candidates) |
-| QueueEntry | A track in a guild's queue | Track, requested by (user id), added at |
+| QueueEntry | A track in a guild's queue | id (stable while queued), Track, requested by (user id), added at |
 | GuildPlayer | Per-guild playback state, owned by one worker | guild id, voice channel id, now playing, queue, paused, idle timers |
 | HistoryEntry | A completed or skipped play | guild id, title, artist, source URL, catalog id, requested by, played at |
 | GuildSettings | Per-guild overrides | guild id, alone-timeout, idle-timeout |
