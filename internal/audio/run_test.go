@@ -4,12 +4,14 @@ import (
 	"context"
 	"errors"
 	"fmt"
+	"io"
 	"os"
 	"strings"
 	"testing"
+	"time"
 )
 
-// stubEnv makes the test binary act as a fake yt-dlp when YtDlp.Path points at it.
+// stubEnv makes the test binary act as a fake yt-dlp or ffmpeg when YtDlp.Path points at it.
 const stubEnv = "ORPHEUS_YTDLP_STUB"
 
 func TestMain(m *testing.M) {
@@ -25,6 +27,19 @@ func TestMain(m *testing.M) {
 		os.Exit(1)
 	case "empty":
 		os.Exit(0)
+	case "stream": // as ffmpeg (args end in pipe:1): the fixture, then a live stream that never ends
+		if os.Args[len(os.Args)-1] == "pipe:1" {
+			f, _ := os.ReadFile(toneFixture)
+			os.Stdout.Write(f)
+		}
+		time.Sleep(time.Hour)
+	case "streamfail": // yt-dlp fails; ffmpeg, like the real one, fails once its input ends
+		if os.Args[len(os.Args)-1] == "pipe:1" {
+			io.Copy(io.Discard, os.Stdin)
+		} else {
+			fmt.Fprintln(os.Stderr, "ERROR: [youtube] abc: Video unavailable")
+		}
+		os.Exit(1)
 	}
 }
 

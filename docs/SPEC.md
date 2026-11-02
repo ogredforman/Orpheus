@@ -114,7 +114,7 @@ Guild 1─0..1 GuildSettings
 ### 7.4 Playback (guild worker)
 
 1. One goroutine per active guild owns the GuildPlayer and processes commands from a channel. No other code mutates its state.
-2. For each track: start yt-dlp → ffmpeg (Opus in Ogg, EBU R128 loudness normalization). Read Opus packets from the Ogg stream and send them to the voice connection at 20 ms per frame.
+2. For each track: start yt-dlp → ffmpeg (Opus in Ogg, EBU R128 loudness normalization to -16 LUFS). Read Opus packets from the Ogg stream and send them to the voice connection at 20 ms per frame.
 3. On track end: write a HistoryEntry, start the next entry, update the now-playing message.
 4. On stream error, including expired source URLs: retry once with a freshly resolved URL. If that fails, post "Skipped <title>: <reason>" and continue.
 5. On voice disconnect: reconnect with backoff up to 3 times, then stop and clear the queue with a message.
