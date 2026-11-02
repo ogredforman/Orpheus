@@ -79,7 +79,7 @@ and unpredictability.
 
 ### Playback
 
-- [ ] **2.8** Implement the SQLite Store with migrations, history (add, paginate, trim to 500 per guild), and guild settings (SPEC §6, §8 Persistence [M]), tested on a temp-dir database.
+- [x] **2.8** Implement the SQLite Store with migrations, history (add, paginate, trim to 500 per guild), and guild settings (SPEC §6, §8 Persistence [M]), tested on a temp-dir database.
 - [ ] **2.9** Implement the queue (enqueue, replace in place, move, swap with 1-based validation) and the guild worker's playback loop: command channel, track transitions, history writes, retry-once with a fresh URL, then skip with a message (SPEC §7.4 steps 1–4). Test with the fake Streamer, Voice, and Store.
 - [ ] **2.10** Add worker resilience: voice reconnect with backoff (3 tries), panic recovery and recreation, alone/idle timeouts read from GuildSettings with SPEC defaults, and a guild-isolation test where one guild's failure doesn't interrupt another (SPEC §7.4 steps 5–7, §9 Resilience). Test with the fake Clock and Voice.
 - [ ] **2.11** Implement the real Voice adapter on disgo + dave-go from the 0.2 spike, replacing the fake in production wiring, and delete `cmd/voicespike` (SPEC §10.1, §10.3).
