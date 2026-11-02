@@ -11,6 +11,7 @@ import (
 	"io/fs"
 	"os"
 	"path/filepath"
+	"strings"
 	"time"
 
 	"github.com/ogredforman/Orpheus/internal/search"
@@ -19,21 +20,43 @@ import (
 // ErrNotFound is returned by Resolve for an unknown URL.
 var ErrNotFound = errors.New("audio: not found")
 
-// infoJSON is the subset of a `yt-dlp --dump-json` object Orpheus uses.
+// infoJSON is the subset of a yt-dlp info object Orpheus uses: the fields printed by
+// infoTemplate, or a full `--dump-json` object.
 type infoJSON struct {
-	WebpageURL string  `json:"webpage_url"`
-	Title      string  `json:"title"`
-	Uploader   string  `json:"uploader"`
-	Duration   float64 `json:"duration"` // seconds; may be fractional
+	WebpageURL string   `json:"webpage_url"`
+	Title      string   `json:"title"`
+	Uploader   string   `json:"uploader"`
+	Artists    []string `json:"artists"`  // set for YouTube Music songs
+	Duration   float64  `json:"duration"` // seconds; may be fractional; null decodes as 0
 }
 
 func (i infoJSON) audioRef() search.AudioRef {
+	uploader := strings.TrimSuffix(i.Uploader, " - Topic") // YouTube's auto-generated artist channels
+	if len(i.Artists) > 0 {
+		uploader = strings.Join(i.Artists, ", ")
+	}
 	return search.AudioRef{
 		URL:      i.WebpageURL,
 		Title:    i.Title,
-		Uploader: i.Uploader,
+		Uploader: uploader,
 		Duration: time.Duration(i.Duration * float64(time.Second)),
 	}
+}
+
+// decodeInfos decodes up to limit consecutive yt-dlp info objects (all when limit <= 0).
+func decodeInfos(r io.Reader, limit int) ([]search.AudioRef, error) {
+	var out []search.AudioRef
+	dec := json.NewDecoder(r)
+	for limit <= 0 || len(out) < limit {
+		var info infoJSON
+		if err := dec.Decode(&info); err == io.EOF {
+			break
+		} else if err != nil {
+			return nil, err
+		}
+		out = append(out, info.audioRef())
+	}
+	return out, nil
 }
 
 // FakeSearch is a search.AudioSearch that serves recorded yt-dlp output from <Dir>/ytdlp
@@ -88,16 +111,9 @@ func (f *FakeSearch) read(name string, limit int) ([]search.AudioRef, error) {
 	if err != nil {
 		return nil, fmt.Errorf("read ytdlp fixture %s: %w", name, err)
 	}
-	var out []search.AudioRef
-	dec := json.NewDecoder(bytes.NewReader(b))
-	for limit <= 0 || len(out) < limit {
-		var info infoJSON
-		if err := dec.Decode(&info); err == io.EOF {
-			break
-		} else if err != nil {
-			return nil, fmt.Errorf("parse ytdlp fixture %s: %w", name, err)
-		}
-		out = append(out, info.audioRef())
+	refs, err := decodeInfos(bytes.NewReader(b), limit)
+	if err != nil {
+		return nil, fmt.Errorf("parse ytdlp fixture %s: %w", name, err)
 	}
-	return out, nil
+	return refs, nil
 }
