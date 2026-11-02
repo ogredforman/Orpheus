@@ -39,6 +39,18 @@ type searchResponse struct {
 	Data []trackJSON `json:"data"`
 }
 
+// tracks converts up to limit tracks (all when limit <= 0).
+func (r searchResponse) tracks(limit int) []search.CatalogTrack {
+	out := make([]search.CatalogTrack, 0, len(r.Data))
+	for _, t := range r.Data {
+		if limit > 0 && len(out) == limit {
+			break
+		}
+		out = append(out, t.catalogTrack())
+	}
+	return out
+}
+
 func (t trackJSON) catalogTrack() search.CatalogTrack {
 	return search.CatalogTrack{
 		ID:       strconv.FormatInt(t.ID, 10),
@@ -70,14 +82,20 @@ func (f *Fake) Search(_ context.Context, query string, limit int) ([]search.Cata
 	if err != nil {
 		return nil, err
 	}
-	var out []search.CatalogTrack
-	for _, t := range resp.Data {
-		if limit > 0 && len(out) == limit {
-			break
-		}
-		out = append(out, t.catalogTrack())
+	return resp.tracks(limit), nil
+}
+
+// ArtistTop returns up to limit tracks from the recorded /artist/{id}/top response at
+// <Dir>/deezer/artist/<search.FixtureKey(artist)>.json; a missing file means no tracks.
+func (f *Fake) ArtistTop(_ context.Context, artist string, limit int) ([]search.CatalogTrack, error) {
+	if f.Err != nil {
+		return nil, f.Err
 	}
-	return out, nil
+	resp, err := f.load(filepath.Join("artist", search.FixtureKey(artist)+".json"))
+	if err != nil {
+		return nil, err
+	}
+	return resp.tracks(limit), nil
 }
 
 // Track finds id in any Deezer fixture.

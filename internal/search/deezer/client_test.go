@@ -36,6 +36,11 @@ func newServer(t *testing.T) (*Client, *[]string) {
 			w.Write([]byte(`{"data":"` + strings.Repeat("x", maxBody) + `"}`))
 		case r.URL.Path == "/search":
 			http.Error(w, "boom", http.StatusInternalServerError)
+		case r.URL.Path == "/search/artist":
+			w.Write([]byte(`{"data":[{"id":1,"name":"Adèle & Robin","nb_fan":3850},
+				{"id":75798,"name":"Adele","nb_fan":15510824},{"id":61817012,"name":"ADELE","nb_fan":497}]}`))
+		case r.URL.Path == "/artist/75798/top":
+			w.Write([]byte(searchBody))
 		case r.URL.Path == "/track/3135556":
 			w.Write([]byte(trackBody))
 		default:
@@ -102,5 +107,25 @@ func TestClientContextCanceled(t *testing.T) {
 	cancel()
 	if _, err := c.Search(ctx, "daft punk hbfs", 25); !errors.Is(err, context.Canceled) {
 		t.Errorf("err = %v, want context.Canceled", err)
+	}
+}
+
+func TestClientArtistTop(t *testing.T) {
+	c, paths := newServer(t)
+	ctx := context.Background()
+	got, err := c.ArtistTop(ctx, "adele", 1)
+	if err != nil {
+		t.Fatal(err)
+	}
+	if len(got) != 1 || got[0].ID != "3135556" {
+		t.Errorf("tracks = %+v, want the first top track", got)
+	}
+	// The exact name match with the most fans, not the first or a partial match.
+	if want := "/artist/75798/top?limit=1"; (*paths)[1] != want {
+		t.Errorf("top request = %q, want %q", (*paths)[1], want)
+	}
+	got, err = c.ArtistTop(ctx, "Nobody Here", 10)
+	if err != nil || len(got) != 0 {
+		t.Errorf("unknown artist: got %v, %v; want none, nil", got, err)
 	}
 }

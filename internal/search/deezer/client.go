@@ -46,14 +46,7 @@ func (c *Client) Search(ctx context.Context, query string, limit int) ([]search.
 	if err := c.get(ctx, "/search?"+v.Encode(), &resp); err != nil {
 		return nil, fmt.Errorf("deezer search: %w", err)
 	}
-	out := make([]search.CatalogTrack, 0, len(resp.Data))
-	for _, t := range resp.Data {
-		if limit > 0 && len(out) == limit {
-			break
-		}
-		out = append(out, t.catalogTrack())
-	}
-	return out, nil
+	return resp.tracks(limit), nil
 }
 
 // Track looks up one track by its numeric Deezer id; an unknown id returns ErrNotFound.
@@ -67,6 +60,40 @@ func (c *Client) Track(ctx context.Context, id string) (search.CatalogTrack, err
 		return search.CatalogTrack{}, fmt.Errorf("deezer track %s: %w", id, err)
 	}
 	return t.catalogTrack(), nil
+}
+
+// artistSearchLimit is how many /search/artist results ArtistTop compares by name.
+const artistSearchLimit = 10
+
+// ArtistTop returns up to limit of the artist's top tracks. Several artists can share a name
+// ("Adele" also matches smaller acts), so it takes the exact name match with the most fans.
+func (c *Client) ArtistTop(ctx context.Context, artist string, limit int) ([]search.CatalogTrack, error) {
+	v := url.Values{"q": {artist}, "limit": {strconv.Itoa(artistSearchLimit)}}
+	var found struct {
+		Data []struct {
+			ID    int64  `json:"id"`
+			Name  string `json:"name"`
+			NbFan int64  `json:"nb_fan"`
+		} `json:"data"`
+	}
+	if err := c.get(ctx, "/search/artist?"+v.Encode(), &found); err != nil {
+		return nil, fmt.Errorf("deezer artist search: %w", err)
+	}
+	var id, fans int64
+	for _, a := range found.Data {
+		if a.NbFan >= fans && search.SameArtist(a.Name, artist) {
+			id, fans = a.ID, a.NbFan
+		}
+	}
+	if id == 0 {
+		return nil, nil
+	}
+	var resp searchResponse
+	path := fmt.Sprintf("/artist/%d/top?limit=%d", id, limit)
+	if err := c.get(ctx, path, &resp); err != nil {
+		return nil, fmt.Errorf("deezer artist top: %w", err)
+	}
+	return resp.tracks(limit), nil
 }
 
 // get fetches path and decodes the JSON body into out, turning Deezer error objects into errors.

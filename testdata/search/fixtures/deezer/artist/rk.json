@@ -1,0 +1,604 @@
+{
+  "data": [
+    {
+      "id": 3460711121,
+      "title": "VIANO",
+      "duration": 111,
+      "rank": 952580,
+      "artist": {
+        "name": "RK"
+      },
+      "album": {
+        "title": "ENCORE / VIANO"
+      }
+    },
+    {
+      "id": 4359211132,
+      "title": "Poulet Roti",
+      "duration": 178,
+      "rank": 991868,
+      "artist": {
+        "name": "RK"
+      },
+      "album": {
+        "title": "Poulet Roti"
+      }
+    },
+    {
+      "id": 4328397792,
+      "title": "TOP BOY II",
+      "duration": 112,
+      "rank": 726766,
+      "artist": {
+        "name": "RK"
+      },
+      "album": {
+        "title": "TOP BOY II"
+      }
+    },
+    {
+      "id": 3558133981,
+      "title": "SALE ÉTAT",
+      "duration": 202,
+      "rank": 902671,
+      "artist": {
+        "name": "RK"
+      },
+      "album": {
+        "title": "SALE ÉTAT"
+      }
+    },
+    {
+      "id": 2794141782,
+      "title": "TACHE DE SANG",
+      "duration": 189,
+      "rank": 555647,
+      "artist": {
+        "name": "RK"
+      },
+      "album": {
+        "title": "TACHE DE SANG"
+      }
+    },
+    {
+      "id": 658777012,
+      "title": "Ne crois pas que c'est drôle",
+      "duration": 259,
+      "rank": 408975,
+      "artist": {
+        "name": "RK"
+      },
+      "album": {
+        "title": "Rêves de gosse"
+      }
+    },
+    {
+      "id": 1909357087,
+      "title": "Indiana",
+      "duration": 169,
+      "rank": 651016,
+      "artist": {
+        "name": "RK"
+      },
+      "album": {
+        "title": "Indiana"
+      }
+    },
+    {
+      "id": 4043072601,
+      "title": "YAKUZA",
+      "duration": 161,
+      "rank": 794837,
+      "artist": {
+        "name": "RK"
+      },
+      "album": {
+        "title": "YAKUZA"
+      }
+    },
+    {
+      "id": 794822542,
+      "title": "Woin Woin",
+      "duration": 172,
+      "rank": 364339,
+      "artist": {
+        "name": "Larry"
+      },
+      "album": {
+        "title": "Woin Woin"
+      }
+    },
+    {
+      "id": 3135513751,
+      "title": "300",
+      "duration": 154,
+      "rank": 683062,
+      "artist": {
+        "name": "La Fouine"
+      },
+      "album": {
+        "title": "CAPITALE DU CRIME RADIO"
+      }
+    },
+    {
+      "id": 1940385147,
+      "title": "Lola",
+      "duration": 146,
+      "rank": 812292,
+      "artist": {
+        "name": "RK"
+      },
+      "album": {
+        "title": "Lola"
+      }
+    },
+    {
+      "id": 2054086037,
+      "title": "Aqua",
+      "duration": 155,
+      "rank": 638298,
+      "artist": {
+        "name": "RK"
+      },
+      "album": {
+        "title": "Mentalité"
+      }
+    },
+    {
+      "id": 1000666422,
+      "title": "Euros",
+      "duration": 171,
+      "rank": 690035,
+      "artist": {
+        "name": "RK"
+      },
+      "album": {
+        "title": "Euros"
+      }
+    },
+    {
+      "id": 3771177412,
+      "title": "FPVC",
+      "duration": 184,
+      "rank": 521968,
+      "artist": {
+        "name": "Zed"
+      },
+      "album": {
+        "title": "NEPHILIM, pt. 1"
+      }
+    },
+    {
+      "id": 3605461352,
+      "title": "MLS / DEFLOWER",
+      "duration": 226,
+      "rank": 349110,
+      "artist": {
+        "name": "RK"
+      },
+      "album": {
+        "title": "TOPBOY: Tome 1"
+      }
+    },
+    {
+      "id": 4096244331,
+      "title": "Papillon",
+      "duration": 201,
+      "rank": 750513,
+      "artist": {
+        "name": "RK"
+      },
+      "album": {
+        "title": "Papillon"
+      }
+    },
+    {
+      "id": 658777142,
+      "title": "Comme à l'ancienne",
+      "duration": 202,
+      "rank": 430258,
+      "artist": {
+        "name": "RK"
+      },
+      "album": {
+        "title": "Rêves de gosse"
+      }
+    },
+    {
+      "id": 3011927191,
+      "title": "SOLITAIRE",
+      "duration": 190,
+      "rank": 541492,
+      "artist": {
+        "name": "RK"
+      },
+      "album": {
+        "title": "DLPDA"
+      }
+    },
+    {
+      "id": 1006913902,
+      "title": "SOS",
+      "duration": 174,
+      "rank": 567804,
+      "artist": {
+        "name": "RK"
+      },
+      "album": {
+        "title": "Neverland"
+      }
+    },
+    {
+      "id": 3581553471,
+      "title": "TOPBOY",
+      "duration": 172,
+      "rank": 753737,
+      "artist": {
+        "name": "RK"
+      },
+      "album": {
+        "title": "TOPBOY : Tome 1"
+      }
+    },
+    {
+      "id": 658776982,
+      "title": "Cataleya",
+      "duration": 202,
+      "rank": 789713,
+      "artist": {
+        "name": "RK"
+      },
+      "album": {
+        "title": "Rêves de gosse"
+      }
+    },
+    {
+      "id": 2820057632,
+      "title": "YOMB",
+      "duration": 170,
+      "rank": 628266,
+      "artist": {
+        "name": "RK"
+      },
+      "album": {
+        "title": "YOMB"
+      }
+    },
+    {
+      "id": 3581553601,
+      "title": "I MISS U",
+      "duration": 172,
+      "rank": 544213,
+      "artist": {
+        "name": "RK"
+      },
+      "album": {
+        "title": "TOPBOY : Tome 1"
+      }
+    },
+    {
+      "id": 644369902,
+      "title": "C'est mon sang",
+      "duration": 186,
+      "rank": 735593,
+      "artist": {
+        "name": "RK"
+      },
+      "album": {
+        "title": "C'est mon sang"
+      }
+    },
+    {
+      "id": 556042472,
+      "title": "On sait",
+      "duration": 218,
+      "rank": 436825,
+      "artist": {
+        "name": "RK"
+      },
+      "album": {
+        "title": "Insolent"
+      }
+    },
+    {
+      "id": 2989877351,
+      "title": "77 degrés",
+      "duration": 247,
+      "rank": 698762,
+      "artist": {
+        "name": "77 degrés"
+      },
+      "album": {
+        "title": "77 degrés"
+      }
+    },
+    {
+      "id": 1454846282,
+      "title": "7 vies (Saison 999)",
+      "duration": 183,
+      "rank": 94306,
+      "artist": {
+        "name": "S.Pri Noir"
+      },
+      "album": {
+        "title": "Etat d'esprit (Saison 999)"
+      }
+    },
+    {
+      "id": 3605461372,
+      "title": "BATTEMENT DE CŒUR",
+      "duration": 152,
+      "rank": 352272,
+      "artist": {
+        "name": "RK"
+      },
+      "album": {
+        "title": "TOPBOY: Tome 1"
+      }
+    },
+    {
+      "id": 3641660122,
+      "title": "400",
+      "duration": 120,
+      "rank": 490501,
+      "artist": {
+        "name": "La Fouine"
+      },
+      "album": {
+        "title": "CAPITALE DU CRIME RADIO, vol. 2 (Réédition)"
+      }
+    },
+    {
+      "id": 556042602,
+      "title": "Tierquar",
+      "duration": 169,
+      "rank": 422070,
+      "artist": {
+        "name": "RK"
+      },
+      "album": {
+        "title": "Insolent"
+      }
+    },
+    {
+      "id": 1112756962,
+      "title": "Prends ta monnaie",
+      "duration": 156,
+      "rank": 202218,
+      "artist": {
+        "name": "Bolémvn"
+      },
+      "album": {
+        "title": "Vol 169"
+      }
+    },
+    {
+      "id": 556042502,
+      "title": "Bae",
+      "duration": 174,
+      "rank": 733348,
+      "artist": {
+        "name": "RK"
+      },
+      "album": {
+        "title": "Insolent"
+      }
+    },
+    {
+      "id": 556042582,
+      "title": "24 carats",
+      "duration": 211,
+      "rank": 603078,
+      "artist": {
+        "name": "RK"
+      },
+      "album": {
+        "title": "Insolent"
+      }
+    },
+    {
+      "id": 4048380991,
+      "title": "Barbie",
+      "duration": 180,
+      "rank": 640610,
+      "artist": {
+        "name": "Le Crime"
+      },
+      "album": {
+        "title": "Casus Belli"
+      }
+    },
+    {
+      "id": 556042522,
+      "title": "Moscow",
+      "duration": 222,
+      "rank": 559120,
+      "artist": {
+        "name": "RK"
+      },
+      "album": {
+        "title": "Insolent"
+      }
+    },
+    {
+      "id": 3763229572,
+      "title": "Chiffrer",
+      "duration": 187,
+      "rank": 601049,
+      "artist": {
+        "name": "Vendredi Trezz"
+      },
+      "album": {
+        "title": "Chiffrer"
+      }
+    },
+    {
+      "id": 729596502,
+      "title": "Pardon maman",
+      "duration": 203,
+      "rank": 635433,
+      "artist": {
+        "name": "RK"
+      },
+      "album": {
+        "title": "Pardon maman"
+      }
+    },
+    {
+      "id": 3437228771,
+      "title": "200m2",
+      "duration": 120,
+      "rank": 428201,
+      "artist": {
+        "name": "RK"
+      },
+      "album": {
+        "title": "200m2"
+      }
+    },
+    {
+      "id": 658777052,
+      "title": "Rockstar",
+      "duration": 222,
+      "rank": 670678,
+      "artist": {
+        "name": "RK"
+      },
+      "album": {
+        "title": "Rêves de gosse"
+      }
+    },
+    {
+      "id": 1285889312,
+      "title": "Mañana (Extrait de la BO de « En Passant Pécho »)",
+      "duration": 170,
+      "rank": 407279,
+      "artist": {
+        "name": "Kore"
+      },
+      "album": {
+        "title": "En Passant Pécho (Bande originale inspirée du film)"
+      }
+    },
+    {
+      "id": 556042612,
+      "title": "Qui je suis",
+      "duration": 253,
+      "rank": 639573,
+      "artist": {
+        "name": "RK"
+      },
+      "album": {
+        "title": "Insolent"
+      }
+    },
+    {
+      "id": 556042492,
+      "title": "Dans ma chambre",
+      "duration": 223,
+      "rank": 522922,
+      "artist": {
+        "name": "RK"
+      },
+      "album": {
+        "title": "Insolent"
+      }
+    },
+    {
+      "id": 3605461342,
+      "title": "SANS TOI",
+      "duration": 139,
+      "rank": 368133,
+      "artist": {
+        "name": "RK"
+      },
+      "album": {
+        "title": "TOPBOY: Tome 1"
+      }
+    },
+    {
+      "id": 2027399047,
+      "title": "Clap clap",
+      "duration": 130,
+      "rank": 484137,
+      "artist": {
+        "name": "RK"
+      },
+      "album": {
+        "title": "Clap clap"
+      }
+    },
+    {
+      "id": 1006913912,
+      "title": "Zone",
+      "duration": 183,
+      "rank": 497849,
+      "artist": {
+        "name": "RK"
+      },
+      "album": {
+        "title": "Neverland"
+      }
+    },
+    {
+      "id": 1006913892,
+      "title": "Billie Jean",
+      "duration": 141,
+      "rank": 460282,
+      "artist": {
+        "name": "RK"
+      },
+      "album": {
+        "title": "Neverland"
+      }
+    },
+    {
+      "id": 475585422,
+      "title": "#B7",
+      "duration": 208,
+      "rank": 680163,
+      "artist": {
+        "name": "RK"
+      },
+      "album": {
+        "title": "#B7"
+      }
+    },
+    {
+      "id": 3460711111,
+      "title": "ENCORE",
+      "duration": 151,
+      "rank": 654867,
+      "artist": {
+        "name": "RK"
+      },
+      "album": {
+        "title": "ENCORE / VIANO"
+      }
+    },
+    {
+      "id": 672203352,
+      "title": "La patate",
+      "duration": 134,
+      "rank": 446725,
+      "artist": {
+        "name": "RK"
+      },
+      "album": {
+        "title": "Rêves de Gosse"
+      }
+    },
+    {
+      "id": 1850889507,
+      "title": "TE QUIERO",
+      "duration": 172,
+      "rank": 367029,
+      "artist": {
+        "name": "RK"
+      },
+      "album": {
+        "title": "TE QUIERO"
+      }
+    }
+  ]
+}

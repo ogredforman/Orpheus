@@ -62,6 +62,9 @@ func choiceKey(c search.Candidate) string {
 type panicPopularity struct{}
 
 func (panicPopularity) Listeners(context.Context, string, string) (int64, error) { panic("boom") }
+func (panicPopularity) TrackArtists(context.Context, string, int) ([]string, error) {
+	panic("boom")
+}
 
 func TestSearch(t *testing.T) {
 	const hbfs = "daft punk harder better faster stronger"
@@ -108,18 +111,18 @@ func TestSearch(t *testing.T) {
 		input       string
 		catalogErr  error
 		pop         search.Popularity
-		wantAudio   string // played audio URL; "" when no track
-		wantCatalog string // played catalog id; "" for none
-		wantAlts    int
+		wantAudio   string   // played audio URL; "" when no track
+		wantCatalog string   // played catalog id; "" for none
+		wantAlts    int      // -1: at least one (shared recorded fixtures)
 		wantChoices []string // choices, in order, when there is no track
 		wantErr     error
 	}{
 		{name: "confident, YouTube Music song", input: hbfs,
-			wantAudio: "https://music.youtube.com/watch?v=hbfsSong001", wantCatalog: "3135556", wantAlts: 1},
+			wantAudio: "https://music.youtube.com/watch?v=hbfsSong001", wantCatalog: "3135556", wantAlts: -1},
 		{name: "Last.fm fails, search succeeds", input: hbfs, pop: &lastfm.Fake{Err: errors.New("down")},
-			wantAudio: "https://music.youtube.com/watch?v=hbfsSong001", wantCatalog: "3135556", wantAlts: 1},
+			wantAudio: "https://music.youtube.com/watch?v=hbfsSong001", wantCatalog: "3135556", wantAlts: -1},
 		{name: "Last.fm panics, search succeeds", input: hbfs, pop: panicPopularity{},
-			wantAudio: "https://music.youtube.com/watch?v=hbfsSong001", wantCatalog: "3135556", wantAlts: 1},
+			wantAudio: "https://music.youtube.com/watch?v=hbfsSong001", wantCatalog: "3135556", wantAlts: -1},
 		{name: "URL", input: "  https://music.youtube.com/watch?v=hbfsSong001 ",
 			wantAudio: "https://music.youtube.com/watch?v=hbfsSong001"},
 		{name: "unknown URL", input: "https://example.com/nope", wantErr: search.ErrBadURL},
@@ -177,7 +180,8 @@ func TestSearch(t *testing.T) {
 			if res.Chosen != nil && res.Chosen.Track.ID != gotCatalog {
 				t.Errorf("Chosen = %q, but playing %q", res.Chosen.Track.ID, gotCatalog)
 			}
-			if gotCatalog != tt.wantCatalog || len(track.Alternatives) != tt.wantAlts {
+			altsOK := len(track.Alternatives) == tt.wantAlts || (tt.wantAlts == -1 && len(track.Alternatives) > 0)
+			if gotCatalog != tt.wantCatalog || !altsOK {
 				t.Errorf("catalog = %q with %d alternatives, want %q with %d", gotCatalog, len(track.Alternatives), tt.wantCatalog, tt.wantAlts)
 			}
 		})
@@ -186,6 +190,10 @@ func TestSearch(t *testing.T) {
 
 // blockingPopularity never answers until its context is cancelled.
 type blockingPopularity struct{ started chan struct{} }
+
+func (b blockingPopularity) TrackArtists(context.Context, string, int) ([]string, error) {
+	return nil, nil
+}
 
 func (b blockingPopularity) Listeners(ctx context.Context, _, _ string) (int64, error) {
 	b.started <- struct{}{}
@@ -220,5 +228,116 @@ func TestSearchLastfmTimeout(t *testing.T) {
 		}
 	case <-time.After(5 * time.Second):
 		t.Fatal("Search did not return after the Last.fm timeout")
+	}
+}
+
+// TestArtistExpansion covers SPEC §7.1 step 3: an original that Deezer's search leaves out is
+// found in a likely artist's top tracks, gets a Last.fm lookup, and wins confidently.
+func TestArtistExpansion(t *testing.T) {
+	remixes := `{"data":[
+		{"id":1,"title":"Mr. Brightside (Thin White Duke Remix)","duration":300,"rank":465000,"artist":{"name":"The Killers"}},
+		{"id":2,"title":"Mr. Brightside","duration":220,"rank":360000,"artist":{"name":"Part Time Killer"}},
+		{"id":3,"title":"Mr. Brightside (Live)","duration":230,"rank":340000,"artist":{"name":"The Killers"}}]}`
+	adele := `{"data":[
+		{"id":20,"title":"Rolling in the Deep","duration":228,"rank":440000,"artist":{"name":"Adele Pop Hits"}},
+		{"id":21,"title":"Rolling in the Deep (Originally Performed By Adele)","duration":230,"rank":60000,"artist":{"name":"The Piano Man"}}]}`
+	tests := []struct {
+		name, query string
+		files       map[string]string
+		wantID      string
+	}{
+		{"artist with several versions", "mr brightside", map[string]string{
+			deezerFile("mr brightside"):             remixes,
+			"deezer/artist/the-killers.json":        `{"data":[{"id":10,"title":"Mr. Brightside","duration":222,"rank":711000,"artist":{"name":"The Killers"}},{"id":11,"title":"Human","duration":245,"rank":726000,"artist":{"name":"The Killers"}}]}`,
+			"lastfm/the-killers-mr-brightside.json": `{"track":{"listeners":"2900000","artist":{"name":"The Killers"}}}`,
+		}, "10"},
+		{"artist named in the query", "rolling in the deep adele", map[string]string{
+			deezerFile("rolling in the deep adele"): adele,
+			"deezer/artist/adele.json":              `{"data":[{"id":30,"title":"Rolling in the Deep","duration":228,"rank":745000,"artist":{"name":"Adele"}}]}`,
+			"lastfm/adele-rolling-in-the-deep.json": `{"track":{"listeners":"2100000","artist":{"name":"Adele"}}}`,
+		}, "30"},
+		{"Last.fm hint", "sweet child of mine", map[string]string{
+			deezerFile("sweet child of mine"):             `{"data":[{"id":40,"title":"Sweet Child of Mine","duration":300,"rank":170000,"artist":{"name":"Gregorian"}}]}`,
+			"lastfm/search/sweet-child-of-mine.json":      `{"results":{"trackmatches":{"track":[{"name":"Sweet Child of Mine","artist":"Guns N' Roses","listeners":"86877"}]}}}`,
+			"deezer/artist/guns-n-roses.json":             `{"data":[{"id":41,"title":"Sweet Child O' Mine","duration":356,"rank":934000,"artist":{"name":"Guns N' Roses"}}]}`,
+			"lastfm/guns-n-roses-sweet-child-o-mine.json": `{"track":{"listeners":"2500000","artist":{"name":"Guns N' Roses"}}}`,
+			"lastfm/gregorian-sweet-child-of-mine.json":   `{"track":{"listeners":"5000","artist":{"name":"Gregorian"}}}`,
+		}, "41"},
+	}
+	for _, tt := range tests {
+		t.Run(tt.name, func(t *testing.T) {
+			dir := writeFixtures(t, tt.files)
+			s := &search.Searcher{
+				Catalog: &deezer.Fake{Dir: dir}, Popularity: &lastfm.Fake{Dir: dir},
+				Audio: &audio.FakeSearch{Dir: dir}, Clock: clock.NewFake(time.Unix(0, 0)),
+			}
+			res, err := s.Rank(context.Background(), tt.query)
+			if err != nil {
+				t.Fatal(err)
+			}
+			if !res.Confident || res.Candidates[0].Track.ID != tt.wantID {
+				t.Errorf("confident %v, best %+v; want %s", res.Confident, res.Candidates[0].Track, tt.wantID)
+			}
+		})
+	}
+}
+
+// TestArtistExpansionFailureIsOptional: a failing catalog lookup for top tracks only means
+// fewer candidates, never a failed search.
+func TestArtistExpansionFailureIsOptional(t *testing.T) {
+	dir := writeFixtures(t, map[string]string{
+		deezerFile("song x artist"): `{"data":[{"id":1,"title":"Song X","duration":200,"rank":900000,"artist":{"name":"Artist"}}]}`,
+	})
+	s := &search.Searcher{
+		Catalog: failingTop{&deezer.Fake{Dir: dir}}, Popularity: panicPopularity{},
+		Audio: &audio.FakeSearch{Dir: dir}, Clock: clock.NewFake(time.Unix(0, 0)),
+	}
+	res, err := s.Rank(context.Background(), "song x artist")
+	if err != nil || len(res.Candidates) != 1 {
+		t.Fatalf("got %+v, %v; want the one search result", res, err)
+	}
+}
+
+type failingTop struct{ *deezer.Fake }
+
+func (failingTop) ArtistTop(context.Context, string, int) ([]search.CatalogTrack, error) {
+	panic("boom")
+}
+
+// blockingTop is a Catalog whose ArtistTop never answers until its context is cancelled.
+type blockingTop struct {
+	*deezer.Fake
+	started chan struct{}
+}
+
+func (b blockingTop) ArtistTop(ctx context.Context, _ string, _ int) ([]search.CatalogTrack, error) {
+	b.started <- struct{}{}
+	<-ctx.Done()
+	return nil, ctx.Err()
+}
+
+// TestArtistExpansionTimeout: a stalled artist lookup is dropped after the expansion timeout and
+// the search goes on with Deezer's results.
+func TestArtistExpansionTimeout(t *testing.T) {
+	dir := writeFixtures(t, map[string]string{
+		deezerFile("song x artist"): `{"data":[{"id":1,"title":"Song X","duration":200,"rank":900000,"artist":{"name":"Artist"}}]}`,
+	})
+	clk := clock.NewFake(time.Time{})
+	cat := blockingTop{&deezer.Fake{Dir: dir}, make(chan struct{}, 3)}
+	s := &search.Searcher{Catalog: cat, Audio: &audio.FakeSearch{Dir: dir}, Clock: clk}
+	done := make(chan search.SearchResult, 1)
+	go func() {
+		res, _ := s.Rank(context.Background(), "song x artist")
+		done <- res
+	}()
+	<-cat.started // the timeout is scheduled before any lookup starts
+	clk.Advance(time.Minute)
+	select {
+	case res := <-done:
+		if len(res.Candidates) != 1 || res.Candidates[0].Track.ID != "1" {
+			t.Errorf("candidates = %+v, want the search result", res.Candidates)
+		}
+	case <-time.After(5 * time.Second):
+		t.Fatal("Rank did not return after the expansion timeout")
 	}
 }

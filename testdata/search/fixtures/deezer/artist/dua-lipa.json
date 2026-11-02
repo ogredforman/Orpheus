@@ -1,0 +1,604 @@
+{
+  "data": [
+    {
+      "id": 2661514912,
+      "title": "Training Season",
+      "duration": 209,
+      "rank": 968054,
+      "artist": {
+        "name": "Dua Lipa"
+      },
+      "album": {
+        "title": "Training Season"
+      }
+    },
+    {
+      "id": 1124841682,
+      "title": "Levitating",
+      "duration": 203,
+      "rank": 902185,
+      "artist": {
+        "name": "Dua Lipa"
+      },
+      "album": {
+        "title": "Future Nostalgia"
+      }
+    },
+    {
+      "id": 366297921,
+      "title": "New Rules",
+      "duration": 209,
+      "rank": 868598,
+      "artist": {
+        "name": "Dua Lipa"
+      },
+      "album": {
+        "title": "Dua Lipa (Deluxe)"
+      }
+    },
+    {
+      "id": 1124841712,
+      "title": "Love Again",
+      "duration": 258,
+      "rank": 887755,
+      "artist": {
+        "name": "Dua Lipa"
+      },
+      "album": {
+        "title": "Future Nostalgia"
+      }
+    },
+    {
+      "id": 911712382,
+      "title": "Break My Heart",
+      "duration": 221,
+      "rank": 815966,
+      "artist": {
+        "name": "Dua Lipa"
+      },
+      "album": {
+        "title": "Break My Heart"
+      }
+    },
+    {
+      "id": 2525537871,
+      "title": "Houdini",
+      "duration": 185,
+      "rank": 910185,
+      "artist": {
+        "name": "Dua Lipa"
+      },
+      "album": {
+        "title": "Houdini"
+      }
+    },
+    {
+      "id": 366297871,
+      "title": "IDGAF",
+      "duration": 217,
+      "rank": 786410,
+      "artist": {
+        "name": "Dua Lipa"
+      },
+      "album": {
+        "title": "Dua Lipa (Deluxe)"
+      }
+    },
+    {
+      "id": 2299840635,
+      "title": "Dance The Night (From Barbie The Album)",
+      "duration": 176,
+      "rank": 886338,
+      "artist": {
+        "name": "Dua Lipa"
+      },
+      "album": {
+        "title": "Dance The Night (From Barbie The Album)"
+      }
+    },
+    {
+      "id": 1124841652,
+      "title": "Don't Start Now",
+      "duration": 183,
+      "rank": 782370,
+      "artist": {
+        "name": "Dua Lipa"
+      },
+      "album": {
+        "title": "Future Nostalgia"
+      }
+    },
+    {
+      "id": 1679489667,
+      "title": "Sweetest Pie",
+      "duration": 201,
+      "rank": 668005,
+      "artist": {
+        "name": "Megan Thee Stallion"
+      },
+      "album": {
+        "title": "Sweetest Pie"
+      }
+    },
+    {
+      "id": 3113200541,
+      "title": "Training Season (Live from the Royal Albert Hall)",
+      "duration": 220,
+      "rank": 903635,
+      "artist": {
+        "name": "Dua Lipa"
+      },
+      "album": {
+        "title": "Dua Lipa - Live from the Royal Albert Hall"
+      }
+    },
+    {
+      "id": 1516899042,
+      "title": "Cold Heart (Acoustic)",
+      "duration": 197,
+      "rank": 808997,
+      "artist": {
+        "name": "Elton John"
+      },
+      "album": {
+        "title": "Cold Heart (Acoustic)"
+      }
+    },
+    {
+      "id": 1093313332,
+      "title": "Levitating (feat. DaBaby)",
+      "duration": 203,
+      "rank": 741079,
+      "artist": {
+        "name": "Dua Lipa"
+      },
+      "album": {
+        "title": "Levitating (feat. DaBaby)"
+      }
+    },
+    {
+      "id": 416461352,
+      "title": "New Rules (Acoustic)",
+      "duration": 213,
+      "rank": 717919,
+      "artist": {
+        "name": "Dua Lipa"
+      },
+      "album": {
+        "title": "New Rules (Acoustic)"
+      }
+    },
+    {
+      "id": 1151534112,
+      "title": "Prisoner (feat. Dua Lipa)",
+      "duration": 169,
+      "rank": 721156,
+      "artist": {
+        "name": "Miley Cyrus"
+      },
+      "album": {
+        "title": "Plastic Hearts"
+      }
+    },
+    {
+      "id": 1026676342,
+      "title": "UN DIA (ONE DAY)",
+      "duration": 232,
+      "rank": 695674,
+      "artist": {
+        "name": "J. Balvin"
+      },
+      "album": {
+        "title": "UN DIA (ONE DAY)"
+      }
+    },
+    {
+      "id": 140856305,
+      "title": "Scared to Be Lonely",
+      "duration": 223,
+      "rank": 790157,
+      "artist": {
+        "name": "Martin Garrix"
+      },
+      "album": {
+        "title": "Scared to Be Lonely"
+      }
+    },
+    {
+      "id": 1124841702,
+      "title": "Hallucinate",
+      "duration": 208,
+      "rank": 645568,
+      "artist": {
+        "name": "Dua Lipa"
+      },
+      "album": {
+        "title": "Future Nostalgia"
+      }
+    },
+    {
+      "id": 109843102,
+      "title": "Be the One",
+      "duration": 202,
+      "rank": 750310,
+      "artist": {
+        "name": "Dua Lipa"
+      },
+      "album": {
+        "title": "Be the One"
+      }
+    },
+    {
+      "id": 550232732,
+      "title": "Electricity (feat. Diplo \u0026 Mark Ronson)",
+      "duration": 237,
+      "rank": 691632,
+      "artist": {
+        "name": "Silk City"
+      },
+      "album": {
+        "title": "Electricity (feat. Diplo \u0026 Mark Ronson)"
+      }
+    },
+    {
+      "id": 366297881,
+      "title": "Blow Your Mind (Mwah)",
+      "duration": 178,
+      "rank": 691567,
+      "artist": {
+        "name": "Dua Lipa"
+      },
+      "album": {
+        "title": "Dua Lipa (Deluxe)"
+      }
+    },
+    {
+      "id": 2744502371,
+      "title": "Illusion",
+      "duration": 188,
+      "rank": 744794,
+      "artist": {
+        "name": "Dua Lipa"
+      },
+      "album": {
+        "title": "Illusion"
+      }
+    },
+    {
+      "id": 2705954702,
+      "title": "Training Season (Acoustic Version)",
+      "duration": 236,
+      "rank": 797497,
+      "artist": {
+        "name": "Dua Lipa"
+      },
+      "album": {
+        "title": "Training Season (Acoustic Version)"
+      }
+    },
+    {
+      "id": 1124841662,
+      "title": "Cool",
+      "duration": 209,
+      "rank": 598689,
+      "artist": {
+        "name": "Dua Lipa"
+      },
+      "album": {
+        "title": "Future Nostalgia"
+      }
+    },
+    {
+      "id": 568846222,
+      "title": "Kiss and Make Up",
+      "duration": 189,
+      "rank": 650514,
+      "artist": {
+        "name": "Dua Lipa"
+      },
+      "album": {
+        "title": "Dua Lipa (Complete Edition)"
+      }
+    },
+    {
+      "id": 3070297111,
+      "title": "These Walls (feat. Pierre de Maere)",
+      "duration": 217,
+      "rank": 830288,
+      "artist": {
+        "name": "Dua Lipa"
+      },
+      "album": {
+        "title": "These Walls (feat. Pierre de Maere)"
+      }
+    },
+    {
+      "id": 2773576641,
+      "title": "End Of An Era",
+      "duration": 196,
+      "rank": 654681,
+      "artist": {
+        "name": "Dua Lipa"
+      },
+      "album": {
+        "title": "Radical Optimism"
+      }
+    },
+    {
+      "id": 1234055682,
+      "title": "We're Good",
+      "duration": 165,
+      "rank": 558328,
+      "artist": {
+        "name": "Dua Lipa"
+      },
+      "album": {
+        "title": "We're Good"
+      }
+    },
+    {
+      "id": 2773576671,
+      "title": "These Walls",
+      "duration": 217,
+      "rank": 659091,
+      "artist": {
+        "name": "Dua Lipa"
+      },
+      "album": {
+        "title": "Radical Optimism"
+      }
+    },
+    {
+      "id": 2811058552,
+      "title": "Think I'm In Love With You (Live From The 59th ACM Awards)",
+      "duration": 277,
+      "rank": 552349,
+      "artist": {
+        "name": "Chris Stapleton"
+      },
+      "album": {
+        "title": "Think I’m In Love With You (Live From The 59th ACM Awards)"
+      }
+    },
+    {
+      "id": 1124841642,
+      "title": "Future Nostalgia",
+      "duration": 184,
+      "rank": 548153,
+      "artist": {
+        "name": "Dua Lipa"
+      },
+      "album": {
+        "title": "Future Nostalgia"
+      }
+    },
+    {
+      "id": 1124841692,
+      "title": "Pretty Please",
+      "duration": 194,
+      "rank": 465245,
+      "artist": {
+        "name": "Dua Lipa"
+      },
+      "album": {
+        "title": "Future Nostalgia"
+      }
+    },
+    {
+      "id": 2773576711,
+      "title": "Falling Forever",
+      "duration": 223,
+      "rank": 580505,
+      "artist": {
+        "name": "Dua Lipa"
+      },
+      "album": {
+        "title": "Radical Optimism"
+      }
+    },
+    {
+      "id": 1765270907,
+      "title": "Potion",
+      "duration": 214,
+      "rank": 641444,
+      "artist": {
+        "name": "Calvin Harris"
+      },
+      "album": {
+        "title": "Potion"
+      }
+    },
+    {
+      "id": 2773576681,
+      "title": "Whatcha Doing",
+      "duration": 198,
+      "rank": 567686,
+      "artist": {
+        "name": "Dua Lipa"
+      },
+      "album": {
+        "title": "Radical Optimism"
+      }
+    },
+    {
+      "id": 620692342,
+      "title": "Swan Song (From the Motion Picture \"Alita: Battle Angel\")",
+      "duration": 182,
+      "rank": 551491,
+      "artist": {
+        "name": "Dua Lipa"
+      },
+      "album": {
+        "title": "Swan Song (From the Motion Picture \"Alita: Battle Angel\")"
+      }
+    },
+    {
+      "id": 2773576691,
+      "title": "French Exit",
+      "duration": 201,
+      "rank": 494368,
+      "artist": {
+        "name": "Dua Lipa"
+      },
+      "album": {
+        "title": "Radical Optimism"
+      }
+    },
+    {
+      "id": 4038634481,
+      "title": "Oye Mi Amor (feat. Fher de Maná) [Live From Mexico]",
+      "duration": 303,
+      "rank": 475372,
+      "artist": {
+        "name": "Dua Lipa"
+      },
+      "album": {
+        "title": "Dua Lipa - Live From Mexico"
+      }
+    },
+    {
+      "id": 3113200551,
+      "title": "These Walls (Live from the Royal Albert Hall)",
+      "duration": 230,
+      "rank": 516904,
+      "artist": {
+        "name": "Dua Lipa"
+      },
+      "album": {
+        "title": "Dua Lipa - Live from the Royal Albert Hall"
+      }
+    },
+    {
+      "id": 1047151572,
+      "title": "Levitating (feat. Madonna and Missy Elliott) [The Blessed Madonna Remix]",
+      "duration": 250,
+      "rank": 445898,
+      "artist": {
+        "name": "Dua Lipa"
+      },
+      "album": {
+        "title": "Levitating (feat. Madonna and Missy Elliott) [The Blessed Madonna Remix]"
+      }
+    },
+    {
+      "id": 2773576741,
+      "title": "Happy For You",
+      "duration": 245,
+      "rank": 522851,
+      "artist": {
+        "name": "Dua Lipa"
+      },
+      "album": {
+        "title": "Radical Optimism"
+      }
+    },
+    {
+      "id": 457299792,
+      "title": "High",
+      "duration": 197,
+      "rank": 475417,
+      "artist": {
+        "name": "Whethan"
+      },
+      "album": {
+        "title": "Fifty Shades Freed (Original Motion Picture Soundtrack)"
+      }
+    },
+    {
+      "id": 2773576731,
+      "title": "Maria",
+      "duration": 187,
+      "rank": 531066,
+      "artist": {
+        "name": "Dua Lipa"
+      },
+      "album": {
+        "title": "Radical Optimism"
+      }
+    },
+    {
+      "id": 568846052,
+      "title": "Hotter Than Hell",
+      "duration": 187,
+      "rank": 563501,
+      "artist": {
+        "name": "Dua Lipa"
+      },
+      "album": {
+        "title": "Dua Lipa (Complete Edition)"
+      }
+    },
+    {
+      "id": 1124841742,
+      "title": "Boys Will Be Boys",
+      "duration": 166,
+      "rank": 439968,
+      "artist": {
+        "name": "Dua Lipa"
+      },
+      "album": {
+        "title": "Future Nostalgia"
+      }
+    },
+    {
+      "id": 1124841732,
+      "title": "Good In Bed",
+      "duration": 218,
+      "rank": 444966,
+      "artist": {
+        "name": "Dua Lipa"
+      },
+      "album": {
+        "title": "Future Nostalgia"
+      }
+    },
+    {
+      "id": 2661514922,
+      "title": "Training Season (Extended)",
+      "duration": 295,
+      "rank": 489423,
+      "artist": {
+        "name": "Dua Lipa"
+      },
+      "album": {
+        "title": "Training Season"
+      }
+    },
+    {
+      "id": 2586746762,
+      "title": "Houdini (Adam Port Mix)",
+      "duration": 202,
+      "rank": 468851,
+      "artist": {
+        "name": "Dua Lipa"
+      },
+      "album": {
+        "title": "Houdini (Adam Port Mix)"
+      }
+    },
+    {
+      "id": 366297941,
+      "title": "Homesick",
+      "duration": 230,
+      "rank": 575577,
+      "artist": {
+        "name": "Dua Lipa"
+      },
+      "album": {
+        "title": "Dua Lipa (Deluxe)"
+      }
+    },
+    {
+      "id": 1509532722,
+      "title": "Cold Heart (Claptone Remix)",
+      "duration": 183,
+      "rank": 502641,
+      "artist": {
+        "name": "Elton John"
+      },
+      "album": {
+        "title": "Cold Heart (Claptone Remix)"
+      }
+    }
+  ]
+}

@@ -1,0 +1,329 @@
+{
+  "data": [
+    {
+      "id": 60726278,
+      "title": "Gangnam Style (강남스타일)",
+      "duration": 219,
+      "rank": 816816,
+      "isrc": "USUM71210283",
+      "artist": {
+        "name": "Psy"
+      },
+      "album": {
+        "title": "Gangnam Style (강남스타일)"
+      }
+    },
+    {
+      "id": 3313959541,
+      "title": "Gangnam Style",
+      "duration": 213,
+      "rank": 360225,
+      "isrc": "ATN262526211",
+      "artist": {
+        "name": "Feuerschwanz"
+      },
+      "album": {
+        "title": "Gangnam Style"
+      }
+    },
+    {
+      "id": 2153937227,
+      "title": "Gangnam Style (Sped Up)",
+      "duration": 199,
+      "rank": 362322,
+      "isrc": "USUM72301738",
+      "artist": {
+        "name": "Psy"
+      },
+      "album": {
+        "title": "Sped Up Hits Vol. 1"
+      }
+    },
+    {
+      "id": 3938741901,
+      "title": "Gangnam Style (Slowed + Low Honor)",
+      "duration": 155,
+      "rank": 340252,
+      "isrc": "GX8LD2690574",
+      "artist": {
+        "name": "Ascend"
+      },
+      "album": {
+        "title": "Gangnam Style (Slowed + Low Honor)"
+      }
+    },
+    {
+      "id": 3726285432,
+      "title": "Gangnam Style Funny Indian Remix",
+      "duration": 100,
+      "rank": 254550,
+      "isrc": "AUXN22549884",
+      "artist": {
+        "name": "Vindaloo Singh"
+      },
+      "album": {
+        "title": "Funny Indian Hip Hop Songs, Vol. 2"
+      }
+    },
+    {
+      "id": 2338411695,
+      "title": "Gangnam Style",
+      "duration": 144,
+      "rank": 302892,
+      "isrc": "ZA56E2303625",
+      "artist": {
+        "name": "Savage"
+      },
+      "album": {
+        "title": "That Uzere Boy"
+      }
+    },
+    {
+      "id": 121480382,
+      "title": "Gangnam Style (Metal Cover)",
+      "duration": 293,
+      "rank": 204623,
+      "isrc": "USE831543043",
+      "artist": {
+        "name": "Leo"
+      },
+      "album": {
+        "title": "Leo Metal Covers Volume 7"
+      }
+    },
+    {
+      "id": 2205726617,
+      "title": "Gangnam Style (feat. DJ Maphorisa \u0026 Kabza De Small)",
+      "duration": 350,
+      "rank": 221139,
+      "isrc": "ZB1OS2300163",
+      "artist": {
+        "name": "Mas Musiq"
+      },
+      "album": {
+        "title": "Gangnam Style (feat. DJ Maphorisa \u0026 Kabza De Small)"
+      }
+    },
+    {
+      "id": 62270049,
+      "title": "Gangnam Style (Glee Cast Version)",
+      "duration": 217,
+      "rank": 220770,
+      "isrc": "USQX91202101",
+      "artist": {
+        "name": "Glee Cast"
+      },
+      "album": {
+        "title": "Glee: The Music, Season 4 Volume 1"
+      }
+    },
+    {
+      "id": 3693711182,
+      "title": "Gangnam Style (Piano rendition of PSY)",
+      "duration": 109,
+      "rank": 234165,
+      "isrc": "FR9W12522601",
+      "artist": {
+        "name": "The Lullabeats"
+      },
+      "album": {
+        "title": "K-Pop for Babies"
+      }
+    },
+    {
+      "id": 65020954,
+      "title": "Gangnam Style (강남스타일) (Diplo Remix Explicit Version)",
+      "duration": 205,
+      "rank": 215181,
+      "isrc": "USUM71301900",
+      "artist": {
+        "name": "Psy"
+      },
+      "album": {
+        "title": "Gangnam Style (강남스타일) (Remix Style EP Explicit Version)"
+      }
+    },
+    {
+      "id": 2403599295,
+      "title": "Gangnam Style (Prince Kaybee Remix)",
+      "duration": 327,
+      "rank": 126147,
+      "isrc": "ZAC012300735",
+      "artist": {
+        "name": "Mas Musiq"
+      },
+      "album": {
+        "title": "Gangnam Style (Prince Kaybee Remix)"
+      }
+    },
+    {
+      "id": 65020955,
+      "title": "Gangnam Style (강남스타일) (Afrojack Remix)",
+      "duration": 367,
+      "rank": 141753,
+      "isrc": "USUM71301901",
+      "artist": {
+        "name": "Psy"
+      },
+      "album": {
+        "title": "Gangnam Style (강남스타일) (Remix Style EP Explicit Version)"
+      }
+    },
+    {
+      "id": 3851152121,
+      "title": "GANGNAM STYLE (HARDTEK ULTRA SLOWED)",
+      "duration": 99,
+      "rank": 144680,
+      "isrc": "GB8KE2604191",
+      "artist": {
+        "name": "TRVXER"
+      },
+      "album": {
+        "title": "GANGNAM STYLE – HARDTEKK"
+      }
+    },
+    {
+      "id": 574110732,
+      "title": "Gangnam Style (Acoustic Version)",
+      "duration": 251,
+      "rank": 155873,
+      "isrc": "USX9P1245266",
+      "artist": {
+        "name": "Ra-On"
+      },
+      "album": {
+        "title": "Gangnam Style (Acoustic Version)"
+      }
+    },
+    {
+      "id": 2258168927,
+      "title": "GANGNAM STYLE - (TECHNO)",
+      "duration": 148,
+      "rank": 120607,
+      "isrc": "GX8LE2302996",
+      "artist": {
+        "name": "BassTon"
+      },
+      "album": {
+        "title": "GANGNAM STYLE - (TECHNO)"
+      }
+    },
+    {
+      "id": 2185799607,
+      "title": "Gangnam Style",
+      "duration": 205,
+      "rank": 95532,
+      "isrc": "ES03S1803806",
+      "artist": {
+        "name": "Tim Horn"
+      },
+      "album": {
+        "title": "Música de Academia: Músicas de Motivaçao para Treinar Pesado e Malhar Musculação No Gym"
+      }
+    },
+    {
+      "id": 91684004,
+      "title": "Gangnam Style (Instrumental Version)",
+      "duration": 234,
+      "rank": 110296,
+      "isrc": "TCACC1426808",
+      "artist": {
+        "name": "InstaTrax"
+      },
+      "album": {
+        "title": "Top Instrumental Hits, Vol. 4"
+      }
+    },
+    {
+      "id": 3894911371,
+      "title": "GANGNAM STYLE (slowed to perfection)",
+      "duration": 259,
+      "rank": 37560,
+      "isrc": "MXA3V2605721",
+      "artist": {
+        "name": "Dark Triad Hardstyle"
+      },
+      "album": {
+        "title": "GANGNAM STYLE (Hardstyle/Hardtekk Low Honor TikTok Bell)"
+      }
+    },
+    {
+      "id": 61505225,
+      "title": "Gangnam Style",
+      "duration": 218,
+      "rank": 104528,
+      "isrc": "DEZ921200777",
+      "artist": {
+        "name": "Oppa"
+      },
+      "album": {
+        "title": "Gangnam Style"
+      }
+    },
+    {
+      "id": 4370980251,
+      "title": "Gangnam Style Remixed",
+      "duration": 247,
+      "rank": 100000,
+      "isrc": "AUQ0L2628902",
+      "artist": {
+        "name": "DJ Remixed"
+      },
+      "album": {
+        "title": "100 00s 10s 20s Remixed"
+      }
+    },
+    {
+      "id": 60951570,
+      "title": "Gangnam Style (Karaoke Version Originally Perfomed By PSY)",
+      "duration": 222,
+      "rank": 95123,
+      "isrc": "FR6V81328998",
+      "artist": {
+        "name": "Top Chart 2012"
+      },
+      "album": {
+        "title": "Gangman Style (Karaoke Version Originally Perfomed By PSY)"
+      }
+    },
+    {
+      "id": 1454769582,
+      "title": "Gangnam Style (From \"Bridget Jones's Baby\")",
+      "duration": 218,
+      "rank": 109703,
+      "isrc": "AUDD31603128",
+      "artist": {
+        "name": "Soundtrack Wonder Band"
+      },
+      "album": {
+        "title": "The Ultimate Bridget Jones Collection"
+      }
+    },
+    {
+      "id": 3075185851,
+      "title": "Gangnam Style",
+      "duration": 147,
+      "rank": 85090,
+      "isrc": "US64M1503004",
+      "artist": {
+        "name": "Richard Cheese"
+      },
+      "album": {
+        "title": "Supermassive Black Tux"
+      }
+    },
+    {
+      "id": 95898208,
+      "title": "Gangnam Style (From \"The Nut Job\")",
+      "duration": 220,
+      "rank": 76465,
+      "isrc": "CB2CY0922881",
+      "artist": {
+        "name": "Pi"
+      },
+      "album": {
+        "title": "Gangnam Style (From \"The Nut Job\")"
+      }
+    }
+  ]
+}

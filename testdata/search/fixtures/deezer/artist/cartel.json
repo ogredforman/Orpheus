@@ -1,0 +1,604 @@
+{
+  "data": [
+    {
+      "id": 80275356,
+      "title": "Faster Ride",
+      "duration": 209,
+      "rank": 293749,
+      "artist": {
+        "name": "Cartel"
+      },
+      "album": {
+        "title": "Cycles"
+      }
+    },
+    {
+      "id": 15603624,
+      "title": "Honestly",
+      "duration": 209,
+      "rank": 209225,
+      "artist": {
+        "name": "Cartel"
+      },
+      "album": {
+        "title": "Chroma"
+      }
+    },
+    {
+      "id": 15603623,
+      "title": "Say Anything (Else)",
+      "duration": 228,
+      "rank": 221112,
+      "artist": {
+        "name": "Cartel"
+      },
+      "album": {
+        "title": "Chroma"
+      }
+    },
+    {
+      "id": 15440331,
+      "title": "The Fortunate",
+      "duration": 173,
+      "rank": 126371,
+      "artist": {
+        "name": "Cartel"
+      },
+      "album": {
+        "title": "Cartel"
+      }
+    },
+    {
+      "id": 15603625,
+      "title": "Runaway",
+      "duration": 169,
+      "rank": 94899,
+      "artist": {
+        "name": "Cartel"
+      },
+      "album": {
+        "title": "Chroma"
+      }
+    },
+    {
+      "id": 15603626,
+      "title": "Matter of Time",
+      "duration": 202,
+      "rank": 149831,
+      "artist": {
+        "name": "Cartel"
+      },
+      "album": {
+        "title": "Chroma"
+      }
+    },
+    {
+      "id": 672208692,
+      "title": "Wonderwall",
+      "duration": 293,
+      "rank": 139573,
+      "artist": {
+        "name": "Cartel"
+      },
+      "album": {
+        "title": "Punk Goes 90's"
+      }
+    },
+    {
+      "id": 15603631,
+      "title": "If I Fail",
+      "duration": 220,
+      "rank": 102520,
+      "artist": {
+        "name": "Cartel"
+      },
+      "album": {
+        "title": "Chroma"
+      }
+    },
+    {
+      "id": 4039476951,
+      "title": "Deadbeat Drag",
+      "duration": 171,
+      "rank": 50422,
+      "artist": {
+        "name": "Cartel"
+      },
+      "album": {
+        "title": "Deadbeat Drag / Shirts \u0026 Skins"
+      }
+    },
+    {
+      "id": 15603627,
+      "title": "Burn This City",
+      "duration": 260,
+      "rank": 99148,
+      "artist": {
+        "name": "Cartel"
+      },
+      "album": {
+        "title": "Chroma"
+      }
+    },
+    {
+      "id": 15603632,
+      "title": "The Minstrel's Prayer",
+      "duration": 278,
+      "rank": 58081,
+      "artist": {
+        "name": "Cartel"
+      },
+      "album": {
+        "title": "Chroma"
+      }
+    },
+    {
+      "id": 64846687,
+      "title": "Disconnect",
+      "duration": 195,
+      "rank": 25516,
+      "artist": {
+        "name": "Cartel"
+      },
+      "album": {
+        "title": "Collider"
+      }
+    },
+    {
+      "id": 15603629,
+      "title": "Luckie St.",
+      "duration": 211,
+      "rank": 39757,
+      "artist": {
+        "name": "Cartel"
+      },
+      "album": {
+        "title": "Chroma"
+      }
+    },
+    {
+      "id": 80275354,
+      "title": "The Perfect Mistake",
+      "duration": 205,
+      "rank": 194037,
+      "artist": {
+        "name": "Cartel"
+      },
+      "album": {
+        "title": "Cycles"
+      }
+    },
+    {
+      "id": 15440330,
+      "title": "Wasted",
+      "duration": 263,
+      "rank": 113526,
+      "artist": {
+        "name": "Cartel"
+      },
+      "album": {
+        "title": "Cartel"
+      }
+    },
+    {
+      "id": 80275368,
+      "title": "Typical",
+      "duration": 185,
+      "rank": 55740,
+      "artist": {
+        "name": "Cartel"
+      },
+      "album": {
+        "title": "Cycles"
+      }
+    },
+    {
+      "id": 4037678581,
+      "title": "Sry Not Sry",
+      "duration": 206,
+      "rank": 50641,
+      "artist": {
+        "name": "Cartel"
+      },
+      "album": {
+        "title": "Learning How to Cope"
+      }
+    },
+    {
+      "id": 1769184097,
+      "title": "The End",
+      "duration": 230,
+      "rank": 67655,
+      "artist": {
+        "name": "Cartel"
+      },
+      "album": {
+        "title": "The End"
+      }
+    },
+    {
+      "id": 4037678501,
+      "title": "Constants",
+      "duration": 225,
+      "rank": 122569,
+      "artist": {
+        "name": "Cartel"
+      },
+      "album": {
+        "title": "Learning How to Cope"
+      }
+    },
+    {
+      "id": 64846680,
+      "title": "Take Me With You",
+      "duration": 202,
+      "rank": 47025,
+      "artist": {
+        "name": "Cartel"
+      },
+      "album": {
+        "title": "Collider"
+      }
+    },
+    {
+      "id": 15603634,
+      "title": "A",
+      "duration": 586,
+      "rank": 130903,
+      "artist": {
+        "name": "Cartel"
+      },
+      "album": {
+        "title": "Chroma"
+      }
+    },
+    {
+      "id": 4039476971,
+      "title": "Oxy Moron",
+      "duration": 246,
+      "rank": 50737,
+      "artist": {
+        "name": "Cartel"
+      },
+      "album": {
+        "title": "Deadbeat Drag / Shirts \u0026 Skins"
+      }
+    },
+    {
+      "id": 4037678551,
+      "title": "Give or Take",
+      "duration": 203,
+      "rank": 87580,
+      "artist": {
+        "name": "Cartel"
+      },
+      "album": {
+        "title": "Learning How to Cope"
+      }
+    },
+    {
+      "id": 80275358,
+      "title": "Deep South",
+      "duration": 247,
+      "rank": 77046,
+      "artist": {
+        "name": "Cartel"
+      },
+      "album": {
+        "title": "Cycles"
+      }
+    },
+    {
+      "id": 4039476961,
+      "title": "Shirts \u0026 Skins",
+      "duration": 252,
+      "rank": 50888,
+      "artist": {
+        "name": "Cartel"
+      },
+      "album": {
+        "title": "Deadbeat Drag / Shirts \u0026 Skins"
+      }
+    },
+    {
+      "id": 4037678571,
+      "title": "Supercalapocalypticexpialidocious",
+      "duration": 232,
+      "rank": 61781,
+      "artist": {
+        "name": "Cartel"
+      },
+      "album": {
+        "title": "Learning How to Cope"
+      }
+    },
+    {
+      "id": 15603633,
+      "title": "Q",
+      "duration": 154,
+      "rank": 63562,
+      "artist": {
+        "name": "Cartel"
+      },
+      "album": {
+        "title": "Chroma"
+      }
+    },
+    {
+      "id": 15440326,
+      "title": "Lose It",
+      "duration": 151,
+      "rank": 71634,
+      "artist": {
+        "name": "Cartel"
+      },
+      "album": {
+        "title": "Cartel"
+      }
+    },
+    {
+      "id": 15440324,
+      "title": "The Best",
+      "duration": 106,
+      "rank": 65261,
+      "artist": {
+        "name": "Cartel"
+      },
+      "album": {
+        "title": "Cartel"
+      }
+    },
+    {
+      "id": 64123242,
+      "title": "Hey, Don't Stop",
+      "duration": 225,
+      "rank": 41771,
+      "artist": {
+        "name": "Cartel"
+      },
+      "album": {
+        "title": "The Ransom EP"
+      }
+    },
+    {
+      "id": 15603628,
+      "title": "Save Us (New Album Version)",
+      "duration": 296,
+      "rank": 101177,
+      "artist": {
+        "name": "Cartel"
+      },
+      "album": {
+        "title": "Chroma"
+      }
+    },
+    {
+      "id": 80275362,
+      "title": "It Still Remains",
+      "duration": 215,
+      "rank": 54751,
+      "artist": {
+        "name": "Cartel"
+      },
+      "album": {
+        "title": "Cycles"
+      }
+    },
+    {
+      "id": 1202343142,
+      "title": "In Stereo",
+      "duration": 164,
+      "rank": 26037,
+      "artist": {
+        "name": "Cartel"
+      },
+      "album": {
+        "title": "In Stereo"
+      }
+    },
+    {
+      "id": 64846683,
+      "title": "Thin Air",
+      "duration": 217,
+      "rank": 48998,
+      "artist": {
+        "name": "Cartel"
+      },
+      "album": {
+        "title": "Collider"
+      }
+    },
+    {
+      "id": 3714294912,
+      "title": "Burn This City - 2025",
+      "duration": 231,
+      "rank": 53711,
+      "artist": {
+        "name": "Cartel"
+      },
+      "album": {
+        "title": "Chroma - 2025"
+      }
+    },
+    {
+      "id": 4037678541,
+      "title": "Inside Out",
+      "duration": 186,
+      "rank": 89417,
+      "artist": {
+        "name": "Cartel"
+      },
+      "album": {
+        "title": "Learning How to Cope"
+      }
+    },
+    {
+      "id": 4037678531,
+      "title": "Think Twice",
+      "duration": 149,
+      "rank": 105810,
+      "artist": {
+        "name": "Cartel"
+      },
+      "album": {
+        "title": "Learning How to Cope"
+      }
+    },
+    {
+      "id": 15603630,
+      "title": "Settle Down",
+      "duration": 182,
+      "rank": 37591,
+      "artist": {
+        "name": "Cartel"
+      },
+      "album": {
+        "title": "Chroma"
+      }
+    },
+    {
+      "id": 3714294892,
+      "title": "Honestly - 2025",
+      "duration": 198,
+      "rank": 59508,
+      "artist": {
+        "name": "Cartel"
+      },
+      "album": {
+        "title": "Chroma - 2025"
+      }
+    },
+    {
+      "id": 15440329,
+      "title": "I Will Hide Myself Away",
+      "duration": 378,
+      "rank": 15810,
+      "artist": {
+        "name": "Cartel"
+      },
+      "album": {
+        "title": "Cartel"
+      }
+    },
+    {
+      "id": 80275372,
+      "title": "Conventional Friend",
+      "duration": 207,
+      "rank": 32378,
+      "artist": {
+        "name": "Cartel"
+      },
+      "album": {
+        "title": "Cycles"
+      }
+    },
+    {
+      "id": 80275366,
+      "title": "See Me Now",
+      "duration": 199,
+      "rank": 40699,
+      "artist": {
+        "name": "Cartel"
+      },
+      "album": {
+        "title": "Cycles"
+      }
+    },
+    {
+      "id": 4037678481,
+      "title": "All Singing, All Dancing",
+      "duration": 225,
+      "rank": 96858,
+      "artist": {
+        "name": "Cartel"
+      },
+      "album": {
+        "title": "Learning How to Cope"
+      }
+    },
+    {
+      "id": 15440333,
+      "title": "If You Do, If You Don't",
+      "duration": 199,
+      "rank": 31935,
+      "artist": {
+        "name": "Cartel"
+      },
+      "album": {
+        "title": "Cartel"
+      }
+    },
+    {
+      "id": 4037678591,
+      "title": "Disarmed",
+      "duration": 215,
+      "rank": 42335,
+      "artist": {
+        "name": "Cartel"
+      },
+      "album": {
+        "title": "Learning How to Cope"
+      }
+    },
+    {
+      "id": 64846682,
+      "title": "Best Intentions",
+      "duration": 254,
+      "rank": 15514,
+      "artist": {
+        "name": "Cartel"
+      },
+      "album": {
+        "title": "Collider"
+      }
+    },
+    {
+      "id": 15440334,
+      "title": "Lonely One",
+      "duration": 333,
+      "rank": 53720,
+      "artist": {
+        "name": "Cartel"
+      },
+      "album": {
+        "title": "Cartel"
+      }
+    },
+    {
+      "id": 4037678601,
+      "title": "Everything's Fine",
+      "duration": 291,
+      "rank": 52817,
+      "artist": {
+        "name": "Cartel"
+      },
+      "album": {
+        "title": "Learning How to Cope"
+      }
+    },
+    {
+      "id": 80275360,
+      "title": "Only You",
+      "duration": 227,
+      "rank": 79945,
+      "artist": {
+        "name": "Cartel"
+      },
+      "album": {
+        "title": "Cycles"
+      }
+    },
+    {
+      "id": 1202343152,
+      "title": "Something to Believe",
+      "duration": 157,
+      "rank": 72531,
+      "artist": {
+        "name": "Cartel"
+      },
+      "album": {
+        "title": "In Stereo"
+      }
+    }
+  ]
+}

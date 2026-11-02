@@ -41,6 +41,14 @@ func (s *countingService) Listeners(context.Context, string, string) (int64, err
 	return s.n, s.hit()
 }
 
+func (s *countingService) ArtistTop(_ context.Context, a string, _ int) ([]CatalogTrack, error) {
+	return []CatalogTrack{{ID: a}}, s.hit()
+}
+
+func (s *countingService) TrackArtists(_ context.Context, q string, _ int) ([]string, error) {
+	return []string{q}, s.hit()
+}
+
 func TestCaches(t *testing.T) {
 	ctx := context.Background()
 	const ttl = time.Hour
@@ -70,6 +78,14 @@ func TestCaches(t *testing.T) {
 		},
 		"Listeners": func(_ *CachedCatalog, p *CachedPopularity, k string) error {
 			_, err := p.Listeners(ctx, "artist", k)
+			return err
+		},
+		"ArtistTop": func(c *CachedCatalog, _ *CachedPopularity, k string) error {
+			_, err := c.ArtistTop(ctx, k, 50)
+			return err
+		},
+		"TrackArtists": func(_ *CachedCatalog, p *CachedPopularity, k string) error {
+			_, err := p.TrackArtists(ctx, k, 1)
 			return err
 		},
 	}

@@ -1,0 +1,88 @@
+{
+  "data": [
+    {
+      "id": 96461588,
+      "title": "Stairway to Heaven",
+      "duration": 574,
+      "rank": 256034,
+      "artist": {
+        "name": "Far Corporation"
+      },
+      "album": {
+        "title": "Division One"
+      }
+    },
+    {
+      "id": 4096756,
+      "title": "Stairway to Heaven",
+      "duration": 238,
+      "rank": 334203,
+      "artist": {
+        "name": "Far Corporation"
+      },
+      "album": {
+        "title": "Produced by: Frank Farian"
+      }
+    },
+    {
+      "id": 96461594,
+      "title": "Live Inside Your Dreams",
+      "duration": 214,
+      "rank": 46935,
+      "artist": {
+        "name": "Far Corporation"
+      },
+      "album": {
+        "title": "Division One"
+      }
+    },
+    {
+      "id": 96461592,
+      "title": "One Of Your Lovers",
+      "duration": 223,
+      "rank": 120581,
+      "artist": {
+        "name": "Far Corporation"
+      },
+      "album": {
+        "title": "Division One"
+      }
+    },
+    {
+      "id": 96461590,
+      "title": "You Are The Woman",
+      "duration": 272,
+      "rank": 150176,
+      "artist": {
+        "name": "Far Corporation"
+      },
+      "album": {
+        "title": "Division One"
+      }
+    },
+    {
+      "id": 96461596,
+      "title": "Johnny Don't Go The Distance",
+      "duration": 390,
+      "rank": 92061,
+      "artist": {
+        "name": "Far Corporation"
+      },
+      "album": {
+        "title": "Division One"
+      }
+    },
+    {
+      "id": 75283112,
+      "title": "Solitude",
+      "duration": 290,
+      "rank": 10738,
+      "artist": {
+        "name": "Far Corporation"
+      },
+      "album": {
+        "title": "Solitude"
+      }
+    }
+  ]
+}

@@ -1,0 +1,400 @@
+{
+  "data": [
+    {
+      "id": 6295900,
+      "title": "Better Off Alone",
+      "duration": 218,
+      "rank": 436658,
+      "artist": {
+        "name": "Dance Anthem"
+      },
+      "album": {
+        "title": "90's Dance Party Hits - The Best of The 90's Dance Music"
+      }
+    },
+    {
+      "id": 92668752,
+      "title": "Somewhere out There",
+      "duration": 236,
+      "rank": 70274,
+      "artist": {
+        "name": "The LA Love Song Studio"
+      },
+      "album": {
+        "title": "Love Songs and Ballads (80's and 90's Ballads, Power Ballads, Love Songs for Weddings)"
+      }
+    },
+    {
+      "id": 10540343,
+      "title": "It Only Hurts When I Cry (Originally By Dwight Yoakam)",
+      "duration": 153,
+      "rank": 49265,
+      "artist": {
+        "name": "Various Musique"
+      },
+      "album": {
+        "title": "I Live For Country Vol. 1"
+      }
+    },
+    {
+      "id": 60789462,
+      "title": "Good Vibrations",
+      "duration": 263,
+      "rank": 112452,
+      "artist": {
+        "name": "Dance Clubbers"
+      },
+      "album": {
+        "title": "90's Dance Anthems"
+      }
+    },
+    {
+      "id": 5294114,
+      "title": "White Wedding",
+      "duration": 253,
+      "rank": 15951,
+      "artist": {
+        "name": "Party Band Kings"
+      },
+      "album": {
+        "title": "80's Rock and Roll Dance Party"
+      }
+    },
+    {
+      "id": 6131708,
+      "title": "Sweetest Taboo",
+      "duration": 246,
+      "rank": 25628,
+      "artist": {
+        "name": "The Greatest Hit Squad"
+      },
+      "album": {
+        "title": "Erotic Party Grooves"
+      }
+    },
+    {
+      "id": 10540385,
+      "title": "Frankenstein (Originally By Edgar Winter)",
+      "duration": 221,
+      "rank": 38188,
+      "artist": {
+        "name": "Various Musique"
+      },
+      "album": {
+        "title": "I Live For Classic Rock Vol. 1"
+      }
+    },
+    {
+      "id": 4779777,
+      "title": "Hello Goodbye",
+      "duration": 207,
+      "rank": 42239,
+      "artist": {
+        "name": "The Hit Nation"
+      },
+      "album": {
+        "title": "Beatles #1's - 25 Number One Beatles Hits"
+      }
+    },
+    {
+      "id": 6133579,
+      "title": "More Than A Feeling",
+      "duration": 251,
+      "rank": 38054,
+      "artist": {
+        "name": "The Greatest Hit Squad"
+      },
+      "album": {
+        "title": "70's Classic Rock Party Music"
+      }
+    },
+    {
+      "id": 6875197,
+      "title": "Boogie Wonderland (Dance Workout Version)",
+      "duration": 296,
+      "rank": 20554,
+      "artist": {
+        "name": "Workout Allstars"
+      },
+      "album": {
+        "title": "Biggest Dance Workout Hits - Get In Shape With Today's Dance Hits"
+      }
+    },
+    {
+      "id": 11542018,
+      "title": "Lady In Red (Originally By Chris Deburgh)",
+      "duration": 251,
+      "rank": 175081,
+      "artist": {
+        "name": "Various Musique"
+      },
+      "album": {
+        "title": "I Live For The 1980's Vol. 2"
+      }
+    },
+    {
+      "id": 10540462,
+      "title": "Forever (Originally By Dee Dee)",
+      "duration": 255,
+      "rank": 212417,
+      "artist": {
+        "name": "Various Musique"
+      },
+      "album": {
+        "title": "I Live For Dance Vol. 1"
+      }
+    },
+    {
+      "id": 11542016,
+      "title": "Purple Rain (Originally By Prince)",
+      "duration": 265,
+      "rank": 248521,
+      "artist": {
+        "name": "Various Musique"
+      },
+      "album": {
+        "title": "I Live For The 1980's Vol. 2"
+      }
+    },
+    {
+      "id": 10540374,
+      "title": "Paint It Black (Originally By Rolling Stone)",
+      "duration": 198,
+      "rank": 118781,
+      "artist": {
+        "name": "Various Musique"
+      },
+      "album": {
+        "title": "I Live For Rock Vol. 1"
+      }
+    },
+    {
+      "id": 1657144442,
+      "title": "Red Red Wine",
+      "duration": 166,
+      "rank": 33278,
+      "artist": {
+        "name": "Iataato"
+      },
+      "album": {
+        "title": "80's Global Music Hits (The Very Best Collection)"
+      }
+    },
+    {
+      "id": 4528124,
+      "title": "Rock With You",
+      "duration": 204,
+      "rank": 6116,
+      "artist": {
+        "name": "The Hit Nation"
+      },
+      "album": {
+        "title": "A Tribute To Michael Jackson EP - Celebrating The King Of Pop"
+      }
+    },
+    {
+      "id": 11542007,
+      "title": "Hotel California (Originally By Eagles)",
+      "duration": 316,
+      "rank": 343459,
+      "artist": {
+        "name": "Various Musique"
+      },
+      "album": {
+        "title": "I Live For The 1970's Vol. 2"
+      }
+    },
+    {
+      "id": 10540296,
+      "title": "Angel Of Mine (Originally By Monica)",
+      "duration": 244,
+      "rank": 26607,
+      "artist": {
+        "name": "Various Musique"
+      },
+      "album": {
+        "title": "I Live For Ballads Vol. 1"
+      }
+    },
+    {
+      "id": 10540389,
+      "title": "Hotel California (Originally By The Eagles)",
+      "duration": 295,
+      "rank": 32021,
+      "artist": {
+        "name": "Various Musique"
+      },
+      "album": {
+        "title": "I Live For Classic Rock Vol. 1"
+      }
+    },
+    {
+      "id": 10540370,
+      "title": "Iris (Originally By Goo Goo Dolls)",
+      "duration": 221,
+      "rank": 282509,
+      "artist": {
+        "name": "Various Musique"
+      },
+      "album": {
+        "title": "I Live For Rock Vol. 1"
+      }
+    },
+    {
+      "id": 1856267467,
+      "title": "Cotton Eye Joe",
+      "duration": 200,
+      "rank": 103938,
+      "artist": {
+        "name": "Abfab Party Band"
+      },
+      "album": {
+        "title": "90's Dance Music Explosion!"
+      }
+    },
+    {
+      "id": 10540260,
+      "title": "Chips (TV Theme Song)",
+      "duration": 161,
+      "rank": 32332,
+      "artist": {
+        "name": "Various Musique"
+      },
+      "album": {
+        "title": "I Live For TV Themes"
+      }
+    },
+    {
+      "id": 11541985,
+      "title": "Holiday (Originally By Madonna)",
+      "duration": 202,
+      "rank": 39539,
+      "artist": {
+        "name": "Various Musique"
+      },
+      "album": {
+        "title": "I Live For Dance Vol. 2"
+      }
+    },
+    {
+      "id": 88315269,
+      "title": "Gotta Get Throu This",
+      "duration": 155,
+      "rank": 22201,
+      "artist": {
+        "name": "Bombilates"
+      },
+      "album": {
+        "title": "Popular Song Covers - Vol. 5"
+      }
+    },
+    {
+      "id": 1220151,
+      "title": "The Joker",
+      "duration": 221,
+      "rank": 38431,
+      "artist": {
+        "name": "The Hitters"
+      },
+      "album": {
+        "title": "Pop Hit 70's Songs V.1"
+      }
+    },
+    {
+      "id": 18062880,
+      "title": "Last Kiss",
+      "duration": 193,
+      "rank": 8079,
+      "artist": {
+        "name": "Rockin Rockers"
+      },
+      "album": {
+        "title": "90's Rock Hits"
+      }
+    },
+    {
+      "id": 11542035,
+      "title": "Beautiful Stranger (Originally By Madonna)",
+      "duration": 232,
+      "rank": 21540,
+      "artist": {
+        "name": "Various Musique"
+      },
+      "album": {
+        "title": "I Live For The 1990's Vol. 2"
+      }
+    },
+    {
+      "id": 7194476,
+      "title": "Afternoon Delight",
+      "duration": 174,
+      "rank": 15721,
+      "artist": {
+        "name": "The Great American Band"
+      },
+      "album": {
+        "title": "God Bless America! Party Hits"
+      }
+    },
+    {
+      "id": 6131436,
+      "title": "You Make Me Feel Like Dancin",
+      "duration": 165,
+      "rank": 10260,
+      "artist": {
+        "name": "The Greatest Hit Squad"
+      },
+      "album": {
+        "title": "Classic Disco Party Music"
+      }
+    },
+    {
+      "id": 68658324,
+      "title": "Imagine (Instrumental Version)",
+      "duration": 191,
+      "rank": 21689,
+      "artist": {
+        "name": "Strueres"
+      },
+      "album": {
+        "title": "70's Instrumental Hits, Vol. 2"
+      }
+    },
+    {
+      "id": 10540297,
+      "title": "Fallin’ (Originally By Alicia Keys)",
+      "duration": 193,
+      "rank": 180946,
+      "artist": {
+        "name": "Various Musique"
+      },
+      "album": {
+        "title": "I Live For Ballads Vol. 1"
+      }
+    },
+    {
+      "id": 10540308,
+      "title": "Hero (Originally By Mariah Carey)",
+      "duration": 253,
+      "rank": 90323,
+      "artist": {
+        "name": "Various Musique"
+      },
+      "album": {
+        "title": "I Live For Ballads Vol. 1"
+      }
+    },
+    {
+      "id": 18062886,
+      "title": "Change the World",
+      "duration": 240,
+      "rank": 8028,
+      "artist": {
+        "name": "Rockin Rockers"
+      },
+      "album": {
+        "title": "90's Rock Hits"
+      }
+    }
+  ]
+}

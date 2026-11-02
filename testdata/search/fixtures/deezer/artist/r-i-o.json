@@ -1,0 +1,604 @@
+{
+  "data": [
+    {
+      "id": 58067601,
+      "title": "Shine On",
+      "duration": 202,
+      "rank": 555838,
+      "artist": {
+        "name": "R.I.O."
+      },
+      "album": {
+        "title": "Sunshine"
+      }
+    },
+    {
+      "id": 72082834,
+      "title": "Party Shaker (Video Edit)",
+      "duration": 207,
+      "rank": 635655,
+      "artist": {
+        "name": "R.I.O."
+      },
+      "album": {
+        "title": "Party Shaker"
+      }
+    },
+    {
+      "id": 4111584791,
+      "title": "Hotstepper",
+      "duration": 147,
+      "rank": 450437,
+      "artist": {
+        "name": "Yves Larock"
+      },
+      "album": {
+        "title": "Hotstepper"
+      }
+    },
+    {
+      "id": 13562776,
+      "title": "After the Love",
+      "duration": 215,
+      "rank": 239570,
+      "artist": {
+        "name": "R.I.O."
+      },
+      "album": {
+        "title": "After The Love"
+      }
+    },
+    {
+      "id": 2856308,
+      "title": "When the Sun Comes Down",
+      "duration": 202,
+      "rank": 331261,
+      "artist": {
+        "name": "R.I.O."
+      },
+      "album": {
+        "title": "When The Sun Comes Down"
+      }
+    },
+    {
+      "id": 127430059,
+      "title": "Like I Love You",
+      "duration": 203,
+      "rank": 362654,
+      "artist": {
+        "name": "R.I.O."
+      },
+      "album": {
+        "title": "Like I Love You"
+      }
+    },
+    {
+      "id": 2689414902,
+      "title": "Big City Life (BassWar \u0026 CaoX Remix)",
+      "duration": 211,
+      "rank": 235479,
+      "artist": {
+        "name": "R.I.O."
+      },
+      "album": {
+        "title": "Big City Life (BassWar \u0026 CaoX Remix)"
+      }
+    },
+    {
+      "id": 72078585,
+      "title": "Megamix",
+      "duration": 496,
+      "rank": 273633,
+      "artist": {
+        "name": "R.I.O."
+      },
+      "album": {
+        "title": "Megamix"
+      }
+    },
+    {
+      "id": 14691208,
+      "title": "Shine On (Extended Mix)",
+      "duration": 366,
+      "rank": 164358,
+      "artist": {
+        "name": "R.I.O."
+      },
+      "album": {
+        "title": "Shine on"
+      }
+    },
+    {
+      "id": 72065841,
+      "title": "Living in Stereo (Video Edit)",
+      "duration": 190,
+      "rank": 120369,
+      "artist": {
+        "name": "R.I.O."
+      },
+      "album": {
+        "title": "Ready or Not"
+      }
+    },
+    {
+      "id": 4308346362,
+      "title": "Baby Boom Boom",
+      "duration": 159,
+      "rank": 276281,
+      "artist": {
+        "name": "Micauro"
+      },
+      "album": {
+        "title": "Baby Boom Boom"
+      }
+    },
+    {
+      "id": 60798403,
+      "title": "Serenade",
+      "duration": 216,
+      "rank": 19944,
+      "artist": {
+        "name": "R.I.O."
+      },
+      "album": {
+        "title": "Shine On (The Album)"
+      }
+    },
+    {
+      "id": 1501686832,
+      "title": "Everybody Cries",
+      "duration": 170,
+      "rank": 61947,
+      "artist": {
+        "name": "Cleez"
+      },
+      "album": {
+        "title": "Everybody Cries"
+      }
+    },
+    {
+      "id": 2563476462,
+      "title": "Mood",
+      "duration": 115,
+      "rank": 308157,
+      "artist": {
+        "name": "R.I.O."
+      },
+      "album": {
+        "title": "Mood"
+      }
+    },
+    {
+      "id": 2823698672,
+      "title": "Don't Stop Believin' (Felix Harrer Remix)",
+      "duration": 207,
+      "rank": 340562,
+      "artist": {
+        "name": "R.I.O."
+      },
+      "album": {
+        "title": "Don't Stop Believin' (Felix Harrer Remix)"
+      }
+    },
+    {
+      "id": 2858338532,
+      "title": "Summertime Sadness",
+      "duration": 178,
+      "rank": 70905,
+      "artist": {
+        "name": "R.I.O."
+      },
+      "album": {
+        "title": "Summertime Sadness"
+      }
+    },
+    {
+      "id": 2336162045,
+      "title": "Summer",
+      "duration": 142,
+      "rank": 72178,
+      "artist": {
+        "name": "R.I.O."
+      },
+      "album": {
+        "title": "Summer"
+      }
+    },
+    {
+      "id": 1710994377,
+      "title": "Good Vibe",
+      "duration": 123,
+      "rank": 277139,
+      "artist": {
+        "name": "R.I.O."
+      },
+      "album": {
+        "title": "Good Vibe"
+      }
+    },
+    {
+      "id": 1802704807,
+      "title": "Party Shaker",
+      "duration": 159,
+      "rank": 379999,
+      "artist": {
+        "name": "R.I.O."
+      },
+      "album": {
+        "title": "Party Shaker"
+      }
+    },
+    {
+      "id": 674679952,
+      "title": "Shine On",
+      "duration": 212,
+      "rank": 225208,
+      "artist": {
+        "name": "R.I.O."
+      },
+      "album": {
+        "title": "Shine On"
+      }
+    },
+    {
+      "id": 2624209732,
+      "title": "Headlong (Radio Edit)",
+      "duration": 178,
+      "rank": 284540,
+      "artist": {
+        "name": "R.I.O."
+      },
+      "album": {
+        "title": "Headlong"
+      }
+    },
+    {
+      "id": 1867745197,
+      "title": "Don't Stop Believin'",
+      "duration": 168,
+      "rank": 370223,
+      "artist": {
+        "name": "R.I.O."
+      },
+      "album": {
+        "title": "Don't Stop Believin'"
+      }
+    },
+    {
+      "id": 1408207852,
+      "title": "Talk Talk Talk",
+      "duration": 148,
+      "rank": 254058,
+      "artist": {
+        "name": "KYANU"
+      },
+      "album": {
+        "title": "Talk Talk Talk"
+      }
+    },
+    {
+      "id": 2464669365,
+      "title": "Big City Life",
+      "duration": 125,
+      "rank": 374115,
+      "artist": {
+        "name": "R.I.O."
+      },
+      "album": {
+        "title": "Big City Life"
+      }
+    },
+    {
+      "id": 612609562,
+      "title": "Komodo (Hard Nights) (FSDW Remix)",
+      "duration": 200,
+      "rank": 239201,
+      "artist": {
+        "name": "R.I.O."
+      },
+      "album": {
+        "title": "Komodo (Hard Nights) (FSDW Remix)"
+      }
+    },
+    {
+      "id": 1211884192,
+      "title": "Miss Sunshine (Bass Prototype Remix)",
+      "duration": 183,
+      "rank": 168849,
+      "artist": {
+        "name": "R.I.O."
+      },
+      "album": {
+        "title": "Miss Sunshine (Bass Prototype Remix)"
+      }
+    },
+    {
+      "id": 990540482,
+      "title": "Hey Mama",
+      "duration": 161,
+      "rank": 135297,
+      "artist": {
+        "name": "R.I.O."
+      },
+      "album": {
+        "title": "Hey Mama"
+      }
+    },
+    {
+      "id": 384644501,
+      "title": "The Sign",
+      "duration": 210,
+      "rank": 205274,
+      "artist": {
+        "name": "R.I.O."
+      },
+      "album": {
+        "title": "The Sign"
+      }
+    },
+    {
+      "id": 2058285607,
+      "title": "Don't Stop Believin' (Crystal Rock x Marc Kiss Remix)",
+      "duration": 155,
+      "rank": 128800,
+      "artist": {
+        "name": "R.I.O."
+      },
+      "album": {
+        "title": "Don't Stop Believin' (Crystal Rock x Marc Kiss Remix)"
+      }
+    },
+    {
+      "id": 2758147111,
+      "title": "Shine On (Deeperlove Remix)",
+      "duration": 167,
+      "rank": 55060,
+      "artist": {
+        "name": "R.I.O."
+      },
+      "album": {
+        "title": "Shine On (The Remixes, Pt. 1)"
+      }
+    },
+    {
+      "id": 72065840,
+      "title": "Ready or Not (Video Edit)",
+      "duration": 208,
+      "rank": 190555,
+      "artist": {
+        "name": "R.I.O."
+      },
+      "album": {
+        "title": "Ready or Not"
+      }
+    },
+    {
+      "id": 4960456,
+      "title": "De Janeiro (S\u0026H Project Remix)",
+      "duration": 374,
+      "rank": 161732,
+      "artist": {
+        "name": "R.I.O."
+      },
+      "album": {
+        "title": "R.I.O."
+      }
+    },
+    {
+      "id": 1995538907,
+      "title": "Party Shaker (AXMO Remix)",
+      "duration": 162,
+      "rank": 399740,
+      "artist": {
+        "name": "R.I.O."
+      },
+      "album": {
+        "title": "Party Shaker (AXMO Remix)"
+      }
+    },
+    {
+      "id": 450610142,
+      "title": "Party Shaker (Bass Prototype \u0026 Corevin Remix)",
+      "duration": 213,
+      "rank": 257135,
+      "artist": {
+        "name": "R.I.O."
+      },
+      "album": {
+        "title": "Party Shaker (Bass Prototype \u0026 Corevin Remix)"
+      }
+    },
+    {
+      "id": 2758147141,
+      "title": "Shine On (Felipe Allenn \u0026 Fabi Hernandez Remix)",
+      "duration": 208,
+      "rank": 48892,
+      "artist": {
+        "name": "R.I.O."
+      },
+      "album": {
+        "title": "Shine On (The Remixes, Pt. 1)"
+      }
+    },
+    {
+      "id": 72065844,
+      "title": "Like I Love You (CJ Stone Radio Edit)",
+      "duration": 190,
+      "rank": 241008,
+      "artist": {
+        "name": "R.I.O."
+      },
+      "album": {
+        "title": "Ready or Not"
+      }
+    },
+    {
+      "id": 72083372,
+      "title": "R.I.O. Megamix",
+      "duration": 199,
+      "rank": 70237,
+      "artist": {
+        "name": "R.I.O."
+      },
+      "album": {
+        "title": "Turn This Club Around (Limited Edition)"
+      }
+    },
+    {
+      "id": 13562882,
+      "title": "One Heart",
+      "duration": 216,
+      "rank": 79172,
+      "artist": {
+        "name": "R.I.O."
+      },
+      "album": {
+        "title": "One Heart / Can You Feel It"
+      }
+    },
+    {
+      "id": 587031912,
+      "title": "Somebody to Love",
+      "duration": 185,
+      "rank": 115985,
+      "artist": {
+        "name": "R.I.O."
+      },
+      "album": {
+        "title": "Somebody to Love"
+      }
+    },
+    {
+      "id": 2253985417,
+      "title": "Tonight",
+      "duration": 150,
+      "rank": 241113,
+      "artist": {
+        "name": "R.I.O."
+      },
+      "album": {
+        "title": "Tonight"
+      }
+    },
+    {
+      "id": 72065845,
+      "title": "Summer Jam (Rob \u0026 Chris Radio Edit)",
+      "duration": 196,
+      "rank": 139277,
+      "artist": {
+        "name": "R.I.O."
+      },
+      "album": {
+        "title": "Ready or Not"
+      }
+    },
+    {
+      "id": 422035602,
+      "title": "When the Sun Comes Down (KAAZE Remix)",
+      "duration": 199,
+      "rank": 112949,
+      "artist": {
+        "name": "R.I.O."
+      },
+      "album": {
+        "title": "When the Sun Comes Down (KAAZE Remix)"
+      }
+    },
+    {
+      "id": 72065853,
+      "title": "De Janeiro (Spencer \u0026 Hill Radio Edit)",
+      "duration": 211,
+      "rank": 203232,
+      "artist": {
+        "name": "R.I.O."
+      },
+      "album": {
+        "title": "Ready or Not"
+      }
+    },
+    {
+      "id": 72072907,
+      "title": "Komodo (Hard Nights) (Extended Mix)",
+      "duration": 304,
+      "rank": 32591,
+      "artist": {
+        "name": "R.I.O."
+      },
+      "album": {
+        "title": "Komodo (Hard Nights)"
+      }
+    },
+    {
+      "id": 2366399075,
+      "title": "Underneath The Stars",
+      "duration": 135,
+      "rank": 31625,
+      "artist": {
+        "name": "R.I.O."
+      },
+      "album": {
+        "title": "Underneath The Stars"
+      }
+    },
+    {
+      "id": 72065842,
+      "title": "Turn This Club Around (Mike Candys Rework Edit)",
+      "duration": 200,
+      "rank": 169900,
+      "artist": {
+        "name": "R.I.O."
+      },
+      "album": {
+        "title": "Ready or Not"
+      }
+    },
+    {
+      "id": 2007916357,
+      "title": "Je Ne Sais Pas",
+      "duration": 177,
+      "rank": 141497,
+      "artist": {
+        "name": "R.I.O."
+      },
+      "album": {
+        "title": "Je Ne Sais Pas"
+      }
+    },
+    {
+      "id": 72065848,
+      "title": "Animal (Christopher S Radio Edit)",
+      "duration": 248,
+      "rank": 172067,
+      "artist": {
+        "name": "R.I.O."
+      },
+      "album": {
+        "title": "Ready or Not"
+      }
+    },
+    {
+      "id": 3334377541,
+      "title": "Dreams",
+      "duration": 146,
+      "rank": 38579,
+      "artist": {
+        "name": "R.I.O."
+      },
+      "album": {
+        "title": "Dreams"
+      }
+    },
+    {
+      "id": 4095927751,
+      "title": "SHINE ALL",
+      "duration": 216,
+      "rank": 120879,
+      "artist": {
+        "name": "R.I.O."
+      },
+      "album": {
+        "title": "SHINE ALL"
+      }
+    }
+  ]
+}

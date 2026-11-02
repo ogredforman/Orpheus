@@ -1,0 +1,329 @@
+{
+  "data": [
+    {
+      "id": 4091937401,
+      "title": "Bohemian Rhapsody",
+      "duration": 354,
+      "rank": 958949,
+      "isrc": "GBUM71029604",
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "A Night At The Opera"
+      }
+    },
+    {
+      "id": 4091936771,
+      "title": "Bohemian Rhapsody (Live Aid)",
+      "duration": 148,
+      "rank": 590497,
+      "isrc": "GBUM71805979",
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Bohemian Rhapsody (The Original Soundtrack)"
+      }
+    },
+    {
+      "id": 4092342471,
+      "title": "Bohemian Rhapsody (Live At Wembley Stadium / July 1986)",
+      "duration": 351,
+      "rank": 617130,
+      "isrc": "GBCEE0300050",
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Live at Wembley Stadium"
+      }
+    },
+    {
+      "id": 4298783512,
+      "title": "Bohemian Rhapsody",
+      "duration": 148,
+      "rank": 499348,
+      "isrc": "QZFYY2065104",
+      "artist": {
+        "name": "Angelina Jordan"
+      },
+      "album": {
+        "title": "Bohemian Rhapsody"
+      }
+    },
+    {
+      "id": 5617477,
+      "title": "Bohemian Rhapsody",
+      "duration": 238,
+      "rank": 512586,
+      "isrc": "USAT29800451",
+      "artist": {
+        "name": "The Braids"
+      },
+      "album": {
+        "title": "Here We Come"
+      }
+    },
+    {
+      "id": 4091936641,
+      "title": "Killer Queen",
+      "duration": 182,
+      "rank": 828086,
+      "isrc": "GBUM71029606",
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Bohemian Rhapsody (The Original Soundtrack)"
+      }
+    },
+    {
+      "id": 4092314011,
+      "title": "Bohemian Rhapsody (Live At Milton Keynes Bowl / June 1982)",
+      "duration": 338,
+      "rank": 446864,
+      "isrc": "GBCEE0400076",
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "On Fire: Live At The Bowl"
+      }
+    },
+    {
+      "id": 107954168,
+      "title": "Bohemian Rhapsody",
+      "duration": 432,
+      "rank": 444544,
+      "isrc": "BRITK0800021",
+      "artist": {
+        "name": "Judson Mancebo"
+      },
+      "album": {
+        "title": "Babies Love Queen"
+      }
+    },
+    {
+      "id": 94973468,
+      "title": "Bohemian Rhapsody (feat. The White Buffalo, Billy Valentine \u0026 Franky Perez) (From Sons of Anarchy)",
+      "duration": 402,
+      "rank": 458996,
+      "isrc": "USQX91401767",
+      "artist": {
+        "name": "The Forest Rangers"
+      },
+      "album": {
+        "title": "Songs of Anarchy, Vol. 4 (Music from Sons of Anarchy)"
+      }
+    },
+    {
+      "id": 401359152,
+      "title": "Bohemian Rhapsody",
+      "duration": 251,
+      "rank": 408737,
+      "isrc": "US3DF1722026",
+      "artist": {
+        "name": "Randy Coleman"
+      },
+      "album": {
+        "title": "Bohemian Rhapsody"
+      }
+    },
+    {
+      "id": 343545021,
+      "title": "Bohemian Rhapsody",
+      "duration": 355,
+      "rank": 431207,
+      "isrc": "USRC11700356",
+      "artist": {
+        "name": "Pentatonix"
+      },
+      "album": {
+        "title": "PTX Vol. IV - Classics"
+      }
+    },
+    {
+      "id": 129568048,
+      "title": "Bohemian Rhapsody",
+      "duration": 361,
+      "rank": 466061,
+      "isrc": "USAT21601936",
+      "artist": {
+        "name": "Panic! At The Disco"
+      },
+      "album": {
+        "title": "Suicide Squad: The Album"
+      }
+    },
+    {
+      "id": 4091936791,
+      "title": "Ay-Oh (Live Aid)",
+      "duration": 41,
+      "rank": 462096,
+      "isrc": "GBUM71805981",
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Bohemian Rhapsody (The Original Soundtrack)"
+      }
+    },
+    {
+      "id": 1372667642,
+      "title": "Bohemian Rhapsody (Live)",
+      "duration": 349,
+      "rank": 379387,
+      "isrc": "USRC12100846",
+      "artist": {
+        "name": "P!nk"
+      },
+      "album": {
+        "title": "All I Know So Far: Setlist"
+      }
+    },
+    {
+      "id": 4092335271,
+      "title": "Bohemian Rhapsody (Live)",
+      "duration": 328,
+      "rank": 390308,
+      "isrc": "GBCEE0700025",
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Queen Rock Montreal"
+      }
+    },
+    {
+      "id": 572356962,
+      "title": "Bohemian Rhapsody (Acoustic)",
+      "duration": 173,
+      "rank": 390748,
+      "isrc": "UK42F1800329",
+      "artist": {
+        "name": "John Adams"
+      },
+      "album": {
+        "title": "Bohemian Rhapsody (Acoustic)"
+      }
+    },
+    {
+      "id": 1282734072,
+      "title": "Bohemian Rhapsody (Live at the Casino de Paris)",
+      "duration": 393,
+      "rank": 354193,
+      "isrc": "FR1Q01900015",
+      "artist": {
+        "name": "Imany"
+      },
+      "album": {
+        "title": "Live at the Casino de Paris"
+      }
+    },
+    {
+      "id": 4091936781,
+      "title": "Radio Ga Ga (Live Aid)",
+      "duration": 246,
+      "rank": 627770,
+      "isrc": "GBUM71805980",
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Bohemian Rhapsody (The Original Soundtrack)"
+      }
+    },
+    {
+      "id": 10686464,
+      "title": "Bohemian Rhapsody (feat. Jonathan Groff)",
+      "duration": 356,
+      "rank": 344850,
+      "isrc": "USQX91000384",
+      "artist": {
+        "name": "Glee Cast"
+      },
+      "album": {
+        "title": "Glee: The Music, Journey To Regionals"
+      }
+    },
+    {
+      "id": 2207842367,
+      "title": "Bohemian Rhapsody",
+      "duration": 193,
+      "rank": 336437,
+      "isrc": "SEBGA2300998",
+      "artist": {
+        "name": "Junity"
+      },
+      "album": {
+        "title": "Ivory"
+      }
+    },
+    {
+      "id": 6757677,
+      "title": "Don't Stop Me Now",
+      "duration": 212,
+      "rank": 347786,
+      "isrc": "DEBL61094423",
+      "artist": {
+        "name": "Bohemian Rhapsody"
+      },
+      "album": {
+        "title": "Don't Stop Me Now"
+      }
+    },
+    {
+      "id": 4092345051,
+      "title": "Bohemian Rhapsody (Live)",
+      "duration": 330,
+      "rank": 315231,
+      "isrc": "GBUM71205813",
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Hungarian Rhapsody (Live In Budapest / 1986)"
+      }
+    },
+    {
+      "id": 4091936651,
+      "title": "Fat Bottomed Girls (Live In Paris, France, 27 February 1979)",
+      "duration": 278,
+      "rank": 493925,
+      "isrc": "GBUM71805973",
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Bohemian Rhapsody (The Original Soundtrack)"
+      }
+    },
+    {
+      "id": 1213782542,
+      "title": "Bohemian Rhapsody (Live)",
+      "duration": 335,
+      "rank": 317611,
+      "isrc": "TCAFJ2118021",
+      "artist": {
+        "name": "40 Fingers"
+      },
+      "album": {
+        "title": "Guitar Rhapsody (Live)"
+      }
+    },
+    {
+      "id": 681343762,
+      "title": "Bohemian Rhapsody",
+      "duration": 362,
+      "rank": 318416,
+      "isrc": "KRUM71900116",
+      "artist": {
+        "name": "Forestella"
+      },
+      "album": {
+        "title": "Mystique"
+      }
+    }
+  ]
+}

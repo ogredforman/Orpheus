@@ -29,7 +29,7 @@ func TestVariantRanking(t *testing.T) {
 				if tr.ID == "s" {
 					listeners = 5000000
 				}
-				cands = append(cands, scoreCandidate(q, tr, listeners, w))
+				cands = append(cands, scoreCandidate(q, tr, listeners, 5000000, w))
 			}
 			res := decide(cands, w)
 			if got := res.Candidates[0].Track.ID; got != tt.want {
@@ -53,6 +53,12 @@ func TestTextScore(t *testing.T) {
 		{"dont stop beleiving journy", 0.75, exact}, // typos
 		{"hotel california eagles", 0, 0},           // nothing in common
 		{"dont stop", 0.8 * w.recallShare, exact},   // partial query: full recall, low precision
+	}
+	// A non-variant qualifier the query leaves out costs nothing.
+	remaster := textScore(Normalize("stairway to heaven"), CatalogTrack{Title: "Stairway to Heaven (Remaster)", Artist: "Led Zeppelin"}, w)
+	plain := textScore(Normalize("stairway to heaven"), CatalogTrack{Title: "Stairway to Heaven", Artist: "Led Zeppelin"}, w)
+	if remaster != plain {
+		t.Errorf("remaster text %.3f, plain %.3f; want equal", remaster, plain)
 	}
 	if exact != 1 {
 		t.Fatalf("exact match score = %v, want 1", exact)
@@ -85,7 +91,7 @@ func TestVariantWordInSongName(t *testing.T) {
 	}
 	for _, tt := range tests {
 		t.Run(tt.query+"/"+tt.track.Title, func(t *testing.T) {
-			c := scoreCandidate(Normalize(tt.query), tt.track, 0, w)
+			c := scoreCandidate(Normalize(tt.query), tt.track, 0, 0, w)
 			if got := c.VariantPenalty > 0; got != tt.wantPenalty {
 				t.Errorf("penalized = %v, want %v", got, tt.wantPenalty)
 			}
@@ -96,8 +102,8 @@ func TestVariantWordInSongName(t *testing.T) {
 func TestPopularityBreaksTextTie(t *testing.T) {
 	w := defaultWeights()
 	q := Normalize("hello")
-	big := scoreCandidate(q, CatalogTrack{Title: "Hello", Artist: "Adele", Rank: 950000}, 3000000, w)
-	small := scoreCandidate(q, CatalogTrack{Title: "Hello", Artist: "Richie", Rank: 700000}, 0, w)
+	big := scoreCandidate(q, CatalogTrack{Title: "Hello", Artist: "Adele", Rank: 950000}, 3000000, 3000000, w)
+	small := scoreCandidate(q, CatalogTrack{Title: "Hello", Artist: "Richie", Rank: 700000}, 0, 3000000, w)
 	if big.TextScore != small.TextScore || big.TotalScore <= small.TotalScore {
 		t.Errorf("big = %+v, small = %+v", big, small)
 	}

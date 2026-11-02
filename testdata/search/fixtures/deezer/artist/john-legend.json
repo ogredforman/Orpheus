@@ -1,0 +1,604 @@
+{
+  "data": [
+    {
+      "id": 70079770,
+      "title": "All of Me",
+      "duration": 269,
+      "rank": 947070,
+      "artist": {
+        "name": "John Legend"
+      },
+      "album": {
+        "title": "Love In The Future (Expanded Edition)"
+      }
+    },
+    {
+      "id": 1007214842,
+      "title": "Drown",
+      "duration": 200,
+      "rank": 337563,
+      "artist": {
+        "name": "Lecrae"
+      },
+      "album": {
+        "title": "Drown"
+      }
+    },
+    {
+      "id": 1123890012,
+      "title": "What Christmas Means to Me (feat. Stevie Wonder)",
+      "duration": 161,
+      "rank": 499793,
+      "artist": {
+        "name": "John Legend"
+      },
+      "album": {
+        "title": "A Legendary Christmas"
+      }
+    },
+    {
+      "id": 1118025282,
+      "title": "Minefields",
+      "duration": 190,
+      "rank": 830488,
+      "artist": {
+        "name": "Faouzia"
+      },
+      "album": {
+        "title": "Minefields"
+      }
+    },
+    {
+      "id": 4351260702,
+      "title": "Bodies On The Floor",
+      "duration": 228,
+      "rank": 427020,
+      "artist": {
+        "name": "John Legend"
+      },
+      "album": {
+        "title": "Muse"
+      }
+    },
+    {
+      "id": 137727929,
+      "title": "Start A Fire",
+      "duration": 192,
+      "rank": 578659,
+      "artist": {
+        "name": "John Legend"
+      },
+      "album": {
+        "title": "La La Land (Original Motion Picture Soundtrack)"
+      }
+    },
+    {
+      "id": 627112902,
+      "title": "Ordinary People",
+      "duration": 281,
+      "rank": 574861,
+      "artist": {
+        "name": "John Legend"
+      },
+      "album": {
+        "title": "Get Lifted"
+      }
+    },
+    {
+      "id": 15630629,
+      "title": "Green Light (feat. André 3000)",
+      "duration": 286,
+      "rank": 471145,
+      "artist": {
+        "name": "John Legend"
+      },
+      "album": {
+        "title": "Evolver"
+      }
+    },
+    {
+      "id": 4351252732,
+      "title": "Are You OK?",
+      "duration": 158,
+      "rank": 565163,
+      "artist": {
+        "name": "John Legend"
+      },
+      "album": {
+        "title": "Muse"
+      }
+    },
+    {
+      "id": 1879502127,
+      "title": "GOD DID (feat. Rick Ross, Lil Wayne, JAY-Z, John Legend \u0026 Fridayy)",
+      "duration": 501,
+      "rank": 506989,
+      "artist": {
+        "name": "DJ Khaled"
+      },
+      "album": {
+        "title": "GOD DID"
+      }
+    },
+    {
+      "id": 4351260742,
+      "title": "Sail Off",
+      "duration": 211,
+      "rank": 471446,
+      "artist": {
+        "name": "John Legend"
+      },
+      "album": {
+        "title": "Muse"
+      }
+    },
+    {
+      "id": 1843871437,
+      "title": "All She Wanna Do",
+      "duration": 193,
+      "rank": 293213,
+      "artist": {
+        "name": "John Legend"
+      },
+      "album": {
+        "title": "All She Wanna Do"
+      }
+    },
+    {
+      "id": 4351252792,
+      "title": "Doing Me",
+      "duration": 195,
+      "rank": 538611,
+      "artist": {
+        "name": "John Legend"
+      },
+      "album": {
+        "title": "Muse"
+      }
+    },
+    {
+      "id": 627112882,
+      "title": "Number One (feat. Kanye West)",
+      "duration": 198,
+      "rank": 417875,
+      "artist": {
+        "name": "John Legend"
+      },
+      "album": {
+        "title": "Get Lifted"
+      }
+    },
+    {
+      "id": 4294516992,
+      "title": "Fireflies",
+      "duration": 182,
+      "rank": 599070,
+      "artist": {
+        "name": "John Legend"
+      },
+      "album": {
+        "title": "Fireflies"
+      }
+    },
+    {
+      "id": 4351252662,
+      "title": "Muse",
+      "duration": 163,
+      "rank": 638699,
+      "artist": {
+        "name": "John Legend"
+      },
+      "album": {
+        "title": "Muse"
+      }
+    },
+    {
+      "id": 3453936771,
+      "title": "The Birds Don't Sing",
+      "duration": 241,
+      "rank": 433124,
+      "artist": {
+        "name": "Clipse"
+      },
+      "album": {
+        "title": "Let God Sort Em Out"
+      }
+    },
+    {
+      "id": 4351252762,
+      "title": "Next Time",
+      "duration": 207,
+      "rank": 548459,
+      "artist": {
+        "name": "John Legend"
+      },
+      "album": {
+        "title": "Muse"
+      }
+    },
+    {
+      "id": 4351252752,
+      "title": "Under The Bridge",
+      "duration": 180,
+      "rank": 537171,
+      "artist": {
+        "name": "John Legend"
+      },
+      "album": {
+        "title": "Muse"
+      }
+    },
+    {
+      "id": 4351252722,
+      "title": "Get Back",
+      "duration": 215,
+      "rank": 569144,
+      "artist": {
+        "name": "John Legend"
+      },
+      "album": {
+        "title": "Muse"
+      }
+    },
+    {
+      "id": 3268995,
+      "title": "Selfish",
+      "duration": 225,
+      "rank": 422774,
+      "artist": {
+        "name": "Slum Village"
+      },
+      "album": {
+        "title": "Detroit Deli (A Taste Of Detroit)"
+      }
+    },
+    {
+      "id": 71127971,
+      "title": "Another Again",
+      "duration": 243,
+      "rank": 245141,
+      "artist": {
+        "name": "John Legend"
+      },
+      "album": {
+        "title": "Once Again"
+      }
+    },
+    {
+      "id": 4351252812,
+      "title": "Everything",
+      "duration": 203,
+      "rank": 523300,
+      "artist": {
+        "name": "John Legend"
+      },
+      "album": {
+        "title": "Muse"
+      }
+    },
+    {
+      "id": 4351252672,
+      "title": "Pray For Ya",
+      "duration": 198,
+      "rank": 598206,
+      "artist": {
+        "name": "John Legend"
+      },
+      "album": {
+        "title": "Muse"
+      }
+    },
+    {
+      "id": 4351252692,
+      "title": "Her",
+      "duration": 164,
+      "rank": 591910,
+      "artist": {
+        "name": "John Legend"
+      },
+      "album": {
+        "title": "Muse"
+      }
+    },
+    {
+      "id": 133579420,
+      "title": "Love Me Now",
+      "duration": 210,
+      "rank": 634147,
+      "artist": {
+        "name": "John Legend"
+      },
+      "album": {
+        "title": "Love Me Now"
+      }
+    },
+    {
+      "id": 4264716742,
+      "title": "Daylight",
+      "duration": 197,
+      "rank": 517771,
+      "artist": {
+        "name": "John Legend"
+      },
+      "album": {
+        "title": "Daylight"
+      }
+    },
+    {
+      "id": 70079778,
+      "title": "You \u0026 I (Nobody in the World)",
+      "duration": 252,
+      "rank": 419726,
+      "artist": {
+        "name": "John Legend"
+      },
+      "album": {
+        "title": "Love In The Future (Expanded Edition)"
+      }
+    },
+    {
+      "id": 992597602,
+      "title": "Wild",
+      "duration": 196,
+      "rank": 395557,
+      "artist": {
+        "name": "John Legend"
+      },
+      "album": {
+        "title": "Bigger Love"
+      }
+    },
+    {
+      "id": 627112852,
+      "title": "Used to Love U",
+      "duration": 210,
+      "rank": 487114,
+      "artist": {
+        "name": "John Legend"
+      },
+      "album": {
+        "title": "Get Lifted"
+      }
+    },
+    {
+      "id": 71127959,
+      "title": "Save Room",
+      "duration": 236,
+      "rank": 566823,
+      "artist": {
+        "name": "John Legend"
+      },
+      "album": {
+        "title": "Once Again"
+      }
+    },
+    {
+      "id": 992597622,
+      "title": "U Move, I Move (feat. Jhene Aiko)",
+      "duration": 223,
+      "rank": 527251,
+      "artist": {
+        "name": "John Legend"
+      },
+      "album": {
+        "title": "Bigger Love"
+      }
+    },
+    {
+      "id": 1896601987,
+      "title": "Nervous",
+      "duration": 189,
+      "rank": 352172,
+      "artist": {
+        "name": "John Legend"
+      },
+      "album": {
+        "title": "LEGEND"
+      }
+    },
+    {
+      "id": 70079769,
+      "title": "Who Do We Think We Are (feat. Rick Ross) (Album Version)",
+      "duration": 294,
+      "rank": 352878,
+      "artist": {
+        "name": "John Legend"
+      },
+      "album": {
+        "title": "Love In The Future (Expanded Edition)"
+      }
+    },
+    {
+      "id": 627112912,
+      "title": "Stay With You",
+      "duration": 229,
+      "rank": 397178,
+      "artist": {
+        "name": "John Legend"
+      },
+      "album": {
+        "title": "Get Lifted"
+      }
+    },
+    {
+      "id": 848196042,
+      "title": "Conversations in the Dark",
+      "duration": 237,
+      "rank": 576765,
+      "artist": {
+        "name": "John Legend"
+      },
+      "album": {
+        "title": "Conversations in the Dark"
+      }
+    },
+    {
+      "id": 627112842,
+      "title": "Let's Get Lifted",
+      "duration": 217,
+      "rank": 641525,
+      "artist": {
+        "name": "John Legend"
+      },
+      "album": {
+        "title": "Get Lifted"
+      }
+    },
+    {
+      "id": 1786454297,
+      "title": "Honey",
+      "duration": 141,
+      "rank": 331234,
+      "artist": {
+        "name": "John Legend"
+      },
+      "album": {
+        "title": "Honey"
+      }
+    },
+    {
+      "id": 71127965,
+      "title": "P.D.A. (We Just Don't Care)",
+      "duration": 280,
+      "rank": 513616,
+      "artist": {
+        "name": "John Legend"
+      },
+      "album": {
+        "title": "Once Again"
+      }
+    },
+    {
+      "id": 2047662387,
+      "title": "On Time",
+      "duration": 168,
+      "rank": 514296,
+      "artist": {
+        "name": "Metro Boomin"
+      },
+      "album": {
+        "title": "HEROES \u0026 VILLAINS"
+      }
+    },
+    {
+      "id": 908552802,
+      "title": "Last Time I Say Sorry",
+      "duration": 194,
+      "rank": 332787,
+      "artist": {
+        "name": "Kane Brown"
+      },
+      "album": {
+        "title": "Last Time I Say Sorry"
+      }
+    },
+    {
+      "id": 627112932,
+      "title": "So High (Single Version)",
+      "duration": 314,
+      "rank": 327117,
+      "artist": {
+        "name": "John Legend"
+      },
+      "album": {
+        "title": "Get Lifted"
+      }
+    },
+    {
+      "id": 480498392,
+      "title": "A Good Night",
+      "duration": 204,
+      "rank": 511175,
+      "artist": {
+        "name": "John Legend"
+      },
+      "album": {
+        "title": "A Good Night"
+      }
+    },
+    {
+      "id": 4313884492,
+      "title": "Here It Is",
+      "duration": 169,
+      "rank": 646612,
+      "artist": {
+        "name": "John Legend"
+      },
+      "album": {
+        "title": "Here It Is"
+      }
+    },
+    {
+      "id": 4351260602,
+      "title": "Pray For Ya",
+      "duration": 198,
+      "rank": 353743,
+      "artist": {
+        "name": "John Legend"
+      },
+      "album": {
+        "title": "Muse"
+      }
+    },
+    {
+      "id": 15630645,
+      "title": "This Time",
+      "duration": 263,
+      "rank": 263303,
+      "artist": {
+        "name": "John Legend"
+      },
+      "album": {
+        "title": "Evolver"
+      }
+    },
+    {
+      "id": 15630637,
+      "title": "Everybody Knows",
+      "duration": 275,
+      "rank": 366032,
+      "artist": {
+        "name": "John Legend"
+      },
+      "album": {
+        "title": "Evolver"
+      }
+    },
+    {
+      "id": 7035053,
+      "title": "Wake up Everybody (feat. Common \u0026 Melanie Fiona)",
+      "duration": 265,
+      "rank": 458955,
+      "artist": {
+        "name": "John Legend"
+      },
+      "album": {
+        "title": "Wake Up!"
+      }
+    },
+    {
+      "id": 627112962,
+      "title": "Live It Up",
+      "duration": 275,
+      "rank": 296072,
+      "artist": {
+        "name": "John Legend"
+      },
+      "album": {
+        "title": "Get Lifted"
+      }
+    },
+    {
+      "id": 1051777672,
+      "title": "Redemption Song (Cover - Recorded at home for Deezer)",
+      "duration": 240,
+      "rank": 414137,
+      "artist": {
+        "name": "John Legend"
+      },
+      "album": {
+        "title": "Deezer Sessions"
+      }
+    }
+  ]
+}

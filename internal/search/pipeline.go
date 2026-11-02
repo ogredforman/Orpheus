@@ -27,6 +27,9 @@ const (
 	audioLimit        = 5                       // yt-dlp results checked per audio search (step 8)
 	audioTries        = 3                       // candidates tried for audio before giving up (step 8.4)
 	fallbackLimit     = 10                      // YouTube results offered on a catalog miss (step 10)
+	expandArtists     = 3                       // artists whose top tracks join the candidates (step 3)
+	artistTopLimit    = 50                      // top tracks fetched per artist
+	expandTimeout     = 2 * time.Second         // artist lookups slower than this are skipped
 )
 
 // Searcher resolves user input to a Track (SPEC §7.1). Popularity may be nil.
@@ -49,7 +52,7 @@ func (s *Searcher) Search(ctx context.Context, input string) (*Track, SearchResu
 	}
 	w := defaultWeights()
 	q := Normalize(input)
-	tracks, err := s.Catalog.Search(ctx, input, catalogLimit)
+	tracks, likely, err := s.candidates(ctx, q, input)
 	if ctx.Err() != nil {
 		return nil, SearchResult{}, ctx.Err()
 	}
@@ -58,7 +61,7 @@ func (s *Searcher) Search(ctx context.Context, input string) (*Track, SearchResu
 		res, err := s.fallback(ctx, q, w)
 		return nil, res, err
 	}
-	res := decide(s.score(ctx, q, tracks, w), w)
+	res := decide(s.score(ctx, q, tracks, likely, w), w)
 	if !res.Confident {
 		return nil, res, nil
 	}
@@ -92,54 +95,220 @@ func (s *Searcher) FindAudio(ctx context.Context, t CatalogTrack) (AudioRef, err
 	return AudioRef{}, ErrNoAudio
 }
 
-// score scores tracks, with Last.fm listeners for the best text matches (SPEC §7.1 steps 5, 6).
-func (s *Searcher) score(ctx context.Context, q Query, tracks []CatalogTrack, w weights) []Candidate {
+// score scores tracks with Last.fm listeners (SPEC §7.1 steps 5, 6), looked up for the first
+// likely tracks and the popularityLimit best text scores among the rest. Last.fm counts per
+// song name, so each (artist, song name) is looked up once and shared by all its versions.
+func (s *Searcher) score(ctx context.Context, q Query, tracks []CatalogTrack, likely int, w weights) []Candidate {
 	cands := make([]Candidate, len(tracks))
 	for i, t := range tracks {
-		cands[i] = scoreCandidate(q, t, 0, w)
+		cands[i] = scoreCandidate(q, t, 0, 0, w)
 	}
 	if s.Popularity == nil {
 		return cands
 	}
-	idx := make([]int, len(cands))
-	for i := range idx {
-		idx[i] = i
+	var idx []int
+	for i := likely; i < len(cands); i++ {
+		idx = append(idx, i)
 	}
 	slices.SortStableFunc(idx, func(a, b int) int { return cmp.Compare(cands[b].TextScore, cands[a].TextScore) })
 	idx = idx[:min(popularityLimit, len(idx))]
+	for i := range likely {
+		idx = append(idx, i)
+	}
+
+	type song struct{ artist, name string }
+	key := func(t CatalogTrack) song { return song{t.Artist, songName(t)} }
+	var songs []song
+	for _, i := range idx {
+		if k := key(tracks[i]); !slices.Contains(songs, k) {
+			songs = append(songs, k)
+		}
+	}
 
 	ctx, cancel := context.WithCancel(ctx)
 	defer cancel()
 	timer := s.Clock.AfterFunc(popularityTimeout, cancel)
 	defer timer.Stop()
 	type lookup struct {
-		i int
+		k song
 		n int64
 	}
-	done := make(chan lookup, len(idx)) // buffered: late lookups never block
-	for _, i := range idx {
+	done := make(chan lookup, len(songs)) // buffered: late lookups never block
+	for _, k := range songs {
 		go func() {
 			var n int64
 			defer func() {
 				recover() // a failing optional service never fails a search (SPEC §5)
-				done <- lookup{i, n}
+				done <- lookup{k, n}
 			}()
-			if v, err := s.Popularity.Listeners(ctx, tracks[i].Artist, tracks[i].Title); err == nil {
+			if v, err := s.Popularity.Listeners(ctx, k.artist, k.name); err == nil {
 				n = v
 			}
 		}()
 	}
-	for range idx {
+	listeners := map[song]int64{}
+	for range songs {
 		select {
 		case l := <-done:
-			if l.n > 0 {
-				cands[l.i] = scoreCandidate(q, tracks[l.i], l.n, w)
-			}
+			listeners[l.k] = l.n
 		case <-ctx.Done():
+			// Counts are relative to the top one, so a partial set could hand a cover the full
+			// score while the original's lookup is still out. Score without Last.fm instead.
 			return cands
 		}
 	}
+	var top int64
+	for _, n := range listeners {
+		top = max(top, n)
+	}
+	if top > 0 {
+		for i, t := range tracks {
+			cands[i] = scoreCandidate(q, t, listeners[key(t)], top, w)
+		}
+	}
 	return cands
+}
+
+// candidates searches the catalog and adds the matching top tracks of the likely artists
+// (SPEC §7.1 step 3): Deezer's search leaves out some originals (The Killers' studio
+// "Mr. Brightside", Adele's "Rolling in the Deep") that its artist top tracks have.
+// The likely tracks (the song by a likely artist) come first; likely is their count.
+func (s *Searcher) candidates(ctx context.Context, q Query, input string) (tracks []CatalogTrack, likely int, err error) {
+	tracks, err = s.Catalog.Search(ctx, input, catalogLimit)
+	if err != nil || len(tracks) == 0 {
+		return tracks, 0, err
+	}
+	ctx, cancel := context.WithCancel(ctx)
+	defer cancel()
+	timer := s.Clock.AfterFunc(expandTimeout, cancel)
+	defer timer.Stop()
+
+	var hints []string
+	if s.Popularity != nil {
+		func() {
+			defer func() { recover() }() // optional service (SPEC §5)
+			hints, _ = s.Popularity.TrackArtists(ctx, input, 1)
+		}()
+	}
+	artists := likelyArtists(q, tracks, hints)
+	found := make(chan []CatalogTrack, len(artists)) // buffered: late lookups never block
+	for _, a := range artists {
+		go func() {
+			var top []CatalogTrack
+			defer func() {
+				recover() // a failed lookup only means fewer candidates
+				found <- top
+			}()
+			top, _ = s.Catalog.ArtistTop(ctx, a, artistTopLimit)
+		}()
+	}
+	var extra []CatalogTrack
+	seen := map[string]bool{}
+	for _, t := range tracks {
+		seen[t.ID] = true
+	}
+wait:
+	for range artists {
+		select {
+		case top := <-found:
+			for _, t := range top {
+				if !seen[t.ID] && songInQuery(q, t) {
+					seen[t.ID] = true
+					extra = append(extra, t)
+				}
+			}
+		case <-ctx.Done():
+			break wait // use the lookups that arrived
+		}
+	}
+	var first, rest []CatalogTrack
+	for _, t := range append(extra, tracks...) {
+		if songInQuery(q, t) && slices.ContainsFunc(artists, func(a string) bool { return SameArtist(a, t.Artist) }) {
+			first = append(first, t)
+		} else {
+			rest = append(rest, t)
+		}
+	}
+	return append(first, rest...), len(first), nil
+}
+
+// likelyArtists picks up to expandArtists artist names, most likely first: the query words
+// left over after the song name ("rolling in the deep adele" → "adele"), Last.fm's best
+// track.search match, then artists with several versions of the song among the results.
+func likelyArtists(q Query, tracks []CatalogTrack, hints []string) []string {
+	var out []string
+	add := func(name string) {
+		if len(out) < expandArtists && name != "" && !slices.ContainsFunc(out, func(o string) bool { return SameArtist(o, name) }) {
+			out = append(out, name)
+		}
+	}
+	var song []string // the longest result song name fully in the query
+	count := map[string]int{}
+	var order []string
+	for _, t := range tracks {
+		if !songInQuery(q, t) {
+			continue
+		}
+		if base := Normalize(songName(t)).Tokens; len(base) > len(song) {
+			song = base
+		}
+		k := strings.Join(Normalize(t.Artist).Tokens, " ")
+		if count[k] == 0 {
+			order = append(order, t.Artist)
+		}
+		count[k]++
+	}
+	var rest []string
+	w := defaultWeights()
+	for _, tok := range q.Tokens {
+		if !slices.Contains(q.Variants, tok) && !slices.ContainsFunc(song, func(b string) bool { return tokenSim(tok, b, w) > 0 }) {
+			rest = append(rest, tok)
+		}
+	}
+	if len(song) > 0 {
+		add(strings.Join(rest, " "))
+	}
+	for _, h := range hints {
+		add(h)
+	}
+	for _, a := range order {
+		if count[strings.Join(Normalize(a).Tokens, " ")] >= 2 {
+			add(a)
+		}
+	}
+	return out
+}
+
+// songInQuery reports whether every word of t's song name (title without qualifier) is in the
+// query. Single letters are skipped ("Sweet Child O' Mine" is typed "sweet child of mine"),
+// but a name needs at least one longer word, so "X" doesn't match every query.
+func songInQuery(q Query, t CatalogTrack) bool {
+	base := Normalize(songName(t)).Tokens
+	w := defaultWeights()
+	long := func(b string) bool { return len([]rune(b)) > 1 }
+	return slices.ContainsFunc(base, long) && !slices.ContainsFunc(base, func(b string) bool {
+		return long(b) && !slices.ContainsFunc(q.Tokens, func(tok string) bool { return tokenSim(tok, b, w) > 0 })
+	})
+}
+
+// songName is the title without its version qualifier: "Hotel California (2013 Remaster)" →
+// "Hotel California". Last.fm counts listeners per song name.
+func songName(t CatalogTrack) string {
+	base, _ := splitTitle(t.Title)
+	return strings.TrimSpace(base)
+}
+
+// SameArtist compares artist names the way search reads them, ignoring a leading "the", so
+// "Weeknd" is "The Weeknd" and "Édith Piaf" is "Edith Piaf".
+func SameArtist(a, b string) bool {
+	trim := func(s string) []string {
+		t := Normalize(s).Tokens
+		if len(t) > 1 && t[0] == "the" {
+			t = t[1:]
+		}
+		return t
+	}
+	return slices.Equal(trim(a), trim(b))
 }
 
 // pick finds audio for the best candidate, then the next ones (SPEC §7.1 step 8.4), and points
@@ -190,7 +359,7 @@ func (s *Searcher) fallback(ctx context.Context, q Query, w weights) (SearchResu
 	}
 	cands := make([]Candidate, len(refs))
 	for i, r := range refs {
-		c := scoreCandidate(q, CatalogTrack{Title: r.Title, Artist: r.Uploader, Duration: r.Duration}, 0, w)
+		c := scoreCandidate(q, CatalogTrack{Title: r.Title, Artist: r.Uploader, Duration: r.Duration}, 0, 0, w)
 		// Video titles rarely follow "Song (Version)", so check variants across the whole title.
 		p := 0.0
 		if !slices.Equal(variantsIn(r.Title), q.Variants) {

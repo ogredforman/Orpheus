@@ -1,0 +1,604 @@
+{
+  "data": [
+    {
+      "id": 630595142,
+      "title": "Du hast",
+      "duration": 235,
+      "rank": 838743,
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Sehnsucht"
+      }
+    },
+    {
+      "id": 14381638,
+      "title": "Sonne",
+      "duration": 272,
+      "rank": 869567,
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Mutter"
+      }
+    },
+    {
+      "id": 678687242,
+      "title": "Deutschland",
+      "duration": 322,
+      "rank": 837727,
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Rammstein"
+      }
+    },
+    {
+      "id": 14381639,
+      "title": "Ich will",
+      "duration": 218,
+      "rank": 725039,
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Mutter"
+      }
+    },
+    {
+      "id": 14381640,
+      "title": "Feuer frei!",
+      "duration": 188,
+      "rank": 755708,
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Mutter"
+      }
+    },
+    {
+      "id": 1728067457,
+      "title": "Armee der Tristen",
+      "duration": 205,
+      "rank": 670889,
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Zeit"
+      }
+    },
+    {
+      "id": 630595112,
+      "title": "Engel",
+      "duration": 263,
+      "rank": 747383,
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Sehnsucht"
+      }
+    },
+    {
+      "id": 14381644,
+      "title": "Rein raus",
+      "duration": 190,
+      "rank": 687065,
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Mutter"
+      }
+    },
+    {
+      "id": 630594512,
+      "title": "Amerika",
+      "duration": 226,
+      "rank": 772262,
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Reise, Reise"
+      }
+    },
+    {
+      "id": 678687272,
+      "title": "Ausländer",
+      "duration": 232,
+      "rank": 725585,
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Rammstein"
+      }
+    },
+    {
+      "id": 14381636,
+      "title": "Mein Herz brennt",
+      "duration": 279,
+      "rank": 752019,
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Mutter"
+      }
+    },
+    {
+      "id": 630594472,
+      "title": "Mein Teil",
+      "duration": 272,
+      "rank": 691415,
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Reise, Reise"
+      }
+    },
+    {
+      "id": 678687252,
+      "title": "Radio",
+      "duration": 277,
+      "rank": 702289,
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Rammstein"
+      }
+    },
+    {
+      "id": 14381637,
+      "title": "Links 2 3 4",
+      "duration": 216,
+      "rank": 695490,
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Mutter"
+      }
+    },
+    {
+      "id": 630594352,
+      "title": "Te quiero puta!",
+      "duration": 236,
+      "rank": 621071,
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Rosenrot"
+      }
+    },
+    {
+      "id": 678687282,
+      "title": "Sex",
+      "duration": 236,
+      "rank": 559336,
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Rammstein"
+      }
+    },
+    {
+      "id": 1157017102,
+      "title": "Wollt ihr das Bett in Flammen sehen",
+      "duration": 319,
+      "rank": 552995,
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Herzeleid (Remastered 2020)"
+      }
+    },
+    {
+      "id": 14381641,
+      "title": "Mutter",
+      "duration": 268,
+      "rank": 645703,
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Mutter"
+      }
+    },
+    {
+      "id": 630594492,
+      "title": "Keine Lust",
+      "duration": 222,
+      "rank": 622750,
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Reise, Reise"
+      }
+    },
+    {
+      "id": 678687262,
+      "title": "Zeig dich",
+      "duration": 256,
+      "rank": 621983,
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Rammstein"
+      }
+    },
+    {
+      "id": 1728067497,
+      "title": "Zick Zack",
+      "duration": 244,
+      "rank": 605470,
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Zeit"
+      }
+    },
+    {
+      "id": 678687302,
+      "title": "Was ich liebe",
+      "duration": 270,
+      "rank": 587058,
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Rammstein"
+      }
+    },
+    {
+      "id": 1157017152,
+      "title": "Du riechst so gut",
+      "duration": 290,
+      "rank": 623760,
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Herzeleid (Remastered 2020)"
+      }
+    },
+    {
+      "id": 630594282,
+      "title": "Mann gegen Mann",
+      "duration": 231,
+      "rank": 582017,
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Rosenrot"
+      }
+    },
+    {
+      "id": 14381642,
+      "title": "Spieluhr",
+      "duration": 287,
+      "rank": 584468,
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Mutter"
+      }
+    },
+    {
+      "id": 678687312,
+      "title": "Diamant",
+      "duration": 153,
+      "rank": 539927,
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Rammstein"
+      }
+    },
+    {
+      "id": 630764822,
+      "title": "Ich tu dir weh",
+      "duration": 302,
+      "rank": 356967,
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Liebe ist für alle da"
+      }
+    },
+    {
+      "id": 1728067547,
+      "title": "Dicke Titten",
+      "duration": 218,
+      "rank": 646169,
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Zeit"
+      }
+    },
+    {
+      "id": 630594522,
+      "title": "Moskau",
+      "duration": 256,
+      "rank": 651021,
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Reise, Reise"
+      }
+    },
+    {
+      "id": 14381643,
+      "title": "Zwitter",
+      "duration": 258,
+      "rank": 526116,
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Mutter"
+      }
+    },
+    {
+      "id": 678687332,
+      "title": "Tattoo",
+      "duration": 250,
+      "rank": 569875,
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Rammstein"
+      }
+    },
+    {
+      "id": 630595102,
+      "title": "Sehnsucht",
+      "duration": 242,
+      "rank": 586696,
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Sehnsucht"
+      }
+    },
+    {
+      "id": 14539450,
+      "title": "Pussy",
+      "duration": 239,
+      "rank": 351438,
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Made In Germany 1995 - 2011 (Special Edition)"
+      }
+    },
+    {
+      "id": 678687292,
+      "title": "Puppe",
+      "duration": 273,
+      "rank": 590395,
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Rammstein"
+      }
+    },
+    {
+      "id": 14539454,
+      "title": "Sonne",
+      "duration": 246,
+      "rank": 597292,
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Made In Germany 1995 - 2011 (Special Edition)"
+      }
+    },
+    {
+      "id": 1728067587,
+      "title": "Adieu",
+      "duration": 278,
+      "rank": 658761,
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Zeit"
+      }
+    },
+    {
+      "id": 630594482,
+      "title": "Dalai Lama",
+      "duration": 338,
+      "rank": 479389,
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Reise, Reise"
+      }
+    },
+    {
+      "id": 1728067537,
+      "title": "Angst",
+      "duration": 224,
+      "rank": 638848,
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Zeit"
+      }
+    },
+    {
+      "id": 678687322,
+      "title": "Weit weg",
+      "duration": 259,
+      "rank": 525814,
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Rammstein"
+      }
+    },
+    {
+      "id": 630595152,
+      "title": "Bück dich",
+      "duration": 201,
+      "rank": 483079,
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Sehnsucht"
+      }
+    },
+    {
+      "id": 1157017132,
+      "title": "Asche zu Asche",
+      "duration": 231,
+      "rank": 589188,
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Herzeleid (Remastered 2020)"
+      }
+    },
+    {
+      "id": 630764812,
+      "title": "Rammlied",
+      "duration": 319,
+      "rank": 248032,
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Liebe ist für alle da"
+      }
+    },
+    {
+      "id": 630595172,
+      "title": "Klavier",
+      "duration": 262,
+      "rank": 440064,
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Sehnsucht"
+      }
+    },
+    {
+      "id": 630594532,
+      "title": "Morgenstern",
+      "duration": 239,
+      "rank": 531238,
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Reise, Reise"
+      }
+    },
+    {
+      "id": 630595122,
+      "title": "Tier",
+      "duration": 226,
+      "rank": 498679,
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Sehnsucht"
+      }
+    },
+    {
+      "id": 1728067487,
+      "title": "Giftig",
+      "duration": 188,
+      "rank": 525658,
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Zeit"
+      }
+    },
+    {
+      "id": 630594842,
+      "title": "Mein Land",
+      "duration": 233,
+      "rank": 540204,
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Raritäten (1994 - 2012)"
+      }
+    },
+    {
+      "id": 630594552,
+      "title": "Ohne dich",
+      "duration": 271,
+      "rank": 643343,
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Reise, Reise"
+      }
+    },
+    {
+      "id": 630764832,
+      "title": "Waidmanns Heil",
+      "duration": 213,
+      "rank": 291575,
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Liebe ist für alle da"
+      }
+    },
+    {
+      "id": 630764932,
+      "title": "Donaukinder",
+      "duration": 318,
+      "rank": 232851,
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Liebe ist für alle da"
+      }
+    }
+  ]
+}

@@ -1,6 +1,7 @@
 package lastfm
 
 import (
+	"cmp"
 	"context"
 	"encoding/json"
 	"errors"
@@ -8,6 +9,7 @@ import (
 	"io"
 	"net/http"
 	"net/url"
+	"slices"
 	"strconv"
 
 	"github.com/ogredforman/Orpheus/internal/search"
@@ -15,7 +17,7 @@ import (
 
 const (
 	defaultBaseURL = "https://ws.audioscrobbler.com/2.0/"
-	maxBody        = 64 << 10 // a track.getInfo response is a few KB
+	maxBody        = 64 << 10 // a track.getInfo response is a few KB, a track.search page ~10 KB
 	codeNotFound   = 6        // Last.fm "invalid parameters", returned for an unknown track
 )
 
@@ -23,7 +25,7 @@ const (
 // shortcut: empty, so without a user key Listeners returns 0 and search runs on Deezer alone; set it once a maintainer key exists.
 const builtinKey = ""
 
-// Client is the real search.Popularity on Last.fm track.getInfo.
+// Client is the real search.Popularity on Last.fm track.getInfo and track.search.
 // The zero value is ready to use; timeouts come from the caller's context.
 type Client struct {
 	HTTP    *http.Client // nil means http.DefaultClient
@@ -35,24 +37,49 @@ var _ search.Popularity = (*Client)(nil)
 
 // Listeners returns Last.fm's listener count for the track; an unknown track has 0.
 func (c *Client) Listeners(ctx context.Context, artist, title string) (int64, error) {
+	var info trackInfoResponse
+	ok, err := c.call(ctx, url.Values{
+		"method": {"track.getInfo"}, "artist": {artist}, "track": {title}, "autocorrect": {"1"},
+	}, &info)
+	if err != nil || !ok {
+		return 0, err
+	}
+	return info.listeners(artist)
+}
+
+// TrackArtists returns the artists of up to limit track.search results for query, most
+// listeners first.
+func (c *Client) TrackArtists(ctx context.Context, query string, limit int) ([]string, error) {
+	var resp trackSearchResponse
+	ok, err := c.call(ctx, url.Values{
+		"method": {"track.search"}, "track": {query}, "limit": {strconv.Itoa(limit)},
+	}, &resp)
+	if err != nil || !ok {
+		return nil, err
+	}
+	return resp.artists(limit), nil
+}
+
+// call runs one API method and decodes the body into out. ok is false when there is no key
+// or Last.fm doesn't know the item. Errors never contain the key.
+func (c *Client) call(ctx context.Context, v url.Values, out any) (ok bool, err error) {
+	method := v.Get("method")
 	key := c.Key
 	if key == "" {
 		key = builtinKey
 	}
 	if key == "" {
-		return 0, nil
+		return false, nil
 	}
 	base := c.BaseURL
 	if base == "" {
 		base = defaultBaseURL
 	}
-	v := url.Values{
-		"method": {"track.getInfo"}, "artist": {artist}, "track": {title},
-		"api_key": {key}, "format": {"json"}, "autocorrect": {"1"},
-	}
+	v.Set("api_key", key)
+	v.Set("format", "json")
 	req, err := http.NewRequestWithContext(ctx, http.MethodGet, base+"?"+v.Encode(), nil)
 	if err != nil {
-		return 0, fmt.Errorf("lastfm track.getInfo: %w", stripURL(err))
+		return false, fmt.Errorf("lastfm %s: %w", method, stripURL(err))
 	}
 	hc := c.HTTP
 	if hc == nil {
@@ -60,15 +87,15 @@ func (c *Client) Listeners(ctx context.Context, artist, title string) (int64, er
 	}
 	resp, err := hc.Do(req)
 	if err != nil {
-		return 0, fmt.Errorf("lastfm track.getInfo: %w", stripURL(err))
+		return false, fmt.Errorf("lastfm %s: %w", method, stripURL(err))
 	}
 	defer resp.Body.Close()
 	body, err := io.ReadAll(io.LimitReader(resp.Body, maxBody+1))
 	if err != nil {
-		return 0, fmt.Errorf("lastfm track.getInfo: %w", err)
+		return false, fmt.Errorf("lastfm %s: %w", method, err)
 	}
 	if len(body) > maxBody {
-		return 0, fmt.Errorf("lastfm track.getInfo: response larger than %d bytes", maxBody)
+		return false, fmt.Errorf("lastfm %s: response larger than %d bytes", method, maxBody)
 	}
 	// Last.fm sends error objects with 4xx/5xx statuses too, so check the body first.
 	var e struct {
@@ -77,22 +104,48 @@ func (c *Client) Listeners(ctx context.Context, artist, title string) (int64, er
 	}
 	if json.Unmarshal(body, &e) == nil && e.Error != 0 {
 		if e.Error == codeNotFound {
-			return 0, nil
+			return false, nil
 		}
-		return 0, fmt.Errorf("lastfm track.getInfo: error %d: %s", e.Error, e.Message)
+		return false, fmt.Errorf("lastfm %s: error %d: %s", method, e.Error, e.Message)
 	}
 	if resp.StatusCode != http.StatusOK {
-		return 0, fmt.Errorf("lastfm track.getInfo: HTTP %s", resp.Status)
+		return false, fmt.Errorf("lastfm %s: HTTP %s", method, resp.Status)
 	}
-	var info trackInfoResponse
-	if err := json.Unmarshal(body, &info); err != nil {
-		return 0, fmt.Errorf("lastfm track.getInfo: parse response: %w", err)
+	if err := json.Unmarshal(body, out); err != nil {
+		return false, fmt.Errorf("lastfm %s: parse response: %w", method, err)
 	}
-	n, err := strconv.ParseInt(info.Track.Listeners, 10, 64)
-	if err != nil {
-		return 0, fmt.Errorf("lastfm track.getInfo: parse listeners: %w", err)
+	return true, nil
+}
+
+// trackSearchResponse is the Last.fm track.search response (listeners is a string there).
+type trackSearchResponse struct {
+	Results struct {
+		Matches struct {
+			Track []searchMatch `json:"track"`
+		} `json:"trackmatches"`
+	} `json:"results"`
+}
+
+type searchMatch struct {
+	Artist    string `json:"artist"`
+	Listeners string `json:"listeners"`
+}
+
+// artists returns up to limit distinct artists, most listeners first.
+func (r trackSearchResponse) artists(limit int) []string {
+	tracks := slices.Clone(r.Results.Matches.Track)
+	n := func(s string) int64 { v, _ := strconv.ParseInt(s, 10, 64); return v }
+	slices.SortStableFunc(tracks, func(a, b searchMatch) int { return cmp.Compare(n(b.Listeners), n(a.Listeners)) })
+	var out []string
+	for _, t := range tracks {
+		if len(out) == limit {
+			break
+		}
+		if t.Artist != "" && !slices.Contains(out, t.Artist) {
+			out = append(out, t.Artist)
+		}
 	}
-	return n, nil
+	return out
 }
 
 // stripURL drops the request URL, which carries the API key, from net/http errors.

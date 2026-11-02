@@ -1,0 +1,329 @@
+{
+  "data": [
+    {
+      "id": 1564465082,
+      "title": "Dynamite",
+      "duration": 199,
+      "rank": 862799,
+      "isrc": "QM7282022872",
+      "artist": {
+        "name": "BTS"
+      },
+      "album": {
+        "title": "Dynamite (NightTime Version)"
+      }
+    },
+    {
+      "id": 1564465172,
+      "title": "Dynamite (Acoustic Remix)",
+      "duration": 197,
+      "rank": 395588,
+      "isrc": "QM7282061097",
+      "artist": {
+        "name": "BTS"
+      },
+      "album": {
+        "title": "Dynamite (DayTime Version)"
+      }
+    },
+    {
+      "id": 1564465242,
+      "title": "Dynamite (Holiday Remix)",
+      "duration": 213,
+      "rank": 241177,
+      "isrc": "QMFMF2000457",
+      "artist": {
+        "name": "BTS"
+      },
+      "album": {
+        "title": "Dynamite (Holiday Remix)"
+      }
+    },
+    {
+      "id": 1564465192,
+      "title": "Dynamite (Tropical Remix)",
+      "duration": 197,
+      "rank": 273861,
+      "isrc": "QM7282084500",
+      "artist": {
+        "name": "BTS"
+      },
+      "album": {
+        "title": "Dynamite (DayTime Version)"
+      }
+    },
+    {
+      "id": 1564465102,
+      "title": "Dynamite (Slow Jam Remix)",
+      "duration": 199,
+      "rank": 200659,
+      "isrc": "QMBZ92016539",
+      "artist": {
+        "name": "BTS"
+      },
+      "album": {
+        "title": "Dynamite (NightTime Version)"
+      }
+    },
+    {
+      "id": 1564465092,
+      "title": "Dynamite (Instrumental)",
+      "duration": 198,
+      "rank": 233338,
+      "isrc": "QM7282022882",
+      "artist": {
+        "name": "BTS"
+      },
+      "album": {
+        "title": "Dynamite (NightTime Version)"
+      }
+    },
+    {
+      "id": 1564465122,
+      "title": "Dynamite (Retro Remix)",
+      "duration": 208,
+      "rank": 160742,
+      "isrc": "QMBZ92016542",
+      "artist": {
+        "name": "BTS"
+      },
+      "album": {
+        "title": "Dynamite (NightTime Version)"
+      }
+    },
+    {
+      "id": 1564465132,
+      "title": "Dynamite (Bedroom Remix)",
+      "duration": 207,
+      "rank": 158551,
+      "isrc": "QMBZ92016547",
+      "artist": {
+        "name": "BTS"
+      },
+      "album": {
+        "title": "Dynamite (NightTime Version)"
+      }
+    },
+    {
+      "id": 1564465112,
+      "title": "Dynamite (Midnight Remix)",
+      "duration": 196,
+      "rank": 146582,
+      "isrc": "QMBZ92016548",
+      "artist": {
+        "name": "BTS"
+      },
+      "album": {
+        "title": "Dynamite (NightTime Version)"
+      }
+    },
+    {
+      "id": 1564465182,
+      "title": "Dynamite (EDM Remix)",
+      "duration": 198,
+      "rank": 166471,
+      "isrc": "QM7282061112",
+      "artist": {
+        "name": "BTS"
+      },
+      "album": {
+        "title": "Dynamite (DayTime Version)"
+      }
+    },
+    {
+      "id": 1564465202,
+      "title": "Dynamite (Poolside Remix)",
+      "duration": 182,
+      "rank": 121847,
+      "isrc": "QM7282084501",
+      "artist": {
+        "name": "BTS"
+      },
+      "album": {
+        "title": "Dynamite (DayTime Version)"
+      }
+    },
+    {
+      "id": 3693711052,
+      "title": "Dynamite (Piano rendition of BTS)",
+      "duration": 116,
+      "rank": 409442,
+      "isrc": "FR9W12522588",
+      "artist": {
+        "name": "The Lullabeats"
+      },
+      "album": {
+        "title": "K-Pop for Babies"
+      }
+    },
+    {
+      "id": 4024382931,
+      "title": "Dynamite",
+      "duration": 177,
+      "rank": 382900,
+      "isrc": "DE1QW2627498",
+      "artist": {
+        "name": "ItaloBrothers"
+      },
+      "album": {
+        "title": "Dynamite"
+      }
+    },
+    {
+      "id": 1627018682,
+      "title": "Dynamites",
+      "duration": 284,
+      "rank": 155088,
+      "isrc": "USCGH2225125",
+      "artist": {
+        "name": "Glassio"
+      },
+      "album": {
+        "title": "Dynamites"
+      }
+    },
+    {
+      "id": 672733962,
+      "title": "I Want It That Way",
+      "duration": 211,
+      "rank": 223059,
+      "isrc": "US5260205301",
+      "artist": {
+        "name": "Dynamite Boy"
+      },
+      "album": {
+        "title": "Punk Goes Pop"
+      }
+    },
+    {
+      "id": 1139761912,
+      "title": "Dynamite",
+      "duration": 127,
+      "rank": 92620,
+      "isrc": "QZKRL2000270",
+      "artist": {
+        "name": "DJ Pardon The Bts"
+      },
+      "album": {
+        "title": "Dynamite"
+      }
+    },
+    {
+      "id": 133105878,
+      "title": "Av99",
+      "duration": 196,
+      "rank": 122224,
+      "isrc": "US37N0430066",
+      "artist": {
+        "name": "Dynamite Boy"
+      },
+      "album": {
+        "title": "Somewhere In America"
+      }
+    },
+    {
+      "id": 133105876,
+      "title": "No Way Out",
+      "duration": 228,
+      "rank": 95688,
+      "isrc": "US37N0430065",
+      "artist": {
+        "name": "Dynamite Boy"
+      },
+      "album": {
+        "title": "Somewhere In America"
+      }
+    },
+    {
+      "id": 672208542,
+      "title": "TNT",
+      "duration": 199,
+      "rank": 147111,
+      "isrc": "US5260004410",
+      "artist": {
+        "name": "Dynamite Boy"
+      },
+      "album": {
+        "title": "Punk Goes Metal"
+      }
+    },
+    {
+      "id": 3093639621,
+      "title": "Wir lieben Dart",
+      "duration": 173,
+      "rank": 54772,
+      "isrc": "DEEQ82400138",
+      "artist": {
+        "name": "Rick Arena"
+      },
+      "album": {
+        "title": "Wir lieben Dart"
+      }
+    },
+    {
+      "id": 133105902,
+      "title": "Man Of The Year",
+      "duration": 243,
+      "rank": 39090,
+      "isrc": "US5260406803",
+      "artist": {
+        "name": "Dynamite Boy"
+      },
+      "album": {
+        "title": "Dynamite Boy"
+      }
+    },
+    {
+      "id": 133097778,
+      "title": "Johnny's War",
+      "duration": 304,
+      "rank": 37871,
+      "isrc": "US37N0430062",
+      "artist": {
+        "name": "Dynamite Boy"
+      },
+      "album": {
+        "title": "Finders Keepers"
+      }
+    },
+    {
+      "id": 1121801952,
+      "title": "BTS Dynamite FN",
+      "duration": 135,
+      "rank": 32641,
+      "isrc": "QZMER2044075",
+      "artist": {
+        "name": "Twon the Producer"
+      },
+      "album": {
+        "title": "BTS Dynamite FN"
+      }
+    },
+    {
+      "id": 133105882,
+      "title": "Little Bobby",
+      "duration": 157,
+      "rank": 39322,
+      "isrc": "US37N0430068",
+      "artist": {
+        "name": "Dynamite Boy"
+      },
+      "album": {
+        "title": "Somewhere In America"
+      }
+    },
+    {
+      "id": 133105900,
+      "title": "Satellite",
+      "duration": 226,
+      "rank": 10053,
+      "isrc": "US5260406802",
+      "artist": {
+        "name": "Dynamite Boy"
+      },
+      "album": {
+        "title": "Dynamite Boy"
+      }
+    }
+  ]
+}

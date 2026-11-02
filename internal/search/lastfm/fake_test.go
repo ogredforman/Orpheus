@@ -9,13 +9,27 @@ import (
 )
 
 func TestFakeListeners(t *testing.T) {
-	f := &Fake{Dir: "../../../testdata/search/fixtures"}
+	dir := t.TempDir()
+	if err := os.MkdirAll(filepath.Join(dir, "lastfm"), 0o755); err != nil {
+		t.Fatal(err)
+	}
+	for name, body := range map[string]string{
+		"daft-punk-harder-better-faster-stronger.json": `{"track":{"listeners":"2150000","artist":{"name":"Daft Punk"}}}`,
+		"daft-punk-one-more-time.json":                 `{"track":{"listeners":"98000"}}`,
+		"stairway-to-heaven-stairway-to-heaven.json":   `{"track":{"listeners":"1488762","artist":{"name":"Led Zeppelin"}}}`,
+	} {
+		if err := os.WriteFile(filepath.Join(dir, "lastfm", name), []byte(body), 0o644); err != nil {
+			t.Fatal(err)
+		}
+	}
+	f := &Fake{Dir: dir}
 	tests := []struct {
 		artist, title string
 		want          int64
 	}{
 		{"Daft Punk", "Harder, Better, Faster, Stronger", 2150000},
-		{"Daft Punk", "Harder, Better, Faster, Stronger (Alive 2007)", 98000},
+		{"Daft Punk", "One More Time", 98000},           // no artist in the body
+		{"Stairway to Heaven", "Stairway to Heaven", 0}, // autocorrected to another artist
 		{"Nobody", "Unknown Song", 0},
 	}
 	for _, tt := range tests {

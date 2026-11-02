@@ -1,0 +1,604 @@
+{
+  "data": [
+    {
+      "id": 1842063477,
+      "title": "ALIEN SUPERSTAR",
+      "duration": 215,
+      "rank": 852075,
+      "artist": {
+        "name": "Beyoncé"
+      },
+      "album": {
+        "title": "RENAISSANCE"
+      }
+    },
+    {
+      "id": 609244,
+      "title": "Crazy In Love (feat. JAŸ-Z)",
+      "duration": 235,
+      "rank": 927130,
+      "artist": {
+        "name": "Beyoncé"
+      },
+      "album": {
+        "title": "Dangerously In Love"
+      }
+    },
+    {
+      "id": 4131547751,
+      "title": "MORNING DEW (DONK)",
+      "duration": 236,
+      "rank": 803022,
+      "artist": {
+        "name": "Beyoncé"
+      },
+      "album": {
+        "title": "MORNING DEW (DONK)"
+      }
+    },
+    {
+      "id": 2485108,
+      "title": "Halo",
+      "duration": 262,
+      "rank": 714502,
+      "artist": {
+        "name": "Beyoncé"
+      },
+      "album": {
+        "title": "I AM...SASHA FIERCE"
+      }
+    },
+    {
+      "id": 90408871,
+      "title": "Haunted",
+      "duration": 369,
+      "rank": 766113,
+      "artist": {
+        "name": "Beyoncé"
+      },
+      "album": {
+        "title": "BEYONCÉ [Platinum Edition]"
+      }
+    },
+    {
+      "id": 2485118,
+      "title": "Single Ladies (Put a Ring on It)",
+      "duration": 193,
+      "rank": 867385,
+      "artist": {
+        "name": "Beyoncé"
+      },
+      "album": {
+        "title": "I AM...SASHA FIERCE"
+      }
+    },
+    {
+      "id": 2658723742,
+      "title": "TEXAS HOLD 'EM",
+      "duration": 233,
+      "rank": 898042,
+      "artist": {
+        "name": "Beyoncé"
+      },
+      "album": {
+        "title": "TEXAS HOLD 'EM"
+      }
+    },
+    {
+      "id": 13131048,
+      "title": "Irreplaceable",
+      "duration": 227,
+      "rank": 793141,
+      "artist": {
+        "name": "Beyoncé"
+      },
+      "album": {
+        "title": "B'Day Deluxe Edition"
+      }
+    },
+    {
+      "id": 2485123,
+      "title": "Sweet Dreams",
+      "duration": 208,
+      "rank": 598942,
+      "artist": {
+        "name": "Beyoncé"
+      },
+      "album": {
+        "title": "I AM...SASHA FIERCE"
+      }
+    },
+    {
+      "id": 2726208571,
+      "title": "TYRANT",
+      "duration": 250,
+      "rank": 706231,
+      "artist": {
+        "name": "Beyoncé"
+      },
+      "album": {
+        "title": "COWBOY CARTER"
+      }
+    },
+    {
+      "id": 66190265,
+      "title": "Run the World (Girls)",
+      "duration": 235,
+      "rank": 564026,
+      "artist": {
+        "name": "Beyoncé"
+      },
+      "album": {
+        "title": "4"
+      }
+    },
+    {
+      "id": 1842063487,
+      "title": "CUFF IT",
+      "duration": 225,
+      "rank": 827053,
+      "artist": {
+        "name": "Beyoncé"
+      },
+      "album": {
+        "title": "RENAISSANCE"
+      }
+    },
+    {
+      "id": 66190260,
+      "title": "Dance for You",
+      "duration": 375,
+      "rank": 602793,
+      "artist": {
+        "name": "Beyoncé"
+      },
+      "album": {
+        "title": "4"
+      }
+    },
+    {
+      "id": 73724283,
+      "title": "Drunk in Love (feat. JAŸ-Z)",
+      "duration": 323,
+      "rank": 828533,
+      "artist": {
+        "name": "Beyoncé"
+      },
+      "album": {
+        "title": "BEYONCÉ"
+      }
+    },
+    {
+      "id": 669486722,
+      "title": "All Night",
+      "duration": 322,
+      "rank": 827823,
+      "artist": {
+        "name": "Beyoncé"
+      },
+      "album": {
+        "title": "Lemonade"
+      }
+    },
+    {
+      "id": 13131047,
+      "title": "Beautiful Liar",
+      "duration": 199,
+      "rank": 508468,
+      "artist": {
+        "name": "Beyoncé"
+      },
+      "album": {
+        "title": "B'Day Deluxe Edition"
+      }
+    },
+    {
+      "id": 2726208331,
+      "title": "BLACKBIIRD",
+      "duration": 131,
+      "rank": 694861,
+      "artist": {
+        "name": "Beyoncé"
+      },
+      "album": {
+        "title": "COWBOY CARTER"
+      }
+    },
+    {
+      "id": 66190255,
+      "title": "Love On Top",
+      "duration": 268,
+      "rank": 767816,
+      "artist": {
+        "name": "Beyoncé"
+      },
+      "album": {
+        "title": "4"
+      }
+    },
+    {
+      "id": 2726208391,
+      "title": "BODYGUARD",
+      "duration": 240,
+      "rank": 624373,
+      "artist": {
+        "name": "Beyoncé"
+      },
+      "album": {
+        "title": "COWBOY CARTER"
+      }
+    },
+    {
+      "id": 90408879,
+      "title": "Partition",
+      "duration": 319,
+      "rank": 690371,
+      "artist": {
+        "name": "Beyoncé"
+      },
+      "album": {
+        "title": "BEYONCÉ [Platinum Edition]"
+      }
+    },
+    {
+      "id": 2726208341,
+      "title": "16 CARRIAGES",
+      "duration": 227,
+      "rank": 546154,
+      "artist": {
+        "name": "Beyoncé"
+      },
+      "album": {
+        "title": "COWBOY CARTER"
+      }
+    },
+    {
+      "id": 609372,
+      "title": "Naughty Girl",
+      "duration": 208,
+      "rank": 483888,
+      "artist": {
+        "name": "Beyoncé"
+      },
+      "album": {
+        "title": "Dangerously In Love"
+      }
+    },
+    {
+      "id": 1842063507,
+      "title": "BREAK MY SOUL",
+      "duration": 278,
+      "rank": 720092,
+      "artist": {
+        "name": "Beyoncé"
+      },
+      "album": {
+        "title": "RENAISSANCE"
+      }
+    },
+    {
+      "id": 2485121,
+      "title": "Diva",
+      "duration": 201,
+      "rank": 484953,
+      "artist": {
+        "name": "Beyoncé"
+      },
+      "album": {
+        "title": "I AM...SASHA FIERCE"
+      }
+    },
+    {
+      "id": 2726208321,
+      "title": "AMERIICAN REQUIEM",
+      "duration": 325,
+      "rank": 573060,
+      "artist": {
+        "name": "Beyoncé"
+      },
+      "album": {
+        "title": "COWBOY CARTER"
+      }
+    },
+    {
+      "id": 90408897,
+      "title": "7/11",
+      "duration": 213,
+      "rank": 740741,
+      "artist": {
+        "name": "Beyoncé"
+      },
+      "album": {
+        "title": "BEYONCÉ [Platinum Edition]"
+      }
+    },
+    {
+      "id": 609381,
+      "title": "Baby Boy (feat. Sean Paul)",
+      "duration": 244,
+      "rank": 741202,
+      "artist": {
+        "name": "Beyoncé"
+      },
+      "album": {
+        "title": "Dangerously In Love"
+      }
+    },
+    {
+      "id": 2485106,
+      "title": "If I Were a Boy",
+      "duration": 249,
+      "rank": 499440,
+      "artist": {
+        "name": "Beyoncé"
+      },
+      "album": {
+        "title": "I AM...SASHA FIERCE"
+      }
+    },
+    {
+      "id": 609376,
+      "title": "Me, Myself and I",
+      "duration": 301,
+      "rank": 430315,
+      "artist": {
+        "name": "Beyoncé"
+      },
+      "album": {
+        "title": "Dangerously In Love"
+      }
+    },
+    {
+      "id": 1842063557,
+      "title": "HEATED",
+      "duration": 260,
+      "rank": 575554,
+      "artist": {
+        "name": "Beyoncé"
+      },
+      "album": {
+        "title": "RENAISSANCE"
+      }
+    },
+    {
+      "id": 2726208521,
+      "title": "YA YA",
+      "duration": 274,
+      "rank": 591349,
+      "artist": {
+        "name": "Beyoncé"
+      },
+      "album": {
+        "title": "COWBOY CARTER"
+      }
+    },
+    {
+      "id": 1842063497,
+      "title": "ENERGY (feat. Beam)",
+      "duration": 116,
+      "rank": 582266,
+      "artist": {
+        "name": "Beyoncé"
+      },
+      "album": {
+        "title": "RENAISSANCE"
+      }
+    },
+    {
+      "id": 669486732,
+      "title": "Formation",
+      "duration": 206,
+      "rank": 622717,
+      "artist": {
+        "name": "Beyoncé"
+      },
+      "album": {
+        "title": "Lemonade"
+      }
+    },
+    {
+      "id": 2726208421,
+      "title": "JOLENE",
+      "duration": 189,
+      "rank": 653507,
+      "artist": {
+        "name": "Beyoncé"
+      },
+      "album": {
+        "title": "COWBOY CARTER"
+      }
+    },
+    {
+      "id": 2726208431,
+      "title": "DAUGHTER",
+      "duration": 203,
+      "rank": 558934,
+      "artist": {
+        "name": "Beyoncé"
+      },
+      "album": {
+        "title": "COWBOY CARTER"
+      }
+    },
+    {
+      "id": 13131052,
+      "title": "Upgrade U (feat. JAŸ-Z) (Album Version)",
+      "duration": 273,
+      "rank": 458302,
+      "artist": {
+        "name": "Beyoncé"
+      },
+      "album": {
+        "title": "B'Day Deluxe Edition"
+      }
+    },
+    {
+      "id": 2726208451,
+      "title": "ALLIIGATOR TEARS",
+      "duration": 179,
+      "rank": 508299,
+      "artist": {
+        "name": "Beyoncé"
+      },
+      "album": {
+        "title": "COWBOY CARTER"
+      }
+    },
+    {
+      "id": 1842063597,
+      "title": "PURE/HONEY",
+      "duration": 288,
+      "rank": 564715,
+      "artist": {
+        "name": "Beyoncé"
+      },
+      "album": {
+        "title": "RENAISSANCE"
+      }
+    },
+    {
+      "id": 2726208561,
+      "title": "II HANDS II HEAVEN",
+      "duration": 341,
+      "rank": 520171,
+      "artist": {
+        "name": "Beyoncé"
+      },
+      "album": {
+        "title": "COWBOY CARTER"
+      }
+    },
+    {
+      "id": 1842063547,
+      "title": "MOVE (feat. Grace Jones \u0026 Tems)",
+      "duration": 203,
+      "rank": 533794,
+      "artist": {
+        "name": "Beyoncé"
+      },
+      "album": {
+        "title": "RENAISSANCE"
+      }
+    },
+    {
+      "id": 2726208351,
+      "title": "PROTECTOR",
+      "duration": 184,
+      "rank": 527418,
+      "artist": {
+        "name": "Beyoncé"
+      },
+      "album": {
+        "title": "COWBOY CARTER"
+      }
+    },
+    {
+      "id": 1842063587,
+      "title": "AMERICA HAS A PROBLEM",
+      "duration": 198,
+      "rank": 570082,
+      "artist": {
+        "name": "Beyoncé"
+      },
+      "album": {
+        "title": "RENAISSANCE"
+      }
+    },
+    {
+      "id": 1842063457,
+      "title": "I'M THAT GIRL",
+      "duration": 208,
+      "rank": 532417,
+      "artist": {
+        "name": "Beyoncé"
+      },
+      "album": {
+        "title": "RENAISSANCE"
+      }
+    },
+    {
+      "id": 2726208581,
+      "title": "SWEET ★ HONEY ★ BUCKIIN'",
+      "duration": 296,
+      "rank": 525391,
+      "artist": {
+        "name": "Beyoncé"
+      },
+      "album": {
+        "title": "COWBOY CARTER"
+      }
+    },
+    {
+      "id": 2726208481,
+      "title": "II MOST WANTED",
+      "duration": 208,
+      "rank": 585952,
+      "artist": {
+        "name": "Beyoncé"
+      },
+      "album": {
+        "title": "COWBOY CARTER"
+      }
+    },
+    {
+      "id": 2726208491,
+      "title": "LEVII'S JEANS",
+      "duration": 257,
+      "rank": 570710,
+      "artist": {
+        "name": "Beyoncé"
+      },
+      "album": {
+        "title": "COWBOY CARTER"
+      }
+    },
+    {
+      "id": 1842063517,
+      "title": "CHURCH GIRL",
+      "duration": 224,
+      "rank": 478682,
+      "artist": {
+        "name": "Beyoncé"
+      },
+      "album": {
+        "title": "RENAISSANCE"
+      }
+    },
+    {
+      "id": 669486682,
+      "title": "Love Drought",
+      "duration": 237,
+      "rank": 598511,
+      "artist": {
+        "name": "Beyoncé"
+      },
+      "album": {
+        "title": "Lemonade"
+      }
+    },
+    {
+      "id": 1842063467,
+      "title": "COZY",
+      "duration": 210,
+      "rank": 561232,
+      "artist": {
+        "name": "Beyoncé"
+      },
+      "album": {
+        "title": "RENAISSANCE"
+      }
+    },
+    {
+      "id": 1842063607,
+      "title": "SUMMER RENAISSANCE",
+      "duration": 274,
+      "rank": 497724,
+      "artist": {
+        "name": "Beyoncé"
+      },
+      "album": {
+        "title": "RENAISSANCE"
+      }
+    }
+  ]
+}

@@ -1,0 +1,604 @@
+{
+  "data": [
+    {
+      "id": 4091937401,
+      "title": "Bohemian Rhapsody",
+      "duration": 354,
+      "rank": 958949,
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "A Night At The Opera"
+      }
+    },
+    {
+      "id": 4092329741,
+      "title": "Don't Stop Me Now",
+      "duration": 212,
+      "rank": 942478,
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Jazz"
+      }
+    },
+    {
+      "id": 4092324041,
+      "title": "Another One Bites The Dust",
+      "duration": 217,
+      "rank": 918200,
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "The Game"
+      }
+    },
+    {
+      "id": 4091932171,
+      "title": "Under Pressure (feat. David Bowie)",
+      "duration": 247,
+      "rank": 920416,
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Hot Space (Deluxe Edition)"
+      }
+    },
+    {
+      "id": 4091936641,
+      "title": "Killer Queen",
+      "duration": 182,
+      "rank": 828086,
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Bohemian Rhapsody (The Original Soundtrack)"
+      }
+    },
+    {
+      "id": 4091936611,
+      "title": "Somebody To Love",
+      "duration": 298,
+      "rank": 832516,
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Bohemian Rhapsody (The Original Soundtrack)"
+      }
+    },
+    {
+      "id": 4092338891,
+      "title": "Fat Bottomed Girls",
+      "duration": 255,
+      "rank": 692255,
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Greatest Hits"
+      }
+    },
+    {
+      "id": 4092326601,
+      "title": "Radio Ga Ga",
+      "duration": 347,
+      "rank": 842811,
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Greatest Hits II"
+      }
+    },
+    {
+      "id": 4091936691,
+      "title": "Crazy Little Thing Called Love",
+      "duration": 164,
+      "rank": 769459,
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Bohemian Rhapsody (The Original Soundtrack)"
+      }
+    },
+    {
+      "id": 4092326581,
+      "title": "A Kind of Magic",
+      "duration": 263,
+      "rank": 812469,
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Greatest Hits II"
+      }
+    },
+    {
+      "id": 4092338911,
+      "title": "You're My Best Friend",
+      "duration": 170,
+      "rank": 651609,
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Greatest Hits"
+      }
+    },
+    {
+      "id": 4092323401,
+      "title": "I Want It All (Single Version)",
+      "duration": 241,
+      "rank": 783007,
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "The Miracle (Collector's Edition)"
+      }
+    },
+    {
+      "id": 4091932161,
+      "title": "Cool Cat",
+      "duration": 209,
+      "rank": 754402,
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Hot Space (Deluxe Edition)"
+      }
+    },
+    {
+      "id": 4092326741,
+      "title": "The Show Must Go On",
+      "duration": 264,
+      "rank": 867070,
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Greatest Hits II"
+      }
+    },
+    {
+      "id": 4092338901,
+      "title": "Bicycle Race",
+      "duration": 184,
+      "rank": 657247,
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Greatest Hits"
+      }
+    },
+    {
+      "id": 4092336151,
+      "title": "Good Old-Fashioned Lover Boy",
+      "duration": 176,
+      "rank": 673071,
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "The Platinum Collection"
+      }
+    },
+    {
+      "id": 4092335521,
+      "title": "I Want to Break Free",
+      "duration": 201,
+      "rank": 815586,
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "The Works"
+      }
+    },
+    {
+      "id": 4092326671,
+      "title": "Who Wants To Live Forever",
+      "duration": 297,
+      "rank": 743948,
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Greatest Hits II"
+      }
+    },
+    {
+      "id": 4091936741,
+      "title": "I Want To Break Free",
+      "duration": 223,
+      "rank": 734051,
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Bohemian Rhapsody (The Original Soundtrack)"
+      }
+    },
+    {
+      "id": 4091937331,
+      "title": "'39",
+      "duration": 211,
+      "rank": 597857,
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "A Night At The Opera"
+      }
+    },
+    {
+      "id": 4091934451,
+      "title": "Princes Of The Universe",
+      "duration": 213,
+      "rank": 690182,
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "A Kind Of Magic"
+      }
+    },
+    {
+      "id": 4092321591,
+      "title": "Seven Seas of Rhye",
+      "duration": 169,
+      "rank": 535921,
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Queen II"
+      }
+    },
+    {
+      "id": 10392098,
+      "title": "Somebody to Love",
+      "duration": 318,
+      "rank": 640204,
+      "artist": {
+        "name": "George Michael"
+      },
+      "album": {
+        "title": "Ladies \u0026 Gentlemen"
+      }
+    },
+    {
+      "id": 4091936711,
+      "title": "We Will Rock You (Movie Mix)",
+      "duration": 129,
+      "rank": 721092,
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Bohemian Rhapsody (The Original Soundtrack)"
+      }
+    },
+    {
+      "id": 4091933791,
+      "title": "Tie Your Mother Down",
+      "duration": 288,
+      "rank": 447294,
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "A Day At The Races"
+      }
+    },
+    {
+      "id": 4092326721,
+      "title": "Hammer To Fall",
+      "duration": 221,
+      "rank": 582219,
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Greatest Hits II"
+      }
+    },
+    {
+      "id": 4091936831,
+      "title": "Don't Stop Me Now (...Revisited)",
+      "duration": 218,
+      "rank": 705197,
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Bohemian Rhapsody (The Original Soundtrack)"
+      }
+    },
+    {
+      "id": 4092326711,
+      "title": "The Invisible Man",
+      "duration": 239,
+      "rank": 498262,
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Greatest Hits II"
+      }
+    },
+    {
+      "id": 4092336451,
+      "title": "You Don't Fool Me",
+      "duration": 325,
+      "rank": 642457,
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "The Platinum Collection"
+      }
+    },
+    {
+      "id": 4092326731,
+      "title": "Friends Will Be Friends",
+      "duration": 249,
+      "rank": 551310,
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Greatest Hits II"
+      }
+    },
+    {
+      "id": 4091932681,
+      "title": "Save Me",
+      "duration": 229,
+      "rank": 409573,
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Anthems"
+      }
+    },
+    {
+      "id": 4091932731,
+      "title": "I Want It All",
+      "duration": 281,
+      "rank": 531932,
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Anthems"
+      }
+    },
+    {
+      "id": 4092348411,
+      "title": "Thank God It's Christmas",
+      "duration": 259,
+      "rank": 555083,
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Greatest Hits III"
+      }
+    },
+    {
+      "id": 4092326631,
+      "title": "Innuendo",
+      "duration": 388,
+      "rank": 609919,
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Greatest Hits II"
+      }
+    },
+    {
+      "id": 4091932841,
+      "title": "Too Much Love Will Kill You",
+      "duration": 260,
+      "rank": 437370,
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Ballads"
+      }
+    },
+    {
+      "id": 1306700592,
+      "title": "Bohemian Rhapsody / Radio Ga Ga (Live at Wembley Stadium, 13th July 1985)",
+      "duration": 390,
+      "rank": 463210,
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Queen at Live Aid (Live at Wembley Stadium, 13th July 1985)"
+      }
+    },
+    {
+      "id": 4092342471,
+      "title": "Bohemian Rhapsody (Live At Wembley Stadium / July 1986)",
+      "duration": 351,
+      "rank": 617130,
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Live at Wembley Stadium"
+      }
+    },
+    {
+      "id": 4092338701,
+      "title": "These Are The Days Of Our Lives",
+      "duration": 256,
+      "rank": 489362,
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Innuendo"
+      }
+    },
+    {
+      "id": 4092338981,
+      "title": "Play The Game",
+      "duration": 213,
+      "rank": 483926,
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Greatest Hits"
+      }
+    },
+    {
+      "id": 4091936781,
+      "title": "Radio Ga Ga (Live Aid)",
+      "duration": 246,
+      "rank": 627770,
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Bohemian Rhapsody (The Original Soundtrack)"
+      }
+    },
+    {
+      "id": 4092312841,
+      "title": "Spread Your Wings",
+      "duration": 275,
+      "rank": 502472,
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "News Of The World"
+      }
+    },
+    {
+      "id": 4092326651,
+      "title": "It's A Hard Life",
+      "duration": 247,
+      "rank": 560362,
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Greatest Hits II"
+      }
+    },
+    {
+      "id": 4092326661,
+      "title": "Breakthru",
+      "duration": 249,
+      "rank": 550078,
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Greatest Hits II"
+      }
+    },
+    {
+      "id": 4092324911,
+      "title": "There Must Be More To Life Than This (William Orbit Mix)",
+      "duration": 206,
+      "rank": 399381,
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Queen Forever (Deluxe Edition)"
+      }
+    },
+    {
+      "id": 1306700612,
+      "title": "Crazy Little Thing Called Love (Live at Wembley Stadium, 13th July 1985)",
+      "duration": 236,
+      "rank": 375701,
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Queen at Live Aid (Live at Wembley Stadium, 13th July 1985)"
+      }
+    },
+    {
+      "id": 4223258352,
+      "title": "Who Wants to Live Forever (Live in Budapest)",
+      "duration": 239,
+      "rank": 336987,
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Who Wants to Live Forever (Live in Budapest)"
+      }
+    },
+    {
+      "id": 4092338961,
+      "title": "Now I'm Here",
+      "duration": 255,
+      "rank": 468365,
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Greatest Hits"
+      }
+    },
+    {
+      "id": 4091934321,
+      "title": "One Vision",
+      "duration": 311,
+      "rank": 463854,
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "A Kind Of Magic"
+      }
+    },
+    {
+      "id": 4091936811,
+      "title": "We Are The Champions (Live Aid)",
+      "duration": 237,
+      "rank": 601210,
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Bohemian Rhapsody (The Original Soundtrack)"
+      }
+    },
+    {
+      "id": 4092337201,
+      "title": "Face It Alone",
+      "duration": 248,
+      "rank": 564873,
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Face It Alone"
+      }
+    }
+  ]
+}

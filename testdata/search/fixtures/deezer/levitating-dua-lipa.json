@@ -1,0 +1,329 @@
+{
+  "data": [
+    {
+      "id": 1124841682,
+      "title": "Levitating",
+      "duration": 203,
+      "rank": 902185,
+      "isrc": "GBAHT1901299",
+      "artist": {
+        "name": "Dua Lipa"
+      },
+      "album": {
+        "title": "Future Nostalgia"
+      }
+    },
+    {
+      "id": 1234638792,
+      "title": "Levitating (feat. DaBaby)",
+      "duration": 203,
+      "rank": 711092,
+      "isrc": "GBAHT2000942",
+      "artist": {
+        "name": "Dua Lipa"
+      },
+      "album": {
+        "title": "Future Nostalgia (The Moonlight Edition)"
+      }
+    },
+    {
+      "id": 3113200651,
+      "title": "Levitating (Live from the Royal Albert Hall)",
+      "duration": 264,
+      "rank": 478560,
+      "isrc": "GBAHT2400737",
+      "artist": {
+        "name": "Dua Lipa"
+      },
+      "album": {
+        "title": "Dua Lipa - Live from the Royal Albert Hall"
+      }
+    },
+    {
+      "id": 4038634461,
+      "title": "Levitating (Live From Mexico)",
+      "duration": 257,
+      "rank": 461275,
+      "isrc": "GBAHT2600039",
+      "artist": {
+        "name": "Dua Lipa"
+      },
+      "album": {
+        "title": "Dua Lipa - Live From Mexico"
+      }
+    },
+    {
+      "id": 2185926687,
+      "title": "Levitating (Dua Lipa cover)",
+      "duration": 278,
+      "rank": 24954,
+      "isrc": "FRDKW2303950",
+      "artist": {
+        "name": "INDAL"
+      },
+      "album": {
+        "title": "Set The Night On Fire"
+      }
+    },
+    {
+      "id": 1047151572,
+      "title": "Levitating (feat. Madonna and Missy Elliott) [The Blessed Madonna Remix]",
+      "duration": 250,
+      "rank": 445898,
+      "isrc": "GBAHT2000584",
+      "artist": {
+        "name": "Dua Lipa"
+      },
+      "album": {
+        "title": "Levitating (feat. Madonna and Missy Elliott) [The Blessed Madonna Remix]"
+      }
+    },
+    {
+      "id": 1193136852,
+      "title": "Levitating (Original by Dua Lipa feat. DaBaby)",
+      "duration": 177,
+      "rank": 97827,
+      "isrc": "CH7812076249",
+      "artist": {
+        "name": "Piano Cover by Lily Morgan"
+      },
+      "album": {
+        "title": "Levitating (Original by Dua Lipa feat. DaBaby)"
+      }
+    },
+    {
+      "id": 3416937891,
+      "title": "Levitating (feat. DaBaby) (Don Diablo Extended Remix)",
+      "duration": 268,
+      "rank": 57311,
+      "isrc": "GBAHT2001062",
+      "artist": {
+        "name": "Dua Lipa"
+      },
+      "album": {
+        "title": "Levitating (feat. DaBaby) (Don Diablo Extended Remix)"
+      }
+    },
+    {
+      "id": 2497506761,
+      "title": "Levitating (Originally performed by Dua Lipa)",
+      "duration": 203,
+      "rank": 38207,
+      "isrc": "SE5XG2351638",
+      "artist": {
+        "name": "The Dua Lipa Cover Band"
+      },
+      "album": {
+        "title": "Levitating (Originally performed by Dua Lipa)"
+      }
+    },
+    {
+      "id": 2196994757,
+      "title": "Levitating",
+      "duration": 169,
+      "rank": 1355,
+      "isrc": "USA2P2315251",
+      "artist": {
+        "name": "Midnite String Quartet"
+      },
+      "album": {
+        "title": "MSQ Performs Dua Lipa"
+      }
+    },
+    {
+      "id": 1627897522,
+      "title": "Medley Dua Lipa: Levitating, Don't Start Now, Pretty Please",
+      "duration": 233,
+      "rank": 9336,
+      "isrc": "BCBQG2200002",
+      "artist": {
+        "name": "Ayleen"
+      },
+      "album": {
+        "title": "Medley Dua Lipa: Levitating, Don't Start Now, Pretty Please"
+      }
+    },
+    {
+      "id": 2876065432,
+      "title": "Levitating",
+      "duration": 177,
+      "rank": 6887,
+      "isrc": "USA2P2442762",
+      "artist": {
+        "name": "Roma Symphony Orchestra"
+      },
+      "album": {
+        "title": "RSO Performs Dua Lipa"
+      }
+    },
+    {
+      "id": 2848261712,
+      "title": "Levitating",
+      "duration": 202,
+      "rank": 2756,
+      "isrc": "AUMEV2473357",
+      "artist": {
+        "name": "Piano Dreamland"
+      },
+      "album": {
+        "title": "Piano Renditions of Dua Lipa"
+      }
+    },
+    {
+      "id": 2217283147,
+      "title": "Levitating",
+      "duration": 156,
+      "rank": 22392,
+      "isrc": "USA2P2316812",
+      "artist": {
+        "name": "Acoustic Heartstrings"
+      },
+      "album": {
+        "title": "Acoustic Guitar Renditions of Dua Lipa"
+      }
+    },
+    {
+      "id": 2872074092,
+      "title": "Levitating (Karaoke Version Originally Performed by Dua Lipa)",
+      "duration": 203,
+      "rank": 6952,
+      "isrc": "AUXN22468189",
+      "artist": {
+        "name": "Singer's Best"
+      },
+      "album": {
+        "title": "Levitating (Karaoke Version Originally Performed by Dua Lipa)"
+      }
+    },
+    {
+      "id": 1125236692,
+      "title": "Levitating (As originally performed by Dua Lipa)",
+      "duration": 203,
+      "rank": 25090,
+      "isrc": "ITC092000423",
+      "artist": {
+        "name": "BT Band"
+      },
+      "album": {
+        "title": "RADIO HITS vol. 31- K A R A O K E"
+      }
+    },
+    {
+      "id": 1125236702,
+      "title": "Levitating + chorus (As originally performed by Dua Lipa)",
+      "duration": 206,
+      "rank": 26259,
+      "isrc": "ITC092000426",
+      "artist": {
+        "name": "BT Band"
+      },
+      "album": {
+        "title": "RADIO HITS vol. 31- K A R A O K E"
+      }
+    },
+    {
+      "id": 1095538882,
+      "title": "Levitating (Originally Performed by Dua Lipa) (Instrumental Version)",
+      "duration": 207,
+      "rank": 51458,
+      "isrc": "GBRBE0797434",
+      "artist": {
+        "name": "Hit The Button Karaoke"
+      },
+      "album": {
+        "title": "Karaoke Picks, Vol. 93"
+      }
+    },
+    {
+      "id": 4005012481,
+      "title": "Levitating (Originally Perfomed By Dua Lipa) (Instrumental Karaoke Version)",
+      "duration": 204,
+      "rank": 100000,
+      "isrc": "KSB012309451",
+      "artist": {
+        "name": "ZZang KARAOKE"
+      },
+      "album": {
+        "title": "ZZang KARAOKE 2024 POP Vol.70"
+      }
+    },
+    {
+      "id": 3890795081,
+      "title": "Levitating (Originally Performed by Dua Lipa) (Acoustic Guitar Karaoke)",
+      "duration": 207,
+      "rank": 13697,
+      "isrc": "AURFF2202021",
+      "artist": {
+        "name": "Sing2Guitar"
+      },
+      "album": {
+        "title": "Levitating (Originally Performed by Dua Lipa) (Acoustic Guitar Karaoke)"
+      }
+    },
+    {
+      "id": 1174352112,
+      "title": "Levitating (Karaoke Version Originally Performed By Dua Lipa feat. DaBaby)",
+      "duration": 187,
+      "rank": 1186,
+      "isrc": "DEXO22025394",
+      "artist": {
+        "name": "Cool Aid"
+      },
+      "album": {
+        "title": "Instrumental Playback Hits - Karaoke Remix Playlist 2020.2"
+      }
+    },
+    {
+      "id": 3891887181,
+      "title": "Levitating (Shortened) [Originally Performed by Dua Lipa] (Piano Karaoke Version)",
+      "duration": 207,
+      "rank": 25031,
+      "isrc": "AURFF2201647",
+      "artist": {
+        "name": "Sing2Piano"
+      },
+      "album": {
+        "title": "Levitating (Shortened) [Originally Performed by Dua Lipa] (Piano Karaoke Version)"
+      }
+    },
+    {
+      "id": 1438764302,
+      "title": "Levitating (In the Style of Dua Lipa Feat. DaBaby) [Karaoke Version]",
+      "duration": 167,
+      "rank": 22755,
+      "isrc": "USUYG1380056",
+      "artist": {
+        "name": "Instrumental Legends"
+      },
+      "album": {
+        "title": "Levitating (In the Style of Dua Lipa Feat. DaBaby) [Karaoke Version]"
+      }
+    },
+    {
+      "id": 1055858832,
+      "title": "Levitating (The Blessed Madonna Remix) [Originally Performed by Dua Lipa, Madonna and Missy Elliot] [Instrumental]",
+      "duration": 242,
+      "rank": 25257,
+      "isrc": "QZGWX2005986",
+      "artist": {
+        "name": "Vox Freaks"
+      },
+      "album": {
+        "title": "Levitating (The Blessed Madonna Remix) [Originally Performed by Dua Lipa, Madonna and Missy Elliot] [Instrumental]"
+      }
+    },
+    {
+      "id": 1056968772,
+      "title": "Levitating (The Blessed Madonna Remix) (Originally Performed by Dua Lipa, Madonna and Missy Elliot) (Karaoke)",
+      "duration": 244,
+      "rank": 25517,
+      "isrc": "USLZJ2003425",
+      "artist": {
+        "name": "Karaoke Pro"
+      },
+      "album": {
+        "title": "Levitating (The Blessed Madonna Remix) (Originally Performed by Dua Lipa, Madonna and Missy Elliot) (Karaoke)"
+      }
+    }
+  ]
+}

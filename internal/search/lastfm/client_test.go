@@ -5,6 +5,7 @@ import (
 	"net/http"
 	"net/http/httptest"
 	"net/url"
+	"slices"
 	"strings"
 	"testing"
 )
@@ -18,9 +19,21 @@ func newServer(t *testing.T) (*Client, *[]url.Values) {
 	srv := httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
 		q := r.URL.Query()
 		queries = append(queries, q)
+		if q.Get("method") == "track.search" {
+			w.Write([]byte(`{"results":{"trackmatches":{"track":[
+				{"name":"Mr Brightside","artist":"McFly","listeners":"10351"},
+				{"name":"Mr Brightside","artist":"The Killers","listeners":"519321"},
+				{"name":"Mr. Brightside","artist":"The Killers","listeners":"2000"},
+				{"name":"Mr Brightside","artist":"Killers","listeners":"8230"}]}}}`))
+			return
+		}
 		switch q.Get("track") {
 		case "Harder, Better, Faster, Stronger":
 			w.Write([]byte(`{"track":{"name":"Harder, Better, Faster, Stronger","listeners":"1834567","playcount":"12000000"}}`))
+		case "autocorrected":
+			w.Write([]byte(`{"track":{"name":"Stairway to Heaven","listeners":"1488762","artist":{"name":"Led Zeppelin"}}}`))
+		case "same artist":
+			w.Write([]byte(`{"track":{"name":"same artist","listeners":"42","artist":{"name":"Daft Punk"}}}`))
 		case "missing":
 			w.Write([]byte(`{"error":6,"message":"Track not found","links":[]}`))
 		case "badkey":
@@ -48,6 +61,8 @@ func TestListeners(t *testing.T) {
 	}{
 		{"Harder, Better, Faster, Stronger", 1834567, ""},
 		{"missing", 0, ""},
+		{"autocorrected", 0, ""}, // answered for another artist
+		{"same artist", 42, ""},
 		{"badkey", 0, "error 10"},
 		{"notanumber", 0, "parse listeners"},
 		{"broken", 0, "parse response"},
@@ -112,5 +127,20 @@ func TestListenersErrorHidesKey(t *testing.T) {
 	}
 	if strings.Contains(err.Error(), testKey) {
 		t.Fatalf("error leaks the key: %v", err)
+	}
+}
+
+func TestTrackArtists(t *testing.T) {
+	c, queries := newServer(t)
+	got, err := c.TrackArtists(context.Background(), "mr brightside", 2)
+	if err != nil {
+		t.Fatal(err)
+	}
+	if want := []string{"The Killers", "McFly"}; !slices.Equal(got, want) {
+		t.Errorf("artists = %q, want %q (most listeners first, distinct, limited)", got, want)
+	}
+	q := (*queries)[0]
+	if q.Get("method") != "track.search" || q.Get("track") != "mr brightside" || q.Get("limit") != "2" || q.Get("api_key") != testKey {
+		t.Errorf("query = %v", q)
 	}
 }

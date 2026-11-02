@@ -1,0 +1,604 @@
+{
+  "data": [
+    {
+      "id": 625643,
+      "title": "Don't Stop Believin'",
+      "duration": 249,
+      "rank": 916669,
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "The Essential Journey"
+      }
+    },
+    {
+      "id": 534469,
+      "title": "Separate Ways (Worlds Apart) [2024 Remaster]",
+      "duration": 326,
+      "rank": 538612,
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "Greatest Hits (2024 Remaster)"
+      }
+    },
+    {
+      "id": 625672,
+      "title": "Open Arms",
+      "duration": 199,
+      "rank": 567725,
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "The Essential Journey"
+      }
+    },
+    {
+      "id": 534464,
+      "title": "Faithfully (2024 Remaster)",
+      "duration": 266,
+      "rank": 586179,
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "Greatest Hits (2024 Remaster)"
+      }
+    },
+    {
+      "id": 534466,
+      "title": "Any Way You Want It (2024 Remaster)",
+      "duration": 203,
+      "rank": 607402,
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "Greatest Hits (2024 Remaster)"
+      }
+    },
+    {
+      "id": 534468,
+      "title": "Who's Crying Now (2024 Remaster)",
+      "duration": 301,
+      "rank": 560097,
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "Greatest Hits (2024 Remaster)"
+      }
+    },
+    {
+      "id": 534471,
+      "title": "Lovin', Touchin', Squeezin' (2024 Remaster)",
+      "duration": 234,
+      "rank": 410135,
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "Greatest Hits (2024 Remaster)"
+      }
+    },
+    {
+      "id": 534463,
+      "title": "Wheel in the Sky (2024 Remaster)",
+      "duration": 253,
+      "rank": 535012,
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "Greatest Hits (2024 Remaster)"
+      }
+    },
+    {
+      "id": 534461,
+      "title": "Only the Young (2024 Remaster)",
+      "duration": 245,
+      "rank": 441234,
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "Greatest Hits (2024 Remaster)"
+      }
+    },
+    {
+      "id": 534470,
+      "title": "Lights (2024 Remaster)",
+      "duration": 189,
+      "rank": 411013,
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "Greatest Hits (2024 Remaster)"
+      }
+    },
+    {
+      "id": 534465,
+      "title": "I'll Be Alright Without You (2024 Remaster)",
+      "duration": 274,
+      "rank": 422692,
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "Greatest Hits (2024 Remaster)"
+      }
+    },
+    {
+      "id": 74338253,
+      "title": "Stone in Love",
+      "duration": 265,
+      "rank": 401187,
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "Greatest Hits 2"
+      }
+    },
+    {
+      "id": 534474,
+      "title": "Send Her My Love (2024 Remaster)",
+      "duration": 235,
+      "rank": 415579,
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "Greatest Hits (2024 Remaster)"
+      }
+    },
+    {
+      "id": 1712756577,
+      "title": "Separate Ways (Worlds Apart) (Bryce Miller/Alloy Tracks Remix)",
+      "duration": 165,
+      "rank": 526317,
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "Separate Ways (Worlds Apart) (Bryce Miller/Alloy Tracks Remix)"
+      }
+    },
+    {
+      "id": 534467,
+      "title": "Ask the Lonely (2024 Remaster)",
+      "duration": 234,
+      "rank": 408599,
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "Greatest Hits (2024 Remaster)"
+      }
+    },
+    {
+      "id": 534475,
+      "title": "Be Good to Yourself (2024 Remaster)",
+      "duration": 231,
+      "rank": 332584,
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "Greatest Hits (2024 Remaster)"
+      }
+    },
+    {
+      "id": 534811,
+      "title": "Any Way You Want It",
+      "duration": 201,
+      "rank": 421974,
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "Captured"
+      }
+    },
+    {
+      "id": 1806332527,
+      "title": "Separate Ways (Worlds Apart) (Steve Perry \u0026 Bryce Miller Extended Remix)",
+      "duration": 195,
+      "rank": 574483,
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "Stranger Things: Soundtrack from the Netflix Series, Season 4"
+      }
+    },
+    {
+      "id": 563034,
+      "title": "Feeling That Way",
+      "duration": 207,
+      "rank": 354976,
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "Infinity"
+      }
+    },
+    {
+      "id": 534589,
+      "title": "When You Love a Woman (2024 Remaster)",
+      "duration": 248,
+      "rank": 470351,
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "Greatest Hits (2024 Remaster)"
+      }
+    },
+    {
+      "id": 626291,
+      "title": "Wheel in the Sky",
+      "duration": 253,
+      "rank": 306590,
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "The Essential Journey"
+      }
+    },
+    {
+      "id": 563050,
+      "title": "Just the Same Way",
+      "duration": 198,
+      "rank": 214654,
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "Evolution"
+      }
+    },
+    {
+      "id": 563035,
+      "title": "Anytime",
+      "duration": 208,
+      "rank": 242199,
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "Infinity"
+      }
+    },
+    {
+      "id": 534473,
+      "title": "Girl Can't Help It (2024 Remaster)",
+      "duration": 232,
+      "rank": 291314,
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "Greatest Hits (2024 Remaster)"
+      }
+    },
+    {
+      "id": 69969596,
+      "title": "Of a Lifetime",
+      "duration": 410,
+      "rank": 279842,
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "Journey"
+      }
+    },
+    {
+      "id": 82519288,
+      "title": "Don't Stop Believin' [2022 Remaster] (Live at The Summit, Houston, Texas, November 6, 1981)",
+      "duration": 248,
+      "rank": 470979,
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "Live In Houston 1981: The Escape Tour (2022 Remaster)"
+      }
+    },
+    {
+      "id": 563037,
+      "title": "Patiently",
+      "duration": 200,
+      "rank": 238511,
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "Infinity"
+      }
+    },
+    {
+      "id": 15177667,
+      "title": "Loved by You",
+      "duration": 242,
+      "rank": 255919,
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "Arrival"
+      }
+    },
+    {
+      "id": 534662,
+      "title": "Happy to Give",
+      "duration": 229,
+      "rank": 281155,
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "Raised On Radio"
+      }
+    },
+    {
+      "id": 534664,
+      "title": "I'll Be Alright Without You",
+      "duration": 275,
+      "rank": 277463,
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "Raised On Radio"
+      }
+    },
+    {
+      "id": 15176183,
+      "title": "With Your Love",
+      "duration": 265,
+      "rank": 171739,
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "Arrival"
+      }
+    },
+    {
+      "id": 70333968,
+      "title": "Troubled Child (2023 Remaster)",
+      "duration": 269,
+      "rank": 176029,
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "Frontiers (2023 Remaster)"
+      }
+    },
+    {
+      "id": 412085792,
+      "title": "Never Walk Away",
+      "duration": 259,
+      "rank": 181758,
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "Revelation"
+      }
+    },
+    {
+      "id": 563048,
+      "title": "Sweet and Simple",
+      "duration": 252,
+      "rank": 223114,
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "Evolution"
+      }
+    },
+    {
+      "id": 1869378067,
+      "title": "Escape (2022 Remaster)",
+      "duration": 317,
+      "rank": 231632,
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "Escape (2022 Remaster)"
+      }
+    },
+    {
+      "id": 563040,
+      "title": "Winds of March",
+      "duration": 304,
+      "rank": 199143,
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "Infinity"
+      }
+    },
+    {
+      "id": 69969601,
+      "title": "In My Lonely Feeling / Conversations",
+      "duration": 295,
+      "rank": 224420,
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "Journey"
+      }
+    },
+    {
+      "id": 534659,
+      "title": "Suzanne",
+      "duration": 218,
+      "rank": 334166,
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "Raised On Radio"
+      }
+    },
+    {
+      "id": 70333970,
+      "title": "Frontiers (2023 Remaster)",
+      "duration": 249,
+      "rank": 168547,
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "Frontiers (2023 Remaster)"
+      }
+    },
+    {
+      "id": 412085962,
+      "title": "Separate Ways (Worlds Apart) [Re-Recorded]",
+      "duration": 328,
+      "rank": 259058,
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "Revelation"
+      }
+    },
+    {
+      "id": 534666,
+      "title": "The Eyes of a Woman",
+      "duration": 273,
+      "rank": 209637,
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "Raised On Radio"
+      }
+    },
+    {
+      "id": 70333967,
+      "title": "Edge of the Blade (2023 Remaster)",
+      "duration": 270,
+      "rank": 267649,
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "Frontiers (2023 Remaster)"
+      }
+    },
+    {
+      "id": 908273592,
+      "title": "Message of Love",
+      "duration": 334,
+      "rank": 204945,
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "Trial By Fire"
+      }
+    },
+    {
+      "id": 74338254,
+      "title": "After the Fall",
+      "duration": 301,
+      "rank": 154283,
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "Greatest Hits 2"
+      }
+    },
+    {
+      "id": 563044,
+      "title": "Too Late",
+      "duration": 178,
+      "rank": 199854,
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "Evolution"
+      }
+    },
+    {
+      "id": 1869378057,
+      "title": "Still They Ride (2022 Remaster)",
+      "duration": 229,
+      "rank": 301747,
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "Escape (2022 Remaster)"
+      }
+    },
+    {
+      "id": 534663,
+      "title": "Raised on Radio",
+      "duration": 229,
+      "rank": 188063,
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "Raised On Radio"
+      }
+    },
+    {
+      "id": 1015064,
+      "title": "Faithfully (Live at The Budokan, Tokyo, Japan, March 2, 1983)",
+      "duration": 258,
+      "rank": 230665,
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "Greatest Hits Live"
+      }
+    },
+    {
+      "id": 70886750,
+      "title": "On a Saturday Nite",
+      "duration": 241,
+      "rank": 125972,
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "Look Into The Future"
+      }
+    },
+    {
+      "id": 15177091,
+      "title": "Higher Place",
+      "duration": 309,
+      "rank": 305567,
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "Arrival"
+      }
+    }
+  ]
+}

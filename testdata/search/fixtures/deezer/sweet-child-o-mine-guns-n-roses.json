@@ -1,0 +1,290 @@
+{
+  "data": [
+    {
+      "id": 518458172,
+      "title": "Sweet Child O' Mine",
+      "duration": 355,
+      "rank": 934281,
+      "isrc": "USGF18714809",
+      "artist": {
+        "name": "Guns N' Roses"
+      },
+      "album": {
+        "title": "Appetite For Destruction (Super Deluxe Edition)"
+      }
+    },
+    {
+      "id": 1152042,
+      "title": "Sweet Child O' Mine (Live In Paris / 1992)",
+      "duration": 445,
+      "rank": 429005,
+      "isrc": "USIR19915143",
+      "artist": {
+        "name": "Guns N' Roses"
+      },
+      "album": {
+        "title": "Live Era '87-'93"
+      }
+    },
+    {
+      "id": 3655259372,
+      "title": "Sweet Child O' Mine (Live)",
+      "duration": 445,
+      "rank": 169130,
+      "isrc": "USIR19915143",
+      "artist": {
+        "name": "Guns N' Roses"
+      },
+      "album": {
+        "title": "Live Era '87-'93"
+      }
+    },
+    {
+      "id": 75813106,
+      "title": "Sweet Child O' Mine (Live In Paris / 1992)",
+      "duration": 445,
+      "rank": 137701,
+      "isrc": "USIR19915143",
+      "artist": {
+        "name": "Guns N' Roses"
+      },
+      "album": {
+        "title": "Live Era '87-'93"
+      }
+    },
+    {
+      "id": 1999303997,
+      "title": "Sweet Child O' Mine (Live In Las Vegas, Thomas \u0026 Mack Center - January 25, 1992)",
+      "duration": 442,
+      "rank": 206622,
+      "isrc": "USUG12200411",
+      "artist": {
+        "name": "Guns N' Roses"
+      },
+      "album": {
+        "title": "Use Your Illusion (Super Deluxe)"
+      }
+    },
+    {
+      "id": 1999303767,
+      "title": "Sweet Child O' Mine (Live In New York, Ritz Theatre - May 16, 1991)",
+      "duration": 469,
+      "rank": 188426,
+      "isrc": "USUG12200304",
+      "artist": {
+        "name": "Guns N' Roses"
+      },
+      "album": {
+        "title": "Use Your Illusion (Super Deluxe)"
+      }
+    },
+    {
+      "id": 2699315212,
+      "title": "Sweet Child O' Mine (Live)",
+      "duration": 415,
+      "rank": 2609,
+      "isrc": "NLHR52156385",
+      "artist": {
+        "name": "Guns N' Roses"
+      },
+      "album": {
+        "title": "Live Buenos Aires 1993"
+      }
+    },
+    {
+      "id": 8631757,
+      "title": "Sweet Child O' Mine (guns n roses)",
+      "duration": 358,
+      "rank": 125571,
+      "isrc": "USCGH0613849",
+      "artist": {
+        "name": "Scott D. Davis"
+      },
+      "album": {
+        "title": "Rockfluence - solo piano"
+      }
+    },
+    {
+      "id": 1520006922,
+      "title": "Sweet Child O' Mine (feat. Young 1 Jonah) (Guns N Roses Remix)",
+      "duration": 271,
+      "rank": 97612,
+      "isrc": "QZNWT2129651",
+      "artist": {
+        "name": "STRIZZO"
+      },
+      "album": {
+        "title": "Sweet Child O' Mine (feat. Young 1 Jonah) [Guns N Roses Remix]"
+      }
+    },
+    {
+      "id": 649203032,
+      "title": "Sweet Child o' Mine (Guns N' Roses)",
+      "duration": 338,
+      "rank": 31914,
+      "isrc": "USE830935513",
+      "artist": {
+        "name": "Charlie Parra Del Riego"
+      },
+      "album": {
+        "title": "Rock and Pop hits go metal"
+      }
+    },
+    {
+      "id": 132233724,
+      "title": "Sweet Child o Mine (in the style of Guns N Roses)",
+      "duration": 361,
+      "rank": 15547,
+      "isrc": "BGA261635908",
+      "artist": {
+        "name": "Pop Music Workshop"
+      },
+      "album": {
+        "title": "Free Guitar Backing Tracks, Vol. 7"
+      }
+    },
+    {
+      "id": 12037002,
+      "title": "Sweet Child O Mine",
+      "duration": 386,
+      "rank": 25163,
+      "isrc": "US25T9919514",
+      "artist": {
+        "name": "Vitamin String Quartet"
+      },
+      "album": {
+        "title": "VSQ Performs Guns N' Roses"
+      }
+    },
+    {
+      "id": 356042321,
+      "title": "Sweet Child O' Mine",
+      "duration": 268,
+      "rank": 18993,
+      "isrc": "USQY51739455",
+      "artist": {
+        "name": "8-Bit Misfits"
+      },
+      "album": {
+        "title": "8-Bit Versions of Guns N' Roses"
+      }
+    },
+    {
+      "id": 4281694902,
+      "title": "Guns N Roses Sweet Child O Mine",
+      "duration": 285,
+      "rank": 100000,
+      "isrc": "QT8QL2679661",
+      "artist": {
+        "name": "Astiyan"
+      },
+      "album": {
+        "title": "Acoustic Afterglow"
+      }
+    },
+    {
+      "id": 646002182,
+      "title": "Sweet Child O' Mine (8-Bit Guns N' Roses Emulation)",
+      "duration": 343,
+      "rank": 30033,
+      "isrc": "AUXN21816081",
+      "artist": {
+        "name": "8-Bit Arcade"
+      },
+      "album": {
+        "title": "The Ultimate Guns N' Roses"
+      }
+    },
+    {
+      "id": 1308193,
+      "title": "Sweet Child O' Mine (Made Famous By Guns N' Roses)",
+      "duration": 259,
+      "rank": 59492,
+      "isrc": "USA560685377",
+      "artist": {
+        "name": "The Lullaby Ensemble"
+      },
+      "album": {
+        "title": "Baby Goes Hair Metal"
+      }
+    },
+    {
+      "id": 114737104,
+      "title": "Sweet Child O' Mine (Made Famous by Guns N' Roses)",
+      "duration": 30,
+      "rank": 21358,
+      "isrc": "USA561057035",
+      "artist": {
+        "name": "Ringtone Masters"
+      },
+      "album": {
+        "title": "Guitar Riff Ringtones"
+      }
+    },
+    {
+      "id": 115878390,
+      "title": "Sweet Child O' Mine (Made Famous by Guns N' Roses)",
+      "duration": 30,
+      "rank": 11724,
+      "isrc": "USA561065180",
+      "artist": {
+        "name": "Guitar Warriors"
+      },
+      "album": {
+        "title": "Guitar Lick Ringtones"
+      }
+    },
+    {
+      "id": 1989435607,
+      "title": "Rock Hits Guns N' Roses Sweet Child O' Mine (FX)",
+      "duration": 16,
+      "rank": 100000,
+      "isrc": "QZWDD2217594",
+      "artist": {
+        "name": "Guitar"
+      },
+      "album": {
+        "title": "Acoustic Nature"
+      }
+    },
+    {
+      "id": 5889171,
+      "title": "Sweet Child O' Mine (Minus All Guitars) [In The Style Of 'Guns 'n Roses']",
+      "duration": 357,
+      "rank": 22326,
+      "isrc": "USQY50919037",
+      "artist": {
+        "name": "Backing Tracks For Guitarists"
+      },
+      "album": {
+        "title": "Backing Tracks For Guitarists - Volume 5"
+      }
+    },
+    {
+      "id": 101232236,
+      "title": "Sweet Child O' Mine",
+      "duration": 214,
+      "rank": 59915,
+      "isrc": "USQY51565232",
+      "artist": {
+        "name": "Midnite String Quartet"
+      },
+      "album": {
+        "title": "MSQ Performs Guns N' Roses"
+      }
+    },
+    {
+      "id": 6743313,
+      "title": "Sweet Child O' Mine (In The Style Of Guns N' Roses)",
+      "duration": 356,
+      "rank": 6908,
+      "isrc": "GBSMU0919579",
+      "artist": {
+        "name": "Lucky Voice Karaoke "
+      },
+      "album": {
+        "title": "Sweet Child O' Mine (In The Style Of Guns N' Roses) "
+      }
+    }
+  ]
+}

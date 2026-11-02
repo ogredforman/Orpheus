@@ -1,0 +1,604 @@
+{
+  "data": [
+    {
+      "id": 71955234,
+      "title": "Mr. Brightside",
+      "duration": 223,
+      "rank": 711026,
+      "artist": {
+        "name": "The Killers"
+      },
+      "album": {
+        "title": "Direct Hits"
+      }
+    },
+    {
+      "id": 71955236,
+      "title": "Somebody Told Me",
+      "duration": 198,
+      "rank": 601523,
+      "artist": {
+        "name": "The Killers"
+      },
+      "album": {
+        "title": "Direct Hits"
+      }
+    },
+    {
+      "id": 1109953,
+      "title": "When You Were Young",
+      "duration": 218,
+      "rank": 721391,
+      "artist": {
+        "name": "The Killers"
+      },
+      "album": {
+        "title": "Sam's Town"
+      }
+    },
+    {
+      "id": 71955239,
+      "title": "Smile Like You Mean It",
+      "duration": 234,
+      "rank": 442462,
+      "artist": {
+        "name": "The Killers"
+      },
+      "album": {
+        "title": "Direct Hits"
+      }
+    },
+    {
+      "id": 71955241,
+      "title": "All These Things That I've Done",
+      "duration": 302,
+      "rank": 647645,
+      "artist": {
+        "name": "The Killers"
+      },
+      "album": {
+        "title": "Direct Hits"
+      }
+    },
+    {
+      "id": 71955252,
+      "title": "Human",
+      "duration": 249,
+      "rank": 726273,
+      "artist": {
+        "name": "The Killers"
+      },
+      "album": {
+        "title": "Direct Hits"
+      }
+    },
+    {
+      "id": 1109956,
+      "title": "Read My Mind",
+      "duration": 243,
+      "rank": 638771,
+      "artist": {
+        "name": "The Killers"
+      },
+      "album": {
+        "title": "Sam's Town"
+      }
+    },
+    {
+      "id": 1041329362,
+      "title": "Jenny Was A Friend Of Mine",
+      "duration": 244,
+      "rank": 333223,
+      "artist": {
+        "name": "The Killers"
+      },
+      "album": {
+        "title": "Hot Fuss"
+      }
+    },
+    {
+      "id": 71955255,
+      "title": "Spaceman",
+      "duration": 284,
+      "rank": 522076,
+      "artist": {
+        "name": "The Killers"
+      },
+      "album": {
+        "title": "Direct Hits"
+      }
+    },
+    {
+      "id": 407173132,
+      "title": "The Man",
+      "duration": 248,
+      "rank": 581185,
+      "artist": {
+        "name": "The Killers"
+      },
+      "album": {
+        "title": "Wonderful Wonderful"
+      }
+    },
+    {
+      "id": 1041329432,
+      "title": "Change Your Mind",
+      "duration": 191,
+      "rank": 414752,
+      "artist": {
+        "name": "The Killers"
+      },
+      "album": {
+        "title": "Hot Fuss"
+      }
+    },
+    {
+      "id": 1041329462,
+      "title": "Everything Will Be Alright",
+      "duration": 345,
+      "rank": 231723,
+      "artist": {
+        "name": "The Killers"
+      },
+      "album": {
+        "title": "Hot Fuss"
+      }
+    },
+    {
+      "id": 1041329452,
+      "title": "Midnight Show",
+      "duration": 243,
+      "rank": 277330,
+      "artist": {
+        "name": "The Killers"
+      },
+      "album": {
+        "title": "Hot Fuss"
+      }
+    },
+    {
+      "id": 1041329412,
+      "title": "Andy, You're A Star",
+      "duration": 194,
+      "rank": 355251,
+      "artist": {
+        "name": "The Killers"
+      },
+      "album": {
+        "title": "Hot Fuss"
+      }
+    },
+    {
+      "id": 1041329472,
+      "title": "Glamorous Indie Rock \u0026 Roll",
+      "duration": 255,
+      "rank": 237726,
+      "artist": {
+        "name": "The Killers"
+      },
+      "album": {
+        "title": "Hot Fuss"
+      }
+    },
+    {
+      "id": 60741563,
+      "title": "Runaways (Album Version)",
+      "duration": 244,
+      "rank": 534335,
+      "artist": {
+        "name": "The Killers"
+      },
+      "album": {
+        "title": "Battle Born"
+      }
+    },
+    {
+      "id": 407173362,
+      "title": "Run For Cover",
+      "duration": 222,
+      "rank": 409595,
+      "artist": {
+        "name": "The Killers"
+      },
+      "album": {
+        "title": "Wonderful Wonderful (Deluxe)"
+      }
+    },
+    {
+      "id": 1041329442,
+      "title": "Believe Me Natalie",
+      "duration": 307,
+      "rank": 279442,
+      "artist": {
+        "name": "The Killers"
+      },
+      "album": {
+        "title": "Hot Fuss"
+      }
+    },
+    {
+      "id": 1109955,
+      "title": "For Reasons Unknown",
+      "duration": 212,
+      "rank": 494378,
+      "artist": {
+        "name": "The Killers"
+      },
+      "album": {
+        "title": "Sam's Town"
+      }
+    },
+    {
+      "id": 1109959,
+      "title": "Bones",
+      "duration": 226,
+      "rank": 434275,
+      "artist": {
+        "name": "The Killers"
+      },
+      "album": {
+        "title": "Sam's Town"
+      }
+    },
+    {
+      "id": 1456996542,
+      "title": "Quiet Town",
+      "duration": 285,
+      "rank": 472398,
+      "artist": {
+        "name": "The Killers"
+      },
+      "album": {
+        "title": "Pressure Machine"
+      }
+    },
+    {
+      "id": 1109964,
+      "title": "This River Is Wild",
+      "duration": 278,
+      "rank": 313060,
+      "artist": {
+        "name": "The Killers"
+      },
+      "album": {
+        "title": "Sam's Town"
+      }
+    },
+    {
+      "id": 1052617472,
+      "title": "Dying Breed",
+      "duration": 246,
+      "rank": 436372,
+      "artist": {
+        "name": "The Killers"
+      },
+      "album": {
+        "title": "Imploding The Mirage"
+      }
+    },
+    {
+      "id": 1041329422,
+      "title": "On Top",
+      "duration": 259,
+      "rank": 325441,
+      "artist": {
+        "name": "The Killers"
+      },
+      "album": {
+        "title": "Hot Fuss"
+      }
+    },
+    {
+      "id": 1217629782,
+      "title": "Caution",
+      "duration": 269,
+      "rank": 450232,
+      "artist": {
+        "name": "The Killers"
+      },
+      "album": {
+        "title": "Imploding The Mirage (Deluxe)"
+      }
+    },
+    {
+      "id": 71955257,
+      "title": "A Dustland Fairytale",
+      "duration": 225,
+      "rank": 395366,
+      "artist": {
+        "name": "The Killers"
+      },
+      "album": {
+        "title": "Direct Hits"
+      }
+    },
+    {
+      "id": 71955267,
+      "title": "Shot At The Night",
+      "duration": 241,
+      "rank": 530867,
+      "artist": {
+        "name": "The Killers"
+      },
+      "album": {
+        "title": "Direct Hits"
+      }
+    },
+    {
+      "id": 60741568,
+      "title": "Miss Atomic Bomb",
+      "duration": 293,
+      "rank": 488673,
+      "artist": {
+        "name": "The Killers"
+      },
+      "album": {
+        "title": "Battle Born"
+      }
+    },
+    {
+      "id": 1103274,
+      "title": "Shadowplay",
+      "duration": 249,
+      "rank": 446042,
+      "artist": {
+        "name": "The Killers"
+      },
+      "album": {
+        "title": "Sawdust"
+      }
+    },
+    {
+      "id": 60741565,
+      "title": "Here With Me",
+      "duration": 292,
+      "rank": 472396,
+      "artist": {
+        "name": "The Killers"
+      },
+      "album": {
+        "title": "Battle Born"
+      }
+    },
+    {
+      "id": 1217629752,
+      "title": "My Own Soul’s Warning",
+      "duration": 274,
+      "rank": 480093,
+      "artist": {
+        "name": "The Killers"
+      },
+      "album": {
+        "title": "Imploding The Mirage (Deluxe)"
+      }
+    },
+    {
+      "id": 1103273,
+      "title": "Tranquilize",
+      "duration": 225,
+      "rank": 384519,
+      "artist": {
+        "name": "The Killers"
+      },
+      "album": {
+        "title": "Sawdust"
+      }
+    },
+    {
+      "id": 901365712,
+      "title": "Caution (Radio Edit)",
+      "duration": 228,
+      "rank": 506705,
+      "artist": {
+        "name": "The Killers"
+      },
+      "album": {
+        "title": "Caution (Radio Edit)"
+      }
+    },
+    {
+      "id": 1109951,
+      "title": "Sam's Town",
+      "duration": 245,
+      "rank": 400502,
+      "artist": {
+        "name": "The Killers"
+      },
+      "album": {
+        "title": "Sam's Town"
+      }
+    },
+    {
+      "id": 1103288,
+      "title": "Romeo And Juliet",
+      "duration": 326,
+      "rank": 506791,
+      "artist": {
+        "name": "The Killers"
+      },
+      "album": {
+        "title": "Sawdust"
+      }
+    },
+    {
+      "id": 521607332,
+      "title": "I Can't Stay",
+      "duration": 186,
+      "rank": 328849,
+      "artist": {
+        "name": "The Killers"
+      },
+      "album": {
+        "title": "Day \u0026 Age (Bonus Tracks)"
+      }
+    },
+    {
+      "id": 71955268,
+      "title": "Just Another Girl",
+      "duration": 260,
+      "rank": 476939,
+      "artist": {
+        "name": "The Killers"
+      },
+      "album": {
+        "title": "Direct Hits"
+      }
+    },
+    {
+      "id": 1109958,
+      "title": "Uncle Jonny",
+      "duration": 265,
+      "rank": 327823,
+      "artist": {
+        "name": "The Killers"
+      },
+      "album": {
+        "title": "Sam's Town"
+      }
+    },
+    {
+      "id": 1103276,
+      "title": "Leave The Bourbon On The Shelf",
+      "duration": 218,
+      "rank": 272169,
+      "artist": {
+        "name": "The Killers"
+      },
+      "album": {
+        "title": "Sawdust"
+      }
+    },
+    {
+      "id": 1052617642,
+      "title": "Running Towards A Place",
+      "duration": 253,
+      "rank": 328158,
+      "artist": {
+        "name": "The Killers"
+      },
+      "album": {
+        "title": "Imploding The Mirage"
+      }
+    },
+    {
+      "id": 521607342,
+      "title": "Neon Tiger",
+      "duration": 185,
+      "rank": 289050,
+      "artist": {
+        "name": "The Killers"
+      },
+      "album": {
+        "title": "Day \u0026 Age (Bonus Tracks)"
+      }
+    },
+    {
+      "id": 71955264,
+      "title": "The Way It Was",
+      "duration": 231,
+      "rank": 467864,
+      "artist": {
+        "name": "The Killers"
+      },
+      "album": {
+        "title": "Direct Hits"
+      }
+    },
+    {
+      "id": 521607362,
+      "title": "Goodnight, Travel Well",
+      "duration": 411,
+      "rank": 367195,
+      "artist": {
+        "name": "The Killers"
+      },
+      "album": {
+        "title": "Day \u0026 Age (Bonus Tracks)"
+      }
+    },
+    {
+      "id": 1843894217,
+      "title": "boy",
+      "duration": 198,
+      "rank": 415190,
+      "artist": {
+        "name": "The Killers"
+      },
+      "album": {
+        "title": "boy"
+      }
+    },
+    {
+      "id": 1456996602,
+      "title": "In Another Life",
+      "duration": 225,
+      "rank": 300874,
+      "artist": {
+        "name": "The Killers"
+      },
+      "album": {
+        "title": "Pressure Machine"
+      }
+    },
+    {
+      "id": 1103281,
+      "title": "Move Away",
+      "duration": 229,
+      "rank": 408584,
+      "artist": {
+        "name": "The Killers"
+      },
+      "album": {
+        "title": "Sawdust"
+      }
+    },
+    {
+      "id": 60741562,
+      "title": "Flesh And Bone",
+      "duration": 239,
+      "rank": 292463,
+      "artist": {
+        "name": "The Killers"
+      },
+      "album": {
+        "title": "Battle Born"
+      }
+    },
+    {
+      "id": 521607272,
+      "title": "Losing Touch",
+      "duration": 255,
+      "rank": 356167,
+      "artist": {
+        "name": "The Killers"
+      },
+      "album": {
+        "title": "Day \u0026 Age (Bonus Tracks)"
+      }
+    },
+    {
+      "id": 71955271,
+      "title": "Be Still",
+      "duration": 273,
+      "rank": 469536,
+      "artist": {
+        "name": "The Killers"
+      },
+      "album": {
+        "title": "Direct Hits"
+      }
+    },
+    {
+      "id": 1109954,
+      "title": "Bling (Confession Of A King)",
+      "duration": 248,
+      "rank": 379274,
+      "artist": {
+        "name": "The Killers"
+      },
+      "album": {
+        "title": "Sam's Town"
+      }
+    }
+  ]
+}

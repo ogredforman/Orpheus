@@ -1,0 +1,604 @@
+{
+  "data": [
+    {
+      "id": 3135553,
+      "title": "One More Time",
+      "duration": 320,
+      "rank": 896666,
+      "artist": {
+        "name": "Daft Punk"
+      },
+      "album": {
+        "title": "Discovery"
+      }
+    },
+    {
+      "id": 67238732,
+      "title": "Instant Crush (feat. Julian Casablancas)",
+      "duration": 337,
+      "rank": 942491,
+      "artist": {
+        "name": "Daft Punk"
+      },
+      "album": {
+        "title": "Random Access Memories"
+      }
+    },
+    {
+      "id": 66609426,
+      "title": "Get Lucky (Radio Edit - feat. Pharrell Williams and Nile Rodgers)",
+      "duration": 248,
+      "rank": 954234,
+      "artist": {
+        "name": "Daft Punk"
+      },
+      "album": {
+        "title": "Get Lucky (Radio Edit - feat. Pharrell Williams and Nile Rodgers)"
+      }
+    },
+    {
+      "id": 3135556,
+      "title": "Harder, Better, Faster, Stronger",
+      "duration": 226,
+      "rank": 810329,
+      "artist": {
+        "name": "Daft Punk"
+      },
+      "album": {
+        "title": "Discovery"
+      }
+    },
+    {
+      "id": 67238735,
+      "title": "Get Lucky (feat. Pharrell Williams and Nile Rodgers)",
+      "duration": 367,
+      "rank": 877635,
+      "artist": {
+        "name": "Daft Punk"
+      },
+      "album": {
+        "title": "Random Access Memories"
+      }
+    },
+    {
+      "id": 3129775,
+      "title": "Around the World",
+      "duration": 429,
+      "rank": 830730,
+      "artist": {
+        "name": "Daft Punk"
+      },
+      "album": {
+        "title": "Homework"
+      }
+    },
+    {
+      "id": 3135555,
+      "title": "Digital Love",
+      "duration": 301,
+      "rank": 758096,
+      "artist": {
+        "name": "Daft Punk"
+      },
+      "album": {
+        "title": "Discovery"
+      }
+    },
+    {
+      "id": 3135563,
+      "title": "Veridis Quo",
+      "duration": 345,
+      "rank": 917472,
+      "artist": {
+        "name": "Daft Punk"
+      },
+      "album": {
+        "title": "Discovery"
+      }
+    },
+    {
+      "id": 67238733,
+      "title": "Lose Yourself to Dance (feat. Pharrell Williams)",
+      "duration": 353,
+      "rank": 843964,
+      "artist": {
+        "name": "Daft Punk"
+      },
+      "album": {
+        "title": "Random Access Memories"
+      }
+    },
+    {
+      "id": 3135561,
+      "title": "Something About Us",
+      "duration": 232,
+      "rank": 785141,
+      "artist": {
+        "name": "Daft Punk"
+      },
+      "album": {
+        "title": "Discovery"
+      }
+    },
+    {
+      "id": 3135565,
+      "title": "Face to Face",
+      "duration": 240,
+      "rank": 677230,
+      "artist": {
+        "name": "Daft Punk"
+      },
+      "album": {
+        "title": "Discovery"
+      }
+    },
+    {
+      "id": 3129772,
+      "title": "Da Funk",
+      "duration": 328,
+      "rank": 776740,
+      "artist": {
+        "name": "Daft Punk"
+      },
+      "album": {
+        "title": "Homework"
+      }
+    },
+    {
+      "id": 67238738,
+      "title": "Fragments of Time (feat. Todd Edwards)",
+      "duration": 279,
+      "rank": 712730,
+      "artist": {
+        "name": "Daft Punk"
+      },
+      "album": {
+        "title": "Random Access Memories"
+      }
+    },
+    {
+      "id": 67238728,
+      "title": "Give Life Back to Music",
+      "duration": 274,
+      "rank": 755639,
+      "artist": {
+        "name": "Daft Punk"
+      },
+      "album": {
+        "title": "Random Access Memories"
+      }
+    },
+    {
+      "id": 67238730,
+      "title": "Giorgio by Moroder",
+      "duration": 544,
+      "rank": 793082,
+      "artist": {
+        "name": "Daft Punk"
+      },
+      "album": {
+        "title": "Random Access Memories"
+      }
+    },
+    {
+      "id": 3135562,
+      "title": "Voyager",
+      "duration": 227,
+      "rank": 732191,
+      "artist": {
+        "name": "Daft Punk"
+      },
+      "album": {
+        "title": "Discovery"
+      }
+    },
+    {
+      "id": 3135554,
+      "title": "Aerodynamic",
+      "duration": 212,
+      "rank": 765541,
+      "artist": {
+        "name": "Daft Punk"
+      },
+      "album": {
+        "title": "Discovery"
+      }
+    },
+    {
+      "id": 67238729,
+      "title": "The Game of Love",
+      "duration": 321,
+      "rank": 706922,
+      "artist": {
+        "name": "Daft Punk"
+      },
+      "album": {
+        "title": "Random Access Memories"
+      }
+    },
+    {
+      "id": 14598354,
+      "title": "Robot Rock",
+      "duration": 287,
+      "rank": 375522,
+      "artist": {
+        "name": "Daft Punk"
+      },
+      "album": {
+        "title": "Musique, Vol. 1"
+      }
+    },
+    {
+      "id": 3135560,
+      "title": "High Life",
+      "duration": 201,
+      "rank": 637958,
+      "artist": {
+        "name": "Daft Punk"
+      },
+      "album": {
+        "title": "Discovery"
+      }
+    },
+    {
+      "id": 67238731,
+      "title": "Within",
+      "duration": 228,
+      "rank": 764179,
+      "artist": {
+        "name": "Daft Punk"
+      },
+      "album": {
+        "title": "Random Access Memories"
+      }
+    },
+    {
+      "id": 15734351,
+      "title": "Technologic",
+      "duration": 284,
+      "rank": 275183,
+      "artist": {
+        "name": "Daft Punk"
+      },
+      "album": {
+        "title": "Human After All"
+      }
+    },
+    {
+      "id": 3135559,
+      "title": "Superheroes",
+      "duration": 237,
+      "rank": 655611,
+      "artist": {
+        "name": "Daft Punk"
+      },
+      "album": {
+        "title": "Discovery"
+      }
+    },
+    {
+      "id": 3135557,
+      "title": "Crescendolls",
+      "duration": 211,
+      "rank": 628948,
+      "artist": {
+        "name": "Daft Punk"
+      },
+      "album": {
+        "title": "Discovery"
+      }
+    },
+    {
+      "id": 1173629942,
+      "title": "End of Line",
+      "duration": 156,
+      "rank": 695686,
+      "artist": {
+        "name": "Daft Punk"
+      },
+      "album": {
+        "title": "TRON: Legacy - The Complete Edition (Original Motion Picture Soundtrack)"
+      }
+    },
+    {
+      "id": 3157685,
+      "title": "One More Time (Short Radio Edit)",
+      "duration": 235,
+      "rank": 692551,
+      "artist": {
+        "name": "Daft Punk"
+      },
+      "album": {
+        "title": "One More Time"
+      }
+    },
+    {
+      "id": 3167843,
+      "title": "Around the World / Harder, Better, Faster, Stronger",
+      "duration": 342,
+      "rank": 694738,
+      "artist": {
+        "name": "Daft Punk"
+      },
+      "album": {
+        "title": "Alive 2007"
+      }
+    },
+    {
+      "id": 3135566,
+      "title": "Too Long",
+      "duration": 600,
+      "rank": 608394,
+      "artist": {
+        "name": "Daft Punk"
+      },
+      "album": {
+        "title": "Discovery"
+      }
+    },
+    {
+      "id": 3167841,
+      "title": "Television Rules the Nation / Crescendolls",
+      "duration": 290,
+      "rank": 681523,
+      "artist": {
+        "name": "Daft Punk"
+      },
+      "album": {
+        "title": "Alive 2007"
+      }
+    },
+    {
+      "id": 3135558,
+      "title": "Nightvision",
+      "duration": 104,
+      "rank": 570745,
+      "artist": {
+        "name": "Daft Punk"
+      },
+      "album": {
+        "title": "Discovery"
+      }
+    },
+    {
+      "id": 1173629902,
+      "title": "The Game Has Changed",
+      "duration": 205,
+      "rank": 515457,
+      "artist": {
+        "name": "Daft Punk"
+      },
+      "album": {
+        "title": "TRON: Legacy - The Complete Edition (Original Motion Picture Soundtrack)"
+      }
+    },
+    {
+      "id": 67238736,
+      "title": "Beyond",
+      "duration": 290,
+      "rank": 655520,
+      "artist": {
+        "name": "Daft Punk"
+      },
+      "album": {
+        "title": "Random Access Memories"
+      }
+    },
+    {
+      "id": 2271581087,
+      "title": "GLBTM (Studio Outtakes)",
+      "duration": 381,
+      "rank": 436132,
+      "artist": {
+        "name": "Daft Punk"
+      },
+      "album": {
+        "title": "Random Access Memories (10th Anniversary Edition)"
+      }
+    },
+    {
+      "id": 1173629832,
+      "title": "The Son of Flynn",
+      "duration": 95,
+      "rank": 604841,
+      "artist": {
+        "name": "Daft Punk"
+      },
+      "album": {
+        "title": "TRON: Legacy - The Complete Edition (Original Motion Picture Soundtrack)"
+      }
+    },
+    {
+      "id": 15734342,
+      "title": "Human After All",
+      "duration": 319,
+      "rank": 212078,
+      "artist": {
+        "name": "Daft Punk"
+      },
+      "album": {
+        "title": "Human After All"
+      }
+    },
+    {
+      "id": 67238737,
+      "title": "Motherboard",
+      "duration": 341,
+      "rank": 652136,
+      "artist": {
+        "name": "Daft Punk"
+      },
+      "album": {
+        "title": "Random Access Memories"
+      }
+    },
+    {
+      "id": 3135564,
+      "title": "Short Circuit",
+      "duration": 206,
+      "rank": 527446,
+      "artist": {
+        "name": "Daft Punk"
+      },
+      "album": {
+        "title": "Discovery"
+      }
+    },
+    {
+      "id": 3129771,
+      "title": "Revolution 909",
+      "duration": 335,
+      "rank": 627535,
+      "artist": {
+        "name": "Daft Punk"
+      },
+      "album": {
+        "title": "Homework"
+      }
+    },
+    {
+      "id": 2271581097,
+      "title": "Infinity Repeating (2013 Demo) [feat. Julian Casablancas+The Voidz]",
+      "duration": 239,
+      "rank": 644452,
+      "artist": {
+        "name": "Daft Punk"
+      },
+      "album": {
+        "title": "Random Access Memories (10th Anniversary Edition)"
+      }
+    },
+    {
+      "id": 1173630032,
+      "title": "TRON Legacy (End Titles)",
+      "duration": 198,
+      "rank": 505020,
+      "artist": {
+        "name": "Daft Punk"
+      },
+      "album": {
+        "title": "TRON: Legacy - The Complete Edition (Original Motion Picture Soundtrack)"
+      }
+    },
+    {
+      "id": 2478010351,
+      "title": "Instant Crush (Drumless Edition) (feat. Julian Casablancas)",
+      "duration": 337,
+      "rank": 591649,
+      "artist": {
+        "name": "Daft Punk"
+      },
+      "album": {
+        "title": "Random Access Memories (Drumless Edition)"
+      }
+    },
+    {
+      "id": 3167842,
+      "title": "Too Long / Steam Machine",
+      "duration": 421,
+      "rank": 642637,
+      "artist": {
+        "name": "Daft Punk"
+      },
+      "album": {
+        "title": "Alive 2007"
+      }
+    },
+    {
+      "id": 3167846,
+      "title": "One More Time / Aerodynamic",
+      "duration": 370,
+      "rank": 610089,
+      "artist": {
+        "name": "Daft Punk"
+      },
+      "album": {
+        "title": "Alive 2007"
+      }
+    },
+    {
+      "id": 3167839,
+      "title": "Robot Rock / Oh Yeah",
+      "duration": 387,
+      "rank": 610620,
+      "artist": {
+        "name": "Daft Punk"
+      },
+      "album": {
+        "title": "Alive 2007"
+      }
+    },
+    {
+      "id": 15734347,
+      "title": "Make Love",
+      "duration": 289,
+      "rank": 234357,
+      "artist": {
+        "name": "Daft Punk"
+      },
+      "album": {
+        "title": "Human After All"
+      }
+    },
+    {
+      "id": 3167845,
+      "title": "Face to Face / Short Circuit",
+      "duration": 295,
+      "rank": 530131,
+      "artist": {
+        "name": "Daft Punk"
+      },
+      "album": {
+        "title": "Alive 2007"
+      }
+    },
+    {
+      "id": 3129774,
+      "title": "Fresh",
+      "duration": 244,
+      "rank": 504789,
+      "artist": {
+        "name": "Daft Punk"
+      },
+      "album": {
+        "title": "Homework"
+      }
+    },
+    {
+      "id": 64304393,
+      "title": "End Of Line (feat. TRS-80)",
+      "duration": 282,
+      "rank": 468038,
+      "artist": {
+        "name": "Daft Punk"
+      },
+      "album": {
+        "title": "Sky Sailor EP"
+      }
+    },
+    {
+      "id": 1173630002,
+      "title": "C.L.U.",
+      "duration": 279,
+      "rank": 401388,
+      "artist": {
+        "name": "Daft Punk"
+      },
+      "album": {
+        "title": "TRON: Legacy - The Complete Edition (Original Motion Picture Soundtrack)"
+      }
+    },
+    {
+      "id": 3129769,
+      "title": "Daftendirekt",
+      "duration": 164,
+      "rank": 465832,
+      "artist": {
+        "name": "Daft Punk"
+      },
+      "album": {
+        "title": "Homework"
+      }
+    }
+  ]
+}

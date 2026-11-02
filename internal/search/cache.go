@@ -90,6 +90,7 @@ type CachedCatalog struct {
 
 	searches ttlCache[searchKey, []CatalogTrack]
 	tracks   ttlCache[string, CatalogTrack]
+	tops     ttlCache[searchKey, []CatalogTrack]
 }
 
 func (c *CachedCatalog) Search(ctx context.Context, query string, limit int) ([]CatalogTrack, error) {
@@ -105,6 +106,13 @@ func (c *CachedCatalog) Track(ctx context.Context, id string) (CatalogTrack, err
 	})
 }
 
+func (c *CachedCatalog) ArtistTop(ctx context.Context, artist string, limit int) ([]CatalogTrack, error) {
+	tracks, err := cached(&c.tops, c.Clock, c.TTL, searchKey{artist, limit}, func() ([]CatalogTrack, error) {
+		return c.Catalog.ArtistTop(ctx, artist, limit)
+	})
+	return slices.Clone(tracks), err
+}
+
 type listenersKey struct{ artist, title string }
 
 // CachedPopularity wraps a Popularity with an in-memory TTL cache. Zero
@@ -116,10 +124,18 @@ type CachedPopularity struct {
 	TTL        time.Duration
 
 	listeners ttlCache[listenersKey, int64]
+	artists   ttlCache[searchKey, []string]
 }
 
 func (c *CachedPopularity) Listeners(ctx context.Context, artist, title string) (int64, error) {
 	return cached(&c.listeners, c.Clock, c.TTL, listenersKey{artist, title}, func() (int64, error) {
 		return c.Popularity.Listeners(ctx, artist, title)
 	})
+}
+
+func (c *CachedPopularity) TrackArtists(ctx context.Context, query string, limit int) ([]string, error) {
+	artists, err := cached(&c.artists, c.Clock, c.TTL, searchKey{query, limit}, func() ([]string, error) {
+		return c.Popularity.TrackArtists(ctx, query, limit)
+	})
+	return slices.Clone(artists), err
 }

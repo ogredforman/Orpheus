@@ -2,7 +2,6 @@ package search
 
 import (
 	"cmp"
-	"math"
 	"slices"
 	"strings"
 	"time"
@@ -16,13 +15,12 @@ type weights struct {
 	listeners float64 // weight of the log-scaled Last.fm listener count
 	variant   float64 // subtracted once when the candidate's variants differ from the query's
 
-	recallShare float64 // share of the text score from query tokens matched; the rest is candidate tokens matched
+	recallShare float64 // share of the text score from query tokens matched; the rest is song-name tokens matched
 
 	fuzzyMinLen1 int // tokens at least this long tolerate 1 edit
 	fuzzyMinLen2 int // tokens at least this long tolerate 2 edits
 
-	rankCap      float64 // Deezer rank that scores as fully popular
-	listenersCap float64 // Last.fm listener count that scores as fully popular
+	rankCap float64 // Deezer rank that scores as fully popular (linear: covers sit near half the original's rank)
 
 	threshold float64 // best total below threshold*max is not confident
 	margin    float64 // a different song within margin*max of the best is not confident
@@ -44,8 +42,7 @@ func defaultWeights() weights {
 		fuzzyMinLen1: 4,
 		fuzzyMinLen2: 8,
 
-		rankCap:      1e6,
-		listenersCap: 1e7,
+		rankCap: 1e6,
 
 		threshold: 0.6,
 		margin:    0.05,
@@ -55,15 +52,27 @@ func defaultWeights() weights {
 	}
 }
 
-func (w weights) maxScore() float64 { return w.text + w.rank + w.listeners }
-
-// textScore is the fuzzy token overlap between the query and the track's title + artist, 0..1.
-func textScore(q Query, t CatalogTrack, w weights) float64 {
-	ct := Normalize(t.Title + " " + t.Artist).Tokens
-	if len(q.Tokens) == 0 || len(ct) == 0 {
+// relative is v/top in 0..1, and 0 when top is 0.
+func relative(v, top int64) float64 {
+	if top <= 0 {
 		return 0
 	}
-	return w.recallShare*overlap(q.Tokens, ct, w) + (1-w.recallShare)*overlap(ct, q.Tokens, w)
+	return min(1, max(0, float64(v)/float64(top)))
+}
+
+func (w weights) maxScore() float64 { return w.text + w.rank + w.listeners }
+
+// textScore is the fuzzy token overlap between the query and the track, 0..1. Query tokens are
+// matched against title + artist; the other direction uses the song name only, so leaving the
+// artist or a qualifier ("(Remaster)", "(feat. X)") out of the query costs nothing. Variant
+// qualifiers are handled by the variant penalty.
+func textScore(q Query, t CatalogTrack, w weights) float64 {
+	song := Normalize(songName(t)).Tokens
+	if len(q.Tokens) == 0 || len(song) == 0 {
+		return 0
+	}
+	all := append(Normalize(t.Title).Tokens, Normalize(t.Artist).Tokens...)
+	return w.recallShare*overlap(q.Tokens, all, w) + (1-w.recallShare)*overlap(song, q.Tokens, w)
 }
 
 // overlap is the mean, over from, of each token's best fuzzy match in to.
@@ -120,21 +129,15 @@ func levenshtein(a, b []rune) int {
 	return prev[len(b)]
 }
 
-// logScale maps v onto 0..1 logarithmically, reaching 1 at limit.
-func logScale(v, limit float64) float64 {
-	if v <= 0 {
-		return 0
-	}
-	return min(1, math.Log1p(v)/math.Log1p(limit))
-}
-
 // scoreCandidate computes all score parts for t (SPEC §7.1 step 6). listeners is 0 when Last.fm
-// was skipped or failed.
-func scoreCandidate(q Query, t CatalogTrack, listeners int64, w weights) Candidate {
+// was skipped or failed; top is the most listeners among this search's candidates. Listeners
+// score relative to top, because an original has 10–100× a cover's listeners, which a fixed
+// log scale flattens to a few hundredths.
+func scoreCandidate(q Query, t CatalogTrack, listeners, top int64, w weights) Candidate {
 	c := Candidate{Track: t, Listeners: listeners}
 	c.TextScore = textScore(q, t, w)
-	c.PopularityScore = w.rank*logScale(float64(t.Rank), w.rankCap) +
-		w.listeners*logScale(float64(listeners), w.listenersCap)
+	c.PopularityScore = w.rank*min(1, max(0, float64(t.Rank)/w.rankCap)) +
+		w.listeners*relative(listeners, top)
 	// A variant the query didn't ask for, or one it asked for that the track lacks (SPEC §5).
 	// Only the title's qualifier counts, so Oasis "Live Forever" is not a live version, and a
 	// query word that is part of the song's name or artist ("live forever", the band Live) is
@@ -178,12 +181,17 @@ func songKey(t CatalogTrack) string {
 }
 
 // splitTitle splits a title at its first " - ", "(", or "[" into the song name and the
-// version qualifier ("Bohemian Rhapsody", "(Live Aid)"). A hyphen inside a word doesn't split.
+// version qualifier ("Bohemian Rhapsody", "(Live Aid)"). A hyphen inside a word doesn't split,
+// and a leading bracket is part of the name ("(I Can't Get No) Satisfaction (Mono)").
 func splitTitle(title string) (base, qualifier string) {
+	from := 1
+	if strings.HasPrefix(title, "(") || strings.HasPrefix(title, "[") {
+		from = max(1, strings.IndexAny(title, ")]")+1)
+	}
 	cut := len(title)
 	for _, sep := range []string{" - ", "(", "["} {
-		if i := strings.Index(title, sep); i > 0 && i < cut {
-			cut = i
+		if i := strings.Index(title[from:], sep); i >= 0 && from+i < cut {
+			cut = from + i
 		}
 	}
 	return title[:cut], title[cut:]

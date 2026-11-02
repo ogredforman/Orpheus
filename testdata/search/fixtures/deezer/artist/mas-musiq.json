@@ -1,0 +1,604 @@
+{
+  "data": [
+    {
+      "id": 3349849121,
+      "title": "Ububele (feat. Lawd Weezy \u0026 Thatohatsi)",
+      "duration": 349,
+      "rank": 215008,
+      "artist": {
+        "name": "Mas Musiq"
+      },
+      "album": {
+        "title": "Bas'tholile"
+      }
+    },
+    {
+      "id": 1496841242,
+      "title": "Uzozisola (feat. Aymos, Kabza De Small \u0026 DJ Maphorisa)",
+      "duration": 420,
+      "rank": 269525,
+      "artist": {
+        "name": "Mas Musiq"
+      },
+      "album": {
+        "title": "Uzozisola (feat. Aymos, Kabza De Small \u0026 DJ Maphorisa)"
+      }
+    },
+    {
+      "id": 2882805992,
+      "title": "10K Yey'nkomo",
+      "duration": 389,
+      "rank": 143438,
+      "artist": {
+        "name": "Aymos"
+      },
+      "album": {
+        "title": "10K Yey'nkomo"
+      }
+    },
+    {
+      "id": 1540930932,
+      "title": "Umama Akekho (feat. Nkosazana Daughter \u0026 Mas Musiq)",
+      "duration": 415,
+      "rank": 168598,
+      "artist": {
+        "name": "Soa mattrix"
+      },
+      "album": {
+        "title": "Tintswalo"
+      }
+    },
+    {
+      "id": 2403599295,
+      "title": "Gangnam Style (Prince Kaybee Remix)",
+      "duration": 327,
+      "rank": 126147,
+      "artist": {
+        "name": "Mas Musiq"
+      },
+      "album": {
+        "title": "Gangnam Style (Prince Kaybee Remix)"
+      }
+    },
+    {
+      "id": 1498498812,
+      "title": "Gwinya Lam (feat. Snenaah \u0026 Sino Msolo)",
+      "duration": 416,
+      "rank": 167661,
+      "artist": {
+        "name": "Mas Musiq"
+      },
+      "album": {
+        "title": "Auti 'eSharp"
+      }
+    },
+    {
+      "id": 2222751257,
+      "title": "Sim Sima (feat. Focalistic \u0026 DBN Gogo)",
+      "duration": 367,
+      "rank": 63851,
+      "artist": {
+        "name": "Mas Musiq"
+      },
+      "album": {
+        "title": "Mambisa II"
+      }
+    },
+    {
+      "id": 2222751227,
+      "title": "Joni (feat. Madumane, Daliwonga, Vyno Miller, Kabza De Small \u0026 Myztro)",
+      "duration": 400,
+      "rank": 64185,
+      "artist": {
+        "name": "Mas Musiq"
+      },
+      "album": {
+        "title": "Mambisa II"
+      }
+    },
+    {
+      "id": 1474822432,
+      "title": "Rata",
+      "duration": 412,
+      "rank": 47348,
+      "artist": {
+        "name": "Aymos"
+      },
+      "album": {
+        "title": "Yimi Lo"
+      }
+    },
+    {
+      "id": 2882820542,
+      "title": "Amabhoza",
+      "duration": 402,
+      "rank": 301770,
+      "artist": {
+        "name": "Aymos"
+      },
+      "album": {
+        "title": "Impilo"
+      }
+    },
+    {
+      "id": 3349849171,
+      "title": "iMali yami (feat. DBN Gogo, Xolani Guitars \u0026 Lawd Weezy)",
+      "duration": 447,
+      "rank": 118505,
+      "artist": {
+        "name": "Mas Musiq"
+      },
+      "album": {
+        "title": "Bas'tholile"
+      }
+    },
+    {
+      "id": 2979347891,
+      "title": "Amalanga (feat. TO Starquality, Chley \u0026 Kabza De Small)",
+      "duration": 385,
+      "rank": 223162,
+      "artist": {
+        "name": "Mas Musiq"
+      },
+      "album": {
+        "title": "Lane Yam"
+      }
+    },
+    {
+      "id": 1498498822,
+      "title": "Kumnandi ebusuku (feat. TO Starquality \u0026 Madumane)",
+      "duration": 502,
+      "rank": 68244,
+      "artist": {
+        "name": "Mas Musiq"
+      },
+      "album": {
+        "title": "Auti 'eSharp"
+      }
+    },
+    {
+      "id": 930230802,
+      "title": "Falling For You",
+      "duration": 382,
+      "rank": 132508,
+      "artist": {
+        "name": "Mas Musiq"
+      },
+      "album": {
+        "title": "Shonamalanga (EP)"
+      }
+    },
+    {
+      "id": 3832697101,
+      "title": "Isegazini (feat. Thatohatsi \u0026 Sino Msolo)",
+      "duration": 413,
+      "rank": 47570,
+      "artist": {
+        "name": "Mas Musiq"
+      },
+      "album": {
+        "title": "Uju"
+      }
+    },
+    {
+      "id": 930230812,
+      "title": "Ub'Ukhona (feat. Shasha)",
+      "duration": 424,
+      "rank": 116888,
+      "artist": {
+        "name": "Mas Musiq"
+      },
+      "album": {
+        "title": "Shonamalanga (EP)"
+      }
+    },
+    {
+      "id": 2205752507,
+      "title": "Nini Nannini (feat. Daliwonga \u0026 Howard Gomba)",
+      "duration": 403,
+      "rank": 124330,
+      "artist": {
+        "name": "Mas Musiq"
+      },
+      "album": {
+        "title": "NINI na NINI"
+      }
+    },
+    {
+      "id": 1498498782,
+      "title": "Inhliziyo (feat. Babalwa M)",
+      "duration": 385,
+      "rank": 204673,
+      "artist": {
+        "name": "Mas Musiq"
+      },
+      "album": {
+        "title": "Auti 'eSharp"
+      }
+    },
+    {
+      "id": 3134036231,
+      "title": "The Road is Long",
+      "duration": 449,
+      "rank": 112833,
+      "artist": {
+        "name": "Thakzin"
+      },
+      "album": {
+        "title": "The Road is Long"
+      }
+    },
+    {
+      "id": 1498498862,
+      "title": "Sengizwile (feat. Aymos \u0026 Young Stunna)",
+      "duration": 420,
+      "rank": 309830,
+      "artist": {
+        "name": "Mas Musiq"
+      },
+      "album": {
+        "title": "Auti 'eSharp"
+      }
+    },
+    {
+      "id": 2221220717,
+      "title": "Zaka (feat. Aymos, DJ Maphorisa \u0026 Kabza De Small)",
+      "duration": 386,
+      "rank": 183086,
+      "artist": {
+        "name": "Mas Musiq"
+      },
+      "album": {
+        "title": "Mambisa"
+      }
+    },
+    {
+      "id": 2205726617,
+      "title": "Gangnam Style (feat. DJ Maphorisa \u0026 Kabza De Small)",
+      "duration": 350,
+      "rank": 221139,
+      "artist": {
+        "name": "Mas Musiq"
+      },
+      "album": {
+        "title": "Gangnam Style (feat. DJ Maphorisa \u0026 Kabza De Small)"
+      }
+    },
+    {
+      "id": 2205752537,
+      "title": "Ekhaya (feat. Aymos \u0026 Kelvin Momo)",
+      "duration": 480,
+      "rank": 38956,
+      "artist": {
+        "name": "Mas Musiq"
+      },
+      "album": {
+        "title": "NINI na NINI"
+      }
+    },
+    {
+      "id": 2221220767,
+      "title": "Emazulwini (feat. Nomcebo)",
+      "duration": 454,
+      "rank": 91279,
+      "artist": {
+        "name": "Mas Musiq"
+      },
+      "album": {
+        "title": "Mambisa"
+      }
+    },
+    {
+      "id": 3832697131,
+      "title": "Ziyawa (feat. Scotts Maphuma, Stixx \u0026 Lawd Weezy)",
+      "duration": 520,
+      "rank": 30249,
+      "artist": {
+        "name": "Mas Musiq"
+      },
+      "album": {
+        "title": "Uju"
+      }
+    },
+    {
+      "id": 2906695921,
+      "title": "Sebenzela (feat. Eemoh \u0026 DJ Maphorisa)",
+      "duration": 601,
+      "rank": 73536,
+      "artist": {
+        "name": "Nia Pearl"
+      },
+      "album": {
+        "title": "Nia Lo"
+      }
+    },
+    {
+      "id": 2222751247,
+      "title": "Wami (feat. Nia Pearl)",
+      "duration": 379,
+      "rank": 92700,
+      "artist": {
+        "name": "Mas Musiq"
+      },
+      "album": {
+        "title": "Mambisa II"
+      }
+    },
+    {
+      "id": 3349849151,
+      "title": "Woza (feat. Eemoh, Dj Maphorisa \u0026 Lawd Weezy)",
+      "duration": 367,
+      "rank": 107130,
+      "artist": {
+        "name": "Mas Musiq"
+      },
+      "album": {
+        "title": "Bas'tholile"
+      }
+    },
+    {
+      "id": 2134131417,
+      "title": "10 Kilometres",
+      "duration": 414,
+      "rank": 141319,
+      "artist": {
+        "name": "DaliWonga"
+      },
+      "album": {
+        "title": "10 Kilometres"
+      }
+    },
+    {
+      "id": 2222751307,
+      "title": "Emgroovini (feat. Nicole Elocin, Mlindo The Vocalist \u0026 Tyler ICU)",
+      "duration": 435,
+      "rank": 47189,
+      "artist": {
+        "name": "Mas Musiq"
+      },
+      "album": {
+        "title": "Mambisa II"
+      }
+    },
+    {
+      "id": 3349849131,
+      "title": "Nonchalant",
+      "duration": 429,
+      "rank": 271674,
+      "artist": {
+        "name": "Mas Musiq"
+      },
+      "album": {
+        "title": "Bas'tholile"
+      }
+    },
+    {
+      "id": 2979347871,
+      "title": "Uzobuya (feat. Acatears \u0026 Lawd Weezy)",
+      "duration": 382,
+      "rank": 86759,
+      "artist": {
+        "name": "Mas Musiq"
+      },
+      "album": {
+        "title": "Lane Yam"
+      }
+    },
+    {
+      "id": 3349849161,
+      "title": "As'galavante",
+      "duration": 409,
+      "rank": 175128,
+      "artist": {
+        "name": "Mas Musiq"
+      },
+      "album": {
+        "title": "Bas'tholile"
+      }
+    },
+    {
+      "id": 1498498872,
+      "title": "I'm Real (feat. Nia Pearl \u0026 Soa Mattrix)",
+      "duration": 478,
+      "rank": 135846,
+      "artist": {
+        "name": "Mas Musiq"
+      },
+      "album": {
+        "title": "Auti 'eSharp"
+      }
+    },
+    {
+      "id": 3695744742,
+      "title": "Gama Lami (feat. Lawd Weezy, Vyno Miller \u0026 Xolani Guitars)",
+      "duration": 391,
+      "rank": 204924,
+      "artist": {
+        "name": "Mas Musiq"
+      },
+      "album": {
+        "title": "Gama Lami (feat. Lawd Weezy, Vyno Miller \u0026 Xolani Guitars)"
+      }
+    },
+    {
+      "id": 1498498852,
+      "title": "Nguwe (feat. Daliwonga, Sir Trill \u0026 Major League)",
+      "duration": 368,
+      "rank": 118361,
+      "artist": {
+        "name": "Mas Musiq"
+      },
+      "album": {
+        "title": "Auti 'eSharp"
+      }
+    },
+    {
+      "id": 930230792,
+      "title": "Bambelela (feat. DJ Maphorisa \u0026 Kabza De Small)",
+      "duration": 393,
+      "rank": 118723,
+      "artist": {
+        "name": "Mas Musiq"
+      },
+      "album": {
+        "title": "Shonamalanga (EP)"
+      }
+    },
+    {
+      "id": 2221220787,
+      "title": "Soweto Baby (feat. Wizkid \u0026 Buckz) (Mas Musiq Remix)",
+      "duration": 434,
+      "rank": 63592,
+      "artist": {
+        "name": "Mas Musiq"
+      },
+      "album": {
+        "title": "Mambisa"
+      }
+    },
+    {
+      "id": 4089534121,
+      "title": "Phata Phata",
+      "duration": 411,
+      "rank": 31469,
+      "artist": {
+        "name": "Chle"
+      },
+      "album": {
+        "title": "Phata Phata"
+      }
+    },
+    {
+      "id": 930230762,
+      "title": "Shonamalanga (feat. Myztro)",
+      "duration": 441,
+      "rank": 36346,
+      "artist": {
+        "name": "Mas Musiq"
+      },
+      "album": {
+        "title": "Shonamalanga (EP)"
+      }
+    },
+    {
+      "id": 2205752527,
+      "title": "Mas'thokoze (feat. Sino Msolo \u0026 Jay Sax)",
+      "duration": 471,
+      "rank": 95652,
+      "artist": {
+        "name": "Mas Musiq"
+      },
+      "album": {
+        "title": "NINI na NINI"
+      }
+    },
+    {
+      "id": 2205752497,
+      "title": "Ama Wishi Wishi (feat. Aymos, Leon Lee \u0026 Howard Gomba)",
+      "duration": 351,
+      "rank": 105584,
+      "artist": {
+        "name": "Mas Musiq"
+      },
+      "album": {
+        "title": "NINI na NINI"
+      }
+    },
+    {
+      "id": 2979087131,
+      "title": "Ubuhle Bakho (feat. Thuli P)",
+      "duration": 428,
+      "rank": 110100,
+      "artist": {
+        "name": "Mas Musiq"
+      },
+      "album": {
+        "title": "Ubuhle Bakho (feat. Thuli P)"
+      }
+    },
+    {
+      "id": 2205752557,
+      "title": "Nguye Lo (feat. Ami Faku)",
+      "duration": 351,
+      "rank": 41578,
+      "artist": {
+        "name": "Mas Musiq"
+      },
+      "album": {
+        "title": "NINI na NINI"
+      }
+    },
+    {
+      "id": 3349849181,
+      "title": "Macala Wami (feat. Aymos)",
+      "duration": 399,
+      "rank": 77368,
+      "artist": {
+        "name": "Mas Musiq"
+      },
+      "album": {
+        "title": "Bas'tholile"
+      }
+    },
+    {
+      "id": 2205752547,
+      "title": "Snqanda Mathe (feat. DJ Maphorisa \u0026 Kabza De Small)",
+      "duration": 424,
+      "rank": 64726,
+      "artist": {
+        "name": "Mas Musiq"
+      },
+      "album": {
+        "title": "NINI na NINI"
+      }
+    },
+    {
+      "id": 2205752587,
+      "title": "Sbali (feat. TO Starquality, Xolani Guitar \u0026 Major League DJz)",
+      "duration": 400,
+      "rank": 54369,
+      "artist": {
+        "name": "Mas Musiq"
+      },
+      "album": {
+        "title": "NINI na NINI"
+      }
+    },
+    {
+      "id": 3832697111,
+      "title": "Icilongo (feat. Rory Diamondz \u0026 Yung Silly Coon)",
+      "duration": 433,
+      "rank": 38591,
+      "artist": {
+        "name": "Mas Musiq"
+      },
+      "album": {
+        "title": "Uju"
+      }
+    },
+    {
+      "id": 4204641312,
+      "title": "Ubuhle Bakho (Noise Reshuffle)",
+      "duration": 421,
+      "rank": 62801,
+      "artist": {
+        "name": "De Mthuda"
+      },
+      "album": {
+        "title": "Noise"
+      }
+    },
+    {
+      "id": 2205752607,
+      "title": "Ngwonile (feat. Howard Gomba \u0026 Vyno Miller)",
+      "duration": 367,
+      "rank": 32069,
+      "artist": {
+        "name": "Mas Musiq"
+      },
+      "album": {
+        "title": "NINI na NINI"
+      }
+    }
+  ]
+}

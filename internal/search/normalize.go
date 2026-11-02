@@ -2,6 +2,7 @@ package search
 
 import (
 	"regexp"
+	"slices"
 	"strings"
 	"unicode"
 
@@ -19,7 +20,11 @@ type Query struct {
 // Multi-word entries match as consecutive tokens. Add new variant words here only.
 var variantWords = []string{
 	"live", "remix", "cover", "acoustic", "karaoke", "sped up", "slowed", "nightcore", "instrumental",
+	"demo", "unplugged",
 }
+
+// variantAliases map a variant word to the one it implies: an unplugged session is live.
+var variantAliases = map[string]string{"unplugged": "live"}
 
 // droppedGTail matches a g-dropped "-in'" word ending, so "believin'" reads as "believing".
 var droppedGTail = regexp.MustCompile(`(\pL)in['’]($|[^\pL\pN])`)
@@ -73,6 +78,12 @@ func DetectVariants(tokens []string) []string {
 	var found []string
 	for _, v := range variantWords {
 		if containsPhrase(tokens, strings.Fields(v)) {
+			if a, ok := variantAliases[v]; ok {
+				v = a
+			}
+			if slices.Contains(found, v) {
+				continue
+			}
 			found = append(found, v)
 		}
 	}

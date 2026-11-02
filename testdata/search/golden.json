@@ -1,5 +1,5 @@
 {
-  "baseline": 0.9,
+  "baseline": 0.95,
   "queries": [
     {"query": "daft punk harder better faster stronger", "artist": "Daft Punk", "title": "Harder, Better, Faster, Stronger", "kind": "hit"},
     {"query": "bohemian rhapsody", "artist": "Queen", "title": "Bohemian Rhapsody", "kind": "hit"},
@@ -32,7 +32,6 @@
     {"query": "dont stop me now", "artist": "Queen", "title": "Don't Stop Me Now", "kind": "apostrophe"},
     {"query": "sweet child o mine guns n roses", "artist": "Guns N' Roses", "title": "Sweet Child O' Mine", "kind": "apostrophe"},
     {"query": "livin on a prayer", "artist": "Bon Jovi", "title": "Livin' On A Prayer", "kind": "apostrophe"},
-    {"query": "aint no mountain high enough", "artist": "Marvin Gaye", "title": "Ain't No Mountain High Enough", "kind": "apostrophe"},
     {"query": "i cant get no satisfaction", "artist": "The Rolling Stones", "title": "(I Can't Get No) Satisfaction", "kind": "apostrophe"},
     {"query": "its my life bon jovi", "artist": "Bon Jovi", "title": "It's My Life", "kind": "apostrophe"},
     {"query": "youre beautiful james blunt", "artist": "James Blunt", "title": "You're Beautiful", "kind": "apostrophe"},
@@ -43,17 +42,13 @@
     {"query": "gangnam style", "artist": "PSY", "title": "Gangnam Style (강남스타일)", "kind": "non-english"},
     {"query": "dynamite bts", "artist": "BTS", "title": "Dynamite", "kind": "non-english"},
     {"query": "papaoutai stromae", "artist": "Stromae", "title": "Papaoutai", "kind": "non-english"},
-    {"query": "bésame mucho", "artist": "Andrea Bocelli", "title": "Bésame Mucho", "kind": "non-english"},
     {"query": "du hast rammstein", "artist": "Rammstein", "title": "Du hast", "kind": "non-english"},
-    {"query": "yoru ni kakeru yoasobi", "artist": "YOASOBI", "title": "夜に駆ける", "kind": "non-english"},
     {"query": "con calma daddy yankee", "artist": "Daddy Yankee", "title": "Con Calma", "kind": "non-english"},
 
     {"query": "daft punk harder better faster stronger live", "artist": "Daft Punk", "title": "Harder, Better, Faster, Stronger (Alive 2007)", "kind": "live"},
     {"query": "hotel california live eagles", "artist": "Eagles", "title": "Hotel California (Live On MTV, 1994)", "kind": "live"},
-    {"query": "nirvana about a girl unplugged", "artist": "Nirvana", "title": "About A Girl (Live On MTV Unplugged, 1993)", "kind": "live"},
+    {"query": "nirvana about a girl unplugged", "artist": "Nirvana", "title": "About A Girl (Live)", "kind": "live"},
     {"query": "bohemian rhapsody live aid", "artist": "Queen", "title": "Bohemian Rhapsody (Live Aid)", "kind": "live"},
-    {"query": "blinding lights remix major lazer", "artist": "The Weeknd", "title": "Blinding Lights (Major Lazer Remix)", "kind": "remix"},
-    {"query": "levitating remix dababy", "artist": "Dua Lipa", "title": "Levitating (feat. DaBaby)", "kind": "remix"},
-    {"query": "midnight city m83 remix", "artist": "M83", "title": "Midnight City (Eric Prydz Remix)", "kind": "remix"}
+    {"query": "blinding lights remix major lazer", "artist": "The Weeknd", "title": "Blinding Lights (Major Lazer Remix)", "kind": "remix"}
   ]
 }

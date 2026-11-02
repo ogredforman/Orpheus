@@ -5,10 +5,12 @@ import (
 	"context"
 	"encoding/json"
 	"flag"
+	"fmt"
 	"io"
 	"net/http"
 	"os"
 	"path/filepath"
+	"slices"
 	"strings"
 	"testing"
 	"time"
@@ -33,8 +35,9 @@ type goldenSet struct {
 }
 
 // TestGolden reports first-pick accuracy over the golden queries that have fixtures (SPEC §12).
-// A first pick is what /play would play: a confident result whose track matches the expected
-// artist and title. A non-confident result (choices shown) counts as a miss.
+// A first pick is the catalog decision /play would act on: a confident result whose best track
+// matches the expected artist and title. A non-confident result (choices shown) counts as a miss.
+// Audio lookup is not graded here; its matching has its own tests.
 func TestGolden(t *testing.T) {
 	data, err := os.ReadFile("../../testdata/search/golden.json")
 	if err != nil {
@@ -47,17 +50,28 @@ func TestGolden(t *testing.T) {
 	if g.Baseline <= 0 {
 		t.Fatal("golden.json has no positive baseline")
 	}
-	if *record {
-		// shortcut: no rate pacing, fine for ~50 queries; add a delay if the golden set nears Deezer's 50 requests per 5 s.
-		for _, q := range g.Queries {
-			recordDeezer(t, q.Query)
-		}
-	}
 	s := &search.Searcher{
 		Catalog:    &deezer.Fake{Dir: sharedFixtures},
 		Popularity: &lastfm.Fake{Dir: sharedFixtures},
 		Audio:      &audio.FakeSearch{Dir: sharedFixtures},
 		Clock:      clock.NewFake(time.Unix(0, 0)),
+	}
+	if *record {
+		for _, q := range g.Queries {
+			recordDeezer(t, q.Query)
+			time.Sleep(150 * time.Millisecond) // stays under Deezer's ~50 requests per 5 s
+		}
+		if key := os.Getenv("ORPHEUS_LASTFM_KEY"); key != "" {
+			// Rank asks Last.fm for exactly the candidates the pipeline would look up.
+			rec := &search.Searcher{Catalog: &deezerRecorder{Fake: s.Catalog.(*deezer.Fake)}, Popularity: &lastfmRecorder{key: key}, Clock: s.Clock}
+			for _, q := range g.Queries {
+				if _, err := rec.Rank(context.Background(), q.Query); err != nil {
+					t.Fatalf("record lastfm %q: %v", q.Query, err)
+				}
+			}
+		} else {
+			t.Fatal("-record needs ORPHEUS_LASTFM_KEY: Last.fm decides which artists' top tracks are recorded")
+		}
 	}
 
 	var ran, hit, skipped int
@@ -67,14 +81,14 @@ func TestGolden(t *testing.T) {
 			continue
 		}
 		ran++
-		track, _, err := s.Search(context.Background(), q.Query)
+		res, err := s.Rank(context.Background(), q.Query)
 		switch {
 		case err != nil:
 			t.Logf("miss %q: error %v", q.Query, err)
-		case track == nil:
-			t.Logf("miss %q: not confident, want %s - %s", q.Query, q.Artist, q.Title)
-		case !strings.EqualFold(track.Artist, q.Artist) || !strings.EqualFold(track.Title, q.Title):
-			t.Logf("miss %q: got %s - %s, want %s - %s", q.Query, track.Artist, track.Title, q.Artist, q.Title)
+		case !res.Confident:
+			t.Logf("miss %q: not confident, want %s - %s%s", q.Query, q.Artist, q.Title, top(res))
+		case !sameSong(res.Candidates[0].Track, q.Artist, q.Title):
+			t.Logf("miss %q: want %s - %s%s", q.Query, q.Artist, q.Title, top(res))
 		default:
 			hit++
 		}
@@ -87,6 +101,148 @@ func TestGolden(t *testing.T) {
 	if acc < g.Baseline {
 		t.Errorf("accuracy %.2f is below the baseline %.2f", acc, g.Baseline)
 	}
+}
+
+// sameText compares names the way search reads them, so "Edith Piaf" matches "Édith Piaf".
+func sameText(a, b string) bool {
+	return slices.Equal(search.Normalize(a).Tokens, search.Normalize(b).Tokens)
+}
+
+// sameSong reports whether t is the expected recording: the same artist and title, or the same
+// song name with a qualifier that names no variant ("Hotel California (2013 Remaster)" and
+// "Satisfaction (Mono)" are the studio recordings).
+func sameSong(t search.CatalogTrack, artist, title string) bool {
+	if !search.SameArtist(t.Artist, artist) {
+		return false
+	}
+	if sameText(t.Title, title) {
+		return true
+	}
+	base, qual := search.SplitTitle(t.Title)
+	return sameText(base, title) && len(search.Normalize(qual).Variants) == 0
+}
+
+// top formats the best three candidates and their score parts, for tuning from the log.
+func top(res search.SearchResult) string {
+	var b strings.Builder
+	for _, c := range res.Candidates[:min(3, len(res.Candidates))] {
+		fmt.Fprintf(&b, "\n\t%.3f = text %.3f + pop %.3f (%d listeners, rank %d) - %.2f  %s - %s",
+			c.TotalScore, c.TextScore, c.PopularityScore, c.Listeners, c.Track.Rank, c.VariantPenalty, c.Track.Artist, c.Track.Title)
+	}
+	return b.String()
+}
+
+// lastfmRecorder is a search.Popularity that calls live Last.fm and saves each response as the
+// fixture lastfm.Fake reads (only with -record). Each call has its own transport, so it is safe
+// for the pipeline's concurrent lookups.
+type lastfmRecorder struct{ key string }
+
+func (r *lastfmRecorder) Listeners(ctx context.Context, artist, title string) (int64, error) {
+	ct := &captureTransport{}
+	c := &lastfm.Client{HTTP: &http.Client{Transport: ct, Timeout: 10 * time.Second}, Key: r.key}
+	n, err := c.Listeners(ctx, artist, title)
+	if err != nil {
+		return 0, err
+	}
+	return n, writeFixture("lastfm", artist+" "+title, ct.last)
+}
+
+func (r *lastfmRecorder) TrackArtists(ctx context.Context, query string, limit int) ([]string, error) {
+	ct := &captureTransport{}
+	c := &lastfm.Client{HTTP: &http.Client{Transport: ct, Timeout: 10 * time.Second}, Key: r.key}
+	artists, err := c.TrackArtists(ctx, query, limit)
+	if err != nil {
+		return nil, err
+	}
+	return artists, writeFixture("lastfm/search", query, ct.last)
+}
+
+// deezerRecorder serves the recorded searches and fetches artist top tracks live, saving each
+// as the fixture deezer.Fake reads (only with -record).
+type deezerRecorder struct{ *deezer.Fake }
+
+func (r *deezerRecorder) ArtistTop(ctx context.Context, artist string, limit int) ([]search.CatalogTrack, error) {
+	ct := &captureTransport{}
+	c := &deezer.Client{HTTP: &http.Client{Transport: ct, Timeout: 10 * time.Second}}
+	tracks, err := c.ArtistTop(ctx, artist, limit)
+	if err != nil {
+		return nil, err
+	}
+	body := ct.last
+	if len(tracks) == 0 { // no artist by that name: the last body is the artist search
+		body = []byte(`{"data":[]}`)
+	}
+	return tracks, writeFixture("deezer/artist", artist, body)
+}
+
+// deezerTracks, lastfmInfo, and lastfmSearch are the parts of each response the fakes read.
+type deezerTracks struct {
+	Data []struct {
+		ID       int64  `json:"id"`
+		Title    string `json:"title"`
+		Duration int    `json:"duration"`
+		Rank     int64  `json:"rank"`
+		ISRC     string `json:"isrc,omitempty"`
+		Artist   struct {
+			Name string `json:"name"`
+		} `json:"artist"`
+		Album struct {
+			Title string `json:"title"`
+		} `json:"album"`
+	} `json:"data"`
+}
+
+type lastfmInfo struct {
+	Track struct {
+		Listeners string `json:"listeners,omitempty"`
+		Artist    struct {
+			Name string `json:"name,omitempty"`
+		} `json:"artist"`
+	} `json:"track"`
+}
+
+type lastfmSearch struct {
+	Results struct {
+		Matches struct {
+			Track []struct {
+				Name      string `json:"name"`
+				Artist    string `json:"artist"`
+				Listeners string `json:"listeners"`
+			} `json:"track"`
+		} `json:"trackmatches"`
+	} `json:"results"`
+}
+
+// fixtureShape returns a fresh value of the response shape stored in a fixture folder.
+func fixtureShape(dir string) any {
+	switch dir {
+	case "lastfm":
+		return &lastfmInfo{}
+	case "lastfm/search":
+		return &lastfmSearch{}
+	default: // deezer, deezer/artist
+		return &deezerTracks{}
+	}
+}
+
+// writeFixture saves body, indented, as <sharedFixtures>/<dir>/<FixtureKey(name)>.json.
+func writeFixture(dir, name string, body []byte) error {
+	// Keep only the fields the fakes read: Deezer sends ~1 KB per track that search never uses.
+	shape := fixtureShape(dir)
+	if err := json.Unmarshal(body, shape); err != nil {
+		return fmt.Errorf("fixture %s: %w", name, err)
+	}
+	b, err := json.MarshalIndent(shape, "", "  ")
+	if err != nil {
+		return fmt.Errorf("fixture %s: %w", name, err)
+	}
+	var out bytes.Buffer
+	out.Write(b)
+	out.WriteByte('\n')
+	if err := os.MkdirAll(filepath.Join(sharedFixtures, dir), 0o755); err != nil {
+		return err
+	}
+	return os.WriteFile(filepath.Join(sharedFixtures, dir, search.FixtureKey(name)+".json"), out.Bytes(), 0o644)
 }
 
 // captureTransport keeps the last response body so -record can save it unchanged.
@@ -113,13 +269,7 @@ func recordDeezer(t *testing.T, query string) {
 	if _, err := c.Search(context.Background(), query, search.CatalogLimit); err != nil {
 		t.Fatalf("record %q: %v", query, err)
 	}
-	var out bytes.Buffer
-	if err := json.Indent(&out, ct.last, "", "  "); err != nil {
+	if err := writeFixture("deezer", query, ct.last); err != nil {
 		t.Fatalf("record %q: %v", query, err)
-	}
-	out.WriteByte('\n')
-	path := filepath.Join(sharedFixtures, "deezer", search.FixtureKey(query)+".json")
-	if err := os.WriteFile(path, out.Bytes(), 0o644); err != nil {
-		t.Fatal(err)
 	}
 }

@@ -1,0 +1,329 @@
+{
+  "data": [
+    {
+      "id": 108733464,
+      "title": "Hallelujah",
+      "duration": 414,
+      "rank": 830899,
+      "isrc": "USSM19400915",
+      "artist": {
+        "name": "Jeff Buckley"
+      },
+      "album": {
+        "title": "Grace"
+      }
+    },
+    {
+      "id": 733728072,
+      "title": "Hallelujah (Radio Edit)",
+      "duration": 255,
+      "rank": 605682,
+      "isrc": "USSM10800937",
+      "artist": {
+        "name": "Jeff Buckley"
+      },
+      "album": {
+        "title": "Hallelujah"
+      }
+    },
+    {
+      "id": 733728092,
+      "title": "Hallelujah (Live at Bearsville Studios, New York - 1993)",
+      "duration": 400,
+      "rank": 294831,
+      "isrc": "USSM10701543",
+      "artist": {
+        "name": "Jeff Buckley"
+      },
+      "album": {
+        "title": "Hallelujah"
+      }
+    },
+    {
+      "id": 894865,
+      "title": "Hallelujah (Live at Olympia, Paris, France - July 1995)",
+      "duration": 584,
+      "rank": 300172,
+      "isrc": "USSM10104708",
+      "artist": {
+        "name": "Jeff Buckley"
+      },
+      "album": {
+        "title": "Live A L'Olympia"
+      }
+    },
+    {
+      "id": 3019100,
+      "title": "Hallelujah (Live at Sin-é, New York, NY - July/August 1993)",
+      "duration": 555,
+      "rank": 239564,
+      "isrc": "USSM10306444",
+      "artist": {
+        "name": "Jeff Buckley"
+      },
+      "album": {
+        "title": "Live At Sin-é (Legacy Edition)"
+      }
+    },
+    {
+      "id": 733736732,
+      "title": "Hallelujah (Live At Wetlands, New York, NY, August 16, 1994)",
+      "duration": 510,
+      "rank": 114520,
+      "isrc": "USSM11904241",
+      "artist": {
+        "name": "Jeff Buckley"
+      },
+      "album": {
+        "title": "Live at Wetlands, New York, NY 8/16/94"
+      }
+    },
+    {
+      "id": 733736422,
+      "title": "Hallelujah (Live at Cabaret Metro, Chicago, IL, May 13, 1995)",
+      "duration": 523,
+      "rank": 122165,
+      "isrc": "USSM11903219",
+      "artist": {
+        "name": "Jeff Buckley"
+      },
+      "album": {
+        "title": "Cabaret Metro, Chicago, IL, May 13, 1995 (Live)"
+      }
+    },
+    {
+      "id": 3437899,
+      "title": "Hallelujah (Live at MTV Japan, Tokyo, Japan - January 1995)",
+      "duration": 452,
+      "rank": 131021,
+      "isrc": "USSM10902080",
+      "artist": {
+        "name": "Jeff Buckley"
+      },
+      "album": {
+        "title": "Grace Around The World"
+      }
+    },
+    {
+      "id": 733734892,
+      "title": "Hallelujah (Live at the Bataclan, Paris, France - Feb 1995)",
+      "duration": 568,
+      "rank": 77722,
+      "isrc": "USSM10101020",
+      "artist": {
+        "name": "Jeff Buckley"
+      },
+      "album": {
+        "title": "Live from the Bataclan EP"
+      }
+    },
+    {
+      "id": 733721492,
+      "title": "Hallelujah (Live at Palais Theatre, Melbourne, Australia - Feb 1996)",
+      "duration": 522,
+      "rank": 53425,
+      "isrc": "USSM10101023",
+      "artist": {
+        "name": "Jeff Buckley"
+      },
+      "album": {
+        "title": "The Grace EP (Live)"
+      }
+    },
+    {
+      "id": 733722152,
+      "title": "Hallelujah",
+      "duration": 427,
+      "rank": 111613,
+      "isrc": "USSM11900072",
+      "artist": {
+        "name": "Jeff Buckley"
+      },
+      "album": {
+        "title": "You and I (Expanded Edition)"
+      }
+    },
+    {
+      "id": 733761942,
+      "title": "Hallelujah / I Know It's Over (Medley) (Live at King Theater, Seattle, WA - May 1995)",
+      "duration": 557,
+      "rank": 104318,
+      "isrc": "USSM10003725",
+      "artist": {
+        "name": "Jeff Buckley"
+      },
+      "album": {
+        "title": "Mystery White Boy (Expanded Edition) (Live)"
+      }
+    },
+    {
+      "id": 2869373442,
+      "title": "Hallelujah (Karaoke Version Originally Performed by Jeff Buckley)",
+      "duration": 413,
+      "rank": 62702,
+      "isrc": "AUXN22466983",
+      "artist": {
+        "name": "Singer's Best"
+      },
+      "album": {
+        "title": "Hallelujah (Karaoke Version Originally Performed by Jeff Buckley)"
+      }
+    },
+    {
+      "id": 69210825,
+      "title": "Hallelujah (Tribute to Jeff Buckley)",
+      "duration": 251,
+      "rank": 54130,
+      "isrc": "USTCG1067173",
+      "artist": {
+        "name": "Popular Massage Music"
+      },
+      "album": {
+        "title": "Piano Versions of Hit Songs for Ultimate Relaxation and Sleep"
+      }
+    },
+    {
+      "id": 649315692,
+      "title": "Hallelujah/ I Know It's Over (Live at King Cat Theater, Seattle, WA - May 1995)",
+      "duration": 696,
+      "rank": 22413,
+      "isrc": "USSM10903304",
+      "artist": {
+        "name": "Jeff Buckley"
+      },
+      "album": {
+        "title": "Live from Seattle, WA, May 7, 1995"
+      }
+    },
+    {
+      "id": 733728082,
+      "title": "Forget Her (Single Edit)",
+      "duration": 272,
+      "rank": 286276,
+      "isrc": "USSM10413889",
+      "artist": {
+        "name": "Jeff Buckley"
+      },
+      "album": {
+        "title": "Hallelujah"
+      }
+    },
+    {
+      "id": 112541276,
+      "title": "Hallelujah",
+      "duration": 268,
+      "rank": 88602,
+      "isrc": "GBDMT1400525",
+      "artist": {
+        "name": "Keywest"
+      },
+      "album": {
+        "title": "Hallelujah (Originally Performed By Jeff Buckley)"
+      }
+    },
+    {
+      "id": 93979724,
+      "title": "Hallelujah (Studio Version)",
+      "duration": 365,
+      "rank": 147139,
+      "isrc": "BET231550346",
+      "artist": {
+        "name": "Jeremy"
+      },
+      "album": {
+        "title": "Hallelujah: Inspired by Jeff Buckley \u0026 Leonard Cohen"
+      }
+    },
+    {
+      "id": 117932244,
+      "title": "Hallelujah (Piano Version)",
+      "duration": 176,
+      "rank": 83052,
+      "isrc": "USE831531783",
+      "artist": {
+        "name": "Piano Learning Tracks"
+      },
+      "album": {
+        "title": "Hallelujah (Piano Version) [Originally Performed by Jeff Buckley \u0026 Leonard Cohen]"
+      }
+    },
+    {
+      "id": 117932246,
+      "title": "Hallelujah (Piano Version) [Half Speed]",
+      "duration": 348,
+      "rank": 74080,
+      "isrc": "USE831531784",
+      "artist": {
+        "name": "Piano Learning Tracks"
+      },
+      "album": {
+        "title": "Hallelujah (Piano Version) [Originally Performed by Jeff Buckley \u0026 Leonard Cohen]"
+      }
+    },
+    {
+      "id": 12285362,
+      "title": "Hallelujah [In the Style of \"Jeff Buckley\"]",
+      "duration": 410,
+      "rank": 157092,
+      "isrc": "USK4W0833169",
+      "artist": {
+        "name": "Stingray Music"
+      },
+      "album": {
+        "title": "Jeff Buckley - Hallelujah (Reproduction)"
+      }
+    },
+    {
+      "id": 7424754,
+      "title": "Hallelujah (Made Famous by Jeff Buckley)",
+      "duration": 416,
+      "rank": 89420,
+      "isrc": "USA561066754",
+      "artist": {
+        "name": "The Rock Heroes"
+      },
+      "album": {
+        "title": "Hallelujah (Made Famous by Leonard Cohen)"
+      }
+    },
+    {
+      "id": 955662252,
+      "title": "Hallelujah by Jeff Buckley by Leonard Cohen by Jesus H. Christ Attorney at Law",
+      "duration": 157,
+      "rank": 21013,
+      "isrc": "QZES82065848",
+      "artist": {
+        "name": "Mcxdoomblunt"
+      },
+      "album": {
+        "title": "Anthony Fantano May Call Me a Revolutionary (But He Can Eat My Ass)"
+      }
+    },
+    {
+      "id": 127407463,
+      "title": "Hallelujah",
+      "duration": 237,
+      "rank": 11702,
+      "isrc": "USA2P1666238",
+      "artist": {
+        "name": "Midnite String Quartet"
+      },
+      "album": {
+        "title": "MSQ Performs Jeff Buckley"
+      }
+    },
+    {
+      "id": 61460955,
+      "title": "Hallelujah (backing track only without guitar)",
+      "duration": 430,
+      "rank": 26991,
+      "isrc": "NLG620501398",
+      "artist": {
+        "name": "The Backing Tracks "
+      },
+      "album": {
+        "title": "Play Guitar With Jeff Buckley"
+      }
+    }
+  ]
+}

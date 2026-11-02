@@ -1,0 +1,238 @@
+{
+  "data": [
+    {
+      "id": 4091936771,
+      "title": "Bohemian Rhapsody (Live Aid)",
+      "duration": 148,
+      "rank": 590497,
+      "isrc": "GBUM71805979",
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Bohemian Rhapsody (The Original Soundtrack)"
+      }
+    },
+    {
+      "id": 4091936801,
+      "title": "Hammer To Fall (Live Aid)",
+      "duration": 244,
+      "rank": 505736,
+      "isrc": "GBUM71805984",
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Bohemian Rhapsody (The Original Soundtrack)"
+      }
+    },
+    {
+      "id": 4091936781,
+      "title": "Radio Ga Ga (Live Aid)",
+      "duration": 246,
+      "rank": 627770,
+      "isrc": "GBUM71805980",
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Bohemian Rhapsody (The Original Soundtrack)"
+      }
+    },
+    {
+      "id": 4091936791,
+      "title": "Ay-Oh (Live Aid)",
+      "duration": 41,
+      "rank": 462096,
+      "isrc": "GBUM71805981",
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Bohemian Rhapsody (The Original Soundtrack)"
+      }
+    },
+    {
+      "id": 2876112642,
+      "title": "Bohemian Rhapsody / Radio Gaga (Live at Live Aid, Wembley Stadium, 13th July 1985)",
+      "duration": 390,
+      "rank": 184820,
+      "isrc": "UK6821836636",
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Live Aid (Live, 13th July 1985)"
+      }
+    },
+    {
+      "id": 3343921431,
+      "title": "Bohemian Rhapsody (From \"Just For One Day - The Live Aid Musical\")",
+      "duration": 208,
+      "rank": 37625,
+      "isrc": "UKW3Z2501429",
+      "artist": {
+        "name": "The Live Aid Musical - Original Cast"
+      },
+      "album": {
+        "title": "Just For One Day - The Live Aid Musical (Original Cast Recording)"
+      }
+    },
+    {
+      "id": 4091936811,
+      "title": "We Are The Champions (Live Aid)",
+      "duration": 237,
+      "rank": 601210,
+      "isrc": "GBUM71805985",
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Bohemian Rhapsody (The Original Soundtrack)"
+      }
+    },
+    {
+      "id": 3025622161,
+      "title": "Bohemian Rhapsody (Live in Ljubljana)",
+      "duration": 357,
+      "rank": 214925,
+      "isrc": "TCAIR2490619",
+      "artist": {
+        "name": "40 Fingers"
+      },
+      "album": {
+        "title": "A Guitar Night (Live in Ljubljana)"
+      }
+    },
+    {
+      "id": 1155696212,
+      "title": "Bohemian Rhapsody (Live)",
+      "duration": 335,
+      "rank": 139139,
+      "isrc": "USX9P2017866",
+      "artist": {
+        "name": "God Save the Queen"
+      },
+      "album": {
+        "title": "Bohemian Rhapsody (Live)"
+      }
+    },
+    {
+      "id": 519061952,
+      "title": "Bohemian Rhapsody (Live)",
+      "duration": 395,
+      "rank": 131514,
+      "isrc": "QZDA51851478",
+      "artist": {
+        "name": "Miguel Montalban"
+      },
+      "album": {
+        "title": "Live and Loud Vienna"
+      }
+    },
+    {
+      "id": 3294788691,
+      "title": "Bohemian Rhapsody (Live)",
+      "duration": 396,
+      "rank": 58906,
+      "isrc": "USDY42527512",
+      "artist": {
+        "name": "God Save the Queen"
+      },
+      "album": {
+        "title": "Live at Luna Park Stadium"
+      }
+    },
+    {
+      "id": 3297452771,
+      "title": "Bohemian Rhapsody (Live)",
+      "duration": 384,
+      "rank": 54991,
+      "isrc": "FR9W12368222",
+      "artist": {
+        "name": "Idle Fingers"
+      },
+      "album": {
+        "title": "Bohemian Rhapsody (Live)"
+      }
+    },
+    {
+      "id": 2875414392,
+      "title": "Bohemian Rhapsody (Live at Wembley 1986 Arrangement) (Karaoke Version Originally Performed by Queen)",
+      "duration": 323,
+      "rank": 120664,
+      "isrc": "AUXN22475345",
+      "artist": {
+        "name": "Singer's Best"
+      },
+      "album": {
+        "title": "Karaoke Version - A Tribute to Queen"
+      }
+    },
+    {
+      "id": 1800903157,
+      "title": "Bohemian Rhapsody (Live Aid)",
+      "duration": 136,
+      "rank": 25553,
+      "isrc": "FR3Z81901470",
+      "artist": {
+        "name": "Heaven is Shining"
+      },
+      "album": {
+        "title": "Bohemian Rhapsody"
+      }
+    },
+    {
+      "id": 1800903267,
+      "title": "Hammer to Fall (Live Aid)",
+      "duration": 250,
+      "rank": 2891,
+      "isrc": "FR3Z81904257",
+      "artist": {
+        "name": "Heaven is Shining"
+      },
+      "album": {
+        "title": "Bohemian Rhapsody"
+      }
+    },
+    {
+      "id": 1800903197,
+      "title": "Crazy Little Thing Called Love (Live Aid)",
+      "duration": 215,
+      "rank": 15312,
+      "isrc": "FR3Z81905102",
+      "artist": {
+        "name": "Heaven is Shining"
+      },
+      "album": {
+        "title": "Bohemian Rhapsody"
+      }
+    },
+    {
+      "id": 2869378702,
+      "title": "Bohemian Rhapsody / Radio Ga Ga (Live Aid Version) (Karaoke Version Originally Performed by Queen)",
+      "duration": 374,
+      "rank": 18226,
+      "isrc": "AUXN22468091",
+      "artist": {
+        "name": "Singer's Best"
+      },
+      "album": {
+        "title": "Bohemian Rhapsody / Radio Ga Ga (Live Aid Version) (Karaoke Version Originally Performed by Queen)"
+      }
+    },
+    {
+      "id": 4145228382,
+      "title": "Bohemian Rhapsody (Live Aid) (By Queen) (Melody Karaoke Version)",
+      "duration": 140,
+      "rank": 100000,
+      "isrc": "KSB012311995",
+      "artist": {
+        "name": "ZZang KARAOKE"
+      },
+      "album": {
+        "title": "ZZang KARAOKE 2024 Old POP Vol.52"
+      }
+    }
+  ]
+}

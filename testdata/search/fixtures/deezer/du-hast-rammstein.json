@@ -1,0 +1,329 @@
+{
+  "data": [
+    {
+      "id": 630595142,
+      "title": "Du hast",
+      "duration": 235,
+      "rank": 838743,
+      "isrc": "DED579704010",
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Sehnsucht"
+      }
+    },
+    {
+      "id": 97411390,
+      "title": "Du Hast - Rammstein",
+      "duration": 234,
+      "rank": 94554,
+      "isrc": "RSA131500401",
+      "artist": {
+        "name": "Viva Vox"
+      },
+      "album": {
+        "title": "Viva Vox"
+      }
+    },
+    {
+      "id": 44278761,
+      "title": "Du hast (Live)",
+      "duration": 267,
+      "rank": 311784,
+      "isrc": "DED579904430",
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Live aus Berlin"
+      }
+    },
+    {
+      "id": 14539458,
+      "title": "Du hast (RMX By Jacob Hellner)",
+      "duration": 403,
+      "rank": 198765,
+      "isrc": "DEUM71103438",
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Made In Germany 1995 - 2011 (Special Edition)"
+      }
+    },
+    {
+      "id": 3813311982,
+      "title": "Du hast (Remix By Clawfinger)",
+      "duration": 324,
+      "rank": 41474,
+      "isrc": "DED579704410",
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Du hast"
+      }
+    },
+    {
+      "id": 3813311962,
+      "title": "Bück dich",
+      "duration": 201,
+      "rank": 34105,
+      "isrc": "DED579704020",
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Du hast"
+      }
+    },
+    {
+      "id": 2269937627,
+      "title": "Spiel mit mir (2023 Mix)",
+      "duration": 287,
+      "rank": 333733,
+      "isrc": "DEUM72300140",
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Du hast / Spiel mit mir (2023 Mix)"
+      }
+    },
+    {
+      "id": 3454468991,
+      "title": "Rammstein / Mein Teil / Du hast",
+      "duration": 251,
+      "rank": 109419,
+      "isrc": "ATR981346435",
+      "artist": {
+        "name": "Mandowar"
+      },
+      "album": {
+        "title": "Grilling in the Name Of"
+      }
+    },
+    {
+      "id": 1502487972,
+      "title": "Du Hast (1998) [8-Bit Rammstein Emulation]",
+      "duration": 161,
+      "rank": 57836,
+      "isrc": "AUXN22198256",
+      "artist": {
+        "name": "8-Bit Arcade"
+      },
+      "album": {
+        "title": "The Ultimate 90's Rock and Grunge Hits"
+      }
+    },
+    {
+      "id": 2031706237,
+      "title": "Du Hast (Rammstein Cover)",
+      "duration": 254,
+      "rank": 32204,
+      "isrc": "DGA062299016",
+      "artist": {
+        "name": "Banjo Metal Nation"
+      },
+      "album": {
+        "title": "Resonator"
+      }
+    },
+    {
+      "id": 2270398847,
+      "title": "Du hast",
+      "duration": 133,
+      "rank": 183876,
+      "isrc": "FR9W12319924",
+      "artist": {
+        "name": "ABÉLARD"
+      },
+      "album": {
+        "title": "Rammstein on Piano"
+      }
+    },
+    {
+      "id": 1899046607,
+      "title": "Du hast",
+      "duration": 245,
+      "rank": 73436,
+      "isrc": "USA2P2240237",
+      "artist": {
+        "name": "Roma Symphony Orchestra"
+      },
+      "album": {
+        "title": "RSO Performs Rammstein"
+      }
+    },
+    {
+      "id": 64836314,
+      "title": "Du Hast",
+      "duration": 283,
+      "rank": 139135,
+      "isrc": "USI4R0701435",
+      "artist": {
+        "name": "J.P. Melen"
+      },
+      "album": {
+        "title": "Battery: A Tribute to Rammstein"
+      }
+    },
+    {
+      "id": 12285337,
+      "title": "Du Hast (English Version) [In the Style of \"Rammstein\"]",
+      "duration": 235,
+      "rank": 118957,
+      "isrc": "USK4W0711767",
+      "artist": {
+        "name": "Stingray Music"
+      },
+      "album": {
+        "title": "Rammstein - Du Hast (English Version) (Reproduction)"
+      }
+    },
+    {
+      "id": 2246075857,
+      "title": "Rammstein-Medley: Mein Herz brennt / Sonne / Du hast / Engel",
+      "duration": 563,
+      "rank": 18795,
+      "isrc": "ATT592300405",
+      "artist": {
+        "name": "IBO - Das Original"
+      },
+      "album": {
+        "title": "Das Beste im Leben"
+      }
+    },
+    {
+      "id": 118506658,
+      "title": "Du hast",
+      "duration": 234,
+      "rank": 1068,
+      "isrc": "USA2P1611397",
+      "artist": {
+        "name": "Music Box Mania"
+      },
+      "album": {
+        "title": "MBM Performs Rammstein"
+      }
+    },
+    {
+      "id": 106922814,
+      "title": "Rammstein (8 Bit Version)",
+      "duration": 268,
+      "rank": 21942,
+      "isrc": "USE830971014",
+      "artist": {
+        "name": "Music Legends"
+      },
+      "album": {
+        "title": "Du hast (8 bit version)"
+      }
+    },
+    {
+      "id": 763898802,
+      "title": "Du Hast (8-Bit Computer Game Version)",
+      "duration": 114,
+      "rank": 15604,
+      "isrc": "AUXN21934959",
+      "artist": {
+        "name": "8-Bit Arcade"
+      },
+      "album": {
+        "title": "The Ultimate Rammstein"
+      }
+    },
+    {
+      "id": 1850194797,
+      "title": "Du hast",
+      "duration": 173,
+      "rank": 18168,
+      "isrc": "USA2P2234550",
+      "artist": {
+        "name": "8-Bit Misfits"
+      },
+      "album": {
+        "title": "Arcade Versions of Rammstein"
+      }
+    },
+    {
+      "id": 4049350511,
+      "title": "Du Hast",
+      "duration": 277,
+      "rank": 42621,
+      "isrc": "QT3EZ2637020",
+      "artist": {
+        "name": "Neo Acoustix"
+      },
+      "album": {
+        "title": "Acoustix Sessions: RAMMSTEIN"
+      }
+    },
+    {
+      "id": 3971925961,
+      "title": "Du Hast (Rammstein cover)",
+      "duration": 109,
+      "rank": 7768,
+      "isrc": "RUAGT2635475",
+      "artist": {
+        "name": "Кирилл Немоляев"
+      },
+      "album": {
+        "title": "Комические куплеты"
+      }
+    },
+    {
+      "id": 104368020,
+      "title": "Du Hast (Karaoke Version) [Originally Performed By Rammstein]",
+      "duration": 116,
+      "rank": 38077,
+      "isrc": "DEKB71443115",
+      "artist": {
+        "name": "Anna Gramm"
+      },
+      "album": {
+        "title": "Anna Gramm - Best Of Rammstein (Karaoke Version)"
+      }
+    },
+    {
+      "id": 2678628402,
+      "title": "Du Hast (Rammstein karaoke)",
+      "duration": 244,
+      "rank": 1457,
+      "isrc": "GBVXC2300046",
+      "artist": {
+        "name": "StudioPop.rocks"
+      },
+      "album": {
+        "title": "Hard Rock Karaoke, Vol. 3"
+      }
+    },
+    {
+      "id": 1455318832,
+      "title": "Du Hast (Rammstein Stylophone Cover)",
+      "duration": 240,
+      "rank": 1070,
+      "isrc": "FRX452102338",
+      "artist": {
+        "name": "maromaro1337"
+      },
+      "album": {
+        "title": "Stylophone Heavy Covers"
+      }
+    },
+    {
+      "id": 118506712,
+      "title": "Du hast",
+      "duration": 235,
+      "rank": 10581,
+      "isrc": "USA2P1611388",
+      "artist": {
+        "name": "Twinkle Twinkle Little Rock Star"
+      },
+      "album": {
+        "title": "Lullaby Versions of Rammstein"
+      }
+    }
+  ]
+}

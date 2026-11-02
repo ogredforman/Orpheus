@@ -1,0 +1,604 @@
+{
+  "data": [
+    {
+      "id": 3786206012,
+      "title": "99 Red Balloons",
+      "duration": 229,
+      "rank": 735051,
+      "artist": {
+        "name": "Nena"
+      },
+      "album": {
+        "title": "99 Luftballons"
+      }
+    },
+    {
+      "id": 7633179,
+      "title": "99 Luftballons",
+      "duration": 236,
+      "rank": 461190,
+      "artist": {
+        "name": "Nena"
+      },
+      "album": {
+        "title": "99 Luftballons [2009]"
+      }
+    },
+    {
+      "id": 2527579841,
+      "title": "Oldschool, Baby (Piano Mix)",
+      "duration": 333,
+      "rank": 493050,
+      "artist": {
+        "name": "WestBam"
+      },
+      "album": {
+        "title": "Oldschool, Baby"
+      }
+    },
+    {
+      "id": 1097645862,
+      "title": "Karawane",
+      "duration": 283,
+      "rank": 243482,
+      "artist": {
+        "name": "Nena"
+      },
+      "album": {
+        "title": "LICHT"
+      }
+    },
+    {
+      "id": 3786035262,
+      "title": "Nur geträumt",
+      "duration": 220,
+      "rank": 574018,
+      "artist": {
+        "name": "Nena"
+      },
+      "album": {
+        "title": "Nena"
+      }
+    },
+    {
+      "id": 1097645842,
+      "title": "Wandern",
+      "duration": 224,
+      "rank": 217071,
+      "artist": {
+        "name": "Nena"
+      },
+      "album": {
+        "title": "LICHT"
+      }
+    },
+    {
+      "id": 3786206042,
+      "title": "Just A Dream",
+      "duration": 211,
+      "rank": 232217,
+      "artist": {
+        "name": "Nena"
+      },
+      "album": {
+        "title": "99 Luftballons"
+      }
+    },
+    {
+      "id": 3750646432,
+      "title": "Jung wie du (Single Version)",
+      "duration": 255,
+      "rank": 264063,
+      "artist": {
+        "name": "Nena"
+      },
+      "album": {
+        "title": "Feuer und Flamme"
+      }
+    },
+    {
+      "id": 4083104701,
+      "title": "Alles ist gut",
+      "duration": 206,
+      "rank": 430574,
+      "artist": {
+        "name": "Nena"
+      },
+      "album": {
+        "title": "Alles ist gut"
+      }
+    },
+    {
+      "id": 3788115862,
+      "title": "Amour Candide",
+      "duration": 220,
+      "rank": 230827,
+      "artist": {
+        "name": "Nena"
+      },
+      "album": {
+        "title": "Amour Candide"
+      }
+    },
+    {
+      "id": 3786035362,
+      "title": "Leuchtturm",
+      "duration": 193,
+      "rank": 523647,
+      "artist": {
+        "name": "Nena"
+      },
+      "album": {
+        "title": "Nena"
+      }
+    },
+    {
+      "id": 644418842,
+      "title": "Morgenstund",
+      "duration": 305,
+      "rank": 252730,
+      "artist": {
+        "name": "Schiller"
+      },
+      "album": {
+        "title": "Morgenstund"
+      }
+    },
+    {
+      "id": 1097645892,
+      "title": "Auf einmal warst du da",
+      "duration": 269,
+      "rank": 149696,
+      "artist": {
+        "name": "Nena"
+      },
+      "album": {
+        "title": "LICHT"
+      }
+    },
+    {
+      "id": 3750646422,
+      "title": "Haus der drei Sonnen",
+      "duration": 288,
+      "rank": 314609,
+      "artist": {
+        "name": "Nena"
+      },
+      "album": {
+        "title": "Feuer und Flamme"
+      }
+    },
+    {
+      "id": 3786035372,
+      "title": "Ich bleib' im Bett",
+      "duration": 161,
+      "rank": 285512,
+      "artist": {
+        "name": "Nena"
+      },
+      "album": {
+        "title": "Nena"
+      }
+    },
+    {
+      "id": 1097645832,
+      "title": "Forelle",
+      "duration": 223,
+      "rank": 185390,
+      "artist": {
+        "name": "Nena"
+      },
+      "album": {
+        "title": "LICHT"
+      }
+    },
+    {
+      "id": 909355572,
+      "title": "Licht",
+      "duration": 224,
+      "rank": 236966,
+      "artist": {
+        "name": "Nena"
+      },
+      "album": {
+        "title": "Licht"
+      }
+    },
+    {
+      "id": 4168437492,
+      "title": "Willst du mit mir gehn (Live)",
+      "duration": 230,
+      "rank": 309266,
+      "artist": {
+        "name": "Nena"
+      },
+      "album": {
+        "title": "Wir gehören zusammen - On Tour with Nena"
+      }
+    },
+    {
+      "id": 1097645872,
+      "title": "Galaxien",
+      "duration": 218,
+      "rank": 206193,
+      "artist": {
+        "name": "Nena"
+      },
+      "album": {
+        "title": "LICHT"
+      }
+    },
+    {
+      "id": 2495791,
+      "title": "Leuchtturm (Live 1998)",
+      "duration": 204,
+      "rank": 12467,
+      "artist": {
+        "name": "Nena"
+      },
+      "album": {
+        "title": "Star Boulevard"
+      }
+    },
+    {
+      "id": 3786035672,
+      "title": "Jetzt bist du weg",
+      "duration": 291,
+      "rank": 247020,
+      "artist": {
+        "name": "Nena"
+      },
+      "album": {
+        "title": "Die Band"
+      }
+    },
+    {
+      "id": 3786037152,
+      "title": "Weißes Schiff",
+      "duration": 259,
+      "rank": 229653,
+      "artist": {
+        "name": "Nena"
+      },
+      "album": {
+        "title": "Wunder gescheh'n"
+      }
+    },
+    {
+      "id": 3786206092,
+      "title": "Rette mich",
+      "duration": 198,
+      "rank": 379827,
+      "artist": {
+        "name": "Nena"
+      },
+      "album": {
+        "title": "99 Luftballons"
+      }
+    },
+    {
+      "id": 1097645812,
+      "title": "Da Da Dam (Ich geb dir mein Ja)",
+      "duration": 172,
+      "rank": 253203,
+      "artist": {
+        "name": "Nena"
+      },
+      "album": {
+        "title": "LICHT"
+      }
+    },
+    {
+      "id": 122494054,
+      "title": "Genau jetzt (Single Version)",
+      "duration": 196,
+      "rank": 218095,
+      "artist": {
+        "name": "Nena"
+      },
+      "album": {
+        "title": "Genau Jetzt"
+      }
+    },
+    {
+      "id": 4277185512,
+      "title": "Irgendwie, irgendwo, irgendwann",
+      "duration": 249,
+      "rank": 507275,
+      "artist": {
+        "name": "Nena"
+      },
+      "album": {
+        "title": "Irgendwie, irgendwo, irgendwann"
+      }
+    },
+    {
+      "id": 120305672,
+      "title": "Leuchtturm (Live)",
+      "duration": 369,
+      "rank": 151541,
+      "artist": {
+        "name": "Nena"
+      },
+      "album": {
+        "title": "Live at SO36"
+      }
+    },
+    {
+      "id": 3786206062,
+      "title": "Kino",
+      "duration": 161,
+      "rank": 150395,
+      "artist": {
+        "name": "Nena"
+      },
+      "album": {
+        "title": "99 Luftballons"
+      }
+    },
+    {
+      "id": 3786203232,
+      "title": "Laß mich dein Pirat sein",
+      "duration": 291,
+      "rank": 317691,
+      "artist": {
+        "name": "Nena"
+      },
+      "album": {
+        "title": "? (Fragezeichen)"
+      }
+    },
+    {
+      "id": 120305664,
+      "title": "Willst Du mit mir geh'n (Live)",
+      "duration": 272,
+      "rank": 192082,
+      "artist": {
+        "name": "Nena"
+      },
+      "album": {
+        "title": "Live at SO36"
+      }
+    },
+    {
+      "id": 2495804,
+      "title": "99 Luftballons (Live 1998)",
+      "duration": 298,
+      "rank": 44942,
+      "artist": {
+        "name": "Nena"
+      },
+      "album": {
+        "title": "Star Boulevard"
+      }
+    },
+    {
+      "id": 7118127,
+      "title": "In meinem Leben (Live)",
+      "duration": 447,
+      "rank": 266572,
+      "artist": {
+        "name": "Nena"
+      },
+      "album": {
+        "title": "Made in Germany Live"
+      }
+    },
+    {
+      "id": 120305702,
+      "title": "Irgendwie, irgendwo, irgendwann (Live)",
+      "duration": 250,
+      "rank": 150156,
+      "artist": {
+        "name": "Nena"
+      },
+      "album": {
+        "title": "Live at SO36"
+      }
+    },
+    {
+      "id": 1097645822,
+      "title": "Zurück in die Zukunft",
+      "duration": 209,
+      "rank": 227780,
+      "artist": {
+        "name": "Nena"
+      },
+      "album": {
+        "title": "LICHT"
+      }
+    },
+    {
+      "id": 4168437482,
+      "title": "Nur geträumt (Live)",
+      "duration": 315,
+      "rank": 195807,
+      "artist": {
+        "name": "Nena"
+      },
+      "album": {
+        "title": "Wir gehören zusammen - On Tour with Nena"
+      }
+    },
+    {
+      "id": 3786037112,
+      "title": "Wunder gescheh'n",
+      "duration": 221,
+      "rank": 441163,
+      "artist": {
+        "name": "Nena"
+      },
+      "album": {
+        "title": "Wunder gescheh'n"
+      }
+    },
+    {
+      "id": 576951412,
+      "title": "Irgendwie, irgendwo, irgendwann (Live)",
+      "duration": 319,
+      "rank": 265865,
+      "artist": {
+        "name": "Nena"
+      },
+      "album": {
+        "title": "Nichts versäumt Live"
+      }
+    },
+    {
+      "id": 3750646842,
+      "title": "Anyplace, Anywhere, Anytime (Special 12\" Dance Mix)",
+      "duration": 438,
+      "rank": 337187,
+      "artist": {
+        "name": "Nena"
+      },
+      "album": {
+        "title": "It's All in the Game"
+      }
+    },
+    {
+      "id": 632552152,
+      "title": "Morgenstund (Radio Edit)",
+      "duration": 241,
+      "rank": 67766,
+      "artist": {
+        "name": "Schiller"
+      },
+      "album": {
+        "title": "Morgenstund (incl. Remixes)"
+      }
+    },
+    {
+      "id": 4168437472,
+      "title": "Liebe ist (Live)",
+      "duration": 346,
+      "rank": 262489,
+      "artist": {
+        "name": "Nena"
+      },
+      "album": {
+        "title": "Wir gehören zusammen - On Tour with Nena"
+      }
+    },
+    {
+      "id": 576951402,
+      "title": "Willst Du mit mir gehn (Live)",
+      "duration": 304,
+      "rank": 258584,
+      "artist": {
+        "name": "Nena"
+      },
+      "album": {
+        "title": "Nichts versäumt Live"
+      }
+    },
+    {
+      "id": 576951422,
+      "title": "In meinem Leben (Live)",
+      "duration": 446,
+      "rank": 205705,
+      "artist": {
+        "name": "Nena"
+      },
+      "album": {
+        "title": "Nichts versäumt Live"
+      }
+    },
+    {
+      "id": 7118129,
+      "title": "Irgendwie, irgendwo, irgendwann (Live)",
+      "duration": 274,
+      "rank": 153450,
+      "artist": {
+        "name": "Nena"
+      },
+      "album": {
+        "title": "Made in Germany Live"
+      }
+    },
+    {
+      "id": 3802719322,
+      "title": "Es regnet",
+      "duration": 286,
+      "rank": 247577,
+      "artist": {
+        "name": "Nena"
+      },
+      "album": {
+        "title": "Alles"
+      }
+    },
+    {
+      "id": 3718510002,
+      "title": "You Don't Know What Love Is (40th Anniversary / Remastered 2023)",
+      "duration": 254,
+      "rank": 55871,
+      "artist": {
+        "name": "Nena"
+      },
+      "album": {
+        "title": "99 Luftballons (40th Anniversary / Remastered 2023)"
+      }
+    },
+    {
+      "id": 3787939432,
+      "title": "Ganz oben (40th Anniversary Remastered)",
+      "duration": 209,
+      "rank": 198585,
+      "artist": {
+        "name": "Nena"
+      },
+      "album": {
+        "title": "NENA (Remastered \u0026 Selected Works)"
+      }
+    },
+    {
+      "id": 1097645852,
+      "title": "Shine on",
+      "duration": 225,
+      "rank": 222310,
+      "artist": {
+        "name": "Nena"
+      },
+      "album": {
+        "title": "LICHT"
+      }
+    },
+    {
+      "id": 3787939392,
+      "title": "Satellitenstadt (Remastered 2024)",
+      "duration": 270,
+      "rank": 46206,
+      "artist": {
+        "name": "Nena"
+      },
+      "album": {
+        "title": "NENA (Remastered \u0026 Selected Works)"
+      }
+    },
+    {
+      "id": 3750798372,
+      "title": "Mondsong",
+      "duration": 227,
+      "rank": 215871,
+      "artist": {
+        "name": "Nena"
+      },
+      "album": {
+        "title": "Eisbrecher"
+      }
+    },
+    {
+      "id": 576951222,
+      "title": "Nur geträumt (Live)",
+      "duration": 296,
+      "rank": 246258,
+      "artist": {
+        "name": "Nena"
+      },
+      "album": {
+        "title": "Nichts versäumt Live"
+      }
+    }
+  ]
+}
