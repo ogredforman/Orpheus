@@ -21,6 +21,10 @@ var (
 	ErrBadURL  = errors.New("couldn't play that link")
 )
 
+// CatalogPrefix marks /play input naming an exact catalog track ("dz:<Deezer id>"), as sent by
+// autocomplete picks (SPEC §7.2 step 3).
+const CatalogPrefix = "dz:"
+
 const (
 	catalogLimit      = 25                      // Deezer results per search (SPEC §7.1 step 3)
 	popularityLimit   = 10                      // Last.fm lookups per search, best text scores first (step 5)
@@ -49,6 +53,10 @@ type Searcher struct {
 // Search resolves input, a query or a URL. A URL or a confident query returns the Track to play.
 // Otherwise the Track is nil and the SearchResult holds the choices to show.
 func (s *Searcher) Search(ctx context.Context, input string) (*Track, SearchResult, error) {
+	if id, ok := strings.CutPrefix(strings.TrimSpace(input), CatalogPrefix); ok {
+		t, err := s.exact(ctx, id)
+		return t, SearchResult{}, err
+	}
 	if u, ok := asURL(input); ok {
 		if err := s.checkPublic(ctx, u); err != nil {
 			return nil, SearchResult{}, fmt.Errorf("%w: %w", ErrBadURL, err)
@@ -76,6 +84,27 @@ func (s *Searcher) Search(ctx context.Context, input string) (*Track, SearchResu
 	}
 	t, err := s.pick(ctx, &res)
 	return t, res, err
+}
+
+// exact resolves an autocomplete pick: catalog track id, then its audio (SPEC §7.1 step 8).
+func (s *Searcher) exact(ctx context.Context, id string) (*Track, error) {
+	ct, err := s.Catalog.Track(ctx, id)
+	if err != nil {
+		return nil, fmt.Errorf("catalog track %s: %w", id, err)
+	}
+	ref, err := s.FindAudio(ctx, ct)
+	if err != nil {
+		return nil, err
+	}
+	return &Track{Title: ct.Title, Artist: ct.Artist, Duration: ct.Duration, Audio: ref, Catalog: &ct}, nil
+}
+
+// Suggest lists catalog tracks for /play autocomplete: none for an empty query or a URL.
+func (s *Searcher) Suggest(ctx context.Context, query string) ([]CatalogTrack, error) {
+	if _, ok := asURL(query); ok || strings.TrimSpace(query) == "" {
+		return nil, nil
+	}
+	return s.Catalog.Search(ctx, query, catalogLimit)
 }
 
 // FindAudio finds playable audio for t: YouTube Music songs first, then regular YouTube

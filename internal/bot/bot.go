@@ -75,6 +75,11 @@ func Run(ctx context.Context, token string, d Deps) error {
 			}
 			onCommand(e, d.Log)
 		}),
+		bot.NewListenerFunc(func(e *events.AutocompleteInteractionCreate) {
+			if e.Data.CommandName == "play" {
+				p.onAutocomplete(e)
+			}
+		}),
 		bot.NewListenerFunc(func(e *events.ComponentInteractionCreate) {
 			if strings.HasPrefix(e.Data.CustomID(), pickPrefix) {
 				p.onPick(e)

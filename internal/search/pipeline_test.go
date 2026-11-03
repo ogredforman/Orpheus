@@ -366,3 +366,34 @@ func TestFindAudioSongsFailureTriesVideos(t *testing.T) {
 		t.Fatalf("FindAudio = %v, %v; want the YouTube video", got.URL, err)
 	}
 }
+
+func TestSearchExactPick(t *testing.T) {
+	dir := writeFixtures(t, map[string]string{
+		deezerFile("song"):         `{"data":[{"id":7,"title":"Song A","duration":200,"rank":5,"artist":{"name":"Artist"}}]}`,
+		songsFile("Artist Song A"): `{"title":"Song A","uploader":"Artist","duration":200,"webpage_url":"https://yt/a"}`,
+	})
+	s := newSearcher(dir, nil, nil)
+	got, _, err := s.Search(context.Background(), search.CatalogPrefix+"7")
+	if err != nil || got == nil || got.Audio.URL != "https://yt/a" || got.Catalog == nil || got.Catalog.ID != "7" {
+		t.Fatalf("Search(dz:7) = %+v, %v; want Song A with its catalog track", got, err)
+	}
+	if _, _, err := s.Search(context.Background(), search.CatalogPrefix+"404"); err == nil {
+		t.Error("Search(dz:404) succeeded, want an error")
+	}
+}
+
+func TestSuggest(t *testing.T) {
+	dir := writeFixtures(t, map[string]string{
+		deezerFile("song"): `{"data":[{"id":7,"title":"Song A","duration":200,"rank":5,"artist":{"name":"Artist"}}]}`,
+	})
+	s := newSearcher(dir, nil, nil)
+	for _, tc := range []struct {
+		query string
+		want  int
+	}{{"song", 1}, {"  ", 0}, {"https://youtu.be/x", 0}} {
+		got, err := s.Suggest(context.Background(), tc.query)
+		if err != nil || len(got) != tc.want {
+			t.Errorf("Suggest(%q) = %d tracks, %v; want %d", tc.query, len(got), err, tc.want)
+		}
+	}
+}

@@ -316,3 +316,66 @@ func TestClockTimeAndCut(t *testing.T) {
 		t.Errorf("cut = %q", got)
 	}
 }
+
+// stalledSuggest is a Searcher whose autocomplete lookups hang until cancelled.
+type stalledSuggest struct {
+	Searcher
+	started chan struct{}
+}
+
+func (s stalledSuggest) Suggest(ctx context.Context, _ string) ([]search.CatalogTrack, error) {
+	s.started <- struct{}{}
+	<-ctx.Done()
+	return nil, ctx.Err()
+}
+
+func TestSuggest(t *testing.T) {
+	long := strings.Repeat("x", 120)
+	dir := writeFixtures(t, map[string]string{
+		"deezer/" + search.FixtureKey("song") + ".json": `{"data":[` +
+			`{"id":7,"title":"Song A","duration":200,"rank":5,"artist":{"name":"Artist"}},` +
+			`{"id":8,"title":"` + long + `","duration":61,"rank":4,"artist":{"name":"Artist"}}]}`,
+		"ytdlp/songs/" + search.FixtureKey("Artist Song A") + ".jsonl": `{"title":"Song A","uploader":"Artist","duration":200,"webpage_url":"https://yt/a"}`,
+	})
+	h := newPlays(t, dir)
+	ctx := context.Background()
+
+	got := h.p.suggest(ctx, "song")
+	if len(got) != 2 {
+		t.Fatalf("suggest = %+v, want 2 entries", got)
+	}
+	first := got[0].(discord.AutocompleteChoiceString)
+	if first.Name != "Song A — Artist (3:20)" || first.Value != "dz:7" {
+		t.Errorf("first entry = %+v", first)
+	}
+	if n := len([]rune(got[1].(discord.AutocompleteChoiceString).Name)); n > choiceTextMax {
+		t.Errorf("long name is %d runes, want at most %d", n, choiceTextMax)
+	}
+	if got := h.p.suggest(ctx, ""); got == nil || len(got) != 0 {
+		t.Errorf("empty query = %#v, want an empty non-nil list", got)
+	}
+
+	// Picking an entry plays exactly that catalog track.
+	res := h.p.play(ctx, req(alice), first.Value)
+	if res.ephemeral || field(res.msg, "Artist") != "Artist" || !strings.Contains((*res.msg.Embeds)[0].Title, "Song A") {
+		t.Errorf("play(dz:7) = %+v", res.msg)
+	}
+}
+
+func TestSuggestTimeout(t *testing.T) {
+	h := newPlays(t, sharedFixtures)
+	s := stalledSuggest{h.p.search, make(chan struct{}, 1)}
+	h.p.search = s
+	done := make(chan []discord.AutocompleteChoice, 1)
+	go func() { done <- h.p.suggest(context.Background(), "song") }()
+	<-s.started // the deadline is set before the lookup starts
+	h.clock.Advance(suggestTimeout)
+	select {
+	case got := <-done:
+		if got == nil || len(got) != 0 {
+			t.Errorf("suggest after timeout = %#v, want an empty list", got)
+		}
+	case <-time.After(5 * time.Second):
+		t.Fatal("suggest did not return after its timeout")
+	}
+}

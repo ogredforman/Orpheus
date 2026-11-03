@@ -23,12 +23,16 @@ const (
 	choiceCount   = 5                // songs offered in the menu
 	handleTimeout = 2 * time.Minute  // bounds one /play or pick, well inside the 15 min token life
 	pickPrefix    = "play:"          // custom ID prefix of choice menus
+	// suggestTimeout bounds autocomplete; past it the list is empty (SPEC §9 Latency).
+	suggestTimeout = 2500 * time.Millisecond
+	choiceTextMax  = 100 // Discord's limit on an autocomplete choice's name and value
 )
 
 // Searcher resolves /play input; *search.Searcher implements it.
 type Searcher interface {
 	Search(ctx context.Context, input string) (*search.Track, search.SearchResult, error)
 	FindAudio(ctx context.Context, t search.CatalogTrack) (search.AudioRef, error)
+	Suggest(ctx context.Context, query string) ([]search.CatalogTrack, error)
 }
 
 // reply is a handler's answer: an edit of the interaction's message, or an ephemeral note to the caller.
@@ -99,6 +103,45 @@ func (p *plays) play(ctx context.Context, r request, query string) reply {
 	id := pickPrefix + strconv.FormatUint(p.next, 10)
 	p.open(id, &choice{user: r.user, token: r.token, cands: res.Candidates})
 	return reply{msg: menu(id, res.Candidates)}
+}
+
+// suggest is /play's autocomplete list: "Title — Artist (m:ss)" entries valued "dz:<id>", or
+// none when the catalog fails or takes longer than suggestTimeout.
+func (p *plays) suggest(ctx context.Context, query string) []discord.AutocompleteChoice {
+	ctx, cancel := deadline(ctx, p.clock, suggestTimeout)
+	defer cancel()
+	type result struct {
+		tracks []search.CatalogTrack
+		err    error
+	}
+	done := make(chan result, 1) // buffered: a late answer after the timeout must not block
+	go func() {
+		defer func() {
+			if v := recover(); v != nil {
+				done <- result{err: fmt.Errorf("suggest panicked: %v", v)}
+			}
+		}()
+		tracks, err := p.search.Suggest(ctx, query)
+		done <- result{tracks, err}
+	}()
+	var res result
+	select {
+	case res = <-done:
+	case <-ctx.Done():
+		res.err = ctx.Err()
+	}
+	if res.err != nil {
+		p.log.Debug("Autocomplete returned nothing.", "error", res.err)
+		return []discord.AutocompleteChoice{}
+	}
+	choices := []discord.AutocompleteChoice{}
+	for _, t := range res.tracks[:min(len(res.tracks), 25)] {
+		choices = append(choices, discord.AutocompleteChoiceString{
+			Name:  cut(fmt.Sprintf("%s — %s (%s)", t.Title, t.Artist, clockTime(t.Duration)), choiceTextMax),
+			Value: search.CatalogPrefix + t.ID,
+		})
+	}
+	return choices
 }
 
 // open registers menu id with a fresh choiceTTL; the caller holds p.mu.
@@ -335,6 +378,19 @@ func (p *plays) onPick(e *events.ComponentInteractionCreate) {
 		}
 		p.respondMsg(rest.UpdateInteractionResponse(e.ApplicationID(), e.Token(), res.msg))
 	})
+}
+
+// onAutocomplete answers /play's query autocomplete off the gateway goroutine.
+func (p *plays) onAutocomplete(e *events.AutocompleteInteractionCreate) {
+	query := e.Data.String("query")
+	go func() {
+		defer func() {
+			if v := recover(); v != nil {
+				p.log.Error("Autocomplete crashed.", "panic", v, "stack", string(debug.Stack()))
+			}
+		}()
+		p.respond(e.AutocompleteResult(p.suggest(p.workers.ctx, query)))
+	}()
 }
 
 // background runs f off the gateway goroutine (searches take seconds), within handleTimeout and

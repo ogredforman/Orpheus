@@ -16,7 +16,7 @@ var commands = []discord.ApplicationCommandCreate{
 	discord.SlashCommandCreate{
 		Name: "play", Description: "Play a song, or add it to the queue", Contexts: guildOnly,
 		Options: []discord.ApplicationCommandOption{
-			discord.ApplicationCommandOptionString{Name: "query", Description: "Song name, artist, or a link", Required: true},
+			discord.ApplicationCommandOptionString{Name: "query", Description: "Song name, artist, or a link", Required: true, Autocomplete: true},
 		},
 	},
 	discord.SlashCommandCreate{Name: "pause", Description: "Pause the music", Contexts: guildOnly},
