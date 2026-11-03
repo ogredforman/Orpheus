@@ -5,6 +5,7 @@ import (
 	"context"
 	"errors"
 	"fmt"
+	"net/netip"
 	"net/url"
 	"slices"
 	"strings"
@@ -38,12 +39,17 @@ type Searcher struct {
 	Popularity Popularity
 	Audio      AudioSearch
 	Clock      clock.Clock
+	// LookupHost resolves a URL's host for the local-network check; nil uses the system resolver.
+	LookupHost func(ctx context.Context, host string) ([]netip.Addr, error)
 }
 
 // Search resolves input, a query or a URL. A URL or a confident query returns the Track to play.
 // Otherwise the Track is nil and the SearchResult holds the choices to show.
 func (s *Searcher) Search(ctx context.Context, input string) (*Track, SearchResult, error) {
 	if u, ok := asURL(input); ok {
+		if err := s.checkPublic(ctx, u); err != nil {
+			return nil, SearchResult{}, fmt.Errorf("%w: %w", ErrBadURL, err)
+		}
 		ref, err := s.Audio.Resolve(ctx, u)
 		if err != nil {
 			return nil, SearchResult{}, fmt.Errorf("%w: %w", ErrBadURL, err)

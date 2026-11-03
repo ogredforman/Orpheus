@@ -66,7 +66,7 @@ func TestWaitGivesUpAtDeadline(t *testing.T) {
 	ws := &workers{ctx: wctx}
 	ws.get(snowflake.ID(1))
 	fc := clock.NewFake(time.Unix(0, 0))
-	ctx, cancel := deadline(fc, shutdownTimeout)
+	ctx, cancel := deadline(context.Background(), fc, shutdownTimeout)
 	defer cancel()
 
 	done := make(chan struct{})

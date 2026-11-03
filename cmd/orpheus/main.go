@@ -11,7 +11,11 @@ import (
 
 	"github.com/ogredforman/Orpheus/internal/audio"
 	"github.com/ogredforman/Orpheus/internal/bot"
+	"github.com/ogredforman/Orpheus/internal/clock"
 	"github.com/ogredforman/Orpheus/internal/config"
+	"github.com/ogredforman/Orpheus/internal/search"
+	"github.com/ogredforman/Orpheus/internal/search/deezer"
+	"github.com/ogredforman/Orpheus/internal/search/lastfm"
 	"github.com/ogredforman/Orpheus/internal/setup"
 	"github.com/ogredforman/Orpheus/internal/store"
 )
@@ -69,10 +73,18 @@ func run(ctx context.Context, cfg config.Config, logger *slog.Logger) error {
 	}
 	defer db.Close() // after Run: workers have stopped (or the 10 s deadline passed and Store calls just fail)
 
+	clk := clock.Real()
 	return bot.Run(ctx, cfg.Token.Reveal(), bot.Deps{
 		Streamer: &audio.Streamer{YtDlp: tools.YtDlp, Deno: tools.Deno, FFmpeg: tools.FFmpeg},
 		Store:    db,
-		Log:      logger,
+		Searcher: &search.Searcher{
+			Catalog:    &search.CachedCatalog{Catalog: &deezer.Client{}, Clock: clk},
+			Popularity: &search.CachedPopularity{Popularity: &lastfm.Client{Key: cfg.LastFMKey.Reveal()}, Clock: clk},
+			Audio:      &audio.YtDlp{Path: tools.YtDlp, Deno: tools.Deno},
+			Clock:      clk,
+		},
+		Clock: clk,
+		Log:   logger,
 	})
 }
 

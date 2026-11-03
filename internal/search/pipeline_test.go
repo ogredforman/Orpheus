@@ -3,6 +3,7 @@ package search_test
 import (
 	"context"
 	"errors"
+	"net/netip"
 	"os"
 	"path/filepath"
 	"slices"
@@ -47,7 +48,12 @@ func newSearcher(dir string, catalogErr error, pop search.Popularity) *search.Se
 		Popularity: pop,
 		Audio:      &audio.FakeSearch{Dir: dir},
 		Clock:      clock.NewFake(time.Time{}),
+		LookupHost: publicHost, // URL tests never touch DNS
 	}
+}
+
+func publicHost(context.Context, string) ([]netip.Addr, error) {
+	return []netip.Addr{netip.MustParseAddr("93.184.216.34")}, nil
 }
 
 // choiceKey names a choice: its audio URL for a catalog-miss choice, else its title.

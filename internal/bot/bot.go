@@ -7,6 +7,7 @@ import (
 	"log/slog"
 	"net/url"
 	"strconv"
+	"strings"
 	"sync"
 	"time"
 
@@ -33,6 +34,7 @@ const invitePermissions = discord.PermissionViewChannel | discord.PermissionSend
 type Deps struct {
 	Streamer player.Streamer
 	Store    player.Store
+	Searcher Searcher
 	Clock    clock.Clock  // clock.Real() when nil
 	Log      *slog.Logger // slog.Default() when nil
 }
@@ -58,10 +60,26 @@ func Run(ctx context.Context, token string, d Deps) error {
 	workerCtx, stopWorkers := context.WithCancel(context.Background())
 	defer stopWorkers()
 	ws := &workers{ctx: workerCtx, deps: player.Deps{Streamer: d.Streamer, Voice: v, Store: d.Store, Clock: d.Clock, Log: d.Log}}
+	p := &plays{search: d.Searcher, workers: ws, clock: d.Clock, log: d.Log,
+		edit: func(token string, m discord.MessageUpdate) error {
+			_, err := client.Rest.UpdateInteractionResponse(client.ApplicationID, token, m)
+			return err
+		}}
 
 	client.AddEventListeners(
 		bot.NewListenerFunc(v.OnVoiceStateUpdate),
-		bot.NewListenerFunc(func(e *events.ApplicationCommandInteractionCreate) { onCommand(e, d.Log) }),
+		bot.NewListenerFunc(func(e *events.ApplicationCommandInteractionCreate) {
+			if e.Data.CommandName() == "play" {
+				p.onPlay(e)
+				return
+			}
+			onCommand(e, d.Log)
+		}),
+		bot.NewListenerFunc(func(e *events.ComponentInteractionCreate) {
+			if strings.HasPrefix(e.Data.CustomID(), pickPrefix) {
+				p.onPick(e)
+			}
+		}),
 	)
 
 	if _, err := client.Rest.SetGlobalCommands(client.ApplicationID, commands); err != nil {
@@ -76,7 +94,7 @@ func Run(ctx context.Context, token string, d Deps) error {
 
 	<-ctx.Done()
 	d.Log.Info("Shutting down.")
-	sctx, cancel := deadline(d.Clock, shutdownTimeout)
+	sctx, cancel := deadline(context.Background(), d.Clock, shutdownTimeout)
 	defer cancel()
 	stopWorkers()
 	ws.wait(sctx)
@@ -87,7 +105,7 @@ func Run(ctx context.Context, token string, d Deps) error {
 	return nil
 }
 
-// onCommand answers commands whose handlers don't exist yet (filled in by PLAN 2.13–2.17).
+// onCommand answers commands whose handlers don't exist yet (filled in by PLAN 2.14–2.17).
 func onCommand(e *events.ApplicationCommandInteractionCreate, log *slog.Logger) {
 	err := e.CreateMessage(discord.MessageCreate{
 		Content: "This command isn't ready yet.",
@@ -109,8 +127,8 @@ func inviteURL(appID snowflake.ID) string {
 }
 
 // deadline is context.WithTimeout on the Clock.
-func deadline(clk clock.Clock, d time.Duration) (context.Context, context.CancelFunc) {
-	ctx, cancel := context.WithCancel(context.Background())
+func deadline(parent context.Context, clk clock.Clock, d time.Duration) (context.Context, context.CancelFunc) {
+	ctx, cancel := context.WithCancel(parent)
 	t := clk.AfterFunc(d, cancel)
 	return ctx, func() { t.Stop(); cancel() }
 }
