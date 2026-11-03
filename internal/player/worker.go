@@ -96,6 +96,9 @@ func (w *Worker) Swap(ctx context.Context, a, b int) error {
 	return w.do(ctx, func(_ context.Context, g *guildPlayer) error { return swap(g.queue, a, b) })
 }
 
+// Done is closed once the worker has stopped (after its ctx is cancelled and it has left voice).
+func (w *Worker) Done() <-chan struct{} { return w.done }
+
 // SetAlone tells the worker whether its voice channel has no non-bot users; while it has none,
 // the alone-timeout runs (SPEC §7.4 step 7). The bot calls it on voice-state changes.
 func (w *Worker) SetAlone(ctx context.Context, alone bool) error {

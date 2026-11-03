@@ -1,0 +1,157 @@
+package bot
+
+import (
+	"cmp"
+	"context"
+	"fmt"
+	"log/slog"
+	"net/url"
+	"strconv"
+	"sync"
+	"time"
+
+	"github.com/disgoorg/disgo"
+	"github.com/disgoorg/disgo/bot"
+	"github.com/disgoorg/disgo/cache"
+	"github.com/disgoorg/disgo/discord"
+	"github.com/disgoorg/disgo/events"
+	"github.com/disgoorg/disgo/gateway"
+	"github.com/disgoorg/snowflake/v2"
+
+	"github.com/ogredforman/Orpheus/internal/clock"
+	"github.com/ogredforman/Orpheus/internal/player"
+)
+
+// shutdownTimeout bounds the whole shutdown after SIGINT/SIGTERM (SPEC §7.5 step 6).
+const shutdownTimeout = 10 * time.Second
+
+// invitePermissions are what the bot needs in a server (SPEC §7.6 step 5).
+const invitePermissions = discord.PermissionViewChannel | discord.PermissionSendMessages |
+	discord.PermissionEmbedLinks | discord.PermissionConnect | discord.PermissionSpeak
+
+// Deps are what Run needs from outside Discord.
+type Deps struct {
+	Streamer player.Streamer
+	Store    player.Store
+	Clock    clock.Clock  // clock.Real() when nil
+	Log      *slog.Logger // slog.Default() when nil
+}
+
+// Run connects to Discord, registers the slash commands, and serves until ctx is cancelled,
+// then stops every guild worker (leaving voice) and closes the gateway within shutdownTimeout.
+func Run(ctx context.Context, token string, d Deps) error {
+	d.Clock = cmp.Or(d.Clock, clock.Real())
+	d.Log = cmp.Or(d.Log, slog.Default())
+
+	client, err := disgo.New(token,
+		bot.WithLogger(d.Log),
+		bot.WithGatewayConfigOpts(gateway.WithIntents(gateway.IntentGuilds, gateway.IntentGuildVoiceStates)),
+		bot.WithCacheConfigOpts(cache.WithCaches(cache.FlagGuilds, cache.FlagChannels, cache.FlagVoiceStates)),
+		DaveOption(),
+	)
+	if err != nil {
+		return fmt.Errorf("discord client: %w", err)
+	}
+	// client.ID() is 0 until Ready; a bot user's ID is its application ID, known from the token.
+	v := &Voice{Manager: client.VoiceManager, Clock: d.Clock, UserID: client.ApplicationID}
+
+	workerCtx, stopWorkers := context.WithCancel(context.Background())
+	defer stopWorkers()
+	ws := &workers{ctx: workerCtx, deps: player.Deps{Streamer: d.Streamer, Voice: v, Store: d.Store, Clock: d.Clock, Log: d.Log}}
+
+	client.AddEventListeners(
+		bot.NewListenerFunc(v.OnVoiceStateUpdate),
+		bot.NewListenerFunc(func(e *events.ApplicationCommandInteractionCreate) { onCommand(e, d.Log) }),
+	)
+
+	if _, err := client.Rest.SetGlobalCommands(client.ApplicationID, commands); err != nil {
+		client.Close(context.Background())
+		return fmt.Errorf("register slash commands: %w", err)
+	}
+	if err := client.OpenGateway(ctx); err != nil {
+		client.Close(context.Background())
+		return fmt.Errorf("connect to Discord: %w", err)
+	}
+	d.Log.Info("Orpheus is online. Add it to a server with the invite link.", "invite", inviteURL(client.ApplicationID))
+
+	<-ctx.Done()
+	d.Log.Info("Shutting down.")
+	sctx, cancel := deadline(d.Clock, shutdownTimeout)
+	defer cancel()
+	stopWorkers()
+	ws.wait(sctx)
+	client.Close(sctx)
+	if sctx.Err() != nil {
+		d.Log.Warn("Shutdown took too long; exiting anyway.")
+	}
+	return nil
+}
+
+// onCommand answers commands whose handlers don't exist yet (filled in by PLAN 2.13–2.17).
+func onCommand(e *events.ApplicationCommandInteractionCreate, log *slog.Logger) {
+	err := e.CreateMessage(discord.MessageCreate{
+		Content: "This command isn't ready yet.",
+		Flags:   discord.MessageFlagEphemeral,
+	})
+	if err != nil {
+		log.Warn("Could not reply to a command.", "command", e.Data.CommandName(), "error", err)
+	}
+}
+
+// inviteURL is the OAuth2 link that adds the bot to a server with the commands and permissions it needs.
+func inviteURL(appID snowflake.ID) string {
+	q := url.Values{
+		"client_id":   {appID.String()},
+		"scope":       {"bot applications.commands"},
+		"permissions": {strconv.FormatInt(int64(invitePermissions), 10)},
+	}
+	return "https://discord.com/oauth2/authorize?" + q.Encode()
+}
+
+// deadline is context.WithTimeout on the Clock.
+func deadline(clk clock.Clock, d time.Duration) (context.Context, context.CancelFunc) {
+	ctx, cancel := context.WithCancel(context.Background())
+	t := clk.AfterFunc(d, cancel)
+	return ctx, func() { t.Stop(); cancel() }
+}
+
+// workers holds one player.Worker per guild, started on first use (SPEC §7.4).
+type workers struct {
+	ctx  context.Context // cancelled at shutdown; every worker stops and leaves voice
+	deps player.Deps
+
+	mu sync.Mutex
+	m  map[snowflake.ID]*player.Worker
+}
+
+// get returns guildID's worker, starting it if needed.
+func (ws *workers) get(guildID snowflake.ID) *player.Worker {
+	ws.mu.Lock()
+	defer ws.mu.Unlock()
+	if w, ok := ws.m[guildID]; ok {
+		return w
+	}
+	if ws.m == nil {
+		ws.m = map[snowflake.ID]*player.Worker{}
+	}
+	w := player.Start(ws.ctx, guildID, ws.deps)
+	ws.m[guildID] = w
+	return w
+}
+
+// wait blocks until every worker has stopped or ctx is done.
+func (ws *workers) wait(ctx context.Context) {
+	ws.mu.Lock()
+	all := make([]*player.Worker, 0, len(ws.m))
+	for _, w := range ws.m {
+		all = append(all, w)
+	}
+	ws.mu.Unlock()
+	for _, w := range all {
+		select {
+		case <-w.Done():
+		case <-ctx.Done():
+			return
+		}
+	}
+}

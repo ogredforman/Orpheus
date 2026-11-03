@@ -163,7 +163,7 @@ Guild 1─0..1 GuildSettings
 - [M] `/play <query>` with autocomplete from Deezer (up to 25 entries, "Title — Artist (m:ss)", value `dz:<id>`), responding within Discord's 3 s autocomplete limit and returning nothing rather than erroring on timeout.
 - [M] "Not this one?" button and the low-confidence choice menu (7.2, 7.3).
 - [M] `/pause`, `/resume`, `/skip`, `/stop` (stops playback, clears the queue, leaves voice).
-- [M] `/queue` shows now playing plus the queue, 10 per page, with previous/next buttons.
+- [M] `/queue show` shows now playing plus the queue (Discord allows no bare `/queue` next to subcommands), 10 per page, with previous/next buttons.
 - [M] `/queue move <from> <to>` and `/queue swap <a> <b>`, 1-based positions, validated with clear errors.
 - [M] `/history` shows the last 500 plays per guild, 10 per page, with a select menu to re-queue an entry.
 - [M] A now-playing message with Pause/Resume, Skip, and Stop buttons, updated on track change.
