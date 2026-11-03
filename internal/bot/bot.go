@@ -48,7 +48,7 @@ func Run(ctx context.Context, token string, d Deps) error {
 	client, err := disgo.New(token,
 		bot.WithLogger(d.Log),
 		bot.WithGatewayConfigOpts(gateway.WithIntents(gateway.IntentGuilds, gateway.IntentGuildVoiceStates)),
-		bot.WithCacheConfigOpts(cache.WithCaches(cache.FlagGuilds, cache.FlagChannels, cache.FlagVoiceStates)),
+		bot.WithCacheConfigOpts(cache.WithCaches(cache.FlagGuilds, cache.FlagChannels, cache.FlagVoiceStates, cache.FlagMembers)),
 		DaveOption(),
 	)
 	if err != nil {
@@ -80,6 +80,7 @@ func Run(ctx context.Context, token string, d Deps) error {
 
 	client.AddEventListeners(
 		bot.NewListenerFunc(v.OnVoiceStateUpdate),
+		bot.NewListenerFunc(func(e *events.GuildVoiceStateUpdate) { onVoiceState(e, ws, client.ApplicationID) }),
 		bot.NewListenerFunc(func(e *events.ApplicationCommandInteractionCreate) {
 			switch name := e.Data.CommandName(); {
 			case name == "play":
@@ -166,8 +167,10 @@ type workers struct {
 	ctx  context.Context // cancelled at shutdown; every worker stops and leaves voice
 	deps player.Deps
 
-	mu sync.Mutex
-	m  map[snowflake.ID]*player.Worker
+	mu      sync.Mutex
+	m       map[snowflake.ID]*player.Worker
+	alone   map[snowflake.ID]bool // last value sent (or being sent) to SetAlone
+	sending map[snowflake.ID]bool // a setAlone sender goroutine is running
 }
 
 // get returns guildID's worker, starting it if needed.

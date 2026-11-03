@@ -92,7 +92,7 @@ and unpredictability.
 - [x] **2.14** Add `/play` autocomplete from Deezer: up to 25 "Title — Artist (m:ss)" entries with `dz:<id>` values, a 2.5 s budget that returns empty on timeout, and exact resolution of `dz:` picks (SPEC §7.2 step 3, §8 Commands [M], §9 Latency).
 - [x] **2.15** Add the "Not this one?" button and alternatives menu, with in-place replacement, restarting the current track, and a stale-entry message (SPEC §7.3).
 - [x] **2.16** Add `/pause`, `/resume`, `/skip`, `/stop`, and the per-guild now-playing message with Pause/Resume, Skip, and Stop buttons, edited on track change. Users outside the bot's channel get ephemeral errors (SPEC §8 Commands [M], §11).
-- [ ] **2.16b** Report an empty voice channel to the player: on voice-state updates, call `Worker.SetAlone` when the bot's channel has no non-bot users (or regains one), so the alone-timeout fires (SPEC §7.4 step 7). Test the counting logic without disgo.
+- [x] **2.16b** Report an empty voice channel to the player: on voice-state updates, call `Worker.SetAlone` when the bot's channel has no non-bot users (or regains one), so the alone-timeout fires (SPEC §7.4 step 7). Test the counting logic without disgo.
 - [ ] **2.17** Add the `/queue` view (now playing + 10 per page, prev/next buttons, total duration) and `/queue move` and `/queue swap` with clear validation errors (SPEC §8 Commands [M], §11).
 - [ ] **2.18** Add `/history` (10 per page, pagination, select menu to re-queue) and `/settings timeouts <alone> <idle>` to set the per-guild overrides (SPEC §8 Commands [M], §8 Audio [M]).
 
