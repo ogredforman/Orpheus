@@ -81,7 +81,7 @@ and unpredictability.
 
 - [x] **2.8** Implement the SQLite Store with migrations, history (add, paginate, trim to 500 per guild), and guild settings (SPEC §6, §8 Persistence [M]), tested on a temp-dir database.
 - [x] **2.9** Implement the queue (enqueue, replace in place, move, swap with 1-based validation) and the guild worker's playback loop: command channel, track transitions, history writes, retry-once with a fresh URL, then skip with a message (SPEC §7.4 steps 1–4). Test with the fake Streamer, Voice, and Store.
-- [ ] **2.10** Add worker resilience: voice reconnect with backoff (3 tries), panic recovery and recreation, alone/idle timeouts read from GuildSettings with SPEC defaults, and a guild-isolation test where one guild's failure doesn't interrupt another (SPEC §7.4 steps 5–7, §9 Resilience). Test with the fake Clock and Voice.
+- [x] **2.10** Add worker resilience: voice reconnect with backoff (3 tries), panic recovery and recreation, alone/idle timeouts read from GuildSettings with SPEC defaults, and a guild-isolation test where one guild's failure doesn't interrupt another (SPEC §7.4 steps 5–7, §9 Resilience). Test with the fake Clock and Voice.
 - [ ] **2.11** Implement the real Voice adapter on disgo + dave-go from the 0.2 spike, replacing the fake in production wiring, and delete `cmd/voicespike` (SPEC §10.1, §10.3).
 
 ### Discord
@@ -166,3 +166,4 @@ Ideas and tangents captured mid-work (via `/devflow:park`). Not scheduled. Revie
 - **Search cache drops everything when full** (from 2.6 review): `ttlCache.put` in `internal/search/cache.go` clears all entries at `cacheMax` when none have expired (no LRU). Upgrade to LRU if a busy bot hits Deezer rate limits.
 - **Some originals are missing from Deezer entirely** (from 2.7): Adele's "Someone Like You" is in neither Deezer's search nor her top 100, so "somone like you adele" shows choices. If more such misses show up in real use, also search the likely artist's albums, or use Last.fm `track.search` matches as candidates.
 - **Daft Punk's "Alive 2007" isn't seen as live** (from 2.7): the album pun has no "live" word. Leave it unless real use shows more album-name variants.
+- **Reconnects even when a user disconnects the bot** (from 2.10): the worker retries 3 times on any `Disconnected`, including a member clicking "Disconnect". In 2.11, have the real `VoiceConn` report that case (close code 4014) with a sentinel error, and have the worker leave without retrying.

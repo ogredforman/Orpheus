@@ -22,6 +22,7 @@ type fakeStreamer struct {
 	failErr     error
 	failSources int           // when > 0, only the first failSources opened sources fail
 	gate        chan struct{} // when set, each packet waits for a receive (or close) from it
+	panicOpen   bool          // when set, Open panics
 
 	mu    sync.Mutex
 	opens int
@@ -33,6 +34,9 @@ func (s *fakeStreamer) Open(ctx context.Context, _ search.AudioRef) (OpusSource,
 	s.mu.Lock()
 	defer s.mu.Unlock()
 	s.opens++
+	if s.panicOpen {
+		panic("fake panic")
+	}
 	if s.openErr != nil {
 		return nil, s.openErr
 	}
@@ -83,20 +87,27 @@ func (src *fakeSource) Close() error {
 type fakeVoice struct {
 	joinErr error // when set, Join fails with it
 
-	mu    sync.Mutex
-	joins []snowflake.ID // channel ids, in order
-	conns []*fakeConn
+	mu       sync.Mutex
+	failNext int            // when > 0, the next failNext joins fail
+	tries    int            // Join calls, including failed ones
+	joins    []snowflake.ID // channel ids of successful joins, in order
+	conns    []*fakeConn
 }
 
 var _ Voice = (*fakeVoice)(nil)
 
 func (v *fakeVoice) Join(_ context.Context, _, channelID snowflake.ID) (VoiceConn, error) {
+	v.mu.Lock()
+	defer v.mu.Unlock()
+	v.tries++
 	if v.joinErr != nil {
 		return nil, v.joinErr
 	}
+	if v.failNext > 0 {
+		v.failNext--
+		return nil, errors.New("fake join failed")
+	}
 	c := &fakeConn{disc: make(chan error, 1)}
-	v.mu.Lock()
-	defer v.mu.Unlock()
 	v.joins = append(v.joins, channelID)
 	v.conns = append(v.conns, c)
 	return c, nil
@@ -138,6 +149,12 @@ func (c *fakeConn) disconnect(err error) {
 	case c.disc <- err:
 	default:
 	}
+}
+
+func (c *fakeConn) closeCount() int {
+	c.mu.Lock()
+	defer c.mu.Unlock()
+	return c.closes
 }
 
 func (c *fakeConn) written() [][]byte {

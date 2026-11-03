@@ -29,15 +29,19 @@ type guildPlayer struct {
 	nowPlaying     *QueueEntry
 	queue          []QueueEntry
 	paused         bool
-	aloneTimer     clock.Timer
-	idleTimer      clock.Timer
+	alone          bool      // no non-bot users in the voice channel (SetAlone)
+	aloneAt        time.Time // when the alone-timeout ends; zero when not alone
+	idleAt         time.Time // when the idle-timeout ends; zero when not idle
 
 	d         Deps
 	conn      VoiceConn
 	nextID    uint64
-	play      *playback // nowPlaying's open stream; nil when none
-	startedAt time.Time // when nowPlaying started, for history
-	retried   bool      // nowPlaying has used its one retry
+	play      *playback     // nowPlaying's open stream; nil when none
+	startedAt time.Time     // when nowPlaying started, for history
+	retried   bool          // nowPlaying has used its one retry
+	wake      chan struct{} // a timeout timer fired; buffered 1
+	rejoin    *rejoin       // a voice reconnect in progress; nil when none
+	resume    int           // packets of nowPlaying already sent when voice dropped
 }
 
 // Deps are a worker's dependencies.
@@ -57,6 +61,7 @@ type EventKind int
 const (
 	EventStarted EventKind = iota + 1 // Entry started playing
 	EventSkipped                      // Entry failed twice and was skipped; Err is the reason
+	EventLeft                         // The worker left voice and cleared the queue; Err is the reason, Entry what was playing (if anything)
 )
 
 // Event reports a playback change for the bot to show (now-playing message, "Skipped" notice).
@@ -74,6 +79,12 @@ var (
 	ErrStale = errors.New("that track is no longer in the queue")
 	// ErrStopped means the guild worker has exited.
 	ErrStopped = errors.New("player stopped")
+
+	// Reasons in an EventLeft. ErrCrashed is also returned to the caller whose command panicked.
+	ErrIdle      = errors.New("left the voice channel because nothing was playing")
+	ErrAlone     = errors.New("left the voice channel because everyone else left")
+	ErrVoiceLost = errors.New("lost the voice connection and couldn't reconnect, so the queue was cleared")
+	ErrCrashed   = errors.New("something went wrong, so playback stopped and the queue was cleared")
 )
 
 // command runs on the worker goroutine with the worker's context and state.

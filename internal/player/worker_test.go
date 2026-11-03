@@ -24,8 +24,9 @@ var t0 = time.Date(2026, 11, 2, 12, 0, 0, 0, time.UTC)
 
 // fakeStore records history on a channel.
 type fakeStore struct {
-	history chan store.HistoryEntry
-	err     error
+	history  chan store.HistoryEntry
+	err      error
+	settings store.GuildSettings // returned by GuildSettings; set before the first command
 }
 
 func (s *fakeStore) AddHistory(_ context.Context, e store.HistoryEntry) error {
@@ -36,7 +37,7 @@ func (s *fakeStore) History(context.Context, snowflake.ID, int, int) ([]store.Hi
 	return nil, nil
 }
 func (s *fakeStore) GuildSettings(context.Context, snowflake.ID) (store.GuildSettings, error) {
-	return store.GuildSettings{}, nil
+	return s.settings, nil
 }
 func (s *fakeStore) SetGuildSettings(context.Context, store.GuildSettings) error { return nil }
 
@@ -106,8 +107,11 @@ func (h *harness) eventLog(t *testing.T, n int) []string {
 	for range n {
 		e := recv(t, h.events)
 		s := e.Entry.Track.Title + " started"
-		if e.Kind == EventSkipped {
+		switch e.Kind {
+		case EventSkipped:
 			s = e.Entry.Track.Title + " skipped: " + e.Err.Error()
+		case EventLeft:
+			s = e.Entry.Track.Title + " left: " + e.Err.Error()
 		}
 		out = append(out, s)
 	}

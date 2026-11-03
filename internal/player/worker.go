@@ -4,8 +4,10 @@ import (
 	"cmp"
 	"context"
 	"errors"
+	"fmt"
 	"io"
 	"log/slog"
+	"runtime/debug"
 	"slices"
 	"time"
 
@@ -20,6 +22,12 @@ const (
 	joinTimeout  = 15 * time.Second // joining a voice channel
 	openTimeout  = 30 * time.Second // Streamer.Open: yt-dlp extraction until the first audio
 	stallTimeout = 15 * time.Second // one NextPacket; longer means the download stalled
+
+	reconnectTries = 3           // voice rejoin attempts after a drop (SPEC §7.4 step 5)
+	reconnectBase  = time.Second // wait before the first try, doubling before each later one
+
+	defaultAloneTimeout = 2 * time.Minute // SPEC §7.4 step 7; GuildSettings may override
+	defaultIdleTimeout  = 5 * time.Minute
 )
 
 // errStalled is the skip reason shown when a stream stops responding.
@@ -37,7 +45,7 @@ func Start(ctx context.Context, guildID snowflake.ID, d Deps) *Worker {
 	d.Clock = cmp.Or(d.Clock, clock.Real())
 	d.Log = cmp.Or(d.Log, slog.Default()).With("guild", guildID)
 	w := &Worker{cmds: make(chan command), done: make(chan struct{})}
-	g := &guildPlayer{guildID: guildID, d: d}
+	g := &guildPlayer{guildID: guildID, d: d, wake: make(chan struct{}, 1)}
 	go func() {
 		defer close(w.done)
 		g.run(ctx, w.cmds)
@@ -49,12 +57,8 @@ func Start(ctx context.Context, guildID snowflake.ID, d Deps) *Worker {
 // It returns the entry's id and its 1-based queue position, or 0 if it started playing now.
 func (w *Worker) Enqueue(ctx context.Context, channelID snowflake.ID, t search.Track, requestedBy snowflake.ID) (id uint64, pos int, err error) {
 	err = w.do(ctx, func(ctx context.Context, g *guildPlayer) error {
-		if g.conn == nil {
-			jctx, cancel := context.WithCancel(ctx)
-			timer := g.d.Clock.AfterFunc(joinTimeout, cancel)
-			conn, err := g.d.Voice.Join(jctx, g.guildID, channelID)
-			timer.Stop()
-			cancel()
+		if g.conn == nil && g.rejoin == nil { // while rejoining, the entry just waits in the queue
+			conn, err := joinVoice(ctx, g.d.Voice, g.d.Clock, g.guildID, channelID)
 			if err != nil {
 				return err
 			}
@@ -64,9 +68,9 @@ func (w *Worker) Enqueue(ctx context.Context, channelID snowflake.ID, t search.T
 		id = g.nextID
 		g.queue = append(g.queue, QueueEntry{ID: id, Track: t, RequestedBy: requestedBy, AddedAt: g.d.Clock.Now()})
 		pos = len(g.queue)
-		if g.nowPlaying == nil {
+		g.next(ctx)
+		if g.nowPlaying != nil && g.nowPlaying.ID == id { // not while voice is reconnecting
 			pos = 0
-			g.next(ctx)
 		}
 		return nil
 	})
@@ -92,11 +96,25 @@ func (w *Worker) Swap(ctx context.Context, a, b int) error {
 	return w.do(ctx, func(_ context.Context, g *guildPlayer) error { return swap(g.queue, a, b) })
 }
 
-// do runs f on the worker goroutine and returns its error.
+// SetAlone tells the worker whether its voice channel has no non-bot users; while it has none,
+// the alone-timeout runs (SPEC §7.4 step 7). The bot calls it on voice-state changes.
+func (w *Worker) SetAlone(ctx context.Context, alone bool) error {
+	return w.do(ctx, func(_ context.Context, g *guildPlayer) error {
+		g.alone = alone
+		return nil
+	})
+}
+
+// do runs f on the worker goroutine and returns its error, or ErrCrashed if f panicked.
 func (w *Worker) do(ctx context.Context, f func(context.Context, *guildPlayer) error) error {
 	reply := make(chan error, 1)
+	cmd := func(ctx context.Context, g *guildPlayer) {
+		err := ErrCrashed
+		defer func() { reply <- err }() // runs even if f panics
+		err = f(ctx, g)
+	}
 	select {
-	case w.cmds <- func(ctx context.Context, g *guildPlayer) { reply <- f(ctx, g) }:
+	case w.cmds <- cmd:
 	case <-ctx.Done():
 		return ctx.Err()
 	case <-w.done:
@@ -124,28 +142,175 @@ type playback struct {
 	sent   int // packets written to voice, counting ones skipped on a retry
 }
 
+// joinResult is the outcome of a voice reconnect.
+type joinResult struct {
+	conn VoiceConn
+	err  error
+}
+
+// rejoin is a voice reconnect in progress.
+type rejoin struct {
+	cancel context.CancelFunc
+	result <-chan joinResult
+}
+
 func (g *guildPlayer) run(ctx context.Context, cmds <-chan command) {
-	defer func() {
-		g.stopStream()
-		if g.conn != nil {
-			if err := g.conn.Close(context.WithoutCancel(ctx)); err != nil {
-				g.d.Log.Warn("leaving voice", "err", err)
-			}
-		}
-	}()
+	defer g.protect(func() { g.leave(ctx, nil) })
 	for {
 		var pkts <-chan packet
 		if g.play != nil {
 			pkts = g.play.pkts
 		}
+		var disc <-chan error
+		if g.conn != nil {
+			disc = g.conn.Disconnected()
+		}
+		var rejoined <-chan joinResult
+		if g.rejoin != nil {
+			rejoined = g.rejoin.result
+		}
 		select {
 		case <-ctx.Done():
 			return
 		case c := <-cmds:
-			c(ctx, g)
+			g.step(ctx, func() { c(ctx, g) })
 		case p := <-pkts:
-			g.onPacket(ctx, p)
+			g.step(ctx, func() { g.onPacket(ctx, p) })
+		case err := <-disc:
+			g.step(ctx, func() { g.onDisconnect(ctx, err) })
+		case r := <-rejoined:
+			g.step(ctx, func() { g.onRejoin(ctx, r) })
+		case <-g.wake:
+			g.step(ctx, func() { g.checkTimeouts(ctx) })
 		}
+	}
+}
+
+// step runs f and then updates the timeouts. A panic is recovered: the worker leaves voice,
+// reports ErrCrashed, and starts over with a fresh state (SPEC §7.4 step 6).
+func (g *guildPlayer) step(ctx context.Context, f func()) {
+	if g.protect(func() { f(); g.updateTimers(ctx) }) {
+		g.protect(func() { g.leave(ctx, ErrCrashed) })
+		g.reset()
+	}
+}
+
+// protect runs f, recovering and logging a panic; it reports whether f panicked.
+func (g *guildPlayer) protect(f func()) (panicked bool) {
+	defer func() {
+		if r := recover(); r != nil {
+			panicked = true
+			g.d.Log.Error("guild worker panic", "panic", r, "stack", string(debug.Stack()))
+		}
+	}()
+	f()
+	return false
+}
+
+// leave stops playback, leaves voice, and clears the queue, reporting why unless why is nil.
+func (g *guildPlayer) leave(ctx context.Context, why error) {
+	g.stopStream()
+	if g.conn != nil {
+		if err := g.conn.Close(context.WithoutCancel(ctx)); err != nil {
+			g.d.Log.Warn("leaving voice", "err", err)
+		}
+		g.conn = nil
+	}
+	if why != nil {
+		g.d.Log.Info("left voice", "reason", why)
+		g.emit(EventLeft, why)
+	}
+	g.reset()
+}
+
+// reset drops all playback state except entry ids, which keep counting so old ids never match.
+// It can't panic, so it is safe after a recovered one.
+func (g *guildPlayer) reset() {
+	g.stopStream()
+	if g.rejoin != nil {
+		g.rejoin.cancel()
+	}
+	*g = guildPlayer{guildID: g.guildID, d: g.d, nextID: g.nextID, wake: g.wake}
+}
+
+// onDisconnect starts rejoining the voice channel after Discord dropped the connection,
+// pausing nowPlaying at the packet it reached.
+func (g *guildPlayer) onDisconnect(ctx context.Context, err error) {
+	g.d.Log.Warn("voice disconnected, reconnecting", "err", err)
+	g.resume = 0
+	if g.play != nil {
+		g.resume = g.play.sent
+	}
+	g.stopStream()
+	rctx, cancel := context.WithCancel(ctx)
+	result := make(chan joinResult)
+	g.rejoin = &rejoin{cancel: cancel, result: result}
+	go reconnect(rctx, g.d, g.guildID, g.voiceChannelID, g.conn, result)
+	g.conn = nil
+}
+
+// onRejoin resumes playback on the new connection, or gives up after the last failed try.
+func (g *guildPlayer) onRejoin(ctx context.Context, r joinResult) {
+	g.rejoin.cancel()
+	g.rejoin = nil
+	if r.err != nil {
+		g.d.Log.Warn("voice reconnect failed", "err", r.err)
+		g.leave(ctx, ErrVoiceLost)
+		return
+	}
+	g.conn = r.conn
+	if g.nowPlaying != nil {
+		g.open(ctx, g.resume)
+		return
+	}
+	g.next(ctx)
+}
+
+// updateTimers arms or clears the idle and alone timeouts after each step.
+func (g *guildPlayer) updateTimers(ctx context.Context) {
+	in := g.conn != nil
+	g.idleAt = g.arm(ctx, in && g.nowPlaying == nil && len(g.queue) == 0, g.idleAt, defaultIdleTimeout,
+		func(s store.GuildSettings) time.Duration { return s.IdleTimeout })
+	g.aloneAt = g.arm(ctx, in && g.alone, g.aloneAt, defaultAloneTimeout,
+		func(s store.GuildSettings) time.Duration { return s.AloneTimeout })
+}
+
+// arm returns a timeout's deadline: zero while its condition is off, unchanged while it stays on,
+// and now plus the guild's setting (or def) when it turns on, with a timer to wake the worker then.
+func (g *guildPlayer) arm(ctx context.Context, on bool, at time.Time, def time.Duration, setting func(store.GuildSettings) time.Duration) time.Time {
+	switch {
+	case !on:
+		return time.Time{}
+	case !at.IsZero():
+		return at
+	}
+	d := def
+	if s, err := g.d.Store.GuildSettings(ctx, g.guildID); err != nil {
+		g.d.Log.Warn("reading guild settings, using the default timeout", "err", err)
+	} else if v := setting(s); v > 0 {
+		d = v
+	}
+	// Deadline before timer, so the wake never lands before the deadline it checks.
+	// A stale wake (the condition ended meanwhile) is harmless: checkTimeouts re-checks deadlines.
+	deadline := g.d.Clock.Now().Add(d)
+	wake := g.wake
+	g.d.Clock.AfterFunc(d, func() {
+		select {
+		case wake <- struct{}{}:
+		default:
+		}
+	})
+	return deadline
+}
+
+// checkTimeouts leaves voice if the alone or idle deadline has passed.
+func (g *guildPlayer) checkTimeouts(ctx context.Context) {
+	now := g.d.Clock.Now()
+	switch {
+	case !g.aloneAt.IsZero() && !now.Before(g.aloneAt):
+		g.leave(ctx, ErrAlone)
+	case !g.idleAt.IsZero() && !now.Before(g.idleAt):
+		g.leave(ctx, ErrIdle)
 	}
 }
 
@@ -155,7 +320,7 @@ func (g *guildPlayer) onPacket(ctx context.Context, p packet) {
 	}
 	switch {
 	case p.err == nil:
-		// A write error means voice dropped; PLAN 2.10 reconnects on Disconnected.
+		// A write error means voice dropped; Disconnected reports it and run reconnects.
 		_ = g.conn.WriteOpus(p.data)
 		g.play.sent++
 		return
@@ -168,9 +333,9 @@ func (g *guildPlayer) onPacket(ctx context.Context, p packet) {
 	g.next(ctx)
 }
 
-// next starts the first queued entry if nothing is playing.
+// next starts the first queued entry if nothing is playing and voice is connected.
 func (g *guildPlayer) next(ctx context.Context) {
-	if g.nowPlaying != nil || len(g.queue) == 0 {
+	if g.nowPlaying != nil || len(g.queue) == 0 || g.conn == nil {
 		return
 	}
 	e := g.queue[0]
@@ -232,8 +397,68 @@ func (g *guildPlayer) stopStream() {
 }
 
 func (g *guildPlayer) emit(k EventKind, err error) {
-	if g.d.OnEvent != nil {
-		g.d.OnEvent(Event{GuildID: g.guildID, Kind: k, Entry: *g.nowPlaying, Err: err})
+	if g.d.OnEvent == nil {
+		return
+	}
+	e := Event{GuildID: g.guildID, Kind: k, Err: err}
+	if g.nowPlaying != nil {
+		e.Entry = *g.nowPlaying
+	}
+	g.d.OnEvent(e)
+}
+
+// joinVoice joins channelID, giving up after joinTimeout.
+func joinVoice(ctx context.Context, v Voice, clk clock.Clock, guildID, channelID snowflake.ID) (VoiceConn, error) {
+	jctx, cancel := context.WithCancel(ctx)
+	defer cancel()
+	t := clk.AfterFunc(joinTimeout, cancel)
+	defer t.Stop()
+	return v.Join(jctx, guildID, channelID)
+}
+
+// reconnect closes the dropped connection old and rejoins channelID, waiting reconnectBase
+// (doubling each time) before each of reconnectTries tries (SPEC §7.4 step 5). It sends one
+// result to out unless ctx ends first, in which case it closes any connection it made.
+func reconnect(ctx context.Context, d Deps, guildID, channelID snowflake.ID, old VoiceConn, out chan<- joinResult) {
+	var r joinResult
+	defer func() {
+		if p := recover(); p != nil {
+			d.Log.Error("voice reconnect panic", "panic", p, "stack", string(debug.Stack()))
+			r = joinResult{err: fmt.Errorf("voice reconnect panicked: %v", p)}
+		}
+		select {
+		case out <- r:
+		case <-ctx.Done():
+			if r.conn != nil {
+				_ = r.conn.Close(context.WithoutCancel(ctx))
+			}
+		}
+	}()
+	if err := old.Close(ctx); err != nil {
+		d.Log.Debug("closing dropped voice connection", "err", err)
+	}
+	for i := range reconnectTries {
+		if !sleep(ctx, d.Clock, reconnectBase<<i) {
+			r.err = ctx.Err()
+			return
+		}
+		if r.conn, r.err = joinVoice(ctx, d.Voice, d.Clock, guildID, channelID); r.err == nil {
+			return
+		}
+		d.Log.Info("voice reconnect try failed", "try", i+1, "err", r.err)
+	}
+}
+
+// sleep waits d on clk; it reports false if ctx ended first.
+func sleep(ctx context.Context, clk clock.Clock, d time.Duration) bool {
+	done := make(chan struct{})
+	t := clk.AfterFunc(d, func() { close(done) })
+	defer t.Stop()
+	select {
+	case <-done:
+		return true
+	case <-ctx.Done():
+		return false
 	}
 }
 
@@ -256,6 +481,12 @@ func pump(stop context.Context, st Streamer, clk clock.Clock, ref search.AudioRe
 			return false
 		}
 	}
+	// A panic in Streamer code is a stream error: the track is retried, then skipped.
+	defer func() {
+		if r := recover(); r != nil {
+			send(packet{err: fmt.Errorf("audio stream crashed: %v", r)})
+		}
+	}()
 
 	t := watch(openTimeout)
 	src, err := st.Open(ctx, ref)
