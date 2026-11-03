@@ -59,8 +59,20 @@ func Run(ctx context.Context, token string, d Deps) error {
 
 	workerCtx, stopWorkers := context.WithCancel(context.Background())
 	defer stopWorkers()
-	ws := &workers{ctx: workerCtx, deps: player.Deps{Streamer: d.Streamer, Voice: v, Store: d.Store, Clock: d.Clock, Log: d.Log}}
-	p := &plays{search: d.Searcher, workers: ws, clock: d.Clock, log: d.Log,
+	np := &nowPlaying{log: d.Log,
+		post: func(ch snowflake.ID, m discord.MessageCreate) (snowflake.ID, error) {
+			msg, err := client.Rest.CreateMessage(ch, m)
+			if err != nil {
+				return 0, err
+			}
+			return msg.ID, nil
+		},
+		edit: func(ch, id snowflake.ID, m discord.MessageUpdate) error {
+			_, err := client.Rest.UpdateMessage(ch, id, m)
+			return err
+		}}
+	ws := &workers{ctx: workerCtx, deps: player.Deps{Streamer: d.Streamer, Voice: v, Store: d.Store, Clock: d.Clock, Log: d.Log, OnEvent: np.onEvent}}
+	p := &plays{search: d.Searcher, workers: ws, np: np, clock: d.Clock, log: d.Log,
 		edit: func(token string, m discord.MessageUpdate) error {
 			_, err := client.Rest.UpdateInteractionResponse(client.ApplicationID, token, m)
 			return err
@@ -69,11 +81,14 @@ func Run(ctx context.Context, token string, d Deps) error {
 	client.AddEventListeners(
 		bot.NewListenerFunc(v.OnVoiceStateUpdate),
 		bot.NewListenerFunc(func(e *events.ApplicationCommandInteractionCreate) {
-			if e.Data.CommandName() == "play" {
+			switch name := e.Data.CommandName(); {
+			case name == "play":
 				p.onPlay(e)
-				return
+			case controls[name].do != nil:
+				p.onControl(e)
+			default:
+				onCommand(e, d.Log)
 			}
-			onCommand(e, d.Log)
 		}),
 		bot.NewListenerFunc(func(e *events.AutocompleteInteractionCreate) {
 			if e.Data.CommandName == "play" {
@@ -88,6 +103,8 @@ func Run(ctx context.Context, token string, d Deps) error {
 				p.onNotThis(e)
 			case strings.HasPrefix(id, altPickPrefix):
 				p.onSwap(e)
+			case strings.HasPrefix(id, npPrefix):
+				p.onButton(e)
 			}
 		}),
 	)
@@ -108,6 +125,7 @@ func Run(ctx context.Context, token string, d Deps) error {
 	defer cancel()
 	stopWorkers()
 	ws.wait(sctx)
+	np.wait(sctx) // workers are gone, so no new events; let the last edits finish
 	client.Close(sctx)
 	if sctx.Err() != nil {
 		d.Log.Warn("Shutdown took too long; exiting anyway.")

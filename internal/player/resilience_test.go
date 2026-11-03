@@ -166,7 +166,7 @@ func TestWorkerTimeouts(t *testing.T) {
 			h.st.settings = tt.settings
 			h.enqueue(t, "one")
 			h.historyTitles(t, 1)
-			h.eventLog(t, 1)
+			h.eventLog(t, 2) // started, finished
 			if err := h.w.SetAlone(context.Background(), tt.alone); err != nil {
 				t.Fatal(err)
 			}
@@ -191,7 +191,7 @@ func TestWorkerAloneCancelled(t *testing.T) {
 	h := start(t, &fakeStreamer{packets: 1}, &fakeVoice{})
 	h.enqueue(t, "one")
 	h.historyTitles(t, 1)
-	h.eventLog(t, 1)
+	h.eventLog(t, 2) // started, finished
 	ctx := context.Background()
 	h.w.SetAlone(ctx, true)
 	h.clk.Advance(time.Minute)
@@ -234,8 +234,8 @@ func TestGuildIsolation(t *testing.T) {
 	if got := packetBytes(b.v.conn(0)); len(got) != 20 || got[19] != 20 {
 		t.Errorf("guild B packets = %v, want 1..20", got)
 	}
-	if got := b.eventLog(t, 1); !slices.Equal(got, []string{"steady started"}) || len(b.events) != 0 {
-		t.Errorf("guild B events = %v (+%d more), want only its start", got, len(b.events))
+	if got := b.eventLog(t, 2); !slices.Equal(got, []string{"steady started", "finished"}) || len(b.events) != 0 {
+		t.Errorf("guild B events = %v (+%d more), want only its start and end", got, len(b.events))
 	}
 }
 

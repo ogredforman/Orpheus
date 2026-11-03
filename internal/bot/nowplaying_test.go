@@ -1,0 +1,166 @@
+package bot
+
+import (
+	"errors"
+	"io"
+	"log/slog"
+	"slices"
+	"testing"
+	"time"
+
+	"github.com/disgoorg/disgo/discord"
+	"github.com/disgoorg/snowflake/v2"
+
+	"github.com/ogredforman/Orpheus/internal/player"
+	"github.com/ogredforman/Orpheus/internal/search"
+)
+
+const textCh = snowflake.ID(50)
+
+func npEvent(k player.EventKind, title string) player.Event {
+	return player.Event{GuildID: guild, Kind: k, Entry: player.QueueEntry{
+		Track:       search.Track{Title: title, Artist: "Artist", Duration: 225 * time.Second, Audio: search.AudioRef{URL: "https://yt/" + title}},
+		RequestedBy: alice,
+	}}
+}
+
+func buttonIDs(m discord.MessageCreate) []string {
+	var ids []string
+	for _, row := range m.Components {
+		for _, c := range row.(discord.ActionRowComponent).Components {
+			ids = append(ids, c.(discord.ButtonComponent).CustomID)
+		}
+	}
+	return ids
+}
+
+func TestNPMessage(t *testing.T) {
+	playing := npMessage(npEvent(player.EventStarted, "Song"))
+	e := playing.Embeds[0]
+	if e.Author.Name != "Now playing" || e.Title != "Song" || e.URL != "https://yt/Song" {
+		t.Errorf("playing embed = %q %q %q", e.Author.Name, e.Title, e.URL)
+	}
+	upd := discord.MessageUpdate{Embeds: &playing.Embeds}
+	for name, want := range map[string]string{"Artist": "Artist", "Length": "3:45", "Requested by": "<@100>"} {
+		if got := field(upd, name); got != want {
+			t.Errorf("%s = %q, want %q", name, got, want)
+		}
+	}
+	if got := buttonIDs(playing); !slices.Equal(got, []string{"np:pause", "np:skip", "np:stop"}) {
+		t.Errorf("playing buttons = %v", got)
+	}
+
+	pe := npEvent(player.EventPaused, "Song")
+	pe.Position = 83*time.Second + 400*time.Millisecond
+	paused := npMessage(pe)
+	if got := field(discord.MessageUpdate{Embeds: &paused.Embeds}, "Paused at"); got != "1:23 / 3:45" {
+		t.Errorf("Paused at = %q", got)
+	}
+	if got := buttonIDs(paused); !slices.Equal(got, []string{"np:resume", "np:skip", "np:stop"}) {
+		t.Errorf("paused buttons = %v", got)
+	}
+
+	left := npEvent(player.EventLeft, "Song")
+	left.Err = player.ErrIdle
+	for _, tt := range []struct {
+		e    player.Event
+		want string
+	}{
+		{player.Event{Kind: player.EventFinished}, "The queue is empty. Use /play to add a song."},
+		{left, "Left the voice channel because nothing was playing."},
+	} {
+		m := npMessage(tt.e)
+		if m.Content != tt.want || len(m.Embeds) != 0 || len(m.Components) != 0 || m.Embeds == nil || m.Components == nil {
+			t.Errorf("message = %q, %d embeds, %d rows; want %q with embeds and buttons cleared", m.Content, len(m.Embeds), len(m.Components), tt.want)
+		}
+	}
+}
+
+// npHarness records the now-playing posts and edits; spawned work waits in pending.
+type npHarness struct {
+	n       *nowPlaying
+	pending []func()
+	calls   []string // "post <ch>: <title or content>" / "edit <msg>: ..."
+	editErr error
+	nextID  snowflake.ID
+}
+
+func describe(content string, embeds []discord.Embed) string {
+	if len(embeds) > 0 {
+		return embeds[0].Author.Name + " " + embeds[0].Title
+	}
+	return content
+}
+
+func newNP() *npHarness {
+	h := &npHarness{nextID: 900}
+	h.n = &nowPlaying{
+		log:   slog.New(slog.NewTextHandler(io.Discard, nil)),
+		spawn: func(f func()) { h.pending = append(h.pending, f) },
+		post: func(ch snowflake.ID, m discord.MessageCreate) (snowflake.ID, error) {
+			h.nextID++
+			h.calls = append(h.calls, "post "+ch.String()+": "+describe(m.Content, m.Embeds))
+			return h.nextID, nil
+		},
+		edit: func(_, id snowflake.ID, m discord.MessageUpdate) error {
+			h.calls = append(h.calls, "edit "+id.String()+": "+describe(*m.Content, *m.Embeds))
+			return h.editErr
+		},
+	}
+	h.n.setChannel(guild, textCh)
+	return h
+}
+
+func (h *npHarness) runAll() {
+	for len(h.pending) > 0 {
+		f := h.pending[0]
+		h.pending = h.pending[1:]
+		f()
+	}
+}
+
+func TestNowPlayingFlush(t *testing.T) {
+	h := newNP()
+	h.n.onEvent(npEvent(player.EventStarted, "One"))
+	h.runAll()
+	h.n.onEvent(npEvent(player.EventPaused, "One"))
+	h.n.onEvent(npEvent(player.EventStarted, "Two")) // supersedes the pause before it is shown
+	h.runAll()
+	h.editErr = errors.New("unknown message")
+	h.n.onEvent(npEvent(player.EventStarted, "Three")) // edit fails: post a new one
+	h.runAll()
+	h.editErr = nil
+	skipped := npEvent(player.EventSkipped, "Three")
+	skipped.Err = errors.New("yt-dlp: exit status 1")
+	h.n.onEvent(skipped)
+	left := npEvent(player.EventLeft, "Three")
+	left.Err = player.ErrUserStopped
+	h.n.onEvent(left)
+	h.runAll()
+	h.n.onEvent(npEvent(player.EventStarted, "Four")) // a new session posts a fresh message
+	h.runAll()
+	h.n.onEvent(left) // a stop superseded by a quick /play keeps the message
+	h.n.onEvent(npEvent(player.EventStarted, "Five"))
+	h.runAll()
+
+	want := []string{
+		"post 50: Now playing One",
+		"edit 901: Now playing Two",
+		"edit 901: Now playing Three",
+		"post 50: Now playing Three",
+		`post 50: Skipped "Three": I couldn't play its audio.`,
+		"edit 902: Stopped playback and cleared the queue.",
+		"post 50: Now playing Four",
+		"edit 904: Now playing Five",
+	}
+	if !slices.Equal(h.calls, want) {
+		t.Errorf("calls =\n%q\nwant\n%q", h.calls, want)
+	}
+}
+
+func TestNowPlayingRecoversPanic(t *testing.T) {
+	h := newNP()
+	h.n.post = func(snowflake.ID, discord.MessageCreate) (snowflake.ID, error) { panic("boom") }
+	h.n.onEvent(npEvent(player.EventStarted, "One"))
+	h.runAll() // must not panic
+}

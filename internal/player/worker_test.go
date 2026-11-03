@@ -112,6 +112,12 @@ func (h *harness) eventLog(t *testing.T, n int) []string {
 			s = e.Entry.Track.Title + " skipped: " + e.Err.Error()
 		case EventLeft:
 			s = e.Entry.Track.Title + " left: " + e.Err.Error()
+		case EventPaused:
+			s = e.Entry.Track.Title + " paused"
+		case EventResumed:
+			s = e.Entry.Track.Title + " resumed"
+		case EventFinished:
+			s = "finished"
 		}
 		out = append(out, s)
 	}
@@ -173,11 +179,8 @@ func TestWorkerRetryResumes(t *testing.T) {
 	if got := h.historyTitles(t, 1); !slices.Equal(got, []string{"one"}) {
 		t.Errorf("history = %v", got)
 	}
-	if got := h.eventLog(t, 1); !slices.Equal(got, []string{"one started"}) {
-		t.Errorf("events = %v", got)
-	}
-	if n := len(h.events); n != 0 {
-		t.Errorf("%d extra events, want no skip", n)
+	if got := h.eventLog(t, 2); !slices.Equal(got, []string{"one started", "finished"}) {
+		t.Errorf("events = %v, want no skip", got)
 	}
 	if got := packetBytes(h.v.conns[0]); !slices.Equal(got, []byte{1, 2, 3, 4, 5}) {
 		t.Errorf("packets = %v, want each once", got)
@@ -210,7 +213,13 @@ func TestWorkerSkipsAfterRetry(t *testing.T) {
 			if tt.s.openErr != nil {
 				want = append(want, "two skipped: stream died")
 			}
-			if got := h.eventLog(t, len(want)); !slices.Equal(got, want) {
+			var got []string
+			for len(got) < len(want) { // "one" may fail before "two" is queued, finishing the queue in between
+				if e := h.eventLog(t, 1)[0]; e != "finished" {
+					got = append(got, e)
+				}
+			}
+			if !slices.Equal(got, want) {
 				t.Errorf("events = %v, want %v", got, want)
 			}
 			if n := tt.s.openCount(); n != tt.opens {
@@ -321,5 +330,117 @@ func TestWorkerStalledStreamSkips(t *testing.T) {
 		case <-timeout:
 			t.Fatal("timed out waiting for the skip")
 		}
+	}
+}
+
+func TestWorkerPauseResume(t *testing.T) {
+	s := &fakeStreamer{packets: 4}
+	h := start(t, s, &fakeVoice{})
+	ctx := context.Background()
+	if err := h.w.Pause(ctx); !errors.Is(err, ErrNotPlaying) {
+		t.Errorf("Pause with nothing playing err = %v, want ErrNotPlaying", err)
+	}
+	s.gate = make(chan struct{})
+	h.enqueue(t, "one")
+	s.gate <- struct{}{}
+	s.gate <- struct{}{} // packets 1 and 2 are read; 1 is surely written
+	if err := h.w.Pause(ctx); err != nil {
+		t.Fatal(err)
+	}
+	if err := h.w.Pause(ctx); err != nil { // already paused: no second event
+		t.Fatal(err)
+	}
+	before := len(h.v.conn(0).written())
+	close(s.gate) // the source has everything, but nothing reaches voice while paused
+	h.sync(t)
+	h.sync(t)
+	if got := len(h.v.conn(0).written()); got != before || got > 2 {
+		t.Errorf("packets written while paused: %d, then %d", before, got)
+	}
+	if err := h.w.Resume(ctx); err != nil {
+		t.Fatal(err)
+	}
+	if got := h.historyTitles(t, 1); !slices.Equal(got, []string{"one"}) {
+		t.Errorf("history = %v", got)
+	}
+	if got := packetBytes(h.v.conn(0)); !slices.Equal(got, []byte{1, 2, 3, 4}) {
+		t.Errorf("packets = %v, want each once", got)
+	}
+	want := []string{"one started", "one paused", "one resumed", "finished"}
+	if got := h.eventLog(t, 4); !slices.Equal(got, want) {
+		t.Errorf("events = %v, want %v", got, want)
+	}
+}
+
+func TestWorkerReplaceUnpauses(t *testing.T) {
+	s := &fakeStreamer{packets: 2}
+	h := start(t, s, &fakeVoice{})
+	ctx := context.Background()
+	s.gate = make(chan struct{})
+	id, _ := h.enqueue(t, "one")
+	if err := h.w.Pause(ctx); err != nil {
+		t.Fatal(err)
+	}
+	if err := h.w.Replace(ctx, id, track("two")); err != nil {
+		t.Fatal(err)
+	}
+	close(s.gate)
+	if got := h.historyTitles(t, 1); !slices.Equal(got, []string{"two"}) {
+		t.Errorf("history = %v, want the replacement to play through", got)
+	}
+	want := []string{"one started", "one paused", "two started", "finished"}
+	if got := h.eventLog(t, 4); !slices.Equal(got, want) {
+		t.Errorf("events = %v, want %v", got, want)
+	}
+}
+
+func TestWorkerSkip(t *testing.T) {
+	s := &fakeStreamer{packets: 5, gate: make(chan struct{})}
+	h := start(t, s, &fakeVoice{})
+	ctx := context.Background()
+	if err := h.w.Skip(ctx); !errors.Is(err, ErrNotPlaying) {
+		t.Errorf("Skip with nothing playing err = %v, want ErrNotPlaying", err)
+	}
+	h.enqueue(t, "one")
+	h.enqueue(t, "two")
+	if err := h.w.Pause(ctx); err != nil {
+		t.Fatal(err)
+	}
+	if err := h.w.Skip(ctx); err != nil { // skipping a paused song plays the next one
+		t.Fatal(err)
+	}
+	if err := h.w.Skip(ctx); err != nil {
+		t.Fatal(err)
+	}
+	if got := h.historyTitles(t, 2); !slices.Equal(got, []string{"one", "two"}) {
+		t.Errorf("history = %v", got)
+	}
+	want := []string{"one started", "one paused", "two started", "finished"}
+	if got := h.eventLog(t, 4); !slices.Equal(got, want) {
+		t.Errorf("events = %v, want %v", got, want)
+	}
+}
+
+func TestWorkerStopCommand(t *testing.T) {
+	s := &fakeStreamer{packets: 5, gate: make(chan struct{})}
+	h := start(t, s, &fakeVoice{})
+	ctx := context.Background()
+	if err := h.w.Stop(ctx); !errors.Is(err, ErrNotPlaying) {
+		t.Errorf("Stop when not in voice err = %v, want ErrNotPlaying", err)
+	}
+	h.enqueue(t, "one")
+	h.enqueue(t, "two")
+	if err := h.w.Stop(ctx); err != nil {
+		t.Fatal(err)
+	}
+	want := []string{"one started", "one left: " + ErrUserStopped.Error()}
+	if got := h.eventLog(t, 2); !slices.Equal(got, want) {
+		t.Errorf("events = %v, want %v", got, want)
+	}
+	if n := h.v.conn(0).closeCount(); n != 1 {
+		t.Errorf("voice closes = %d, want 1", n)
+	}
+	if _, pos := h.enqueue(t, "three"); pos != 0 { // the queue was cleared
+		t.Errorf("position after stop = %d, want 0", pos)
 	}
 }

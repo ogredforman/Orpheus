@@ -28,6 +28,8 @@ const (
 
 	defaultAloneTimeout = 2 * time.Minute // SPEC §7.4 step 7; GuildSettings may override
 	defaultIdleTimeout  = 5 * time.Minute
+
+	frame = 20 * time.Millisecond // one Opus packet
 )
 
 // errStalled is the skip reason shown when a stream stops responding.
@@ -85,7 +87,7 @@ func (w *Worker) Replace(ctx context.Context, id uint64, t search.Track) error {
 			return replace(g.queue, id, t)
 		}
 		g.nowPlaying.Track = t
-		g.startedAt, g.retried, g.resume = g.d.Clock.Now(), false, 0
+		g.startedAt, g.retried, g.resume, g.paused = g.d.Clock.Now(), false, 0, false // the new song plays at once
 		g.emit(EventStarted, nil)
 		if g.play != nil { // while voice reconnects there's no stream; onRejoin opens t from the start
 			g.stopStream()
@@ -124,6 +126,62 @@ func (w *Worker) Move(ctx context.Context, from, to int) error {
 // Swap exchanges the entries at 1-based queue positions a and b.
 func (w *Worker) Swap(ctx context.Context, a, b int) error {
 	return w.do(ctx, func(_ context.Context, g *guildPlayer) error { return swap(g.queue, a, b) })
+}
+
+// Pause stops sending nowPlaying's audio where it is; ErrNotPlaying if nothing is playing.
+// The stream waits; if its source times out meanwhile, the usual retry resumes it.
+func (w *Worker) Pause(ctx context.Context) error {
+	return w.do(ctx, func(_ context.Context, g *guildPlayer) error {
+		if g.nowPlaying == nil {
+			return ErrNotPlaying
+		}
+		if !g.paused {
+			g.paused = true
+			g.emit(EventPaused, nil)
+		}
+		return nil
+	})
+}
+
+// Resume continues a paused nowPlaying; ErrNotPlaying if nothing is playing. The retry is
+// renewed, since the idle source may have timed out during the pause.
+func (w *Worker) Resume(ctx context.Context) error {
+	return w.do(ctx, func(_ context.Context, g *guildPlayer) error {
+		if g.nowPlaying == nil {
+			return ErrNotPlaying
+		}
+		if g.paused {
+			g.paused, g.retried = false, false
+			g.emit(EventResumed, nil)
+		}
+		return nil
+	})
+}
+
+// Skip ends nowPlaying (recording it in history) and starts the next entry; ErrNotPlaying if
+// nothing is playing.
+func (w *Worker) Skip(ctx context.Context) error {
+	return w.do(ctx, func(ctx context.Context, g *guildPlayer) error {
+		if g.nowPlaying == nil {
+			return ErrNotPlaying
+		}
+		g.stopStream()
+		g.finish(ctx)
+		g.advance(ctx)
+		return nil
+	})
+}
+
+// Stop ends playback, clears the queue, and leaves voice, reporting EventLeft with
+// ErrUserStopped; ErrNotPlaying if not in voice.
+func (w *Worker) Stop(ctx context.Context) error {
+	return w.do(ctx, func(ctx context.Context, g *guildPlayer) error {
+		if g.conn == nil && g.rejoin == nil {
+			return ErrNotPlaying
+		}
+		g.leave(ctx, ErrUserStopped)
+		return nil
+	})
 }
 
 // Done is closed once the worker has stopped (after its ctx is cancelled and it has left voice).
@@ -191,7 +249,7 @@ func (g *guildPlayer) run(ctx context.Context, cmds <-chan command) {
 	defer g.protect(func() { g.leave(ctx, nil) })
 	for {
 		var pkts <-chan packet
-		if g.play != nil {
+		if g.play != nil && !g.paused {
 			pkts = g.play.pkts
 		}
 		var disc <-chan error
@@ -367,7 +425,15 @@ func (g *guildPlayer) onPacket(ctx context.Context, p packet) {
 	default:
 		g.fail(ctx, p.err)
 	}
+	g.advance(ctx)
+}
+
+// advance starts the next entry, or reports EventFinished when the queue has run out.
+func (g *guildPlayer) advance(ctx context.Context) {
 	g.next(ctx)
+	if g.nowPlaying == nil && len(g.queue) == 0 {
+		g.emit(EventFinished, nil)
+	}
 }
 
 // next starts the first queued entry if nothing is playing and voice is connected.
@@ -377,7 +443,7 @@ func (g *guildPlayer) next(ctx context.Context) {
 	}
 	e := g.queue[0]
 	g.queue = slices.Delete(g.queue, 0, 1)
-	g.nowPlaying, g.startedAt, g.retried = &e, g.d.Clock.Now(), false
+	g.nowPlaying, g.startedAt, g.retried, g.paused = &e, g.d.Clock.Now(), false, false
 	g.emit(EventStarted, nil)
 	g.open(ctx, 0)
 }
@@ -437,9 +503,12 @@ func (g *guildPlayer) emit(k EventKind, err error) {
 	if g.d.OnEvent == nil {
 		return
 	}
-	e := Event{GuildID: g.guildID, Kind: k, Err: err}
+	e := Event{GuildID: g.guildID, Kind: k, Err: err, Position: time.Duration(g.resume) * frame}
 	if g.nowPlaying != nil {
 		e.Entry = *g.nowPlaying
+	}
+	if g.play != nil {
+		e.Position = time.Duration(g.play.sent) * frame
 	}
 	g.d.OnEvent(e)
 }

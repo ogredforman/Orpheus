@@ -70,6 +70,7 @@ type choice struct {
 type plays struct {
 	search  Searcher
 	workers *workers
+	np      *nowPlaying // where /play was used decides where the now-playing message goes
 	clock   clock.Clock
 	log     *slog.Logger
 	edit    func(token string, m discord.MessageUpdate) error // edits an interaction's reply
@@ -458,16 +459,9 @@ func (p *plays) onPlay(e *events.ApplicationCommandInteractionCreate) {
 	}
 	r := request{guild: g, user: e.User().ID, channel: *userCh, token: e.Token()}
 	query := e.SlashCommandInteractionData().String("query")
+	p.np.setChannel(g, e.Channel().ID()) // before enqueueing: starting the song posts there
 	p.background(func(ctx context.Context) {
-		res := p.play(ctx, r, query)
-		rest := e.Client().Rest
-		if res.ephemeral {
-			p.respond(rest.DeleteInteractionResponse(e.ApplicationID(), e.Token()))
-			_, err := rest.CreateFollowupMessage(e.ApplicationID(), e.Token(), discord.MessageCreate{Content: *res.msg.Content, Flags: discord.MessageFlagEphemeral})
-			p.respond(err)
-			return
-		}
-		p.respondMsg(rest.UpdateInteractionResponse(e.ApplicationID(), e.Token(), res.msg))
+		p.answer(e.Client().Rest, e.ApplicationID(), e.Token(), p.play(ctx, r, query))
 	})
 }
 
