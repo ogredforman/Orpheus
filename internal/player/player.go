@@ -29,7 +29,7 @@ type Voice interface {
 // VoiceConn is a live voice connection.
 type VoiceConn interface {
 	WriteOpus(packet []byte) error
-	Disconnected() <-chan error
+	Disconnected() <-chan error // ErrDisconnected when someone removed the bot from the channel
 	Close(ctx context.Context) error
 }
 

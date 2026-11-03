@@ -236,6 +236,10 @@ func (g *guildPlayer) reset() {
 // onDisconnect starts rejoining the voice channel after Discord dropped the connection,
 // pausing nowPlaying at the packet it reached.
 func (g *guildPlayer) onDisconnect(ctx context.Context, err error) {
+	if errors.Is(err, ErrDisconnected) {
+		g.leave(ctx, ErrDisconnected) // someone removed the bot on purpose: don't come back
+		return
+	}
 	g.d.Log.Warn("voice disconnected, reconnecting", "err", err)
 	g.resume = 0
 	if g.play != nil {

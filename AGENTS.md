@@ -31,7 +31,7 @@ Orpheus is an open-source (AGPL-3.0), self-hostable Discord music bot whose core
 - Tests use the fakes from SPEC §10.4 and never call a real external service. Live calls happen only behind the explicit `-record` flag (SPEC §10.4, §12).
 - Code that depends on time (timeouts, caches, update schedules) uses `internal/clock.Clock`, never `time.Now`/`time.AfterFunc` directly (SPEC §10.3, §10.4).
 - A guild's `GuildPlayer` state is mutated only by that guild's worker goroutine. Other code sends it commands over its channel. No shared mutable state across guilds (SPEC §7.4, §4).
-- Only `internal/bot` (including the real `Voice` adapter) and the temporary `cmd/voicespike` import disgo. `search`, `player`, `audio`, and `store` know nothing about Discord types beyond IDs (SPEC §4, §10.2).
+- Only `internal/bot` (including the real `Voice` adapter) imports disgo. `search`, `player`, `audio`, and `store` know nothing about Discord types beyond IDs (SPEC §4, §10.2).
 - Audio is streamed and never written to disk (SPEC §5 "Streams, not files").
 - A panic or error in one guild's worker never exits the process or affects another guild, and no user input can crash the process (SPEC §5 "Failures stay contained", §9 Resilience).
 - The bot token never appears in logs, error messages, or test output. `orpheus.env` is written owner-only where the OS supports it (SPEC §9 Secrets).

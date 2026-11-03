@@ -238,3 +238,28 @@ func TestGuildIsolation(t *testing.T) {
 		t.Errorf("guild B events = %v (+%d more), want only its start", got, len(b.events))
 	}
 }
+
+// Someone disconnecting the bot is deliberate: the worker leaves without rejoining.
+func TestWorkerUserDisconnect(t *testing.T) {
+	s := &fakeStreamer{packets: 5, gate: make(chan struct{})}
+	h := start(t, s, &fakeVoice{})
+	h.enqueue(t, "one")
+	h.enqueue(t, "two")
+	h.eventLog(t, 1)
+
+	c1 := h.v.conn(0)
+	c1.disconnect(ErrDisconnected)
+	advanceUntil(t, h.clk, 500*time.Millisecond, func() bool { return len(h.events) > 0 })
+	if got := h.eventLog(t, 1); !slices.Equal(got, []string{"one left: " + ErrDisconnected.Error()}) {
+		t.Errorf("events = %v", got)
+	}
+	h.clk.Advance(10 * reconnectBase << reconnectTries) // past every reconnect backoff
+	h.v.mu.Lock()
+	defer h.v.mu.Unlock()
+	if h.v.tries != 1 || len(h.v.conns) != 1 {
+		t.Errorf("join tries = %d, conns = %d; want no rejoin", h.v.tries, len(h.v.conns))
+	}
+	if c1.closes != 1 {
+		t.Errorf("conn closes = %d, want 1", c1.closes)
+	}
+}

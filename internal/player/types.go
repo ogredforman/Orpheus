@@ -81,10 +81,11 @@ var (
 	ErrStopped = errors.New("player stopped")
 
 	// Reasons in an EventLeft. ErrCrashed is also returned to the caller whose command panicked.
-	ErrIdle      = errors.New("left the voice channel because nothing was playing")
-	ErrAlone     = errors.New("left the voice channel because everyone else left")
-	ErrVoiceLost = errors.New("lost the voice connection and couldn't reconnect, so the queue was cleared")
-	ErrCrashed   = errors.New("something went wrong, so playback stopped and the queue was cleared")
+	ErrIdle         = errors.New("left the voice channel because nothing was playing")
+	ErrAlone        = errors.New("left the voice channel because everyone else left")
+	ErrDisconnected = errors.New("left the voice channel because someone disconnected me")
+	ErrVoiceLost    = errors.New("lost the voice connection and couldn't reconnect, so the queue was cleared")
+	ErrCrashed      = errors.New("something went wrong, so playback stopped and the queue was cleared")
 )
 
 // command runs on the worker goroutine with the worker's context and state.
