@@ -6,7 +6,9 @@ import (
 	"fmt"
 	"log/slog"
 	"runtime/debug"
+	"slices"
 	"strconv"
+	"strings"
 	"sync"
 	"time"
 
@@ -15,6 +17,7 @@ import (
 	"github.com/disgoorg/snowflake/v2"
 
 	"github.com/ogredforman/Orpheus/internal/clock"
+	"github.com/ogredforman/Orpheus/internal/player"
 	"github.com/ogredforman/Orpheus/internal/search"
 )
 
@@ -25,7 +28,11 @@ const (
 	pickPrefix    = "play:"          // custom ID prefix of choice menus
 	// suggestTimeout bounds autocomplete; past it the list is empty (SPEC §9 Latency).
 	suggestTimeout = 2500 * time.Millisecond
-	choiceTextMax  = 100 // Discord's limit on an autocomplete choice's name and value
+	choiceTextMax  = 100        // Discord's limit on an autocomplete choice's name and value
+	altPrefix      = "alt:"     // custom ID prefix of "Not this one?" buttons: alt:<entry id>
+	altPickPrefix  = "altpick:" // custom ID prefix of alternatives menus: altpick:<entry id>:<play reply id>
+	altCount       = 4          // alternatives offered (SPEC §7.3 step 1)
+	staleText      = "That song already played or was removed, so it can't be changed."
 )
 
 // Searcher resolves /play input; *search.Searcher implements it.
@@ -102,7 +109,7 @@ func (p *plays) play(ctx context.Context, r request, query string) reply {
 	p.next++
 	id := pickPrefix + strconv.FormatUint(p.next, 10)
 	p.open(id, &choice{user: r.user, token: r.token, cands: res.Candidates})
-	return reply{msg: menu(id, res.Candidates)}
+	return reply{msg: menu(id, res.Candidates, choiceCount, "I'm not sure which song you meant. Pick one:")}
 }
 
 // suggest is /play's autocomplete list: "Title — Artist (m:ss)" entries valued "dz:<id>", or
@@ -175,7 +182,7 @@ func (p *plays) expire(id string, c *choice) {
 	}
 }
 
-// pick queues the song chosen from menu id; value is the option's index.
+// pick queues the song chosen from menu id; value is the option's optionValue.
 func (p *plays) pick(ctx context.Context, r request, id, value string) reply {
 	p.mu.Lock()
 	c := p.pending[id]
@@ -187,8 +194,8 @@ func (p *plays) pick(ctx context.Context, r request, id, value string) reply {
 		p.mu.Unlock()
 		return note("Only the person who searched can pick from this list. Use /play to search yourself.")
 	}
-	i, err := strconv.Atoi(value)
-	if err != nil || i < 0 || i >= min(choiceCount, len(c.cands)) {
+	i := chosen(c.cands, choiceCount, value)
+	if i < 0 {
 		p.mu.Unlock()
 		return note("Pick one song from the list.")
 	}
@@ -196,25 +203,13 @@ func (p *plays) pick(ctx context.Context, r request, id, value string) reply {
 	c.timer.Stop()
 	p.mu.Unlock()
 
-	cand := c.cands[i]
-	ct := cand.Track
-	t := search.Track{Title: ct.Title, Artist: ct.Artist, Duration: ct.Duration}
-	if cand.Audio != nil { // a catalog-miss choice is already a YouTube video
-		t.Audio = *cand.Audio
-	} else {
-		ref, err := p.search.FindAudio(ctx, ct)
-		if err != nil {
-			p.log.Warn("No audio for a picked song.", "guild", r.guild, "error", err)
-			p.reopen(id, c)
-			return note(userError(err) + " You can pick another one from the list.")
-		}
-		t.Audio, t.Catalog = ref, &ct
+	t, err := p.resolve(ctx, c.cands[i])
+	if err != nil {
+		p.log.Warn("No audio for a picked song.", "guild", r.guild, "error", err)
+		p.reopen(id, c)
+		return note(userError(err) + " You can pick another one from the list.")
 	}
-	for j, a := range c.cands {
-		if j != i {
-			t.Alternatives = append(t.Alternatives, a)
-		}
-	}
+	t.Alternatives = without(c.cands, i)
 	res := p.enqueue(ctx, r, t)
 	if res.ephemeral {
 		p.reopen(id, c)
@@ -222,9 +217,116 @@ func (p *plays) pick(ctx context.Context, r request, id, value string) reply {
 	return res
 }
 
+// resolve turns a chosen candidate into a playable track (without alternatives).
+func (p *plays) resolve(ctx context.Context, cand search.Candidate) (search.Track, error) {
+	ct := cand.Track
+	t := search.Track{Title: ct.Title, Artist: ct.Artist, Duration: ct.Duration}
+	if cand.Audio != nil { // a catalog-miss choice is already a YouTube video
+		t.Audio = *cand.Audio
+		return t, nil
+	}
+	ref, err := p.search.FindAudio(ctx, ct)
+	if err != nil {
+		return t, err
+	}
+	t.Audio, t.Catalog = ref, &ct
+	return t, nil
+}
+
+// without is cands minus the one at i, in a new slice.
+func without(cands []search.Candidate, i int) []search.Candidate {
+	return append(slices.Clone(cands[:i]), cands[i+1:]...)
+}
+
+// alternatives are the other songs entry e could have meant: its stored candidates, or for a
+// track without any (an exact autocomplete pick) a catalog search for its title and artist.
+func (p *plays) alternatives(ctx context.Context, e player.QueueEntry) ([]search.Candidate, error) {
+	if len(e.Track.Alternatives) > 0 || e.Track.Catalog == nil {
+		return e.Track.Alternatives, nil
+	}
+	tracks, err := p.search.Suggest(ctx, e.Track.Title+" "+e.Track.Artist)
+	var out []search.Candidate
+	for _, ct := range tracks {
+		if ct.ID != e.Track.Catalog.ID {
+			out = append(out, search.Candidate{Track: ct})
+		}
+	}
+	return out, err
+}
+
+// notThis is the ephemeral alternatives menu for entry id, shown when "Not this one?" is clicked
+// on play reply msgID (SPEC §7.3 step 1).
+func (p *plays) notThis(ctx context.Context, r request, id uint64, msgID snowflake.ID) discord.MessageUpdate {
+	text := func(s string) discord.MessageUpdate { return discord.MessageUpdate{Content: &s} }
+	e, _, err := p.workers.get(r.guild).Entry(ctx, id)
+	if errors.Is(err, player.ErrStale) {
+		return text(staleText)
+	}
+	if err != nil {
+		p.log.Warn("Could not look up a queue entry.", "guild", r.guild, "error", err)
+		return text("Something went wrong. Try again in a moment.")
+	}
+	alts, err := p.alternatives(ctx, e)
+	if len(alts) == 0 {
+		if err != nil {
+			p.log.Warn("Could not fetch alternatives.", "guild", r.guild, "error", err)
+		}
+		return text("I don't have any other songs to offer for this one. Try /play with different words.")
+	}
+	return menu(fmt.Sprintf("%s%d:%s", altPickPrefix, id, msgID), alts, altCount, "Which song did you mean?")
+}
+
+// swap replaces entry id with the alternative whose optionValue is value; a playing entry
+// restarts with it (SPEC §7.3 step 2). It returns the caller's answer and, on success, the
+// updated play reply.
+func (p *plays) swap(ctx context.Context, r request, id uint64, value string) (string, *discord.MessageUpdate) {
+	w := p.workers.get(r.guild)
+	e, _, err := w.Entry(ctx, id)
+	if errors.Is(err, player.ErrStale) {
+		return staleText, nil
+	}
+	var alts []search.Candidate
+	if err == nil {
+		alts, err = p.alternatives(ctx, e)
+	}
+	i := chosen(alts, altCount, value)
+	switch {
+	case err != nil && len(alts) == 0:
+		p.log.Warn("Could not swap a song.", "guild", r.guild, "error", err)
+		return "Something went wrong. Try again in a moment.", nil
+	case i < 0: // the song changed since this menu opened
+		return "This list is out of date. Click Not this one? again.", nil
+	}
+	t, err := p.resolve(ctx, alts[i])
+	if err != nil {
+		p.log.Warn("No audio for an alternative.", "guild", r.guild, "error", err)
+		return userError(err) + " You can pick another one from the list.", nil
+	}
+	// The original goes first, so the user can switch back.
+	orig := search.Candidate{Track: search.CatalogTrack{Title: e.Track.Title, Artist: e.Track.Artist, Duration: e.Track.Duration}, Audio: &e.Track.Audio}
+	if e.Track.Catalog != nil {
+		orig = search.Candidate{Track: *e.Track.Catalog}
+	}
+	t.Alternatives = append([]search.Candidate{orig}, without(alts, i)...)
+	if err := w.Replace(ctx, id, t); err != nil {
+		if errors.Is(err, player.ErrStale) {
+			return staleText, nil
+		}
+		p.log.Warn("Could not swap a song.", "guild", r.guild, "error", err)
+		return "Something went wrong. Try again in a moment.", nil
+	}
+	done := fmt.Sprintf("Switched to %s — %s.", t.Title, t.Artist)
+	_, pos, err := w.Entry(ctx, id)
+	if err != nil { // it finished or was removed just now; the swap itself happened
+		return done, nil
+	}
+	m := queued(t, pos, e.RequestedBy, id)
+	return done, &m
+}
+
 // enqueue adds t to the guild's queue (the worker joins voice if needed) and builds the reply embed.
 func (p *plays) enqueue(ctx context.Context, r request, t search.Track) reply {
-	_, pos, err := p.workers.get(r.guild).Enqueue(ctx, r.channel, t, r.user)
+	id, pos, err := p.workers.get(r.guild).Enqueue(ctx, r.channel, t, r.user)
 	if err != nil {
 		p.log.Warn("Could not queue a song.", "guild", r.guild, "error", err)
 		if ctx.Err() != nil { // shutting down or timed out, not a voice problem
@@ -232,11 +334,12 @@ func (p *plays) enqueue(ctx context.Context, r request, t search.Track) reply {
 		}
 		return note("I couldn't join your voice channel. Check that I'm allowed to connect and speak there, then try again.")
 	}
-	return reply{msg: queued(t, pos, r.user)}
+	return reply{msg: queued(t, pos, r.user, id)}
 }
 
-// queued is the play reply (SPEC §11): title, artist, duration, queue position, requester.
-func queued(t search.Track, pos int, user snowflake.ID) discord.MessageUpdate {
+// queued is the play reply (SPEC §11) for queue entry id: title, artist, duration, queue
+// position, requester, and a "Not this one?" button when there could be other songs it meant.
+func queued(t search.Track, pos int, user snowflake.ID, id uint64) discord.MessageUpdate {
 	yes := true
 	where := "Playing now"
 	if pos > 0 { // Enqueue returns 0 when the song started playing
@@ -251,30 +354,47 @@ func queued(t search.Track, pos int, user snowflake.ID) discord.MessageUpdate {
 		discord.EmbedField{Name: "Requested by", Value: "<@" + user.String() + ">", Inline: &yes},
 	)
 	empty := ""
+	buttons := []discord.LayoutComponent{}
+	if t.Catalog != nil || len(t.Alternatives) > 0 { // a pasted link has no alternatives
+		buttons = append(buttons, discord.NewActionRow(discord.NewSecondaryButton("Not this one?", altPrefix+strconv.FormatUint(id, 10))))
+	}
 	return discord.MessageUpdate{
 		Content:    &empty,
 		Embeds:     &[]discord.Embed{{Title: or(t.Title, "Unknown song"), URL: t.Audio.URL, Fields: fields}},
-		Components: &[]discord.LayoutComponent{},
+		Components: &buttons,
 	}
 }
 
-// menu is the "which one?" select menu of the top choiceCount candidates (SPEC §11).
-func menu(id string, cands []search.Candidate) discord.MessageUpdate {
+// menu is a select menu of the top n candidates (SPEC §11), valued by optionValue, under text.
+func menu(id string, cands []search.Candidate, n int, text string) discord.MessageUpdate {
 	var opts []discord.StringSelectMenuOption
-	for i, c := range cands[:min(choiceCount, len(cands))] {
+	for _, c := range cands[:min(n, len(cands))] {
 		label := c.Track.Title + " — " + c.Track.Artist
 		if c.Track.Duration > 0 {
 			label += " (" + clockTime(c.Track.Duration) + ")"
 		}
 		opts = append(opts, discord.StringSelectMenuOption{
-			Label: cut(label, 100), Value: strconv.Itoa(i), Description: cut(c.Track.Album, 100),
+			Label: cut(label, 100), Value: optionValue(c), Description: cut(c.Track.Album, 100),
 		})
 	}
-	text := "I'm not sure which song you meant. Pick one:"
 	return discord.MessageUpdate{
 		Content:    &text,
 		Components: &[]discord.LayoutComponent{discord.NewActionRow(discord.NewStringSelectMenu(id, "Choose a song", opts...))},
 	}
+}
+
+// optionValue identifies c in a menu, so a pick still finds it after the list is rebuilt or
+// reordered: its audio URL for a catalog-miss video, else its catalog ID.
+func optionValue(c search.Candidate) string {
+	if c.Audio != nil {
+		return cut(c.Audio.URL, choiceTextMax)
+	}
+	return search.CatalogPrefix + c.Track.ID
+}
+
+// chosen is the index of the candidate with menu value value among the first n, or -1.
+func chosen(cands []search.Candidate, n int, value string) int {
+	return slices.IndexFunc(cands[:min(n, len(cands))], func(c search.Candidate) bool { return optionValue(c) == value })
 }
 
 // userError is the plain-language message for a search failure; causes stay in the logs.
@@ -351,23 +471,35 @@ func (p *plays) onPlay(e *events.ApplicationCommandInteractionCreate) {
 	})
 }
 
-// onPick answers a choice-menu selection by editing the menu into the play reply.
-func (p *plays) onPick(e *events.ComponentInteractionCreate) {
+// inVoice is the component caller's request, or false after telling them why they can't use it.
+func (p *plays) inVoice(e *events.ComponentInteractionCreate) (request, bool) {
 	if e.GuildID() == nil {
-		return
+		return request{}, false
 	}
 	g := *e.GuildID()
-	data := e.StringSelectMenuInteractionData()
 	userCh := voiceChannel(e.GenericEvent, g, e.User().ID)
-	if msg := voiceCheck(userCh, voiceChannel(e.GenericEvent, g, e.ApplicationID())); msg != "" || len(data.Values) != 1 {
-		p.respond(e.CreateMessage(discord.MessageCreate{Content: or(msg, "Pick one song."), Flags: discord.MessageFlagEphemeral}))
+	if msg := voiceCheck(userCh, voiceChannel(e.GenericEvent, g, e.ApplicationID())); msg != "" {
+		p.respond(e.CreateMessage(discord.MessageCreate{Content: msg, Flags: discord.MessageFlagEphemeral}))
+		return request{}, false
+	}
+	return request{guild: g, user: e.User().ID, channel: *userCh}, true
+}
+
+// onPick answers a choice-menu selection by editing the menu into the play reply.
+func (p *plays) onPick(e *events.ComponentInteractionCreate) {
+	data := e.StringSelectMenuInteractionData()
+	r, ok := p.inVoice(e)
+	if !ok {
+		return
+	}
+	if len(data.Values) != 1 {
+		p.respond(e.CreateMessage(discord.MessageCreate{Content: "Pick one song.", Flags: discord.MessageFlagEphemeral}))
 		return
 	}
 	if err := e.DeferUpdateMessage(); err != nil {
 		p.respond(err)
 		return
 	}
-	r := request{guild: g, user: e.User().ID, channel: *userCh}
 	p.background(func(ctx context.Context) {
 		res := p.pick(ctx, r, data.CustomID(), data.Values[0])
 		rest := e.Client().Rest
@@ -377,6 +509,59 @@ func (p *plays) onPick(e *events.ComponentInteractionCreate) {
 			return
 		}
 		p.respondMsg(rest.UpdateInteractionResponse(e.ApplicationID(), e.Token(), res.msg))
+	})
+}
+
+// onNotThis answers a "Not this one?" click with an ephemeral alternatives menu.
+func (p *plays) onNotThis(e *events.ComponentInteractionCreate) {
+	id, err := strconv.ParseUint(strings.TrimPrefix(e.Data.CustomID(), altPrefix), 10, 64)
+	if err != nil {
+		return
+	}
+	r, ok := p.inVoice(e)
+	if !ok {
+		return
+	}
+	if err := e.DeferCreateMessage(true); err != nil {
+		p.respond(err)
+		return
+	}
+	msgID := e.Message.ID
+	p.background(func(ctx context.Context) {
+		p.respondMsg(e.Client().Rest.UpdateInteractionResponse(e.ApplicationID(), e.Token(), p.notThis(ctx, r, id, msgID)))
+	})
+}
+
+// onSwap answers an alternatives-menu pick: it swaps the song, answers in the menu, and edits
+// the play reply to show the new song.
+func (p *plays) onSwap(e *events.ComponentInteractionCreate) {
+	data := e.StringSelectMenuInteractionData()
+	idText, msgText, _ := strings.Cut(strings.TrimPrefix(data.CustomID(), altPickPrefix), ":")
+	id, err := strconv.ParseUint(idText, 10, 64)
+	msgID, err2 := snowflake.Parse(msgText)
+	if err != nil || err2 != nil || len(data.Values) != 1 {
+		return
+	}
+	r, ok := p.inVoice(e)
+	if !ok {
+		return
+	}
+	if err := e.DeferUpdateMessage(); err != nil {
+		p.respond(err)
+		return
+	}
+	channel := e.Channel().ID()
+	p.background(func(ctx context.Context) {
+		text, playReply := p.swap(ctx, r, id, data.Values[0])
+		answer := discord.MessageUpdate{Content: &text}
+		if playReply != nil {
+			answer.Components = &[]discord.LayoutComponent{}
+		}
+		rest := e.Client().Rest
+		p.respondMsg(rest.UpdateInteractionResponse(e.ApplicationID(), e.Token(), answer))
+		if playReply != nil {
+			p.respondMsg(rest.UpdateMessage(channel, msgID, *playReply))
+		}
 	})
 }
 

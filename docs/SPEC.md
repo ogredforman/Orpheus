@@ -107,7 +107,7 @@ Guild 1─0..1 GuildSettings
 
 ### 7.3 "Not this one?"
 
-1. Clicking opens a select menu with the next 4 candidates from Track.alternatives (fetched lazily if needed).
+1. Clicking opens a select menu with the next 4 candidates from Track.alternatives (fetched lazily if needed). Anyone in the bot's voice channel can use it, not only the requester; the menu is ephemeral and tied to the queue entry, so it never expires (a late pick gets the step 3 message).
 2. Choosing one replaces that QueueEntry in place. If it's the current track, playback restarts with the replacement.
 3. If the entry was already played or removed, reply ephemerally that it can no longer be changed.
 

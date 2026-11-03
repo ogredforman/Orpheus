@@ -77,10 +77,40 @@ func (w *Worker) Enqueue(ctx context.Context, channelID snowflake.ID, t search.T
 	return id, pos, err
 }
 
-// Replace swaps the track of queued entry id in place. ErrStale if it's no longer queued.
+// Replace swaps the track of entry id in place; if it's playing, playback restarts with t
+// (SPEC §7.3). ErrStale if it already played or was removed.
 func (w *Worker) Replace(ctx context.Context, id uint64, t search.Track) error {
-	// The playing entry also counts as stale until PLAN 2.15 restarts it with the replacement.
-	return w.do(ctx, func(_ context.Context, g *guildPlayer) error { return replace(g.queue, id, t) })
+	return w.do(ctx, func(ctx context.Context, g *guildPlayer) error {
+		if g.nowPlaying == nil || g.nowPlaying.ID != id {
+			return replace(g.queue, id, t)
+		}
+		g.nowPlaying.Track = t
+		g.startedAt, g.retried, g.resume = g.d.Clock.Now(), false, 0
+		g.emit(EventStarted, nil)
+		if g.play != nil { // while voice reconnects there's no stream; onRejoin opens t from the start
+			g.stopStream()
+			g.open(ctx, 0)
+		}
+		return nil
+	})
+}
+
+// Entry returns the entry with id and its 1-based queue position (0 while it's playing), or
+// ErrStale if it already played or was removed.
+func (w *Worker) Entry(ctx context.Context, id uint64) (e QueueEntry, pos int, err error) {
+	err = w.do(ctx, func(_ context.Context, g *guildPlayer) error {
+		if g.nowPlaying != nil && g.nowPlaying.ID == id {
+			e = *g.nowPlaying
+			return nil
+		}
+		i := slices.IndexFunc(g.queue, func(q QueueEntry) bool { return q.ID == id })
+		if i < 0 {
+			return ErrStale
+		}
+		e, pos = g.queue[i], i+1
+		return nil
+	})
+	return e, pos, err
 }
 
 // Move puts the entry at 1-based queue position from at position to.

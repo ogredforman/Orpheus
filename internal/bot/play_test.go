@@ -6,6 +6,8 @@ import (
 	"log/slog"
 	"os"
 	"path/filepath"
+	"slices"
+	"strconv"
 	"strings"
 	"sync"
 	"testing"
@@ -166,6 +168,110 @@ func menuID(t *testing.T, m discord.MessageUpdate) string {
 	return (*m.Components)[0].(discord.ActionRowComponent).Components[0].(discord.StringSelectMenuComponent).CustomID
 }
 
+// buttonID is the custom ID of the reply's one button (Not this one?).
+func buttonID(t *testing.T, m discord.MessageUpdate) string {
+	t.Helper()
+	if m.Components == nil || len(*m.Components) != 1 {
+		t.Fatalf("no button in %+v", m)
+	}
+	return (*m.Components)[0].(discord.ActionRowComponent).Components[0].(discord.ButtonComponent).CustomID
+}
+
+// entryID is the queue entry id behind a play reply's Not this one? button.
+func entryID(t *testing.T, m discord.MessageUpdate) uint64 {
+	t.Helper()
+	id, err := strconv.ParseUint(strings.TrimPrefix(buttonID(t, m), altPrefix), 10, 64)
+	if err != nil {
+		t.Fatal(err)
+	}
+	return id
+}
+
+func TestNotThisOne(t *testing.T) {
+	files := map[string]string{
+		"ytdlp/songs/" + search.FixtureKey("Artist Song D") + ".jsonl": `{"title":"Song D","uploader":"Artist","duration":200,"webpage_url":"https://yt/d"}`,
+	}
+	for k, v := range ambiguous {
+		files[k] = v
+	}
+	h := newPlays(t, writeFixtures(t, files))
+	ctx := context.Background()
+	const replyID = snowflake.ID(555)
+
+	r := h.p.play(ctx, req(alice), "artist song")
+	opts := options(r.msg)
+	e := opts[slices.IndexFunc(opts, func(o discord.StringSelectMenuOption) bool { return o.Label == "Song E — Artist (1:02:05)" })].Value
+	played := h.p.pick(ctx, req(alice), menuID(t, r.msg), e) // playing Song E, alternatives [Song D]
+	id := entryID(t, played.msg)
+
+	alts := h.p.notThis(ctx, req(bob), id, replyID) // anyone in the channel may use it
+	if got := options(alts); len(got) != 1 || got[0].Label != "Song D — Artist (3:20)" {
+		t.Fatalf("alternatives = %+v", got)
+	}
+	altMenu := menuID(t, alts)
+	if want := altPickPrefix + strconv.FormatUint(id, 10) + ":555"; altMenu != want {
+		t.Errorf("menu id = %q, want %q", altMenu, want)
+	}
+	if text, m := h.p.swap(ctx, req(bob), id, "dz:77"); m != nil || !strings.Contains(text, "out of date") {
+		t.Errorf("unknown swap = %q, %v", text, m)
+	}
+
+	text, m := h.p.swap(ctx, req(bob), id, options(alts)[0].Value)
+	if text != "Switched to Song D — Artist." || m == nil {
+		t.Fatalf("swap = %q, %v", text, m)
+	}
+	if (*m.Embeds)[0].Title != "Song D" || field(*m, "Position") != "Playing now" || field(*m, "Requested by") != "<@100>" || entryID(t, *m) != id {
+		t.Errorf("updated reply = %+v", *m)
+	}
+	entry, _, err := h.p.workers.get(guild).Entry(ctx, id)
+	if err != nil || entry.Track.Audio.URL != "https://yt/d" {
+		t.Fatalf("entry after swap = %+v, %v", entry.Track, err)
+	}
+	// The original is offered first, so the user can switch back.
+	back := options(h.p.notThis(ctx, req(alice), id, replyID))
+	if len(back) != 1 || back[0].Label != "Song E — Artist (1:02:05)" {
+		t.Fatalf("alternatives after swap = %+v", back)
+	}
+	// A menu opened before that swap no longer matches: its Song D is now playing.
+	if text, _ := h.p.swap(ctx, req(alice), id, options(alts)[0].Value); !strings.Contains(text, "out of date") {
+		t.Errorf("stale menu swap = %q", text)
+	}
+	if text, _ := h.p.swap(ctx, req(alice), id, back[0].Value); text != "Switched to Song E — Artist." {
+		t.Errorf("swap back = %q", text)
+	}
+
+	const gone = 999 // already played or removed
+	if m := h.p.notThis(ctx, req(alice), gone, replyID); *m.Content != staleText || m.Components != nil {
+		t.Errorf("stale notThis = %+v", m)
+	}
+	if text, m := h.p.swap(ctx, req(alice), gone, "dz:1"); text != staleText || m != nil {
+		t.Errorf("stale swap = %q, %v", text, m)
+	}
+}
+
+func TestNotThisOneFetchesAlternatives(t *testing.T) {
+	h := newPlays(t, writeFixtures(t, map[string]string{
+		"deezer/" + search.FixtureKey("Song E Artist") + ".json": `{"data":[
+			{"id":2,"title":"Song E","duration":3725,"rank":500000,"artist":{"name":"Artist"}},
+			{"id":1,"title":"Song D","duration":200,"rank":500000,"artist":{"name":"Artist"}}]}`,
+	}))
+	ctx := context.Background()
+	// An exact autocomplete pick: a catalog match but no stored alternatives.
+	ct := search.CatalogTrack{ID: "2", Title: "Song E", Artist: "Artist", Duration: 3725 * time.Second}
+	played := h.p.enqueue(ctx, req(alice), search.Track{Title: ct.Title, Artist: ct.Artist, Catalog: &ct, Audio: search.AudioRef{URL: "https://yt/e"}})
+
+	if got := options(h.p.notThis(ctx, req(alice), entryID(t, played.msg), 1)); len(got) != 1 || got[0].Label != "Song D — Artist (3:20)" {
+		t.Errorf("fetched alternatives = %+v", got)
+	}
+}
+
+func TestLinkHasNoNotThisButton(t *testing.T) {
+	m := queued(search.Track{Title: "Some video", Audio: search.AudioRef{URL: "https://yt/v"}}, 0, alice, 1)
+	if m.Components == nil || len(*m.Components) != 0 {
+		t.Errorf("components = %+v, want none", m.Components)
+	}
+}
+
 func TestVoiceCheck(t *testing.T) {
 	a, b := snowflake.ID(1), snowflake.ID(2)
 	tests := []struct {
@@ -251,8 +357,8 @@ func TestPlayChoices(t *testing.T) {
 	if got.ephemeral || (*got.msg.Embeds)[0].Title != "Song E" || field(got.msg, "Position") != "Playing now" {
 		t.Fatalf("pick = %+v", got)
 	}
-	if got.msg.Components == nil || len(*got.msg.Components) != 0 {
-		t.Error("the menu was not removed")
+	if !strings.HasPrefix(buttonID(t, got.msg), altPrefix) {
+		t.Error("the menu was not replaced by the Not this one? button")
 	}
 	if again := h.p.pick(ctx, req(alice), id, e); !again.ephemeral || !strings.Contains(*again.msg.Content, "expired") {
 		t.Errorf("second pick = %+v", again)

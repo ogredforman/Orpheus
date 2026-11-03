@@ -26,14 +26,16 @@ type fakeStreamer struct {
 
 	mu    sync.Mutex
 	opens int
+	urls  []string // audio URLs opened, in order
 }
 
 var _ Streamer = (*fakeStreamer)(nil)
 
-func (s *fakeStreamer) Open(ctx context.Context, _ search.AudioRef) (OpusSource, error) {
+func (s *fakeStreamer) Open(ctx context.Context, ref search.AudioRef) (OpusSource, error) {
 	s.mu.Lock()
 	defer s.mu.Unlock()
 	s.opens++
+	s.urls = append(s.urls, ref.URL)
 	if s.panicOpen {
 		panic("fake panic")
 	}
@@ -48,6 +50,12 @@ func (s *fakeStreamer) openCount() int {
 	s.mu.Lock()
 	defer s.mu.Unlock()
 	return s.opens
+}
+
+func (s *fakeStreamer) openedURLs() []string {
+	s.mu.Lock()
+	defer s.mu.Unlock()
+	return slices.Clone(s.urls)
 }
 
 type fakeSource struct {

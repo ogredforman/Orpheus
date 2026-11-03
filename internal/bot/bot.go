@@ -81,8 +81,13 @@ func Run(ctx context.Context, token string, d Deps) error {
 			}
 		}),
 		bot.NewListenerFunc(func(e *events.ComponentInteractionCreate) {
-			if strings.HasPrefix(e.Data.CustomID(), pickPrefix) {
+			switch id := e.Data.CustomID(); {
+			case strings.HasPrefix(id, pickPrefix):
 				p.onPick(e)
+			case strings.HasPrefix(id, altPrefix):
+				p.onNotThis(e)
+			case strings.HasPrefix(id, altPickPrefix):
+				p.onSwap(e)
 			}
 		}),
 	)

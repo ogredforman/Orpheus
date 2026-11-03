@@ -238,8 +238,14 @@ func TestWorkerQueueCommands(t *testing.T) {
 	if err := h.w.Replace(ctx, idC, track("x")); err != nil { // d x b
 		t.Fatal(err)
 	}
-	if err := h.w.Replace(ctx, playing, track("y")); !errors.Is(err, ErrStale) {
-		t.Errorf("replace playing err = %v, want ErrStale", err)
+	if err := h.w.Replace(ctx, playing, track("y")); err != nil { // the playing "a" restarts as "y"
+		t.Fatal(err)
+	}
+	if e, pos, err := h.w.Entry(ctx, playing); err != nil || e.Track.Title != "y" || pos != 0 {
+		t.Errorf("Entry(playing) = %q at %d, %v; want y at 0", e.Track.Title, pos, err)
+	}
+	if e, pos, err := h.w.Entry(ctx, idC); err != nil || e.Track.Title != "x" || pos != 2 {
+		t.Errorf("Entry(c) = %q at %d, %v; want x at 2", e.Track.Title, pos, err)
 	}
 	if err := h.w.Move(ctx, 0, 1); !errors.Is(err, ErrPosition) {
 		t.Errorf("move 0 err = %v, want ErrPosition", err)
@@ -249,8 +255,19 @@ func TestWorkerQueueCommands(t *testing.T) {
 	}
 	close(s.gate)
 
-	if got := h.historyTitles(t, 4); !slices.Equal(got, []string{"a", "d", "x", "b"}) {
+	if got := h.historyTitles(t, 4); !slices.Equal(got, []string{"y", "d", "x", "b"}) {
 		t.Errorf("played = %v", got)
+	}
+	if got := s.openedURLs()[:2]; !slices.Equal(got, []string{"https://yt/a", "https://yt/y"}) {
+		t.Errorf("opened = %v, want a then its replacement y", got)
+	}
+	for _, id := range []uint64{playing, idC} {
+		if _, _, err := h.w.Entry(ctx, id); !errors.Is(err, ErrStale) {
+			t.Errorf("Entry(%d) after playing err = %v, want ErrStale", id, err)
+		}
+	}
+	if err := h.w.Replace(ctx, playing, track("z")); !errors.Is(err, ErrStale) {
+		t.Errorf("replace played err = %v, want ErrStale", err)
 	}
 }
 
