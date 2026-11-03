@@ -25,12 +25,15 @@ const (
 	catalogLimit      = 25                      // Deezer results per search (SPEC §7.1 step 3)
 	popularityLimit   = 10                      // Last.fm lookups per search, best text scores first (step 5)
 	popularityTimeout = 1500 * time.Millisecond // Last.fm is skipped for lookups slower than this
-	audioLimit        = 5                       // yt-dlp results checked per audio search (step 8)
-	audioTries        = 3                       // candidates tried for audio before giving up (step 8.4)
-	fallbackLimit     = 10                      // YouTube results offered on a catalog miss (step 10)
-	expandArtists     = 3                       // artists whose top tracks join the candidates (step 3)
-	artistTopLimit    = 50                      // top tracks fetched per artist
-	expandTimeout     = 2 * time.Second         // artist lookups slower than this are skipped
+	// shortcut: each YouTube Music song result costs ~2 s of extraction, so only the top one is
+	// checked; stream yt-dlp output and stop at the first match if wrong-version top results show up.
+	songsLimit     = 1               // YouTube Music "Songs" results checked (step 8.1)
+	videosLimit    = 5               // regular YouTube results checked (step 8.3)
+	audioTries     = 3               // candidates tried for audio before giving up (step 8.4)
+	fallbackLimit  = 10              // YouTube results offered on a catalog miss (step 10)
+	expandArtists  = 3               // artists whose top tracks join the candidates (step 3)
+	artistTopLimit = 50              // top tracks fetched per artist
+	expandTimeout  = 2 * time.Second // artist lookups slower than this are skipped
 )
 
 // Searcher resolves user input to a Track (SPEC §7.1). Popularity may be nil.
@@ -81,13 +84,13 @@ func (s *Searcher) FindAudio(ctx context.Context, t CatalogTrack) (AudioRef, err
 	w := defaultWeights()
 	q := t.Artist + " " + t.Title
 	// A YouTube Music failure still tries regular YouTube; its error is kept only if that fails too.
-	songs, songsErr := s.Audio.SearchSongs(ctx, q, audioLimit)
+	songs, songsErr := s.Audio.SearchSongs(ctx, q, songsLimit)
 	for _, r := range songs {
 		if audioMatches(t, r, w) {
 			return r, nil
 		}
 	}
-	videos, err := s.Audio.SearchVideos(ctx, q, audioLimit)
+	videos, err := s.Audio.SearchVideos(ctx, q, videosLimit)
 	if err != nil {
 		if songsErr != nil {
 			err = errors.Join(fmt.Errorf("search songs: %w", songsErr), err)

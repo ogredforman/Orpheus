@@ -88,7 +88,7 @@ and unpredictability.
 
 - [x] **2.12** Build the bot adapter's startup and shutdown (SPEC §7.5 steps 2, 5, 6): gateway connect, global slash-command registration, worker-per-guild dispatch, the invite URL in the startup log, and clean exit within 10 s on SIGINT/SIGTERM. Exit with README guidance when there's no token and no TTY. Wire the 2.11 voice adapter: `bot.DaveOption()` in `disgo.New`, `Voice{Manager, Clock, UserID: client.ID()}`, and `Voice.OnVoiceStateUpdate` as an event listener.
 - [x] **2.13** Implement `/play`: voice-channel checks, defer, search, enqueue, the confident reply embed, and the non-confident 5-choice select menu with 60 s expiry (SPEC §7.2, §11). Test the handler logic with the fakes.
-- [ ] **2.13b** Cut `/play` latency from slow song search: `audio.YtDlp.SearchSongs` fully extracts each YouTube Music result (~1.9 s apiece, ~9 s at `audioLimit = 5`). Lower the songs limit, or change `AudioSearch` (SPEC §10.3, plan mode) to stop at the first matching result; check the golden test and pipeline tests still pass (SPEC §9 Latency).
+- [x] **2.13b** Cut `/play` latency from slow song search: `audio.YtDlp.SearchSongs` fully extracts each YouTube Music result (~1.9 s apiece, ~9 s at `audioLimit = 5`). Lower the songs limit, or change `AudioSearch` (SPEC §10.3, plan mode) to stop at the first matching result; check the golden test and pipeline tests still pass (SPEC §9 Latency).
 - [ ] **2.14** Add `/play` autocomplete from Deezer: up to 25 "Title — Artist (m:ss)" entries with `dz:<id>` values, a 2.5 s budget that returns empty on timeout, and exact resolution of `dz:` picks (SPEC §7.2 step 3, §8 Commands [M], §9 Latency).
 - [ ] **2.15** Add the "Not this one?" button and alternatives menu, with in-place replacement, restarting the current track, and a stale-entry message (SPEC §7.3).
 - [ ] **2.16** Add `/pause`, `/resume`, `/skip`, `/stop`, and the per-guild now-playing message with Pause/Resume, Skip, and Stop buttons, edited on track change. Users outside the bot's channel get ephemeral errors (SPEC §8 Commands [M], §11).
@@ -159,6 +159,7 @@ not from this list. Candidates:
 
 Ideas and tangents captured mid-work (via `/devflow:park`). Not scheduled. Review them at the start of each stage.
 
+- **Stop YouTube Music song search at the first match** (from 2.13b): `FindAudio` checks only the top "Songs" result (`songsLimit = 1`) because yt-dlp fully extracts each one (~2 s apiece). If wrong-version top results show up in real use, change `AudioSearch` (SPEC §10.3) to stream yt-dlp's per-result output and stop at the first match, then raise the limit.
 - **Release build scripts are a bare cross-compile loop** (from 0.1): `scripts/build.{sh,ps1}` have no version stamping, checksums, or archives. Complete in 2.20.
 - **Deezer errors are dropped silently** (from 1.4): `Searcher.Search` falls back to YouTube without logging why (`shortcut:` in `internal/search/pipeline.go`). Search is wired into the bot since 2.13; give `Searcher` a logger and log the cause.
 - **No built-in Last.fm key yet** (from 2.2): `builtinKey` in `internal/search/lastfm/client.go` is empty (`shortcut:`), so without `ORPHEUS_LASTFM_KEY` search is Deezer-only. Set it once a maintainer key exists and its terms are checked (SPEC §14 open question).
