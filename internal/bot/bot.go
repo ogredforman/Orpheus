@@ -85,6 +85,8 @@ func Run(ctx context.Context, token string, d Deps) error {
 			switch name := e.Data.CommandName(); {
 			case name == "play":
 				p.onPlay(e)
+			case name == "queue":
+				p.onQueue(e)
 			case controls[name].do != nil:
 				p.onControl(e)
 			default:
@@ -106,6 +108,8 @@ func Run(ctx context.Context, token string, d Deps) error {
 				p.onSwap(e)
 			case strings.HasPrefix(id, npPrefix):
 				p.onButton(e)
+			case strings.HasPrefix(id, queuePrefix):
+				p.onQueuePage(e)
 			}
 		}),
 	)

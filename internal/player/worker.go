@@ -115,6 +115,19 @@ func (w *Worker) Entry(ctx context.Context, id uint64) (e QueueEntry, pos int, e
 	return e, pos, err
 }
 
+// Queue returns a copy of the playing entry (nil when idle) and the entries waiting after it.
+func (w *Worker) Queue(ctx context.Context) (now *QueueEntry, queue []QueueEntry, err error) {
+	err = w.do(ctx, func(_ context.Context, g *guildPlayer) error {
+		if g.nowPlaying != nil {
+			e := *g.nowPlaying
+			now = &e
+		}
+		queue = slices.Clone(g.queue)
+		return nil
+	})
+	return now, queue, err
+}
+
 // Move puts the entry at 1-based queue position from at position to.
 func (w *Worker) Move(ctx context.Context, from, to int) error {
 	return w.do(ctx, func(_ context.Context, g *guildPlayer) (err error) {

@@ -250,6 +250,14 @@ func TestWorkerQueueCommands(t *testing.T) {
 	if err := h.w.Replace(ctx, playing, track("y")); err != nil { // the playing "a" restarts as "y"
 		t.Fatal(err)
 	}
+	now, q, err := h.w.Queue(ctx)
+	if err != nil || now == nil || now.Track.Title != "y" || len(q) != 3 || q[0].Track.Title != "d" || q[1].Track.Title != "x" || q[2].Track.Title != "b" {
+		t.Errorf("Queue = %v, %v, %v; want y then d x b", now, q, err)
+	}
+	q[0].Track.Title = "changed" // a copy: the worker's queue stays as it was
+	if _, q2, _ := h.w.Queue(ctx); q2[0].Track.Title != "d" {
+		t.Errorf("Queue returned the worker's own slice")
+	}
 	if e, pos, err := h.w.Entry(ctx, playing); err != nil || e.Track.Title != "y" || pos != 0 {
 		t.Errorf("Entry(playing) = %q at %d, %v; want y at 0", e.Track.Title, pos, err)
 	}
