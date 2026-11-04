@@ -8,7 +8,7 @@ import (
 	"github.com/disgoorg/snowflake/v2"
 )
 
-// fakeValidator accepts exactly one token and returns a fixed app id and name (SPEC §10.4).
+// fakeValidator accepts exactly one token and returns a fixed app id and name, else ErrTokenRejected (SPEC §10.4).
 type fakeValidator struct {
 	token   string
 	appID   snowflake.ID
@@ -17,11 +17,9 @@ type fakeValidator struct {
 
 var _ TokenValidator = fakeValidator{}
 
-var errBadToken = errors.New("fake: token rejected")
-
 func (v fakeValidator) Validate(_ context.Context, token string) (snowflake.ID, string, error) {
 	if token != v.token {
-		return 0, "", errBadToken
+		return 0, "", ErrTokenRejected
 	}
 	return v.appID, v.botName, nil
 }
@@ -49,8 +47,8 @@ func TestFakeValidator(t *testing.T) {
 		wantErr error
 	}{
 		{"good", 7, nil},
-		{"bad", 0, errBadToken},
-		{"", 0, errBadToken},
+		{"bad", 0, ErrTokenRejected},
+		{"", 0, ErrTokenRejected},
 	}
 	for _, tt := range tests {
 		id, _, err := v.Validate(context.Background(), tt.token)

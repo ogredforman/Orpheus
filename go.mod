@@ -9,6 +9,7 @@ require (
 	github.com/pion/webrtc/v4 v4.2.26
 	github.com/thomas-vilte/dave-go v0.5.1
 	github.com/ulikunitz/xz v0.5.17
+	golang.org/x/term v0.45.0
 	golang.org/x/text v0.42.0
 	modernc.org/sqlite v1.61.1
 )

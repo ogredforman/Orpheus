@@ -1,6 +1,7 @@
 package main
 
 import (
+	"bufio"
 	"context"
 	"fmt"
 	"log/slog"
@@ -8,6 +9,8 @@ import (
 	"os/signal"
 	"path/filepath"
 	"syscall"
+
+	"golang.org/x/term"
 
 	"github.com/ogredforman/Orpheus/internal/audio"
 	"github.com/ogredforman/Orpheus/internal/bot"
@@ -22,7 +25,7 @@ import (
 
 func main() {
 	ctx, stop := signal.NotifyContext(context.Background(), os.Interrupt, syscall.SIGTERM)
-	defer stop()
+	defer func() { stop() }() // stop is replaced after the setup wizard
 
 	if len(os.Args) > 1 && os.Args[1] == "search" {
 		if err := runSearch(ctx, os.Args[2:], os.Stdout); err != nil {
@@ -40,9 +43,33 @@ func main() {
 		os.Exit(1)
 	}
 	if cfg.Token == "" {
-		fmt.Fprintln(os.Stderr, noTokenMessage)
-		stop()
-		os.Exit(1)
+		if !term.IsTerminal(int(os.Stdin.Fd())) {
+			fmt.Fprintln(os.Stderr, noTokenMessage)
+			stop()
+			os.Exit(1)
+		}
+		stop() // while the wizard waits on stdin, Ctrl+C must quit right away
+		w := &setup.Wizard{
+			In:        bufio.NewReader(os.Stdin),
+			Out:       os.Stdout,
+			Validator: setup.DiscordValidator{},
+			ReadSecret: func() (string, error) {
+				b, err := term.ReadPassword(int(os.Stdin.Fd()))
+				return string(b), err
+			},
+			OpenURL: setup.OpenBrowser,
+			EnvPath: "orpheus.env",
+		}
+		token, key, err := w.Run(context.Background())
+		if err != nil {
+			fmt.Fprintln(os.Stderr, err)
+			os.Exit(1)
+		}
+		cfg.Token = config.Secret(token)
+		if key != "" {
+			cfg.LastFMKey = config.Secret(key)
+		}
+		ctx, stop = signal.NotifyContext(context.Background(), os.Interrupt, syscall.SIGTERM)
 	}
 	logger := slog.New(slog.NewTextHandler(os.Stdout, &slog.HandlerOptions{Level: cfg.LogLevel}))
 
@@ -88,6 +115,5 @@ func run(ctx context.Context, cfg config.Config, logger *slog.Logger) error {
 	})
 }
 
-// noTokenMessage explains what to do when no bot token is configured (SPEC §7.5 step 2).
-// shortcut: same message with or without a terminal because there's no setup wizard yet; PLAN 2.19 adds the wizard and its terminal check.
+// noTokenMessage explains what to do when no token is configured and there's no terminal for the wizard (SPEC §7.5 step 2).
 const noTokenMessage = "Orpheus needs a Discord bot token. Put DISCORD_TOKEN=<your token> in orpheus.env next to the program, or with Docker pass -e DISCORD_TOKEN=<your token>. The README's setup section shows how to get a token."
