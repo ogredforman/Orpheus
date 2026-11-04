@@ -153,8 +153,10 @@ func (p *plays) onQueue(e *events.ApplicationCommandInteractionCreate) {
 		return
 	}
 	p.background(func(ctx context.Context) {
-		res := p.showQueue(ctx, g, 1)
-		if sub != "show" {
+		var res reply
+		if sub == "show" {
+			res = p.showQueue(ctx, g, 1)
+		} else {
 			first, second := "from", "to"
 			if sub == "swap" {
 				first, second = "a", "b"

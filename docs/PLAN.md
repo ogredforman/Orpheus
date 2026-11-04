@@ -94,7 +94,7 @@ and unpredictability.
 - [x] **2.16** Add `/pause`, `/resume`, `/skip`, `/stop`, and the per-guild now-playing message with Pause/Resume, Skip, and Stop buttons, edited on track change. Users outside the bot's channel get ephemeral errors (SPEC §8 Commands [M], §11).
 - [x] **2.16b** Report an empty voice channel to the player: on voice-state updates, call `Worker.SetAlone` when the bot's channel has no non-bot users (or regains one), so the alone-timeout fires (SPEC §7.4 step 7). Test the counting logic without disgo.
 - [x] **2.17** Add the `/queue` view (now playing + 10 per page, prev/next buttons, total duration) and `/queue move` and `/queue swap` with clear validation errors (SPEC §8 Commands [M], §11).
-- [ ] **2.17b** Review follow-ups for 2.17: `internal/bot/queue.go:onQueue` calls `showQueue` before every move/swap and discards it (extra worker round-trip, spurious warning log); only read the queue for `show`.
+- [x] **2.17b** Review follow-ups for 2.17: `internal/bot/queue.go:onQueue` calls `showQueue` before every move/swap and discards it (extra worker round-trip, spurious warning log); only read the queue for `show`.
 - [ ] **2.18** Add `/history` (10 per page, pagination, select menu to re-queue) and `/settings timeouts <alone> <idle>` to set the per-guild overrides (SPEC §8 Commands [M], §8 Audio [M]).
 
 ### Setup and distribution
