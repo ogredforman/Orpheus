@@ -8,7 +8,9 @@ import (
 	"time"
 
 	"github.com/disgoorg/disgo/discord"
+	"github.com/disgoorg/snowflake/v2"
 
+	"github.com/ogredforman/Orpheus/internal/player"
 	"github.com/ogredforman/Orpheus/internal/store"
 )
 
@@ -132,5 +134,20 @@ func TestSetTimeouts(t *testing.T) {
 	s, err := h.p.workers.deps.Store.GuildSettings(ctx, guild)
 	if err != nil || s.AloneTimeout != time.Minute || s.IdleTimeout != 10*time.Minute {
 		t.Errorf("settings = %+v, %v", s, err)
+	}
+}
+
+// failingRead is a Store whose settings read fails.
+type failingRead struct{ player.Store }
+
+func (failingRead) GuildSettings(context.Context, snowflake.ID) (store.GuildSettings, error) {
+	return store.GuildSettings{}, fmt.Errorf("disk gone")
+}
+
+func TestSetTimeoutsReadFails(t *testing.T) {
+	h := newPlays(t, sharedFixtures)
+	h.p.workers.deps.Store = failingRead{h.p.workers.deps.Store}
+	if res := h.p.setTimeouts(context.Background(), guild, 1, 10); !res.ephemeral {
+		t.Errorf("reply = %+v, want ephemeral error", res.msg)
 	}
 }

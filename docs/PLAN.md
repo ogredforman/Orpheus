@@ -96,7 +96,7 @@ and unpredictability.
 - [x] **2.17** Add the `/queue` view (now playing + 10 per page, prev/next buttons, total duration) and `/queue move` and `/queue swap` with clear validation errors (SPEC §8 Commands [M], §11).
 - [x] **2.17b** Review follow-ups for 2.17: `internal/bot/queue.go:onQueue` calls `showQueue` before every move/swap and discards it (extra worker round-trip, spurious warning log); only read the queue for `show`.
 - [x] **2.18** Add `/history` (10 per page, pagination, select menu to re-queue) and `/settings timeouts <alone> <idle>` to set the per-guild overrides (SPEC §8 Commands [M], §8 Audio [M]).
-- [ ] **2.18b** Review follow-ups for 2.18: `internal/bot/history.go:setTimeouts` writes a whole `GuildSettings` row, so a future settings field would be reset by `/settings timeouts` (read-modify-write once there's a third field).
+- [x] **2.18b** Review follow-ups for 2.18: `internal/bot/history.go:setTimeouts` writes a whole `GuildSettings` row, so a future settings field would be reset by `/settings timeouts` (read-modify-write once there's a third field).
 
 ### Setup and distribution
 

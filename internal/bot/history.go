@@ -90,7 +90,12 @@ func (p *plays) setTimeouts(ctx context.Context, guild snowflake.ID, alone, idle
 	if alone < 1 || idle < 1 || alone > maxTimeout || idle > maxTimeout {
 		return note(fmt.Sprintf("Both times are in minutes, from 1 to %d.", maxTimeout))
 	}
-	err := p.workers.deps.Store.SetGuildSettings(ctx, store.GuildSettings{GuildID: guild, AloneTimeout: time.Duration(alone) * time.Minute, IdleTimeout: time.Duration(idle) * time.Minute})
+	// Read-modify-write so fields this command doesn't own keep their values.
+	s, err := p.workers.deps.Store.GuildSettings(ctx, guild)
+	if err == nil {
+		s.AloneTimeout, s.IdleTimeout = time.Duration(alone)*time.Minute, time.Duration(idle)*time.Minute
+		err = p.workers.deps.Store.SetGuildSettings(ctx, s)
+	}
 	if err != nil {
 		p.log.Warn("Saving the timeouts failed.", "guild", guild, "error", err)
 		return note("Something went wrong. Try again in a moment.")
