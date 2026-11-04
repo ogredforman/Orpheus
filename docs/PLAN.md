@@ -19,7 +19,7 @@ to the Parked section at the bottom.
 - Wrong picks are one click from fixed: `/play` autocomplete, a "Not this one?" menu, and a choice menu when search isn't confident.
 - Stack: Go with `CGO_ENABLED=0`, so every platform builds locally in seconds with no CI dependency. It uses disgo, with dave-go for DAVE (Discord's voice encryption, mandatory since March 2026), and yt-dlp + Deno + ffmpeg for audio (downloaded automatically, never stored to disk). SQLite via `modernc.org/sqlite` holds history and settings.
 - One goroutine per guild owns its playback state. This keeps failures contained and leaves sharding possible later.
-- Out of scope for now: `/volume` (replaced by loudness normalization), web UI, queue restore after restart, public-scale hosting, DJ roles.
+- Out of scope for now: `/volume` (replaced by loudness normalization), web UI, queue restore after restart, public-scale hosting. (DJ roles and command permissions moved to 3.11.)
 - MVP guardrail: one bot in one server, from the Windows exe and from Docker, with only a token configured. All playback, queue, and history commands work, the setup wizard works from scratch, and the search golden set passes at ≥90% first pick.
 
 ---
@@ -115,14 +115,34 @@ and unpredictability.
 
 ## Stage 3 — Refinement (driven by real use)
 
-**Goal:** fix what real use revealed. Priorities come from the friction log and Parked items,
-not from this list. Candidates:
+**Goal:** fix what real use revealed. Tasks come from `docs/USAGE-FEEDBACK.md` (the owner's first
+real-server session, run from the exe before 2.21b), ordered fixes, then improvements, then new features.
 
-- Search misses found in real use, added to the golden set and fixed.
-- Startup and `/play` latency, and memory under longer sessions.
-- Wording of error messages and wizard steps.
+### Fixes
 
-**Exit criteria:** defined at the start of the stage.
+- [ ] **3.1** Cut `/play` to first audio. Real use shows several seconds of silence where other bots start almost at once. First log how long each step takes (Deezer, Last.fm, yt-dlp song search, URL resolve, yt-dlp/ffmpeg startup to the first packet), then cut the biggest. Likely wins: reuse the stream URL from search instead of resolving again, start the stream while the reply is still being sent, and run the lookups that don't depend on each other in parallel. Propose a tighter target for SPEC §9 Latency from the numbers (SPEC §7.4 step 2, §9 Latency). Plan mode if it touches `internal/player`.
+- [ ] **3.2** Remove the 2–3 s gap between tracks, both on `/skip` and when a song ends: while a track plays, have the worker resolve and open the next entry's stream so the switch only swaps the packet source. Throw the prepared stream away if the queue changes (move, swap, replace, remove, stop), and Close it so no child process is left running. Test with the fake Streamer and Clock (SPEC §7.4, §9 Latency). Plan mode (worker concurrency).
+- [ ] **3.3** After a skip, the next track gets no now-playing message. Reproduce it with the fakes first (`/skip` and the Skip button, then a natural end), find why `EventStarted` doesn't reach the channel (event coalescing in `nowPlaying.flush`, the skip path, or the message being edited far up the channel where nobody sees it), and fix it (SPEC §8 now-playing message). If the only cause is the edit being out of sight, say so and leave it to 3.9.
+- [ ] **3.4** Fix the search misses from real use. Each is a bare title where a less-known song with the same title beats the well-known one: "it girl" (got Aliyah's Interlude, meant Jason Derulo), "trumpets" (got _BY.ALEXANDER, meant Jason Derulo), "ninja" (got Soprano, meant Young Thug), "open arms" (got SZA's "Open Arms (feat. Travis Scott)", meant Journey), "bonfire" (got KSHMR, meant Childish Gambino or Knife Party). Add them to `testdata/search/golden.json` with `-record`, then tune until they pass without lowering the baseline (SPEC §5 "Studio recording by default", §12, §13). A golden entry holds one expected artist, so for "bonfire" either let an entry accept several artists or expect Childish Gambino. Plan mode (search scoring).
+- [ ] **3.5** Treat "mix" in parentheses or brackets as a variant: "Cupid's Chokehold" played the "(Club Mix)". `DetectVariants` only sees tokens after punctuation is stripped, so "(Club Mix)", "[Extended Mix]", etc. never count. Detect a bracketed part of a candidate title containing "mix" before stripping, keep a bare "mix" (e.g. "Mix Tape") as an ordinary word, and allow mixes when the query says "mix". Add "cupids chokehold" to the golden set and the cases to `normalize_test.go` (SPEC §5 "Studio recording by default", §7.1). Plan mode (search scoring).
+- [ ] **3.6** Make autocomplete and `/play` rank the same way. Today `Searcher.Suggest` returns Deezer's raw order, while `Search` scores candidates (variant penalties, Last.fm, artist top tracks), so the first suggestion can differ from what a typed query plays ("Cupid's Chokehold": studio version first in the list, Club Mix played). Rank suggestions with the same candidates and scorer as `Search`, within the 2.5 s autocomplete budget; if scoring can't finish in time (Last.fm is the slow part), propose in plan mode how to keep the two in step (e.g. cached popularity only, scored the same way in both). Test that the top suggestion and the confident pick match on the golden fixtures (SPEC §7.1, §7.2 step 3, §9 Latency). Plan mode (search scoring).
+
+### Improvements
+
+- [ ] **3.7** Color every embed: purple by default, red for errors, green for success (queued, moved, removed, settings saved). Turn plain-text error and confirmation replies into embeds so they get a color too, from one shared helper in `internal/bot` (SPEC §11).
+- [ ] **3.8** Show album art in the queued reply and the now-playing message: add the cover URL to `CatalogTrack` from Deezer's `album.cover_medium`/`cover_big`, show it as the embed thumbnail, and leave it out for direct URLs. Update the Deezer fixtures and parsing tests (SPEC §6, §10.3, §11). Plan mode (domain type).
+- [ ] **3.9** Keep the now-playing message at the bottom of the channel where the bot was first used in this session: when anyone else posts there, delete the message and post it again below, debounced (wait a few seconds after the last message) so a busy chat doesn't hit Discord rate limits. Needs the non-privileged `GuildMessages` intent and nothing from message content. Update SPEC §8 and §11 (now-playing message), and check the invite permissions in SPEC §7.6 still cover it.
+
+### New features
+
+- [ ] **3.10** Add `/queue remove <position>`: 1-based, validated with the same clear errors as move and swap, replying with what was removed. The playing track isn't in the queue (use `/skip`). Move it from [L] to [M] in SPEC §8 (SPEC §7.4, §8 Commands, §11).
+- [ ] **3.11** Add per-user and per-role command permissions. Every settings command (`/settings ...`, including the new `/settings permissions`) is limited to members with Administrator or Manage Server. Playback, queue, and history commands stay open to everyone by default; an admin can limit a command (or group) to chosen roles, take it away from chosen roles, or take it away from chosen users. Needs a SPEC change first: drop "DJ roles or command permissions" from §4 Non-goals, move it to [M] in §8, add the stored rules to §6, and write an ADR on the model (command groups, how a user deny, role deny, and role allow-list combine). Store the rules in a new migration; denied users get an ephemeral plain-language reply (SPEC §11). Plan mode (domain types).
+
+**Exit criteria:**
+- Every point in `docs/USAGE-FEEDBACK.md` is fixed or shipped, or the owner has agreed to park it.
+- `/play` to first audio and the gap between tracks meet the targets set in 3.1 and 3.2.
+- The golden set, including the new misses, passes at or above its baseline.
+- The owner has used it in their server again and is satisfied.
 
 ---
 
@@ -144,8 +164,7 @@ not from this list. Candidates:
 - Optional prefix commands (default off, configurable prefix) mapped to the same command logic (SPEC §8 [L]).
 - Spotify track links resolved via title and artist (SPEC §8 [L]).
 - YouTube/SoundCloud playlist URLs (SPEC §8 [L]).
-- `/queue remove`, `/queue clear`, `/shuffle`, `/loop` (SPEC §8 [L]).
-- DJ role / command permissions (SPEC §8 [L]).
+- `/queue clear`, `/shuffle`, `/loop` (SPEC §8 [L]). (`/queue remove` is 3.10.)
 - Optional CI running tests on PRs, never required for releases (SPEC §8 [L]).
 - Sharding for public-scale hosting (SPEC §4).
 
