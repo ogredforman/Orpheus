@@ -1,6 +1,9 @@
 package bot
 
-import "github.com/disgoorg/disgo/discord"
+import (
+	"github.com/disgoorg/disgo/discord"
+	"github.com/disgoorg/omit"
+)
 
 // guildOnly limits a command to servers; Orpheus has nothing to do in DMs.
 var guildOnly = []discord.InteractionContextType{discord.InteractionContextTypeGuild}
@@ -8,6 +11,12 @@ var guildOnly = []discord.InteractionContextType{discord.InteractionContextTypeG
 func position(name, desc string) discord.ApplicationCommandOptionInt {
 	one := 1
 	return discord.ApplicationCommandOptionInt{Name: name, Description: desc, Required: true, MinValue: &one}
+}
+
+func minutesOption(name, desc string) discord.ApplicationCommandOptionInt {
+	o := position(name, desc)
+	o.MaxValue = omit.Ptr(maxTimeout)
+	return o
 }
 
 // commands is the full MVP command set (SPEC §8 Commands [M]), registered globally at startup.
@@ -44,4 +53,17 @@ var commands = []discord.ApplicationCommandCreate{
 		},
 	},
 	discord.SlashCommandCreate{Name: "history", Description: "Show recently played songs", Contexts: guildOnly},
+	discord.SlashCommandCreate{
+		Name: "settings", Description: "Change how Orpheus behaves in this server", Contexts: guildOnly,
+		DefaultMemberPermissions: omit.NewPtr(discord.PermissionManageGuild),
+		Options: []discord.ApplicationCommandOption{
+			discord.ApplicationCommandOptionSubCommand{
+				Name: "timeouts", Description: "Set how long I wait before leaving the voice channel",
+				Options: []discord.ApplicationCommandOption{
+					minutesOption("alone", "Minutes to wait when nobody else is in the voice channel"),
+					minutesOption("idle", "Minutes to wait when nothing is playing"),
+				},
+			},
+		},
+	},
 }

@@ -87,6 +87,10 @@ func Run(ctx context.Context, token string, d Deps) error {
 				p.onPlay(e)
 			case name == "queue":
 				p.onQueue(e)
+			case name == "history":
+				p.onHistory(e)
+			case name == "settings":
+				p.onSettings(e)
 			case controls[name].do != nil:
 				p.onControl(e)
 			default:
@@ -110,6 +114,10 @@ func Run(ctx context.Context, token string, d Deps) error {
 				p.onButton(e)
 			case strings.HasPrefix(id, queuePrefix):
 				p.onQueuePage(e)
+			case strings.HasPrefix(id, historyPrefix):
+				p.onHistoryPage(e)
+			case id == historyPickID:
+				p.onHistoryPick(e)
 			}
 		}),
 	)

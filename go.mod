@@ -4,6 +4,7 @@ go 1.26.5
 
 require (
 	github.com/disgoorg/disgo v0.19.6
+	github.com/disgoorg/omit v1.0.0
 	github.com/disgoorg/snowflake/v2 v2.0.3
 	github.com/pion/webrtc/v4 v4.2.26
 	github.com/thomas-vilte/dave-go v0.5.1
@@ -15,7 +16,6 @@ require (
 require (
 	github.com/disgoorg/godave v0.2.0 // indirect
 	github.com/disgoorg/json/v2 v2.0.0 // indirect
-	github.com/disgoorg/omit v1.0.0 // indirect
 	github.com/dustin/go-humanize v1.1.0 // indirect
 	github.com/google/uuid v1.6.0 // indirect
 	github.com/gorilla/websocket v1.5.3 // indirect
