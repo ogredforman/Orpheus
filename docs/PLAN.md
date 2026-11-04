@@ -102,7 +102,7 @@ and unpredictability.
 
 - [x] **2.19** Implement the real TokenValidator and the setup wizard: step-by-step Developer Portal walkthrough, opening the browser, masked token input with validation and re-prompt, optional Last.fm key, `orpheus.env` written owner-only, and the invite URL with the required scopes and permissions (SPEC §7.6, §8 Setup [M]). Test with scripted stdin and the fake validator.
 - [x] **2.20** Complete `scripts/build.ps1` and `scripts/build.sh` (6 targets, `CGO_ENABLED=0`, under 2 min), the Dockerfile with ffmpeg, yt-dlp, and Deno bundled, and `docker-compose.yml` with a `/data` volume (SPEC §8 Setup [M], §9 Portability, Build time).
-- [ ] **2.20b** Review follow-ups for 2.20: `docker-compose.yml:1` a missing token makes the container restart in a loop, so tell users to check `docker compose logs`; `Dockerfile:16` yt-dlp comes from `releases/latest`, so image builds are not reproducible (pin a version if that matters)
+- [x] **2.20b** Review follow-ups for 2.20: `docker-compose.yml:1` a missing token makes the container restart in a loop, so tell users to check `docker compose logs`; `Dockerfile:16` yt-dlp comes from `releases/latest`, so image builds are not reproducible (pin a version if that matters)
 - [ ] **2.21** Write the README: what Orpheus is, quick start for the exe and Docker, a Developer Portal walkthrough for Docker users (screenshots in 4.2), the config reference, and getting your own Last.fm key (SPEC §8 Setup [M]).
 
 **Exit criteria:**

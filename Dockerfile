@@ -13,11 +13,14 @@ RUN CGO_ENABLED=0 GOOS=$TARGETOS GOARCH=$TARGETARCH go build -trimpath -ldflags 
 # --- Fetch yt-dlp and verify it against the published checksums (SPEC §9 Supply chain). ---
 FROM --platform=$BUILDPLATFORM debian:bookworm-slim AS ytdlp
 ARG TARGETARCH
+# Pin for a reproducible image: --build-arg YTDLP_VERSION=<release tag>. The bot updates yt-dlp at runtime anyway.
+ARG YTDLP_VERSION=latest
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates curl && rm -rf /var/lib/apt/lists/*
 WORKDIR /dl
 RUN set -eu; \
     case "$TARGETARCH" in amd64) asset=yt-dlp_linux ;; arm64) asset=yt-dlp_linux_aarch64 ;; *) echo "unsupported arch $TARGETARCH"; exit 1 ;; esac; \
-    base=https://github.com/yt-dlp/yt-dlp/releases/latest/download; \
+    if [ "$YTDLP_VERSION" = latest ]; then base=https://github.com/yt-dlp/yt-dlp/releases/latest/download; \
+    else base="https://github.com/yt-dlp/yt-dlp/releases/download/$YTDLP_VERSION"; fi; \
     curl -fsSLO "$base/$asset"; \
     curl -fsSLO "$base/SHA2-256SUMS"; \
     grep " $asset\$" SHA2-256SUMS | sha256sum -c -; \

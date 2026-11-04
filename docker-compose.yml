@@ -1,5 +1,6 @@
 # Run Orpheus with Docker: copy orpheus.env.example to orpheus.env, set DISCORD_TOKEN,
 # then `docker compose up -d`. The database lives in the orpheus-data volume.
+# If the container keeps restarting, run `docker compose logs orpheus`; usually DISCORD_TOKEN is missing or wrong.
 services:
   orpheus:
     build: .
