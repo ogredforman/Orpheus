@@ -101,7 +101,8 @@ and unpredictability.
 ### Setup and distribution
 
 - [x] **2.19** Implement the real TokenValidator and the setup wizard: step-by-step Developer Portal walkthrough, opening the browser, masked token input with validation and re-prompt, optional Last.fm key, `orpheus.env` written owner-only, and the invite URL with the required scopes and permissions (SPEC §7.6, §8 Setup [M]). Test with scripted stdin and the fake validator.
-- [ ] **2.20** Complete `scripts/build.ps1` and `scripts/build.sh` (6 targets, `CGO_ENABLED=0`, under 2 min), the Dockerfile with ffmpeg, yt-dlp, and Deno bundled, and `docker-compose.yml` with a `/data` volume (SPEC §8 Setup [M], §9 Portability, Build time).
+- [x] **2.20** Complete `scripts/build.ps1` and `scripts/build.sh` (6 targets, `CGO_ENABLED=0`, under 2 min), the Dockerfile with ffmpeg, yt-dlp, and Deno bundled, and `docker-compose.yml` with a `/data` volume (SPEC §8 Setup [M], §9 Portability, Build time).
+- [ ] **2.20b** Review follow-ups for 2.20: `docker-compose.yml:1` a missing token makes the container restart in a loop, so tell users to check `docker compose logs`; `Dockerfile:16` yt-dlp comes from `releases/latest`, so image builds are not reproducible (pin a version if that matters)
 - [ ] **2.21** Write the README: what Orpheus is, quick start for the exe and Docker, a Developer Portal walkthrough for Docker users (screenshots in 4.2), the config reference, and getting your own Last.fm key (SPEC §8 Setup [M]).
 
 **Exit criteria:**
@@ -163,7 +164,6 @@ not from this list. Candidates:
 Ideas and tangents captured mid-work (via `/devflow:park`). Not scheduled. Review them at the start of each stage.
 
 - **Stop YouTube Music song search at the first match** (from 2.13b): `FindAudio` checks only the top "Songs" result (`songsLimit = 1`) because yt-dlp fully extracts each one (~2 s apiece). If wrong-version top results show up in real use, change `AudioSearch` (SPEC §10.3) to stream yt-dlp's per-result output and stop at the first match, then raise the limit.
-- **Release build scripts are a bare cross-compile loop** (from 0.1): `scripts/build.{sh,ps1}` have no version stamping, checksums, or archives. Complete in 2.20.
 - **Deezer errors are dropped silently** (from 1.4): `Searcher.Search` falls back to YouTube without logging why (`shortcut:` in `internal/search/pipeline.go`). Search is wired into the bot since 2.13; give `Searcher` a logger and log the cause.
 - **No built-in Last.fm key yet** (from 2.2): `builtinKey` in `internal/search/lastfm/client.go` is empty (`shortcut:`), so without `ORPHEUS_LASTFM_KEY` search is Deezer-only. Set it once a maintainer key exists and its terms are checked (SPEC §14 open question).
 - **The URL local-network guard can be bypassed** (from 2.13): `checkPublic` in `internal/search/lan.go` (`shortcut:`) checks the host's addresses once, but yt-dlp re-resolves DNS and follows redirects, so DNS rebinding or a redirect to a LAN address gets through. Accepted for a self-hosted bot; if Orpheus ever serves untrusted guilds, route yt-dlp through a filtering proxy.

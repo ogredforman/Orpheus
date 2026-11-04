@@ -1,0 +1,12 @@
+# Keep secrets, local data, and build output out of the image build context.
+.git
+.claude
+orpheus.env
+.env
+.env.*
+data
+dist
+*.exe
+*.db
+*.db-*
+docs

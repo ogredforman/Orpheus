@@ -17,6 +17,8 @@ Signatures here are summaries; `go doc ./internal/<pkg>` gives the exact ones.
 `cmd/orpheus/main.go`: `config.Load("orpheus.env")` → no token: stdin not a terminal (`term.IsTerminal`) prints `noTokenMessage` and exits 1, else runs `setup.Wizard` (signal ctx paused so Ctrl+C quits) and continues → slog logger → `run(ctx, cfg, logger)`: `setup.Installer.Ensure` + `UpdateLoop` goroutine, `store.Open(DataDir/orpheus.db)`, `bot.Run` with `audio.Streamer`, the DB, and a long-lived `search.Searcher` (deezer/lastfm behind `CachedCatalog`/`CachedPopularity`, `audio.YtDlp`) until SIGINT/SIGTERM.
 `orpheus search [-fake] [-fixtures dir] <query>` is dispatched before `config.Load` (needs no token) to `runSearch` in `search.go`: by default `realSearcher` loads `orpheus.env` (no token needed), runs `setup.Installer.Ensure` on `ToolsDir`, and wires `deezer.Client`, `lastfm.Client`, and `audio.YtDlp`; `-fake` uses the fixture fakes instead. No caches (one-shot).
 
+Release build: `scripts/build.{sh,ps1}` (6 stripped `CGO_ENABLED=0` binaries into `dist/`). Docker: `Dockerfile` (multi-stage; ffmpeg via apt, Deno from `denoland/deno:bin`, checksum-verified yt-dlp in `ORPHEUS_TOOLS_DIR=/opt/orpheus/tools` so `UpdateLoop` updates it; `ORPHEUS_DATA_DIR=/data`, non-root), `docker-compose.yml` (`env_file: orpheus.env`, `orpheus-data:/data` volume), `.dockerignore` (keeps `orpheus.env` out).
+
 ## Packages / modules
 
 - **cmd/orpheus**: entry point. `main`, `run`; `runSearch(ctx, args, w)`, `realSearcher(ctx)`, `searchAndPrint`, `printResult` (the `search` subcommand, tested in `search_test.go` on the Daft Punk fixture).
