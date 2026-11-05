@@ -454,7 +454,7 @@ func (g *guildPlayer) onPacket(ctx context.Context, p packet) {
 		g.play.sent++
 		if t := g.timing; t != nil {
 			g.timing = nil
-			if t.id == g.nowPlaying.ID { // else it was skipped or replaced before playing
+			if g.nowPlaying != nil && t.id == g.nowPlaying.ID { // else it was skipped or replaced before playing
 				now := g.d.Clock.Now()
 				ms := func(d time.Duration) time.Duration { return d.Round(time.Millisecond) }
 				g.d.Log.Info("play timing", "search", ms(t.searched.Sub(t.start)), "join", ms(t.joined.Sub(t.searched)),
