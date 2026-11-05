@@ -32,7 +32,6 @@ Its core idea is search that finds the song you meant. Most bots send the query 
 - A web UI.
 - Restoring the queue after a restart.
 - Public-scale hosting: sharding, multi-process, thousands of servers.
-- DJ roles or command permissions.
 
 The design must not preclude:
 - **Sharding later.** Per-guild state lives only in that guild's worker; nothing global and mutable outside the bot adapter.
@@ -65,6 +64,7 @@ The design must not preclude:
 | GuildPlayer | Per-guild playback state, owned by one worker | guild id, voice channel id, now playing, queue, paused, idle timers |
 | HistoryEntry | A completed or skipped play | guild id, title, artist, source URL, catalog id, requested by, played at |
 | GuildSettings | Per-guild overrides | guild id, alone-timeout, idle-timeout |
+| PermissionRule | Who may use a command in a guild (ADR 0002) | guild id, command or group (`controls`, `all`), kind (allow role, deny role, deny user), role or user id |
 | Config | Process-wide settings | bot token, Last.fm key, data dir, tools dir, log level |
 
 ### 6.2 Relationships
@@ -75,6 +75,7 @@ Track *─0..1 CatalogTrack
 SearchResult 1─* Candidate 1─1 CatalogTrack
 Guild 1─* HistoryEntry
 Guild 1─0..1 GuildSettings
+Guild 1─* PermissionRule
 ```
 
 ## 7. Core flows
@@ -168,9 +169,9 @@ Guild 1─0..1 GuildSettings
 - [M] `/history` shows the last 500 plays per guild, 10 per page, with a select menu to re-queue an entry.
 - [M] A now-playing message with Pause/Resume, Skip, and Stop buttons, updated on track change and kept at the bottom of its channel.
 - [M] Users not in the bot's voice channel get an ephemeral error for playback-changing commands.
+- [M] Command permissions (ADR 0002): `/settings` only for Administrator or Manage Server; admins can limit a command or group to chosen roles, or take it from chosen roles or users, with `/settings permissions`. Buttons and menus follow the command they act as.
 - [L] Optional prefix commands (default off, configurable prefix) mapping to the same command logic.
 - [L] `/queue clear`, `/shuffle`, `/loop`.
-- [L] DJ role / permissions.
 
 **Setup and distribution**
 - [M] Config from env vars and `orpheus.env` (7.5 step 1).
@@ -339,6 +340,7 @@ type ToolInstaller interface {
 - **UX rules:**
   - Every reply is an embed, so it carries a color: purple by default, red for errors, green for success (queued, moved, removed, settings saved, playback controls). Only a select menu's prompt stays plain text.
   - Errors that only concern the caller are ephemeral.
+  - A member refused by a permission rule gets an ephemeral reply naming the command and saying a server admin can change it.
   - Every reply is sent or deferred within 3 s.
   - Component interactions on stale messages reply ephemerally instead of failing silently.
 

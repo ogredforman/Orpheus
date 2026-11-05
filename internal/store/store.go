@@ -175,3 +175,55 @@ func (s *DB) SetGuildSettings(ctx context.Context, g GuildSettings) error {
 	}
 	return nil
 }
+
+// Rules returns the guild's permission rules, ordered by command, kind, and target.
+func (s *DB) Rules(ctx context.Context, guildID snowflake.ID) ([]PermissionRule, error) {
+	rows, err := s.db.QueryContext(ctx,
+		`SELECT command, kind, target_id FROM command_rules WHERE guild_id = ? ORDER BY command, kind, target_id`,
+		int64(guildID))
+	if err != nil {
+		return nil, fmt.Errorf("rules: %w", err)
+	}
+	defer rows.Close()
+	var out []PermissionRule
+	for rows.Next() {
+		r := PermissionRule{GuildID: guildID}
+		var target int64
+		if err := rows.Scan(&r.Command, &r.Kind, &target); err != nil {
+			return nil, fmt.Errorf("rules: %w", err)
+		}
+		r.TargetID = snowflake.ID(target)
+		out = append(out, r)
+	}
+	if err := rows.Err(); err != nil {
+		return nil, fmt.Errorf("rules: %w", err)
+	}
+	return out, nil
+}
+
+// AddRule stores a permission rule; adding one that exists is a no-op.
+func (s *DB) AddRule(ctx context.Context, r PermissionRule) error {
+	_, err := s.db.ExecContext(ctx,
+		`INSERT OR IGNORE INTO command_rules (guild_id, command, kind, target_id) VALUES (?, ?, ?, ?)`,
+		int64(r.GuildID), r.Command, string(r.Kind), int64(r.TargetID))
+	if err != nil {
+		return fmt.Errorf("add rule: %w", err)
+	}
+	return nil
+}
+
+// RemoveRules deletes the guild's rules for command that name target, or all of the command's
+// rules when target is 0. It reports how many were removed.
+func (s *DB) RemoveRules(ctx context.Context, guildID snowflake.ID, command string, target snowflake.ID) (int, error) {
+	res, err := s.db.ExecContext(ctx,
+		`DELETE FROM command_rules WHERE guild_id = ? AND command = ? AND (? = 0 OR target_id = ?)`,
+		int64(guildID), command, int64(target), int64(target))
+	if err != nil {
+		return 0, fmt.Errorf("remove rules: %w", err)
+	}
+	n, err := res.RowsAffected()
+	if err != nil {
+		return 0, fmt.Errorf("remove rules: %w", err)
+	}
+	return int(n), nil
+}

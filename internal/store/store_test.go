@@ -5,6 +5,7 @@ import (
 	"database/sql"
 	"os"
 	"path/filepath"
+	"slices"
 	"testing"
 	"time"
 
@@ -164,5 +165,47 @@ func TestOpenRefusesNewerSchema(t *testing.T) {
 	if s, err := store.Open(context.Background(), path); err == nil {
 		s.Close()
 		t.Fatal("Open succeeded on a database from a newer version")
+	}
+}
+
+func TestRules(t *testing.T) {
+	ctx := context.Background()
+	path := filepath.Join(t.TempDir(), "orpheus.db")
+	db := open(t, path)
+	const g, other = snowflake.ID(1), snowflake.ID(2)
+	add := []store.PermissionRule{
+		{GuildID: g, Command: "skip", Kind: store.DenyUser, TargetID: 30},
+		{GuildID: g, Command: "controls", Kind: store.AllowRole, TargetID: 10},
+		{GuildID: g, Command: "skip", Kind: store.DenyRole, TargetID: 20},
+		{GuildID: g, Command: "skip", Kind: store.DenyRole, TargetID: 20}, // duplicate: ignored
+		{GuildID: other, Command: "all", Kind: store.DenyRole, TargetID: 40},
+	}
+	for _, r := range add {
+		if err := db.AddRule(ctx, r); err != nil {
+			t.Fatal(err)
+		}
+	}
+	got, err := db.Rules(ctx, g)
+	if err != nil {
+		t.Fatal(err)
+	}
+	want := []store.PermissionRule{add[1], add[2], add[0]}
+	if !slices.Equal(got, want) {
+		t.Fatalf("Rules = %v, want %v", got, want)
+	}
+
+	if n, err := db.RemoveRules(ctx, g, "skip", 30); err != nil || n != 1 {
+		t.Fatalf("RemoveRules(one) = %d, %v; want 1", n, err)
+	}
+	if n, err := db.RemoveRules(ctx, g, "controls", 0); err != nil || n != 1 {
+		t.Fatalf("RemoveRules(all) = %d, %v; want 1", n, err)
+	}
+	db.Close()
+	db = open(t, path) // rules survive a reopen
+	if got, _ := db.Rules(ctx, g); !slices.Equal(got, []store.PermissionRule{add[2]}) {
+		t.Fatalf("after removing: %v", got)
+	}
+	if got, _ := db.Rules(ctx, other); len(got) != 1 {
+		t.Fatalf("other guild's rules = %v, want untouched", got)
 	}
 }

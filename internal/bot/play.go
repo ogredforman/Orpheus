@@ -75,6 +75,7 @@ type plays struct {
 	clock   clock.Clock
 	log     *slog.Logger
 	edit    func(token string, m discord.MessageUpdate) error // edits an interaction's reply
+	rules   RuleStore                                         // nil allows every command
 
 	mu      sync.Mutex
 	next    uint64

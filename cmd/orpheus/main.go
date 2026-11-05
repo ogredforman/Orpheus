@@ -105,6 +105,7 @@ func run(ctx context.Context, cfg config.Config, logger *slog.Logger) error {
 	return bot.Run(ctx, cfg.Token.Reveal(), bot.Deps{
 		Streamer: &audio.Streamer{YtDlp: tools.YtDlp, Deno: tools.Deno, FFmpeg: tools.FFmpeg, Log: logger},
 		Store:    db,
+		Rules:    db,
 		Searcher: &search.Searcher{
 			Catalog:    &search.CachedCatalog{Catalog: &deezer.Client{}, Clock: clk},
 			Popularity: &search.CachedPopularity{Popularity: &lastfm.Client{Key: cfg.LastFMKey.Reveal()}, Clock: clk},

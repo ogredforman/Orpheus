@@ -34,6 +34,7 @@ const invitePermissions = discord.PermissionViewChannel | discord.PermissionSend
 type Deps struct {
 	Streamer player.Streamer
 	Store    player.Store
+	Rules    RuleStore // who may use which command (ADR 0002)
 	Searcher Searcher
 	Clock    clock.Clock  // clock.Real() when nil
 	Log      *slog.Logger // slog.Default() when nil
@@ -73,7 +74,7 @@ func Run(ctx context.Context, token string, d Deps) error {
 		},
 		del: func(ch, id snowflake.ID) error { return client.Rest.DeleteMessage(ch, id) }}
 	ws := &workers{ctx: workerCtx, deps: player.Deps{Streamer: d.Streamer, Voice: v, Store: d.Store, Clock: d.Clock, Log: d.Log, OnEvent: np.onEvent}}
-	p := &plays{search: d.Searcher, workers: ws, np: np, clock: d.Clock, log: d.Log,
+	p := &plays{search: d.Searcher, workers: ws, np: np, clock: d.Clock, log: d.Log, rules: d.Rules,
 		edit: func(token string, m discord.MessageUpdate) error {
 			_, err := client.Rest.UpdateInteractionResponse(client.ApplicationID, token, m)
 			return err
@@ -91,7 +92,11 @@ func Run(ctx context.Context, token string, d Deps) error {
 			np.onMessage(e.GuildID, e.ChannelID, e.MessageID)
 		}),
 		bot.NewListenerFunc(func(e *events.ApplicationCommandInteractionCreate) {
-			switch name := e.Data.CommandName(); {
+			name := e.Data.CommandName()
+			if !p.gate(workerCtx, e.GuildID(), e.Member(), name, func(m discord.MessageCreate) error { return e.CreateMessage(m) }) {
+				return
+			}
+			switch {
 			case name == "play":
 				p.onPlay(e)
 			case name == "queue":
@@ -112,7 +117,11 @@ func Run(ctx context.Context, token string, d Deps) error {
 			}
 		}),
 		bot.NewListenerFunc(func(e *events.ComponentInteractionCreate) {
-			switch id := e.Data.CustomID(); {
+			id := e.Data.CustomID()
+			if !p.gate(workerCtx, e.GuildID(), e.Member(), componentCommand(id), func(m discord.MessageCreate) error { return e.CreateMessage(m) }) {
+				return
+			}
+			switch {
 			case strings.HasPrefix(id, pickPrefix):
 				p.onPick(e)
 			case strings.HasPrefix(id, altPrefix):
