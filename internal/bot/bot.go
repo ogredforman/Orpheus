@@ -47,7 +47,7 @@ func Run(ctx context.Context, token string, d Deps) error {
 
 	client, err := disgo.New(token,
 		bot.WithLogger(d.Log),
-		bot.WithGatewayConfigOpts(gateway.WithIntents(gateway.IntentGuilds, gateway.IntentGuildVoiceStates)),
+		bot.WithGatewayConfigOpts(gateway.WithIntents(gateway.IntentGuilds, gateway.IntentGuildVoiceStates, gateway.IntentGuildMessages)),
 		bot.WithCacheConfigOpts(cache.WithCaches(cache.FlagGuilds, cache.FlagChannels, cache.FlagVoiceStates, cache.FlagMembers)),
 		DaveOption(),
 	)
@@ -59,7 +59,7 @@ func Run(ctx context.Context, token string, d Deps) error {
 
 	workerCtx, stopWorkers := context.WithCancel(context.Background())
 	defer stopWorkers()
-	np := &nowPlaying{log: d.Log,
+	np := &nowPlaying{log: d.Log, clock: d.Clock,
 		post: func(ch snowflake.ID, m discord.MessageCreate) (snowflake.ID, error) {
 			msg, err := client.Rest.CreateMessage(ch, m)
 			if err != nil {
@@ -70,7 +70,8 @@ func Run(ctx context.Context, token string, d Deps) error {
 		edit: func(ch, id snowflake.ID, m discord.MessageUpdate) error {
 			_, err := client.Rest.UpdateMessage(ch, id, m)
 			return err
-		}}
+		},
+		del: func(ch, id snowflake.ID) error { return client.Rest.DeleteMessage(ch, id) }}
 	ws := &workers{ctx: workerCtx, deps: player.Deps{Streamer: d.Streamer, Voice: v, Store: d.Store, Clock: d.Clock, Log: d.Log, OnEvent: np.onEvent}}
 	p := &plays{search: d.Searcher, workers: ws, np: np, clock: d.Clock, log: d.Log,
 		edit: func(token string, m discord.MessageUpdate) error {
@@ -81,6 +82,14 @@ func Run(ctx context.Context, token string, d Deps) error {
 	client.AddEventListeners(
 		bot.NewListenerFunc(v.OnVoiceStateUpdate),
 		bot.NewListenerFunc(func(e *events.GuildVoiceStateUpdate) { onVoiceState(e, ws, client.ApplicationID) }),
+		bot.NewListenerFunc(func(e *events.GuildMessageCreate) {
+			// The bot's own posts (the re-posted message, Skipped notices) don't move it; its
+			// replies to someone's command do.
+			if e.Message.Author.ID == client.ApplicationID && e.Message.InteractionMetadata == nil {
+				return
+			}
+			np.onMessage(e.GuildID, e.ChannelID, e.MessageID)
+		}),
 		bot.NewListenerFunc(func(e *events.ApplicationCommandInteractionCreate) {
 			switch name := e.Data.CommandName(); {
 			case name == "play":

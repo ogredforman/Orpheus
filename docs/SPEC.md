@@ -166,7 +166,7 @@ Guild 1─0..1 GuildSettings
 - [M] `/queue show` shows now playing plus the queue (Discord allows no bare `/queue` next to subcommands), 10 per page, with previous/next buttons.
 - [M] `/queue move <from> <to>` and `/queue swap <a> <b>`, 1-based positions, validated with clear errors.
 - [M] `/history` shows the last 500 plays per guild, 10 per page, with a select menu to re-queue an entry.
-- [M] A now-playing message with Pause/Resume, Skip, and Stop buttons, updated on track change.
+- [M] A now-playing message with Pause/Resume, Skip, and Stop buttons, updated on track change and kept at the bottom of its channel.
 - [M] Users not in the bot's voice channel get an ephemeral error for playback-changing commands.
 - [L] Optional prefix commands (default off, configurable prefix) mapping to the same command logic.
 - [L] `/queue remove`, `/queue clear`, `/shuffle`, `/loop`.
@@ -333,7 +333,7 @@ type ToolInstaller interface {
 **Discord**
 - **Play reply:** embed with title, artist, duration, queue position, and the requester, plus a "Not this one?" button.
 - **Choice menu:** select menu of up to 5 candidates ("Title — Artist (m:ss)"), expiring after 60 s.
-- **Now-playing message:** embed with title, artist, progress, requester, the album cover as thumbnail (when the catalog has one; none for direct URLs), and Pause/Resume, Skip, Stop buttons. The "queued" reply shows the same cover. One per guild, edited on track change instead of re-posted.
+- **Now-playing message:** embed with title, artist, progress, requester, the album cover as thumbnail (when the catalog has one; none for direct URLs), and Pause/Resume, Skip, Stop buttons. The "queued" reply shows the same cover. One per guild, edited on track change instead of re-posted. It stays the last message in its channel: a few seconds after the channel goes quiet below it (others' messages or replies to commands), it is posted again at the bottom and the old one deleted. This uses the non-privileged Guild Messages intent, reads no message content, and needs no permission beyond those in §7.6.
 - **Queue view:** now playing + 10 entries per page, previous/next buttons, total duration.
 - **History view:** 10 entries per page with pagination and a select menu to re-queue.
 - **UX rules:**

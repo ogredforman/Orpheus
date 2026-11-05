@@ -12,6 +12,7 @@ import (
 	"github.com/disgoorg/disgo/discord"
 	"github.com/disgoorg/snowflake/v2"
 
+	"github.com/ogredforman/Orpheus/internal/clock"
 	"github.com/ogredforman/Orpheus/internal/player"
 	"github.com/ogredforman/Orpheus/internal/search"
 )
@@ -89,8 +90,10 @@ func TestNPMessage(t *testing.T) {
 type npHarness struct {
 	n       *nowPlaying
 	pending []func()
-	calls   []string // "post <ch>: <title or content>" / "edit <msg>: ..."
+	calls   []string // "post <ch>: <title or content>" / "edit <msg>: ..." / "delete <msg>"
 	editErr error
+	postErr error
+	clock   *clock.Fake
 	nextID  snowflake.ID
 }
 
@@ -105,14 +108,22 @@ func describe(content string, embeds []discord.Embed) string {
 }
 
 func newNP() *npHarness {
-	h := &npHarness{nextID: 900}
+	h := &npHarness{nextID: 900, clock: clock.NewFake(time.Unix(0, 0))}
 	h.n = &nowPlaying{
 		log:   slog.New(slog.NewTextHandler(io.Discard, nil)),
+		clock: h.clock,
 		spawn: func(f func()) { h.pending = append(h.pending, f) },
 		post: func(ch snowflake.ID, m discord.MessageCreate) (snowflake.ID, error) {
+			if h.postErr != nil {
+				return 0, h.postErr
+			}
 			h.nextID++
 			h.calls = append(h.calls, "post "+ch.String()+": "+describe(m.Content, m.Embeds))
 			return h.nextID, nil
+		},
+		del: func(_, id snowflake.ID) error {
+			h.calls = append(h.calls, "delete "+id.String())
+			return nil
 		},
 		edit: func(_, id snowflake.ID, m discord.MessageUpdate) error {
 			h.calls = append(h.calls, "edit "+id.String()+": "+describe(*m.Content, *m.Embeds))
@@ -196,5 +207,84 @@ func TestNowPlayingAfterSkip(t *testing.T) {
 	}
 	if !slices.Equal(np.calls, want) {
 		t.Errorf("calls =\n%q\nwant\n%q", np.calls, want)
+	}
+}
+
+func TestNowPlayingBump(t *testing.T) {
+	const other = snowflake.ID(51)
+	for _, tt := range []struct {
+		name string
+		act  func(h *npHarness)
+		want []string // calls after the message 901 was posted
+	}{
+		{"moves to the bottom", func(h *npHarness) {
+			h.n.onMessage(guild, textCh, 5)
+			h.clock.Advance(bumpDelay)
+		}, []string{"post 50: Now playing One", "delete 901"}},
+		{"waits for a quiet channel", func(h *npHarness) {
+			h.n.onMessage(guild, textCh, 5)
+			h.clock.Advance(bumpDelay - time.Second)
+			h.n.onMessage(guild, textCh, 6)
+			h.clock.Advance(bumpDelay - time.Second)
+			h.runAll()
+			h.calls = append(h.calls, "|")
+			h.clock.Advance(time.Second)
+		}, []string{"|", "post 50: Now playing One", "delete 901"}},
+		{"shows the latest state", func(h *npHarness) {
+			h.n.onMessage(guild, textCh, 5)
+			h.n.onEvent(npEvent(player.EventPaused, "One"))
+			h.clock.Advance(bumpDelay)
+			h.runAll()
+			h.n.onEvent(npEvent(player.EventPaused, "One")) // a new event still edits the new message
+		}, []string{"edit 901: Paused One", "post 50: Paused One", "delete 901", "edit 902: Paused One"}},
+		{"leaving before the bump", func(h *npHarness) {
+			h.n.onMessage(guild, textCh, 5)
+			left := npEvent(player.EventLeft, "One")
+			left.Err = player.ErrIdle
+			h.n.onEvent(left)
+			h.clock.Advance(bumpDelay)
+			h.runAll()
+			h.n.onEvent(npEvent(player.EventStarted, "Two")) // the next session posts a fresh message
+		}, []string{"edit 901: Left the voice channel because nothing was playing.", "post 50: Now playing Two"}},
+		{"another channel", func(h *npHarness) {
+			h.n.onMessage(guild, other, 5)
+			h.clock.Advance(bumpDelay)
+		}, nil},
+		{"its own message", func(h *npHarness) {
+			h.n.onMessage(guild, textCh, 901)
+			h.clock.Advance(bumpDelay)
+		}, nil},
+		{"another guild", func(h *npHarness) {
+			h.n.onMessage(guild+1, textCh, 5)
+			h.clock.Advance(bumpDelay)
+		}, nil},
+		{"post fails", func(h *npHarness) {
+			h.postErr = errors.New("rate limited")
+			h.n.onMessage(guild, textCh, 5)
+			h.clock.Advance(bumpDelay)
+		}, nil},
+		{"after leaving", func(h *npHarness) {
+			h.n.onMessage(guild, textCh, 5)
+			left := npEvent(player.EventLeft, "One")
+			left.Err = player.ErrIdle
+			h.n.onEvent(left)
+			h.runAll()
+			h.calls = nil
+			h.clock.Advance(bumpDelay)
+			h.n.onMessage(guild, textCh, 6)
+			h.clock.Advance(bumpDelay)
+		}, nil},
+	} {
+		t.Run(tt.name, func(t *testing.T) {
+			h := newNP()
+			h.n.onEvent(npEvent(player.EventStarted, "One"))
+			h.runAll()
+			h.calls = nil
+			tt.act(h)
+			h.runAll()
+			if !slices.Equal(h.calls, tt.want) {
+				t.Errorf("calls = %q, want %q", h.calls, tt.want)
+			}
+		})
 	}
 }

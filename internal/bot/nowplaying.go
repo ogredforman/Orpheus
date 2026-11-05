@@ -14,14 +14,22 @@ import (
 	"github.com/disgoorg/disgo/discord"
 	"github.com/disgoorg/snowflake/v2"
 
+	"github.com/ogredforman/Orpheus/internal/clock"
 	"github.com/ogredforman/Orpheus/internal/player"
 )
 
+// bumpDelay is how long the channel must be quiet before the now-playing message is moved back
+// to the bottom, so a busy chat costs one re-post instead of one per message.
+const bumpDelay = 3 * time.Second
+
 // nowPlaying keeps one now-playing message per guild (SPEC §11), edited on each player event
-// instead of re-posted, and posts "Skipped" notices (SPEC §7.4 step 4).
+// instead of re-posted, kept at the bottom of its channel, and posts "Skipped" notices
+// (SPEC §7.4 step 4).
 type nowPlaying struct {
 	post  func(channel snowflake.ID, m discord.MessageCreate) (snowflake.ID, error)
 	edit  func(channel, msg snowflake.ID, m discord.MessageUpdate) error
+	del   func(channel, msg snowflake.ID) error
+	clock clock.Clock
 	log   *slog.Logger
 	spawn func(func()) // runs Discord calls off the worker goroutine; nil = go
 
@@ -31,13 +39,15 @@ type nowPlaying struct {
 	m  map[snowflake.ID]*npGuild
 }
 
-// npGuild is one guild's now-playing message. mu (nowPlaying's) guards channel, seq, and
-// latest; flush guards the rest and is held while talking to Discord, so a guild's posts and
-// edits never overlap.
+// npGuild is one guild's now-playing message. mu (nowPlaying's) guards channel, seq, latest,
+// and bumpTimer; flush guards shown and is held while talking to Discord, so a guild's posts and
+// edits never overlap. msgChannel and msg are written holding both, so either one is enough to
+// read them.
 type npGuild struct {
-	channel snowflake.ID // where /play was last used; a new message goes here
-	seq     uint64       // bumped on every event
-	latest  player.Event
+	channel   snowflake.ID // where /play was last used; a new message goes here
+	seq       uint64       // bumped on every event
+	latest    player.Event
+	bumpTimer clock.Timer // pending move to the bottom; nil when none
 
 	flush           sync.Mutex
 	shown           uint64       // seq of the state on screen
@@ -112,12 +122,55 @@ func (n *nowPlaying) flush(g *npGuild) {
 		id, err := n.post(ch, m)
 		n.warn("post the now-playing message", err)
 		if err == nil {
-			g.msgChannel, g.msg = ch, id
+			n.setMsg(g, ch, id)
 		}
 	}
 	if e.Kind == player.EventLeft {
-		g.msg = 0
+		n.setMsg(g, g.msgChannel, 0)
 	}
+}
+
+// setMsg records g's message; g.flush must be held.
+func (n *nowPlaying) setMsg(g *npGuild, channel, msg snowflake.ID) {
+	n.mu.Lock()
+	defer n.mu.Unlock()
+	g.msgChannel, g.msg = channel, msg
+}
+
+// onMessage is told about every message posted in a guild. A message below the now-playing
+// message (re)starts the bumpDelay countdown to move it back to the bottom.
+func (n *nowPlaying) onMessage(guildID, channel, msg snowflake.ID) {
+	n.mu.Lock()
+	defer n.mu.Unlock()
+	g, ok := n.m[guildID]
+	if !ok || g.msg == 0 || g.msgChannel != channel || g.msg == msg {
+		return
+	}
+	if g.bumpTimer != nil {
+		g.bumpTimer.Stop()
+	}
+	g.bumpTimer = n.clock.AfterFunc(bumpDelay, func() { n.run(func() { n.bump(g) }) })
+}
+
+// bump re-posts g's message at the bottom of its channel, then deletes the old one. If the post
+// fails, the old message stays.
+func (n *nowPlaying) bump(g *npGuild) {
+	g.flush.Lock()
+	defer g.flush.Unlock()
+	n.mu.Lock()
+	seq, e, ch, old := g.seq, g.latest, g.msgChannel, g.msg
+	n.mu.Unlock()
+	if old == 0 || e.Kind == player.EventLeft { // leaving: flush shows it and forgets the message
+		return
+	}
+	id, err := n.post(ch, npMessage(e))
+	n.warn("move the now-playing message to the bottom", err)
+	if err != nil {
+		return
+	}
+	g.shown = seq
+	n.setMsg(g, ch, id)
+	n.warn("delete the old now-playing message", n.del(ch, old))
 }
 
 func (n *nowPlaying) run(f func()) {
