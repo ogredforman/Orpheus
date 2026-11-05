@@ -1,6 +1,7 @@
 package bot
 
 import (
+	"context"
 	"errors"
 	"io"
 	"log/slog"
@@ -163,4 +164,26 @@ func TestNowPlayingRecoversPanic(t *testing.T) {
 	h.n.post = func(snowflake.ID, discord.MessageCreate) (snowflake.ID, error) { panic("boom") }
 	h.n.onEvent(npEvent(player.EventStarted, "One"))
 	h.runAll() // must not panic
+}
+
+// TestNowPlayingAfterSkip drives a real worker (PLAN 3.3): a skip, by /skip or the Skip button
+// (both run plays.control), edits the now-playing message to the next song.
+func TestNowPlayingAfterSkip(t *testing.T) {
+	h := newPlays(t, sharedFixtures)
+	np := newNP()
+	np.n.spawn = func(f func()) { f() } // on the worker goroutine; each control returns after it
+	h.p.workers.deps.OnEvent = np.n.onEvent
+	ctx := context.Background()
+	h.p.play(ctx, req(alice), hbfs)
+	h.p.play(ctx, req(alice), hbfs)
+	if res := h.p.control(ctx, guild, "skip"); res.ephemeral {
+		t.Fatalf("skip = %q", *res.msg.Content)
+	}
+	want := []string{
+		"post 50: Now playing Harder, Better, Faster, Stronger",
+		"edit 901: Now playing Harder, Better, Faster, Stronger", // the second entry
+	}
+	if !slices.Equal(np.calls, want) {
+		t.Errorf("calls =\n%q\nwant\n%q", np.calls, want)
+	}
 }
