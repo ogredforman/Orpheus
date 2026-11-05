@@ -2,6 +2,7 @@ package bot
 
 import (
 	"context"
+	"errors"
 	"io"
 	"log/slog"
 	"os"
@@ -393,6 +394,13 @@ func TestChoiceExpires(t *testing.T) {
 
 func TestPlayErrors(t *testing.T) {
 	h := newPlays(t, writeFixtures(t, ambiguous))
+	events := make(chan player.Event, 16)
+	h.p.workers.deps.OnEvent = func(e player.Event) { // set before the guild's worker starts
+		select {
+		case events <- e:
+		default:
+		}
+	}
 	tests := []struct{ query, want string }{
 		{"artist song z", "couldn't find audio"},
 		{"http://127.0.0.1:8080/admin", "couldn't play that link"},
@@ -405,6 +413,37 @@ func TestPlayErrors(t *testing.T) {
 		}
 	}
 	// Voice is joined during the search (3.1d); with nothing queued the idle timeout leaves.
+	deadline := time.Now().Add(5 * time.Second)
+	for {
+		h.voice.mu.Lock()
+		joined := len(h.voice.joins) > 0
+		h.voice.mu.Unlock()
+		if joined {
+			break
+		}
+		if time.Now().After(deadline) {
+			t.Fatal("no early voice join during the failed searches")
+		}
+		time.Sleep(time.Millisecond)
+	}
+	// Steps run in order, so this returns after the join step has armed the idle timer.
+	if _, _, err := h.p.workers.get(guild).Queue(context.Background()); err != nil {
+		t.Fatal(err)
+	}
+	h.clock.Advance(5 * time.Minute) // player's default idle timeout
+	for {
+		select {
+		case e := <-events:
+			if e.Kind == player.EventLeft {
+				if !errors.Is(e.Err, player.ErrIdle) {
+					t.Errorf("left with %v, want ErrIdle", e.Err)
+				}
+				return
+			}
+		case <-time.After(5 * time.Second):
+			t.Fatal("bot stayed in voice after the idle timeout")
+		}
+	}
 }
 
 func TestClockTimeAndCut(t *testing.T) {
