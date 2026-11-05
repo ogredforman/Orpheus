@@ -40,6 +40,10 @@ func TestMoveSwap(t *testing.T) {
 		{"swap same", func(q []QueueEntry) ([]QueueEntry, error) { return q, swap(q, 2, 2) }, []uint64{1, 2, 3}, nil},
 		{"swap negative", func(q []QueueEntry) ([]QueueEntry, error) { return q, swap(q, -1, 2) }, []uint64{1, 2, 3}, ErrPosition},
 		{"swap past end", func(q []QueueEntry) ([]QueueEntry, error) { return q, swap(q, 1, 4) }, []uint64{1, 2, 3}, ErrPosition},
+		{"remove first", func(q []QueueEntry) ([]QueueEntry, error) { q, _, err := remove(q, 1); return q, err }, []uint64{2, 3}, nil},
+		{"remove last", func(q []QueueEntry) ([]QueueEntry, error) { q, _, err := remove(q, 3); return q, err }, []uint64{1, 2}, nil},
+		{"remove 0", func(q []QueueEntry) ([]QueueEntry, error) { q, _, err := remove(q, 0); return q, err }, []uint64{1, 2, 3}, ErrPosition},
+		{"remove past end", func(q []QueueEntry) ([]QueueEntry, error) { q, _, err := remove(q, 4); return q, err }, []uint64{1, 2, 3}, ErrPosition},
 	}
 	for _, tt := range tests {
 		t.Run(tt.name, func(t *testing.T) {
@@ -55,6 +59,9 @@ func TestMoveSwap(t *testing.T) {
 
 	if _, err := move(nil, 1, 1); !errors.Is(err, ErrPosition) {
 		t.Errorf("move on empty queue err = %v", err)
+	}
+	if _, _, err := remove(nil, 1); !errors.Is(err, ErrPosition) {
+		t.Errorf("remove on empty queue err = %v", err)
 	}
 }
 

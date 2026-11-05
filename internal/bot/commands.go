@@ -50,6 +50,10 @@ var commands = []discord.ApplicationCommandCreate{
 					position("b", "Second song's spot"),
 				},
 			},
+			discord.ApplicationCommandOptionSubCommand{
+				Name: "remove", Description: "Take a song out of the queue",
+				Options: []discord.ApplicationCommandOption{position("position", "The song's spot in the queue")},
+			},
 		},
 	},
 	discord.SlashCommandCreate{Name: "history", Description: "Show recently played songs", Contexts: guildOnly},

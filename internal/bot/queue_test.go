@@ -102,3 +102,23 @@ func TestReorder(t *testing.T) {
 		t.Errorf("showQueue footer = %q", (*res.msg.Embeds)[0].Footer.Text)
 	}
 }
+
+func TestRemove(t *testing.T) {
+	h := newPlays(t, sharedFixtures)
+	ctx := context.Background()
+	if res := h.p.remove(ctx, guild, 1); !res.ephemeral || !strings.Contains(body(res.msg), "nothing to remove") {
+		t.Errorf("empty queue: %q", body(res.msg))
+	}
+	for range 3 { // one playing, two waiting
+		h.p.play(ctx, req(alice), hbfs)
+	}
+	if res := h.p.remove(ctx, guild, 3); !res.ephemeral || !strings.Contains(body(res.msg), "no song at spot 3. The queue has 2 songs") {
+		t.Errorf("past end: %q", body(res.msg))
+	}
+	if res := h.p.remove(ctx, guild, 2); res.ephemeral || !strings.Contains(body(res.msg), "from spot 2.") {
+		t.Errorf("remove 2: %q (ephemeral %v)", body(res.msg), res.ephemeral)
+	}
+	if res := h.p.showQueue(ctx, guild, 1); !strings.Contains((*res.msg.Embeds)[0].Footer.Text, "1 song waiting") {
+		t.Errorf("showQueue footer = %q", (*res.msg.Embeds)[0].Footer.Text)
+	}
+}

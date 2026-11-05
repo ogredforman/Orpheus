@@ -35,6 +35,15 @@ func swap(q []QueueEntry, a, b int) error {
 	return nil
 }
 
+// remove takes the entry at 1-based position pos out of q and returns it.
+func remove(q []QueueEntry, pos int) ([]QueueEntry, QueueEntry, error) {
+	if err := checkPos(q, pos); err != nil {
+		return q, QueueEntry{}, err
+	}
+	e := q[pos-1]
+	return slices.Delete(q, pos-1, pos), e, nil
+}
+
 // replace swaps the track of the queued entry with id, keeping its id, requester, and position.
 func replace(q []QueueEntry, id uint64, t search.Track) error {
 	i := slices.IndexFunc(q, func(e QueueEntry) bool { return e.ID == id })

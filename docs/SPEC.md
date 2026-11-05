@@ -164,12 +164,12 @@ Guild 1─0..1 GuildSettings
 - [M] "Not this one?" button and the low-confidence choice menu (7.2, 7.3).
 - [M] `/pause`, `/resume`, `/skip`, `/stop` (stops playback, clears the queue, leaves voice).
 - [M] `/queue show` shows now playing plus the queue (Discord allows no bare `/queue` next to subcommands), 10 per page, with previous/next buttons.
-- [M] `/queue move <from> <to>` and `/queue swap <a> <b>`, 1-based positions, validated with clear errors.
+- [M] `/queue move <from> <to>`, `/queue swap <a> <b>`, and `/queue remove <position>`, 1-based positions, validated with clear errors. The playing track isn't in the queue (use `/skip`).
 - [M] `/history` shows the last 500 plays per guild, 10 per page, with a select menu to re-queue an entry.
 - [M] A now-playing message with Pause/Resume, Skip, and Stop buttons, updated on track change and kept at the bottom of its channel.
 - [M] Users not in the bot's voice channel get an ephemeral error for playback-changing commands.
 - [L] Optional prefix commands (default off, configurable prefix) mapping to the same command logic.
-- [L] `/queue remove`, `/queue clear`, `/shuffle`, `/loop`.
+- [L] `/queue clear`, `/shuffle`, `/loop`.
 - [L] DJ role / permissions.
 
 **Setup and distribution**

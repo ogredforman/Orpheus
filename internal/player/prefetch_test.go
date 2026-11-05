@@ -70,6 +70,7 @@ func TestWorkerDropsStalePrepared(t *testing.T) {
 			return h.w.Replace(ctx, q[0].ID, track("x"))
 		}, "https://yt/x"},
 		{"replace a later entry", func() error { return h.w.Replace(ctx, idC, track("z")) }, ""},
+		{"remove", func() error { _, err := h.w.Remove(ctx, 1); return err }, "https://yt/z"},
 	}
 	opens := 2
 	for _, st := range steps {

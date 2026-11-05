@@ -161,6 +161,16 @@ func (w *Worker) Swap(ctx context.Context, a, b int) error {
 	return w.do(ctx, func(_ context.Context, g *guildPlayer) error { return swap(g.queue, a, b) })
 }
 
+// Remove takes the entry at 1-based queue position pos out of the queue and returns it.
+func (w *Worker) Remove(ctx context.Context, pos int) (QueueEntry, error) {
+	var e QueueEntry
+	err := w.do(ctx, func(_ context.Context, g *guildPlayer) (err error) {
+		g.queue, e, err = remove(g.queue, pos)
+		return err
+	})
+	return e, err
+}
+
 // Pause stops sending nowPlaying's audio where it is; ErrNotPlaying if nothing is playing.
 // The stream waits; if its source times out meanwhile, the usual retry resumes it.
 func (w *Worker) Pause(ctx context.Context) error {

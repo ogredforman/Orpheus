@@ -107,18 +107,11 @@ func (p *plays) reorder(ctx context.Context, guild snowflake.ID, sub string, a, 
 	_, q, qerr := w.Queue(ctx)
 	switch {
 	case errors.Is(err, player.ErrPosition) && qerr == nil:
-		if len(q) == 0 {
-			return note("The queue is empty, so there's nothing to " + sub + ".")
-		}
 		bad := a
 		if a >= 1 && a <= len(q) {
 			bad = b
 		}
-		songs := "songs"
-		if len(q) == 1 {
-			songs = "song"
-		}
-		return note(fmt.Sprintf("There's no song at spot %d. The queue has %d %s, numbered 1 to %d. Use /queue show to see them.", bad, len(q), songs, len(q)))
+		return positionNote(q, bad, sub)
 	case err == nil && qerr == nil && max(a, b) <= len(q):
 		text := fmt.Sprintf("Moved %s to spot %d.", title(q[b-1]), b)
 		if sub == "swap" {
@@ -132,10 +125,38 @@ func (p *plays) reorder(ctx context.Context, guild snowflake.ID, sub string, a, 
 	return note("Something went wrong. Try again in a moment.")
 }
 
+// remove runs /queue remove on guild's queue, naming the removed song.
+func (p *plays) remove(ctx context.Context, guild snowflake.ID, pos int) reply {
+	w := p.workers.get(guild)
+	e, err := w.Remove(ctx, pos)
+	if err == nil {
+		return reply{msg: textMsg(colorSuccess, fmt.Sprintf("Removed %s from spot %d.", title(e), pos))}
+	}
+	if errors.Is(err, player.ErrPosition) {
+		if _, q, qerr := w.Queue(ctx); qerr == nil {
+			return positionNote(q, pos, "remove")
+		}
+	}
+	p.log.Warn("Changing the queue failed.", "guild", guild, "command", "remove", "error", err)
+	return note("Something went wrong. Try again in a moment.")
+}
+
+// positionNote explains that spot bad isn't in queue q, for the queue command verb.
+func positionNote(q []player.QueueEntry, bad int, verb string) reply {
+	if len(q) == 0 {
+		return note("The queue is empty, so there's nothing to " + verb + ".")
+	}
+	songs := "songs"
+	if len(q) == 1 {
+		songs = "song"
+	}
+	return note(fmt.Sprintf("There's no song at spot %d. The queue has %d %s, numbered 1 to %d. Use /queue show to see them.", bad, len(q), songs, len(q)))
+}
+
 func title(e player.QueueEntry) string { return or(e.Track.Title, "Unknown song") }
 
-// onQueue answers /queue show, move, and swap. Anyone may look; only people in the bot's voice
-// channel may reorder.
+// onQueue answers /queue show, move, swap, and remove. Anyone may look; only people in the bot's voice
+// channel may change it.
 func (p *plays) onQueue(e *events.ApplicationCommandInteractionCreate) {
 	if e.GuildID() == nil {
 		return
@@ -155,9 +176,12 @@ func (p *plays) onQueue(e *events.ApplicationCommandInteractionCreate) {
 	}
 	p.background(func(ctx context.Context) {
 		var res reply
-		if sub == "show" {
+		switch sub {
+		case "show":
 			res = p.showQueue(ctx, g, 1)
-		} else {
+		case "remove":
+			res = p.remove(ctx, g, data.Int("position"))
+		default:
 			first, second := "from", "to"
 			if sub == "swap" {
 				first, second = "a", "b"
