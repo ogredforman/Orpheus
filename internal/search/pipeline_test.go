@@ -448,8 +448,9 @@ func TestSuggest(t *testing.T) {
 	}
 }
 
-// TestSuggestLastfmTimeout: a stuck Last.fm still gets a ranked list once suggestBudget passes,
-// with the variant penalty applied (studio above its club mix, though Deezer lists the mix first).
+// TestSuggestLastfmTimeout: a stuck Last.fm still gets a ranked list (the clock passes both
+// popularityTimeout and suggestBudget, so this covers the degraded ranking, not which cut-off
+// fired), with the variant penalty applied (studio above its club mix, though Deezer lists it first).
 func TestSuggestLastfmTimeout(t *testing.T) {
 	dir := writeFixtures(t, map[string]string{
 		deezerFile("cupids chokehold"): `{"data":[

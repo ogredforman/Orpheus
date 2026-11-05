@@ -109,6 +109,7 @@ func (s *Searcher) exact(ctx context.Context, id string) (*Track, error) {
 // Suggest lists catalog tracks for /play autocomplete, ranked the way Search ranks them (SPEC
 // §7.1 steps 3–7) so the top suggestion is what a typed query plays: none for an empty query or
 // a URL. After suggestBudget it ranks with what has arrived (no Last.fm), not nothing.
+// It can return more than 25 tracks (artist expansion); callers cap the list.
 func (s *Searcher) Suggest(ctx context.Context, query string) ([]CatalogTrack, error) {
 	if _, ok := asURL(query); ok || strings.TrimSpace(query) == "" {
 		return nil, nil
