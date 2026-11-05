@@ -19,6 +19,15 @@ func minutesOption(name, desc string) discord.ApplicationCommandOptionInt {
 	return o
 }
 
+// ruleCommand is the command-or-group choice of /settings permissions (ADR 0002).
+func ruleCommand() discord.ApplicationCommandOptionString {
+	choices := make([]discord.ApplicationCommandOptionChoiceString, len(ruleTargets))
+	for i, t := range ruleTargets {
+		choices[i] = discord.ApplicationCommandOptionChoiceString{Name: t, Value: t}
+	}
+	return discord.ApplicationCommandOptionString{Name: "command", Description: "A command, controls (pause, resume, skip, stop), or all", Required: true, Choices: choices}
+}
+
 // commands is the full MVP command set (SPEC §8 Commands [M]), registered globally at startup.
 // /queue has no bare form because Discord doesn't allow one next to subcommands.
 var commands = []discord.ApplicationCommandCreate{
@@ -66,6 +75,18 @@ var commands = []discord.ApplicationCommandCreate{
 				Options: []discord.ApplicationCommandOption{
 					minutesOption("alone", "Minutes to wait when nobody else is in the voice channel"),
 					minutesOption("idle", "Minutes to wait when nothing is playing"),
+				},
+			},
+			discord.ApplicationCommandOptionSubCommandGroup{
+				Name: "permissions", Description: "Choose who can use which commands",
+				Options: []discord.ApplicationCommandOptionSubCommand{
+					{Name: "allow", Description: "Let only members with this role (or another allowed one) use a command",
+						Options: []discord.ApplicationCommandOption{ruleCommand(), discord.ApplicationCommandOptionRole{Name: "role", Description: "The role", Required: true}}},
+					{Name: "deny", Description: "Stop a role or a person from using a command",
+						Options: []discord.ApplicationCommandOption{ruleCommand(), discord.ApplicationCommandOptionMentionable{Name: "target", Description: "The role or person", Required: true}}},
+					{Name: "clear", Description: "Remove a command's rules, or only the ones naming a role or person",
+						Options: []discord.ApplicationCommandOption{ruleCommand(), discord.ApplicationCommandOptionMentionable{Name: "target", Description: "Only clear rules naming this role or person"}}},
+					{Name: "show", Description: "Show this server's command rules"},
 				},
 			},
 		},

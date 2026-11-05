@@ -2,6 +2,7 @@ package bot
 
 import (
 	"context"
+	"fmt"
 	"slices"
 	"strings"
 	"time"
@@ -11,10 +12,16 @@ import (
 	"github.com/ogredforman/Orpheus/internal/store"
 )
 
-// RuleStore reads a guild's command permission rules (ADR 0002).
+// RuleStore reads and edits a guild's command permission rules (ADR 0002).
 type RuleStore interface {
 	Rules(ctx context.Context, guildID snowflake.ID) ([]store.PermissionRule, error)
+	AddRule(ctx context.Context, r store.PermissionRule) error
+	RemoveRules(ctx context.Context, guildID snowflake.ID, command string, target snowflake.ID) (int, error)
 }
+
+// ruleTargets are the commands and groups a rule can name (ADR 0002), in the order /settings
+// permissions offers them.
+var ruleTargets = []string{"play", "pause", "resume", "skip", "stop", "queue", "history", "controls", "all"}
 
 // rulesTimeout bounds the rules lookup so a wedged database can't stall the listener; on timeout
 // the command is allowed, like any unreadable rules.
@@ -106,4 +113,100 @@ func (p *plays) gate(ctx context.Context, guild *snowflake.ID, m *discord.Resolv
 	}
 	p.respond(answer(ephemeral(colorError, msg)))
 	return false
+}
+
+// mention renders a rule's target as a Discord mention; inside an embed it pings nobody.
+func mention(r store.PermissionRule) string {
+	if r.Kind == store.DenyUser {
+		return fmt.Sprintf("<@%d>", r.TargetID)
+	}
+	return fmt.Sprintf("<@&%d>", r.TargetID)
+}
+
+// editRules runs /settings permissions allow, deny, or clear for guild. target is a role id, or a
+// user id when isUser; 0 with clear removes all of command's rules.
+func (p *plays) editRules(ctx context.Context, guild snowflake.ID, sub, command string, target snowflake.ID, isUser bool) reply {
+	if !slices.Contains(ruleTargets, command) {
+		return note("Pick a command from the list.")
+	}
+	r := store.PermissionRule{GuildID: guild, Command: command, Kind: store.AllowRole, TargetID: target}
+	if isUser {
+		r.Kind = store.DenyUser
+	}
+	var text string
+	var err error
+	switch sub {
+	case "allow":
+		if isUser {
+			return note("Allow takes a role, not a person.")
+		}
+		err = p.rules.AddRule(ctx, r)
+		text = fmt.Sprintf("Saved. Only members with %s (or another allowed role) can use %s now. Admins always can.", mention(r), command)
+	case "deny":
+		if !isUser {
+			r.Kind = store.DenyRole
+		}
+		err = p.rules.AddRule(ctx, r)
+		text = fmt.Sprintf("Saved. %s can't use %s now. Admins always can.", mention(r), command)
+	case "clear":
+		var n int
+		n, err = p.rules.RemoveRules(ctx, guild, command, target)
+		switch {
+		case err != nil:
+		case n == 0:
+			return note("There was nothing to clear for " + command + ".")
+		case target == 0:
+			text = fmt.Sprintf("Cleared every rule for %s.", command)
+		default:
+			text = fmt.Sprintf("Cleared the rules for %s that named %s.", command, mention(r))
+		}
+	default:
+		return note("Unknown permissions command.")
+	}
+	if err != nil {
+		p.log.Warn("Saving the permission rules failed.", "guild", guild, "error", err)
+		return note("Something went wrong. Try again in a moment.")
+	}
+	return reply{msg: textMsg(colorSuccess, text)}
+}
+
+// showRules lists guild's rules, one line per command or group that has any.
+func (p *plays) showRules(ctx context.Context, guild snowflake.ID) reply {
+	rules, err := p.rules.Rules(ctx, guild)
+	if err != nil {
+		p.log.Warn("Reading the permission rules failed.", "guild", guild, "error", err)
+		return note("Something went wrong. Try again in a moment.")
+	}
+	if len(rules) == 0 {
+		return reply{msg: textMsg(colorDefault, "No rules: everyone can use every command.")}
+	}
+	var b strings.Builder
+	for _, c := range ruleTargets {
+		var allow, deny []string
+		for _, r := range rules {
+			if r.Command != c {
+				continue
+			}
+			if r.Kind == store.AllowRole {
+				allow = append(allow, mention(r))
+			} else {
+				deny = append(deny, mention(r))
+			}
+		}
+		if allow == nil && deny == nil {
+			continue
+		}
+		fmt.Fprintf(&b, "**%s**", c)
+		if allow != nil {
+			fmt.Fprintf(&b, " · only: %s", strings.Join(allow, ", "))
+		}
+		if deny != nil {
+			fmt.Fprintf(&b, " · not: %s", strings.Join(deny, ", "))
+		}
+		b.WriteString("\n")
+	}
+	b.WriteString("\nAdmins (Administrator or Manage Server) can always use every command.")
+	m := textMsg(colorDefault, b.String())
+	(*m.Embeds)[0].Title = "Command permissions"
+	return reply{msg: m}
 }

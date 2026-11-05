@@ -174,13 +174,45 @@ func (p *plays) onHistoryPick(e *events.ComponentInteractionCreate) {
 	})
 }
 
-// onSettings answers /settings timeouts. Discord limits the command to people who can manage the server.
+// onPermissions answers /settings permissions privately (admin housekeeping). A mentioned target
+// is a role when Discord resolved it as one, otherwise a user.
+func (p *plays) onPermissions(e *events.ApplicationCommandInteractionCreate, g snowflake.ID, data discord.SlashCommandInteractionData) {
+	if data.SubCommandName == nil {
+		return
+	}
+	if err := e.DeferCreateMessage(true); err != nil {
+		p.respond(err)
+		return
+	}
+	sub, command := *data.SubCommandName, data.String("command")
+	target := data.Snowflake("target")
+	if sub == "allow" {
+		target = data.Snowflake("role")
+	}
+	_, isRole := data.Resolved.Roles[target]
+	isUser := target != 0 && !isRole
+	p.background(func(ctx context.Context) {
+		var res reply
+		if sub == "show" {
+			res = p.showRules(ctx, g)
+		} else {
+			res = p.editRules(ctx, g, sub, command, target, isUser)
+		}
+		p.answer(e.Client().Rest, e.ApplicationID(), e.Token(), res)
+	})
+}
+
+// onSettings answers /settings timeouts and /settings permissions. Discord limits the command to people who can manage the server.
 func (p *plays) onSettings(e *events.ApplicationCommandInteractionCreate) {
 	if e.GuildID() == nil {
 		return
 	}
 	g := *e.GuildID()
 	data := e.SlashCommandInteractionData()
+	if data.SubCommandGroupName != nil && *data.SubCommandGroupName == "permissions" {
+		p.onPermissions(e, g, data)
+		return
+	}
 	if err := e.DeferCreateMessage(false); err != nil {
 		p.respond(err)
 		return
