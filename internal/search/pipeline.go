@@ -435,16 +435,20 @@ func (s *Searcher) fallback(ctx context.Context, q Query, w weights) (SearchResu
 	cands := make([]Candidate, len(refs))
 	for i, r := range refs {
 		c := scoreCandidate(q, CatalogTrack{Title: r.Title, Artist: r.Uploader, Duration: r.Duration}, 0, 0, w)
-		// Video titles rarely follow "Song (Version)", so check variants across the whole title,
-		// except a leading "Artist - " and the uploader: "Little Mix - Black Magic" is no mix.
-		// shortcut: a title led by its version ("Live at Wembley - Song") loses that variant,
-		// upgrade if fallback misses like that show up in real use.
-		artist, rest := "", r.Title
+		// Video titles rarely follow "Song (Version)", so check variants across the whole title.
+		// A leading "Artist - " variant the uploader also holds is a name: "Little Mix - Black
+		// Magic" by Little Mix is no mix, but "Song (Live) - Artist" is live.
+		lead, rest := "", r.Title
 		if i := strings.Index(r.Title, " - "); i >= 0 {
-			artist, rest = r.Title[:i], r.Title[i+3:]
+			lead, rest = r.Title[:i], r.Title[i+3:]
 		}
+		held := variantsIn(r.Uploader)
+		got := append(variantsIn(rest), minus(variantsIn(lead), held)...)
+		slices.Sort(got)
+		want := minus(q.Variants, held)
+		slices.Sort(want)
 		p := 0.0
-		if !slices.Equal(variantsIn(rest), minus(q.Variants, variantsIn(artist+" "+r.Uploader))) {
+		if !slices.Equal(slices.Compact(got), slices.Compact(want)) {
 			p = w.variant
 		}
 		c.TotalScore += c.VariantPenalty - p

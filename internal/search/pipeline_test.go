@@ -108,6 +108,10 @@ func TestSearch(t *testing.T) {
 		videosFile("little mix black magic"): `{"title":"Little Mix - Black Magic (Club Mix)","uploader":"Little Mix","duration":200,"webpage_url":"https://yt/bm-club"}
 {"title":"Little Mix - Black Magic (Official Video)","uploader":"Little Mix","duration":200,"webpage_url":"https://yt/bm"}`,
 	}
+	leadLive := map[string]string{
+		videosFile("song"): `{"title":"Song (Live) - Artist","uploader":"Artist","duration":200,"webpage_url":"https://yt/s-live"}
+{"title":"Song - Artist","uploader":"Artist","duration":200,"webpage_url":"https://yt/s"}`,
+	}
 	ambiguous := map[string]string{
 		deezerFile("artist song"): `{"data":[
 			{"id":1,"title":"Song D","duration":200,"rank":500000,"artist":{"name":"Artist"}},
@@ -156,6 +160,8 @@ func TestSearch(t *testing.T) {
 			wantChoices: []string{"https://yt/bm", "https://yt/bm-club"}},
 		{name: "catalog miss, query names that artist", files: artistMix, input: "little mix black magic",
 			wantChoices: []string{"https://yt/bm", "https://yt/bm-club"}},
+		{name: "catalog miss, variant before the dash", files: leadLive, input: "song",
+			wantChoices: []string{"https://yt/s", "https://yt/s-live"}},
 		{name: "catalog miss with no videos", files: map[string]string{}, input: "nothing at all", wantChoices: []string{}},
 	}
 	for _, tt := range tests {
