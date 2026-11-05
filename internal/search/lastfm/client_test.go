@@ -161,3 +161,18 @@ func TestTrackArtists(t *testing.T) {
 		t.Errorf("query = %v", q)
 	}
 }
+
+func TestListenersAutocorrectRetry(t *testing.T) {
+	c, queries := newServer(t)
+	if _, err := c.Listeners(context.Background(), "Daft Punk", "typo"); err != nil {
+		t.Fatal(err)
+	}
+	if len(*queries) != 2 {
+		t.Fatalf("%d requests, want 2: an unknown exact name retries with autocorrect", len(*queries))
+	}
+	for i, want := range []string{"0", "1"} {
+		if got := (*queries)[i].Get("autocorrect"); got != want {
+			t.Errorf("request %d autocorrect = %q, want %q", i, got, want)
+		}
+	}
+}
