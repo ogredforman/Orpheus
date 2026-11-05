@@ -138,12 +138,13 @@ func (n *nowPlaying) setMsg(g *npGuild, channel, msg snowflake.ID) {
 }
 
 // onMessage is told about every message posted in a guild. A message below the now-playing
-// message (re)starts the bumpDelay countdown to move it back to the bottom.
+// message (re)starts the bumpDelay countdown to move it back to the bottom. Snowflake IDs grow
+// with time, so a late event for an older message (or its own) is ignored.
 func (n *nowPlaying) onMessage(guildID, channel, msg snowflake.ID) {
 	n.mu.Lock()
 	defer n.mu.Unlock()
 	g, ok := n.m[guildID]
-	if !ok || g.msg == 0 || g.msgChannel != channel || g.msg == msg {
+	if !ok || g.msg == 0 || g.msgChannel != channel || msg <= g.msg {
 		return
 	}
 	if g.bumpTimer != nil {

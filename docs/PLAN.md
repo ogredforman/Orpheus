@@ -152,7 +152,7 @@ real-server session, run from the exe before 2.21b), ordered fixes, then improve
 
 ### New features
 
-- [ ] **3.9a** Review follow-ups for 3.9: `internal/bot/nowplaying.go` `onMessage` a late gateway event for a message older than the now-playing one still arms a needless re-post; skip it by comparing snowflake IDs (`msg < g.msg`) if it shows up in practice.
+- [x] **3.9a** Review follow-ups for 3.9: `internal/bot/nowplaying.go` `onMessage` a late gateway event for a message older than the now-playing one still arms a needless re-post; skip it by comparing snowflake IDs (`msg < g.msg`) if it shows up in practice.
 - [ ] **3.10** Add `/queue remove <position>`: 1-based, validated with the same clear errors as move and swap, replying with what was removed. The playing track isn't in the queue (use `/skip`). Move it from [L] to [M] in SPEC §8 (SPEC §7.4, §8 Commands, §11).
 - [ ] **3.11** Add per-user and per-role command permissions. Every settings command (`/settings ...`, including the new `/settings permissions`) is limited to members with Administrator or Manage Server. Playback, queue, and history commands stay open to everyone by default; an admin can limit a command (or group) to chosen roles, take it away from chosen roles, or take it away from chosen users. Needs a SPEC change first: drop "DJ roles or command permissions" from §4 Non-goals, move it to [M] in §8, add the stored rules to §6, and write an ADR on the model (command groups, how a user deny, role deny, and role allow-list combine). Store the rules in a new migration; denied users get an ephemeral plain-language reply (SPEC §11). Plan mode (domain types).
 

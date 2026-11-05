@@ -218,27 +218,27 @@ func TestNowPlayingBump(t *testing.T) {
 		want []string // calls after the message 901 was posted
 	}{
 		{"moves to the bottom", func(h *npHarness) {
-			h.n.onMessage(guild, textCh, 5)
+			h.n.onMessage(guild, textCh, 1000)
 			h.clock.Advance(bumpDelay)
 		}, []string{"post 50: Now playing One", "delete 901"}},
 		{"waits for a quiet channel", func(h *npHarness) {
-			h.n.onMessage(guild, textCh, 5)
+			h.n.onMessage(guild, textCh, 1000)
 			h.clock.Advance(bumpDelay - time.Second)
-			h.n.onMessage(guild, textCh, 6)
+			h.n.onMessage(guild, textCh, 1001)
 			h.clock.Advance(bumpDelay - time.Second)
 			h.runAll()
 			h.calls = append(h.calls, "|")
 			h.clock.Advance(time.Second)
 		}, []string{"|", "post 50: Now playing One", "delete 901"}},
 		{"shows the latest state", func(h *npHarness) {
-			h.n.onMessage(guild, textCh, 5)
+			h.n.onMessage(guild, textCh, 1000)
 			h.n.onEvent(npEvent(player.EventPaused, "One"))
 			h.clock.Advance(bumpDelay)
 			h.runAll()
 			h.n.onEvent(npEvent(player.EventPaused, "One")) // a new event still edits the new message
 		}, []string{"edit 901: Paused One", "post 50: Paused One", "delete 901", "edit 902: Paused One"}},
 		{"leaving before the bump", func(h *npHarness) {
-			h.n.onMessage(guild, textCh, 5)
+			h.n.onMessage(guild, textCh, 1000)
 			left := npEvent(player.EventLeft, "One")
 			left.Err = player.ErrIdle
 			h.n.onEvent(left)
@@ -247,31 +247,32 @@ func TestNowPlayingBump(t *testing.T) {
 			h.n.onEvent(npEvent(player.EventStarted, "Two")) // the next session posts a fresh message
 		}, []string{"edit 901: Left the voice channel because nothing was playing.", "post 50: Now playing Two"}},
 		{"another channel", func(h *npHarness) {
-			h.n.onMessage(guild, other, 5)
+			h.n.onMessage(guild, other, 1000)
 			h.clock.Advance(bumpDelay)
 		}, nil},
-		{"its own message", func(h *npHarness) {
+		{"its own or an older message", func(h *npHarness) {
 			h.n.onMessage(guild, textCh, 901)
+			h.n.onMessage(guild, textCh, 900)
 			h.clock.Advance(bumpDelay)
 		}, nil},
 		{"another guild", func(h *npHarness) {
-			h.n.onMessage(guild+1, textCh, 5)
+			h.n.onMessage(guild+1, textCh, 1000)
 			h.clock.Advance(bumpDelay)
 		}, nil},
 		{"post fails", func(h *npHarness) {
 			h.postErr = errors.New("rate limited")
-			h.n.onMessage(guild, textCh, 5)
+			h.n.onMessage(guild, textCh, 1000)
 			h.clock.Advance(bumpDelay)
 		}, nil},
 		{"after leaving", func(h *npHarness) {
-			h.n.onMessage(guild, textCh, 5)
+			h.n.onMessage(guild, textCh, 1000)
 			left := npEvent(player.EventLeft, "One")
 			left.Err = player.ErrIdle
 			h.n.onEvent(left)
 			h.runAll()
 			h.calls = nil
 			h.clock.Advance(bumpDelay)
-			h.n.onMessage(guild, textCh, 6)
+			h.n.onMessage(guild, textCh, 1001)
 			h.clock.Advance(bumpDelay)
 		}, nil},
 	} {
