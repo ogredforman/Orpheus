@@ -68,7 +68,7 @@ func start(t *testing.T, s *fakeStreamer, v *fakeVoice) *harness {
 }
 
 func track(title string) search.Track {
-	return search.Track{Title: title, Artist: "A", Audio: search.AudioRef{URL: "https://yt/" + title}}
+	return search.Track{Title: title, Artist: "A", Audio: search.AudioRef{URL: "https://yt/" + title, Stream: "https://direct/" + title}}
 }
 
 func (h *harness) enqueue(t *testing.T, title string) (uint64, int) {
@@ -331,6 +331,11 @@ func TestWorkerStalledStreamSkips(t *testing.T) {
 			}
 			if n := s.openCount(); n != 2 {
 				t.Errorf("opens = %d, want 2 (one retry)", n)
+			}
+			s.mu.Lock()
+			defer s.mu.Unlock()
+			if !slices.Equal(s.direct, []string{"https://direct/one", ""}) { // the retry re-resolves
+				t.Errorf("direct URLs opened = %q, want the stream URL, then none", s.direct)
 			}
 			return
 		case <-time.After(5 * time.Millisecond):

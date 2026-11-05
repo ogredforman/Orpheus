@@ -80,6 +80,9 @@ func (f *FakeSearch) SearchVideos(_ context.Context, query string, limit int) ([
 	return f.list("videos", query, limit)
 }
 
+// StreamURL returns "" (no direct URL; yt-dlp fixtures have none), or Err when set.
+func (f *FakeSearch) StreamURL(context.Context, search.AudioRef) (string, error) { return "", f.Err }
+
 // Resolve returns the recorded AudioRef for url.
 func (f *FakeSearch) Resolve(_ context.Context, url string) (search.AudioRef, error) {
 	if f.Err != nil {

@@ -46,6 +46,14 @@ func (s *stubAudio) Resolve(ctx context.Context, _ string) (AudioRef, error) {
 	return refs[0], err
 }
 
+func (s *stubAudio) StreamURL(ctx context.Context, _ AudioRef) (string, error) {
+	refs, err := s.answer(ctx)
+	if len(refs) == 0 {
+		return "", err
+	}
+	return refs[0].URL, err
+}
+
 func TestFallbackAudio(t *testing.T) {
 	native, ytdlp := []AudioRef{{URL: "native"}}, []AudioRef{{URL: "ytdlp"}}
 	boom := errors.New("boom")
@@ -62,7 +70,7 @@ func TestFallbackAudio(t *testing.T) {
 		{"both fail", stubAudio{err: boom}, stubAudio{err: io.EOF}, "", true},
 	}
 	for _, tt := range tests {
-		for _, op := range []string{"songs", "videos", "resolve"} {
+		for _, op := range []string{"songs", "videos", "resolve", "stream"} {
 			t.Run(tt.name+"/"+op, func(t *testing.T) {
 				p, fb := tt.primary, tt.fallback
 				f := &FallbackAudio{Primary: &p, Fallback: &fb, Clock: clock.NewFake(time.Unix(0, 0)), Log: slog.New(slog.DiscardHandler)}
@@ -75,6 +83,8 @@ func TestFallbackAudio(t *testing.T) {
 					if refs, err = search(context.Background(), "q", 5); len(refs) > 0 {
 						url = refs[0].URL
 					}
+				case "stream":
+					url, err = f.StreamURL(context.Background(), AudioRef{URL: "https://example.com"})
 				case "resolve":
 					var ref AudioRef
 					ref, err = f.Resolve(context.Background(), "https://example.com")

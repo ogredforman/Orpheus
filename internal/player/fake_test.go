@@ -24,9 +24,10 @@ type fakeStreamer struct {
 	gate        chan struct{} // when set, each packet waits for a receive (or close) from it
 	panicOpen   bool          // when set, Open panics
 
-	mu    sync.Mutex
-	opens int
-	urls  []string // audio URLs opened, in order
+	mu     sync.Mutex
+	opens  int
+	urls   []string // audio URLs opened, in order
+	direct []string // their direct Stream URLs, in order
 }
 
 var _ Streamer = (*fakeStreamer)(nil)
@@ -36,6 +37,7 @@ func (s *fakeStreamer) Open(ctx context.Context, ref search.AudioRef) (OpusSourc
 	defer s.mu.Unlock()
 	s.opens++
 	s.urls = append(s.urls, ref.URL)
+	s.direct = append(s.direct, ref.Stream)
 	if s.panicOpen {
 		panic("fake panic")
 	}

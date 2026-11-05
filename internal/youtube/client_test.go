@@ -58,7 +58,8 @@ func TestSearch(t *testing.T) {
 
 func TestResolve(t *testing.T) {
 	c := fixtureServer(t)
-	want := search.AudioRef{URL: "https://www.youtube.com/watch?v=BSTsnWoslP4", Title: "Bohemian Rhapsody", Uploader: "Queen", Duration: 5*time.Minute + 54*time.Second}
+	want := search.AudioRef{URL: "https://www.youtube.com/watch?v=BSTsnWoslP4", Title: "Bohemian Rhapsody", Uploader: "Queen", Duration: 5*time.Minute + 54*time.Second,
+		Stream: "https://redacted.invalid/videoplayback?itag=251"}
 	tests := []struct {
 		url     string
 		want    search.AudioRef
@@ -69,7 +70,7 @@ func TestResolve(t *testing.T) {
 		{"https://m.youtube.com/watch?v=BSTsnWoslP4", want, nil},
 		{"https://youtu.be/BSTsnWoslP4?si=abc", want, nil},
 		{"https://youtube.com/shorts/BSTsnWoslP4", want, nil},
-		{"https://www.youtube.com/watch?v=AACONLY0001", search.AudioRef{URL: "https://www.youtube.com/watch?v=AACONLY0001", Title: "AAC only", Uploader: "Someone", Duration: 200 * time.Second}, nil},
+		{"https://www.youtube.com/watch?v=AACONLY0001", search.AudioRef{URL: "https://www.youtube.com/watch?v=AACONLY0001", Title: "AAC only", Uploader: "Someone", Duration: 200 * time.Second, Stream: "https://redacted.invalid/videoplayback?itag=140"}, nil},
 		{"https://www.youtube.com/watch?v=LOGINREQ001", search.AudioRef{}, ErrUnplayable},
 		{"https://soundcloud.com/artist/track", search.AudioRef{}, ErrUnsupported},
 		{"https://www.youtube.com/playlist?list=PL123", search.AudioRef{}, ErrUnsupported},
@@ -104,16 +105,19 @@ func TestStreamURL(t *testing.T) {
 	}
 	for _, tt := range tests {
 		t.Run(tt.id, func(t *testing.T) {
-			got, err := c.StreamURL(context.Background(), tt.id)
+			got, err := c.StreamURL(context.Background(), search.AudioRef{URL: watchURL(tt.id)})
 			if !errors.Is(err, tt.wantErr) || got != tt.want {
 				t.Errorf("got %q, %v; want %q, %v", got, err, tt.want, tt.wantErr)
 			}
 		})
 	}
+	if _, err := c.StreamURL(context.Background(), search.AudioRef{URL: "https://soundcloud.com/a/b"}); !errors.Is(err, ErrUnsupported) {
+		t.Errorf("non-YouTube link err = %v, want ErrUnsupported", err)
+	}
 }
 
 func TestHTTPErrorHidesBody(t *testing.T) {
-	_, err := fixtureServer(t).StreamURL(context.Background(), "SERVERERR01")
+	_, err := fixtureServer(t).StreamURL(context.Background(), search.AudioRef{URL: watchURL("SERVERERR01")})
 	if err == nil || !strings.Contains(err.Error(), "HTTP 500") || strings.Contains(err.Error(), "secret") {
 		t.Errorf("err = %v, want HTTP 500 without the body", err)
 	}
@@ -148,7 +152,7 @@ func TestVisitorRefetchedAfterLoginRequired(t *testing.T) {
 		t.Run(tt.name, func(t *testing.T) {
 			c.visitor = tt.cached
 			clear(n)
-			if _, err := c.StreamURL(context.Background(), tt.id); !errors.Is(err, tt.wantErr) {
+			if _, err := c.StreamURL(context.Background(), search.AudioRef{URL: watchURL(tt.id)}); !errors.Is(err, tt.wantErr) {
 				t.Fatalf("err = %v, want %v", err, tt.wantErr)
 			}
 			if n["visitor_id"] != tt.visitor || n["player"] != tt.player {

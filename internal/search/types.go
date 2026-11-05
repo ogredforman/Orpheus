@@ -34,7 +34,10 @@ type SearchResult struct {
 
 // AudioRef is a playable source for a track.
 type AudioRef struct {
-	URL      string // YouTube, YouTube Music, or other yt-dlp-supported source
+	URL string // YouTube, YouTube Music, or other yt-dlp-supported source
+	// Stream is a direct audio URL ffmpeg plays without yt-dlp, or "" for none. It expires after
+	// a few hours and holds the bot's IP, so it is never logged or shown.
+	Stream   string
 	Title    string
 	Uploader string
 	Duration time.Duration

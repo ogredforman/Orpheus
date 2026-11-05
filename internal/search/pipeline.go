@@ -116,7 +116,7 @@ func (s *Searcher) FindAudio(ctx context.Context, t CatalogTrack) (AudioRef, err
 	songs, songsErr := s.Audio.SearchSongs(ctx, q, songsLimit)
 	for _, r := range songs {
 		if audioMatches(t, r, w) {
-			return r, nil
+			return s.withStream(ctx, r), nil
 		}
 	}
 	videos, err := s.Audio.SearchVideos(ctx, q, videosLimit)
@@ -128,10 +128,19 @@ func (s *Searcher) FindAudio(ctx context.Context, t CatalogTrack) (AudioRef, err
 	}
 	for _, r := range videos {
 		if audioMatches(t, r, w) {
-			return r, nil
+			return s.withStream(ctx, r), nil
 		}
 	}
 	return AudioRef{}, ErrNoAudio
+}
+
+// withStream adds r's direct audio URL so playback skips yt-dlp's extraction (SPEC §9 Latency).
+// Without one the Streamer runs yt-dlp, so a failure here is not an error.
+func (s *Searcher) withStream(ctx context.Context, r AudioRef) AudioRef {
+	if u, err := s.Audio.StreamURL(ctx, r); err == nil {
+		r.Stream = u
+	}
+	return r
 }
 
 // score scores tracks with Last.fm listeners (SPEC §7.1 steps 5, 6), looked up for the first

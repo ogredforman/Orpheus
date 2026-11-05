@@ -7,8 +7,10 @@ import (
 	"errors"
 	"fmt"
 	"io"
+	"log/slog"
 	"os"
 	"os/exec"
+	"regexp"
 	"sync"
 	"sync/atomic"
 	"time"
@@ -30,58 +32,83 @@ const waitDelay = 5 * time.Second
 // errClosed is returned by NextPacket after Close.
 var errClosed = errors.New("audio stream closed")
 
-// Streamer is the real player.Streamer: yt-dlp downloads the best audio into ffmpeg, which
-// normalizes loudness and encodes Opus in Ogg; the Ogg pages are read as 20 ms packets.
-// Audio only passes through pipes and is never written to disk (SPEC §5 "Streams, not files").
-// Empty paths run the tool from PATH. It is safe for concurrent use.
+// Streamer is the real player.Streamer: ffmpeg normalizes loudness and encodes Opus in Ogg, read
+// as 20 ms packets. Its input is the AudioRef's direct Stream URL when it has one, else yt-dlp's
+// download of the URL (SPEC §7.4 step 2). Audio only passes through pipes and is never written to
+// disk (SPEC §5 "Streams, not files"). Empty paths run the tool from PATH. It is safe for
+// concurrent use.
 type Streamer struct {
-	YtDlp  string // yt-dlp executable
-	Deno   string // Deno executable for YouTube's JS challenges
-	FFmpeg string // ffmpeg executable
+	YtDlp  string       // yt-dlp executable
+	Deno   string       // Deno executable for YouTube's JS challenges
+	FFmpeg string       // ffmpeg executable
+	Log    *slog.Logger // nil = slog.Default()
 }
 
 var _ player.Streamer = (*Streamer)(nil)
 
-// Open starts the pipeline and reads the Ogg header, so a dead source URL fails here. Open has
-// no deadline of its own: ctx must carry one, or a stalled download blocks Open until it ends.
-// The processes are killed when the source is closed or ctx is cancelled.
-func (s *Streamer) Open(ctx context.Context, ref search.AudioRef) (player.OpusSource, error) {
-	pctx, cancel := context.WithCancel(ctx)
-	p := &pipeline{parent: ctx, cancel: cancel}
-	p.yt = exec.CommandContext(pctx, cmp.Or(s.YtDlp, "yt-dlp"), streamArgs(s.Deno, ref.URL)...)
-	p.ff = exec.CommandContext(pctx, cmp.Or(s.FFmpeg, "ffmpeg"), ffmpegArgs()...)
-	p.yt.Stderr, p.ff.Stderr = &p.ytErr, &p.ffErr
-	p.yt.WaitDelay, p.ff.WaitDelay = waitDelay, waitDelay
+// streamURLs matches URLs in ffmpeg's errors on a direct stream: they hold the bot's IP.
+var streamURLs = regexp.MustCompile(`https?://\S+`)
 
-	// An os.Pipe the parent closes after start, so if ffmpeg dies yt-dlp gets a broken pipe.
-	pr, pw, err := os.Pipe()
-	if err != nil {
-		cancel()
-		return nil, err
+// Open starts the pipeline and reads the Ogg header, so a dead source URL fails here. A direct
+// Stream that fails before the header (expired, refused, unsupported) falls back to yt-dlp.
+// Open has no deadline of its own: ctx must carry one, or a stalled download blocks Open until it
+// ends. The processes are killed when the source is closed or ctx is cancelled.
+func (s *Streamer) Open(ctx context.Context, ref search.AudioRef) (player.OpusSource, error) {
+	if ref.Stream != "" {
+		src, err := s.start(ctx, "", ref.Stream)
+		if err == nil || ctx.Err() != nil {
+			return src, err
+		}
+		cmp.Or(s.Log, slog.Default()).Debug("Direct audio stream failed, using yt-dlp.", "url", ref.URL, "error", err)
 	}
-	p.yt.Stdout, p.ff.Stdin = pw, pr
+	return s.start(ctx, ref.URL, "")
+}
+
+// start runs ffmpeg on the direct URL, or when direct is "" on yt-dlp's download of link.
+func (s *Streamer) start(ctx context.Context, link, direct string) (player.OpusSource, error) {
+	pctx, cancel := context.WithCancel(ctx)
+	p := &pipeline{parent: ctx, cancel: cancel, direct: direct != ""}
+	p.ff = exec.CommandContext(pctx, cmp.Or(s.FFmpeg, "ffmpeg"), ffmpegArgs(direct)...)
+	p.ff.Stderr, p.ff.WaitDelay = &p.ffErr, waitDelay
+
+	var pr, pw *os.File
+	if direct == "" {
+		p.yt = exec.CommandContext(pctx, cmp.Or(s.YtDlp, "yt-dlp"), streamArgs(s.Deno, link)...)
+		p.yt.Stderr, p.yt.WaitDelay = &p.ytErr, waitDelay
+		// An os.Pipe the parent closes after start, so if ffmpeg dies yt-dlp gets a broken pipe.
+		var err error
+		if pr, pw, err = os.Pipe(); err != nil {
+			cancel()
+			return nil, err
+		}
+		p.yt.Stdout, p.ff.Stdin = pw, pr
+	}
+	closePipe := func() {
+		if pr != nil {
+			pr.Close()
+			pw.Close()
+		}
+	}
 	out, err := p.ff.StdoutPipe()
 	if err != nil {
 		cancel()
-		pr.Close()
-		pw.Close()
+		closePipe()
 		return nil, err
 	}
 	if err := p.ff.Start(); err != nil {
 		cancel()
-		pr.Close()
-		pw.Close()
+		closePipe()
 		return nil, fmt.Errorf("start ffmpeg: %w", err)
 	}
-	if err := p.yt.Start(); err != nil {
-		pr.Close()
-		pw.Close()
-		cancel()
-		p.ff.Wait()
-		return nil, fmt.Errorf("start yt-dlp: %w", err)
+	if p.yt != nil {
+		if err := p.yt.Start(); err != nil {
+			closePipe()
+			cancel()
+			p.ff.Wait()
+			return nil, fmt.Errorf("start yt-dlp: %w", err)
+		}
 	}
-	pr.Close()
-	pw.Close()
+	closePipe()
 
 	src, err := newOggSource(out, p.wait, cancel)
 	if err != nil {
@@ -103,21 +130,28 @@ func streamArgs(deno, url string) []string {
 	return append(args, "-o", "-", "--", url)
 }
 
-// ffmpegArgs read any audio on stdin and write 48 kHz stereo Opus in Ogg to stdout.
-// -page_duration 20000 puts exactly one 20 ms packet in each Ogg page, since pion's oggreader
-// returns whole page payloads.
-func ffmpegArgs() []string {
-	return []string{"-hide_banner", "-loglevel", "error", "-i", "pipe:0", "-vn",
-		"-af", loudnorm, "-c:a", "libopus", "-b:a", "128k", "-ar", "48000", "-ac", "2",
-		"-frame_duration", "20", "-page_duration", "20000", "-f", "ogg", "pipe:1"}
+// ffmpegArgs read the direct URL, or any audio on stdin when it is "", and write 48 kHz stereo
+// Opus in Ogg to stdout. -page_duration 20000 puts exactly one 20 ms packet in each Ogg page,
+// since pion's oggreader returns whole page payloads.
+func ffmpegArgs(direct string) []string {
+	in := []string{"-i", "pipe:0"}
+	if direct != "" {
+		// Reconnect a dropped connection; a silent one fails after 5 s so Open can fall back.
+		in = []string{"-reconnect", "1", "-reconnect_streamed", "1", "-reconnect_delay_max", "5",
+			"-rw_timeout", "5000000", "-i", direct}
+	}
+	args := append([]string{"-hide_banner", "-loglevel", "error"}, in...)
+	return append(args, "-vn", "-af", loudnorm, "-c:a", "libopus", "-b:a", "128k", "-ar", "48000", "-ac", "2",
+		"-frame_duration", "20", "-page_duration", "20000", "-f", "ogg", "pipe:1")
 }
 
-// pipeline is the running yt-dlp and ffmpeg pair.
+// pipeline is the running ffmpeg and, unless it reads a direct URL, the yt-dlp feeding it.
 type pipeline struct {
 	parent       context.Context
 	cancel       context.CancelFunc
-	yt, ff       *exec.Cmd
+	yt, ff       *exec.Cmd // yt is nil for a direct URL
 	ytErr, ffErr bytes.Buffer
+	direct       bool // ffmpeg's errors name the direct URL, so they're redacted
 
 	once sync.Once
 	err  error
@@ -131,15 +165,22 @@ func (p *pipeline) wait() error {
 		if ffExit != nil {
 			p.cancel() // don't wait for a quiet yt-dlp to notice the broken pipe
 		}
-		ytExit := p.yt.Wait()
+		var ytExit error
+		if p.yt != nil {
+			ytExit = p.yt.Wait()
+		}
 		p.cancel()
+		ffErr := p.ffErr.Bytes()
+		if p.direct {
+			ffErr = streamURLs.ReplaceAll(ffErr, []byte("<stream url>"))
+		}
 		switch {
 		case p.parent.Err() != nil:
 			p.err = fmt.Errorf("audio stream: %w", p.parent.Err())
 		case ytExit != nil && (lastError(p.ytErr.Bytes()) != "" || ffExit == nil):
 			p.err = procError("yt-dlp", ytExit, p.ytErr.Bytes())
 		case ffExit != nil:
-			p.err = procError("ffmpeg", ffExit, p.ffErr.Bytes())
+			p.err = procError("ffmpeg", ffExit, ffErr)
 		case ytExit != nil:
 			p.err = procError("yt-dlp", ytExit, p.ytErr.Bytes())
 		}

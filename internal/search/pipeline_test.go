@@ -367,6 +367,39 @@ func TestFindAudioSongsFailureTriesVideos(t *testing.T) {
 	}
 }
 
+// streams answers StreamURL with err, or else a URL derived from the link.
+type streams struct {
+	*audio.FakeSearch
+	err error
+}
+
+func (s streams) StreamURL(_ context.Context, ref search.AudioRef) (string, error) {
+	if s.err != nil {
+		return "", s.err
+	}
+	return "direct:" + ref.URL, nil
+}
+
+func TestFindAudioAddsStreamURL(t *testing.T) {
+	dir := writeFixtures(t, map[string]string{
+		videosFile("Artist Song A"): `{"title":"Artist - Song A (Official Video)","uploader":"Artist","duration":202,"webpage_url":"https://yt/a-video"}`,
+	})
+	for _, tt := range []struct {
+		name string
+		err  error
+		want string
+	}{{"found", nil, "direct:https://yt/a-video"}, {"failure still plays through yt-dlp", errors.New("refused"), ""}} {
+		t.Run(tt.name, func(t *testing.T) {
+			s := newSearcher(dir, nil, nil)
+			s.Audio = streams{&audio.FakeSearch{Dir: dir}, tt.err}
+			got, err := s.FindAudio(context.Background(), search.CatalogTrack{Artist: "Artist", Title: "Song A", Duration: 200 * time.Second})
+			if err != nil || got.URL != "https://yt/a-video" || got.Stream != tt.want {
+				t.Errorf("FindAudio = %+v, %v; want stream %q", got, err, tt.want)
+			}
+		})
+	}
+}
+
 func TestSearchExactPick(t *testing.T) {
 	dir := writeFixtures(t, map[string]string{
 		deezerFile("song"):         `{"data":[{"id":7,"title":"Song A","duration":200,"rank":5,"artist":{"name":"Artist"}}]}`,

@@ -210,8 +210,7 @@ func TestRecord(t *testing.T) {
 		t.Fatalf("Resolve %s: %v", songs[0].URL, err)
 	}
 	t.Logf("resolved: %+v", ref)
-	id, _ := videoID(ref.URL)
-	stream, err := c.StreamURL(ctx, id)
+	stream, err := c.StreamURL(ctx, ref)
 	if err != nil {
 		t.Fatalf("StreamURL: %v", err)
 	}

@@ -469,13 +469,15 @@ func (g *guildPlayer) open(ctx context.Context, skip int) {
 	g.play = &playback{cancel: cancel, pkts: pkts, sent: skip}
 }
 
-// fail handles a stream error on nowPlaying: retry once with a fresh stream (Open re-resolves
-// the URL), resuming where it broke; otherwise skip it (SPEC §7.4 step 4).
+// fail handles a stream error on nowPlaying: retry once with a fresh stream, resuming where it
+// broke; otherwise skip it (SPEC §7.4 step 4). The retry drops the direct Stream URL, so Open
+// re-resolves the link through yt-dlp.
 func (g *guildPlayer) fail(ctx context.Context, err error) {
 	sent := g.play.sent
 	g.stopStream()
 	if !g.retried {
 		g.retried = true
+		g.nowPlaying.Track.Audio.Stream = ""
 		g.d.Log.Info("stream failed, retrying", "title", g.nowPlaying.Track.Title, "err", err)
 		g.open(ctx, sent)
 		return

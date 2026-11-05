@@ -131,21 +131,33 @@ func (c *Client) Resolve(ctx context.Context, u string) (search.AudioRef, error)
 		return search.AudioRef{}, err
 	}
 	secs, _ := strconv.Atoi(p.VideoDetails.LengthSeconds)
+	stream, _ := bestAudio(p, id) // the same response has it; without one playback uses yt-dlp
 	return search.AudioRef{
 		URL:      watchURL(id),
 		Title:    p.VideoDetails.Title,
 		Uploader: uploader(p.VideoDetails.Author),
 		Duration: time.Duration(secs) * time.Second,
+		Stream:   stream,
 	}, nil
 }
 
 // StreamURL returns a direct audio URL for a video, preferring Opus (itag 251), that ffmpeg can read
 // as is. It expires after a few hours (its expire parameter).
-func (c *Client) StreamURL(ctx context.Context, videoID string) (string, error) {
-	p, err := c.player(ctx, videoID)
+// Links other than YouTube's return ErrUnsupported.
+func (c *Client) StreamURL(ctx context.Context, ref search.AudioRef) (string, error) {
+	id, err := videoID(ref.URL)
 	if err != nil {
 		return "", err
 	}
+	p, err := c.player(ctx, id)
+	if err != nil {
+		return "", err
+	}
+	return bestAudio(p, id)
+}
+
+// bestAudio picks the plain audio URL of a /player response, Opus (itag 251) first.
+func bestAudio(p playerResponse, videoID string) (string, error) {
 	best, ciphered := "", false
 	for _, f := range p.StreamingData.AdaptiveFormats {
 		if !strings.HasPrefix(f.MimeType, "audio/") {

@@ -49,6 +49,13 @@ func (f *FallbackAudio) Resolve(ctx context.Context, url string) (AudioRef, erro
 	}, func(AudioRef) bool { return false })
 }
 
+// StreamURL gets a direct audio URL; yt-dlp has none, so the Streamer pipes it instead.
+func (f *FallbackAudio) StreamURL(ctx context.Context, ref AudioRef) (string, error) {
+	return try(ctx, f, "stream url", func(ctx context.Context, a AudioSearch) (string, error) {
+		return a.StreamURL(ctx, ref)
+	}, func(u string) bool { return u == "" })
+}
+
 func try[T any](ctx context.Context, f *FallbackAudio, op string, call func(context.Context, AudioSearch) (T, error), empty func(T) bool) (T, error) {
 	pctx, cancel := context.WithCancel(ctx)
 	timer := f.Clock.AfterFunc(primaryTimeout, cancel)

@@ -31,6 +31,10 @@ type YtDlp struct {
 
 var _ search.AudioSearch = (*YtDlp)(nil)
 
+// StreamURL returns "": getting a direct URL from yt-dlp costs a full extraction, the delay the
+// native client avoids, so Streamer pipes yt-dlp's download instead.
+func (y *YtDlp) StreamURL(context.Context, search.AudioRef) (string, error) { return "", nil }
+
 // SearchSongs searches YouTube Music "Songs". Flat results there carry no duration or artist,
 // so each result is fully extracted (about 2 s apiece; see PLAN Parked).
 func (y *YtDlp) SearchSongs(ctx context.Context, query string, limit int) ([]search.AudioRef, error) {

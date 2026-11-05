@@ -59,7 +59,7 @@ The design must not preclude:
 | CatalogTrack | A recording as known by a music catalog | catalog id, title, artist, album, duration, ISRC, catalog rank |
 | Candidate | A CatalogTrack scored against a query | track, text score, popularity score, listeners, variant penalty, total score, AudioRef (only for catalog-miss choices, which are YouTube videos) |
 | SearchResult | Outcome of resolving a query | ranked candidates, chosen candidate (or none if low confidence), confident flag |
-| AudioRef | A playable source for a track | source URL (YouTube/YouTube Music/other), title, uploader, duration |
+| AudioRef | A playable source for a track | source URL (YouTube/YouTube Music/other), title, uploader, duration, direct stream URL (optional; expires after hours, never logged) |
 | Track | What gets queued and played | display title, artist, duration, AudioRef, CatalogTrack (optional; absent for direct URLs), alternatives (remaining candidates) |
 | QueueEntry | A track in a guild's queue | id (stable while queued), Track, requested by (user id), added at |
 | GuildPlayer | Per-guild playback state, owned by one worker | guild id, voice channel id, now playing, queue, paused, idle timers |
@@ -114,9 +114,9 @@ Guild 1─0..1 GuildSettings
 ### 7.4 Playback (guild worker)
 
 1. One goroutine per active guild owns the GuildPlayer and processes commands from a channel. No other code mutates its state.
-2. For each track: start yt-dlp → ffmpeg (Opus in Ogg, EBU R128 loudness normalization to -16 LUFS). Read Opus packets from the Ogg stream and send them to the voice connection at 20 ms per frame.
+2. For each track: ffmpeg reads the AudioRef's direct stream URL when it has one (found by the native client during search, ADR 0001), else yt-dlp's download of the source URL; a direct URL that fails before the first audio falls back to yt-dlp. ffmpeg outputs Opus in Ogg with EBU R128 loudness normalization to -16 LUFS. Read Opus packets from the Ogg stream and send them to the voice connection at 20 ms per frame.
 3. On track end: write a HistoryEntry, start the next entry, update the now-playing message.
-4. On stream error, including expired source URLs: retry once with a freshly resolved URL. If that fails, post "Skipped <title>: <reason>" and continue.
+4. On stream error, including expired source URLs: retry once with a freshly resolved URL (through yt-dlp). If that fails, post "Skipped <title>: <reason>" and continue.
 5. On voice disconnect: reconnect with backoff up to 3 times, then stop and clear the queue with a message.
 6. A panic inside a worker is recovered and logged. The worker leaves voice, posts an error in the last-used channel, and is recreated on the next command.
 7. Idle rules: leave after the configured alone-timeout (default 2 min) with no non-bot users, or after the idle-timeout (default 5 min) with an empty queue.
@@ -267,6 +267,7 @@ type AudioSearch interface {
     SearchSongs(ctx context.Context, query string, limit int) ([]AudioRef, error) // YouTube Music "Songs"
     SearchVideos(ctx context.Context, query string, limit int) ([]AudioRef, error) // regular YouTube
     Resolve(ctx context.Context, url string) (AudioRef, error)
+    StreamURL(ctx context.Context, ref AudioRef) (string, error) // direct audio URL, "" if none
 }
 
 // internal/player

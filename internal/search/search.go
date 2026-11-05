@@ -23,4 +23,6 @@ type AudioSearch interface {
 	SearchSongs(ctx context.Context, query string, limit int) ([]AudioRef, error)  // YouTube Music "Songs"
 	SearchVideos(ctx context.Context, query string, limit int) ([]AudioRef, error) // regular YouTube
 	Resolve(ctx context.Context, url string) (AudioRef, error)
+	// StreamURL returns a direct audio URL for ref (AudioRef.Stream), or "" when the source has none.
+	StreamURL(ctx context.Context, ref AudioRef) (string, error)
 }
