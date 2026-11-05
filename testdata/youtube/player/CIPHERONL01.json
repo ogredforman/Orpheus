@@ -1,0 +1,1 @@
+{"playabilityStatus":{"status":"OK"},"videoDetails":{"title":"Ciphered","author":"Someone","lengthSeconds":"60"},"streamingData":{"adaptiveFormats":[{"itag":251,"mimeType":"audio/webm; codecs=\"opus\"","signatureCipher":"s=abc&sp=sig&url=https%3A%2F%2Fexample.invalid"}]}}

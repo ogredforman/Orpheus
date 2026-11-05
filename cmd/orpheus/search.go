@@ -17,6 +17,7 @@ import (
 	"github.com/ogredforman/Orpheus/internal/search/deezer"
 	"github.com/ogredforman/Orpheus/internal/search/lastfm"
 	"github.com/ogredforman/Orpheus/internal/setup"
+	"github.com/ogredforman/Orpheus/internal/youtube"
 )
 
 // runSearch implements `orpheus search [-fake] [-fixtures dir] <query>` (SPEC §8 Search [P]).
@@ -67,11 +68,12 @@ func realSearcher(ctx context.Context) (*search.Searcher, error) {
 	if err != nil {
 		return nil, fmt.Errorf("tools: %w", err)
 	}
+	clk := clock.Real()
 	return &search.Searcher{
 		Catalog:    &deezer.Client{},
 		Popularity: &lastfm.Client{Key: cfg.LastFMKey.Reveal()},
-		Audio:      &audio.YtDlp{Path: tools.YtDlp, Deno: tools.Deno},
-		Clock:      clock.Real(),
+		Audio:      &search.FallbackAudio{Primary: &youtube.Client{}, Fallback: &audio.YtDlp{Path: tools.YtDlp, Deno: tools.Deno}, Clock: clk},
+		Clock:      clk,
 	}, nil
 }
 

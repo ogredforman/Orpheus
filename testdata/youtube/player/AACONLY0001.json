@@ -1,0 +1,1 @@
+{"playabilityStatus":{"status":"OK"},"videoDetails":{"title":"AAC only","author":"Someone - Topic","lengthSeconds":"200"},"streamingData":{"adaptiveFormats":[{"itag":137,"mimeType":"video/mp4","url":"https://redacted.invalid/videoplayback?itag=137"},{"itag":140,"mimeType":"audio/mp4; codecs=\"mp4a.40.2\"","url":"https://redacted.invalid/videoplayback?itag=140"}]}}

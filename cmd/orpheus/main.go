@@ -21,6 +21,7 @@ import (
 	"github.com/ogredforman/Orpheus/internal/search/lastfm"
 	"github.com/ogredforman/Orpheus/internal/setup"
 	"github.com/ogredforman/Orpheus/internal/store"
+	"github.com/ogredforman/Orpheus/internal/youtube"
 )
 
 func main() {
@@ -107,7 +108,7 @@ func run(ctx context.Context, cfg config.Config, logger *slog.Logger) error {
 		Searcher: &search.Searcher{
 			Catalog:    &search.CachedCatalog{Catalog: &deezer.Client{}, Clock: clk},
 			Popularity: &search.CachedPopularity{Popularity: &lastfm.Client{Key: cfg.LastFMKey.Reveal()}, Clock: clk},
-			Audio:      &audio.YtDlp{Path: tools.YtDlp, Deno: tools.Deno},
+			Audio:      &search.FallbackAudio{Primary: &youtube.Client{}, Fallback: &audio.YtDlp{Path: tools.YtDlp, Deno: tools.Deno}, Clock: clk, Log: logger},
 			Clock:      clk,
 		},
 		Clock: clk,
