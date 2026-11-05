@@ -155,6 +155,26 @@ func TestDecide(t *testing.T) {
 	}
 }
 
+func TestSongKey(t *testing.T) {
+	key := func(title string) string { return songKey(CatalogTrack{Title: title, Artist: "A"}) }
+	tests := []struct {
+		a, b string
+		same bool
+	}{
+		{"Love", "Love (Live)", true},
+		{"Love", "Love - Remastered", true},
+		{"Love / Hate", "Love", false},
+		{"Love / Hate (Radio Mix)", "Love / Hate", true},
+		{"Love / Hate / Fear", "Love / Hate", false},
+		{"Love / ", "Love", true},
+	}
+	for _, tt := range tests {
+		if got := key(tt.a) == key(tt.b); got != tt.same {
+			t.Errorf("songKey(%q) == songKey(%q) is %v, want %v", tt.a, tt.b, got, tt.same)
+		}
+	}
+}
+
 func TestSplitTitle(t *testing.T) {
 	tests := []struct{ title, base, qual string }{
 		{"Bohemian Rhapsody (Live Aid)", "Bohemian Rhapsody ", "(Live Aid)"},
@@ -163,6 +183,7 @@ func TestSplitTitle(t *testing.T) {
 		{"Love/Hate", "Love/Hate", ""},
 		{"(I Can't Get No) Satisfaction (Mono)", "(I Can't Get No) Satisfaction ", "(Mono)"},
 		{"Jay-Z", "Jay-Z", ""},
+		{"", "", ""},
 	}
 	for _, tt := range tests {
 		if base, qual := splitTitle(tt.title); base != tt.base || qual != tt.qual {

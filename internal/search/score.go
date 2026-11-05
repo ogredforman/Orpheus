@@ -174,9 +174,15 @@ func decide(cands []Candidate, w weights) SearchResult {
 }
 
 // songKey identifies a song across versions: the artist plus the title without its qualifier,
-// so remasters and live versions share a key.
+// so remasters and live versions share a key. A Deezer "A / B" pairing keeps B in its key, so
+// "Love / Hate" is not the song "Love".
 func songKey(t CatalogTrack) string {
-	base, _ := splitTitle(t.Title)
+	base, qual := splitTitle(t.Title)
+	for rest, ok := strings.CutPrefix(qual, " / "); ok; rest, ok = strings.CutPrefix(qual, " / ") {
+		var next string
+		next, qual = splitTitle(rest)
+		base += " " + next
+	}
 	return strings.Join(Normalize(t.Artist).Tokens, " ") + "\x00" + strings.Join(Normalize(base).Tokens, " ")
 }
 
@@ -184,7 +190,7 @@ func songKey(t CatalogTrack) string {
 // the song name and the version qualifier ("Bohemian Rhapsody", "(Live Aid)"). A hyphen inside a
 // word doesn't split, and a leading bracket is part of the name ("(I Can't Get No) Satisfaction (Mono)").
 func splitTitle(title string) (base, qualifier string) {
-	from := 1
+	from := min(1, len(title)) // "" splits too: songKey passes what follows a trailing " / "
 	if strings.HasPrefix(title, "(") || strings.HasPrefix(title, "[") {
 		from = max(1, strings.IndexAny(title, ")]")+1)
 	}
