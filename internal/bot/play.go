@@ -56,6 +56,7 @@ func note(text string) reply {
 type request struct {
 	guild, user, channel snowflake.ID // channel: the caller's voice channel
 	token                string       // the /play interaction's token, for editing the menu when it expires
+	at                   time.Time    // when /play arrived, for the timing log; zero means when play runs
 }
 
 // choice is an open "which one?" menu.
@@ -93,7 +94,11 @@ func voiceCheck(userCh, botCh *snowflake.ID) string {
 
 // play searches for query and queues the song, or opens a choice menu when the search isn't sure.
 func (p *plays) play(ctx context.Context, r request, query string) reply {
+	if r.at.IsZero() {
+		r.at = p.clock.Now()
+	}
 	track, res, err := p.search.Search(ctx, query)
+	ctx = player.WithTiming(ctx, r.at, p.clock.Now())
 	if err != nil {
 		p.log.Warn("Search failed.", "guild", r.guild, "error", err)
 		return note(userError(err))
@@ -457,7 +462,7 @@ func (p *plays) onPlay(e *events.ApplicationCommandInteractionCreate) {
 		p.respond(err)
 		return
 	}
-	r := request{guild: g, user: e.User().ID, channel: *userCh, token: e.Token()}
+	r := request{guild: g, user: e.User().ID, channel: *userCh, token: e.Token(), at: p.clock.Now()}
 	query := e.SlashCommandInteractionData().String("query")
 	p.np.setChannel(g, e.Channel().ID()) // before enqueueing: starting the song posts there
 	p.background(func(ctx context.Context) {

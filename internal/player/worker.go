@@ -58,6 +58,7 @@ func Start(ctx context.Context, guildID snowflake.ID, d Deps) *Worker {
 // Enqueue adds t to the end of the queue, joining channelID first if not in voice.
 // It returns the entry's id and its 1-based queue position, or 0 if it started playing now.
 func (w *Worker) Enqueue(ctx context.Context, channelID snowflake.ID, t search.Track, requestedBy snowflake.ID) (id uint64, pos int, err error) {
+	tm, timed := ctx.Value(timingKey{}).(timing)
 	err = w.do(ctx, func(ctx context.Context, g *guildPlayer) error {
 		if g.conn == nil && g.rejoin == nil { // while rejoining, the entry just waits in the queue
 			conn, err := joinVoice(ctx, g.d.Voice, g.d.Clock, g.guildID, channelID)
@@ -73,6 +74,10 @@ func (w *Worker) Enqueue(ctx context.Context, channelID snowflake.ID, t search.T
 		g.next(ctx)
 		if g.nowPlaying != nil && g.nowPlaying.ID == id { // not while voice is reconnecting
 			pos = 0
+			if timed { // a queued entry's wait would be mostly queue time, so only this case is timed
+				tm.id, tm.joined = id, g.d.Clock.Now()
+				g.timing = &tm
+			}
 		}
 		return nil
 	})
@@ -231,6 +236,22 @@ func (w *Worker) do(ctx context.Context, f func(context.Context, *guildPlayer) e
 	case <-w.done:
 		return ErrStopped
 	}
+}
+
+// timing is when a /play request started and finished searching, carried on the ctx passed to
+// Enqueue (SPEC §9 Latency).
+type timing struct {
+	id                      uint64
+	start, searched, joined time.Time
+}
+
+type timingKey struct{}
+
+// WithTiming marks ctx as a /play request that started at start and finished its search at
+// searched. If Enqueue starts that song at once, the worker logs one "play timing" line on its
+// first packet.
+func WithTiming(ctx context.Context, start, searched time.Time) context.Context {
+	return context.WithValue(ctx, timingKey{}, timing{start: start, searched: searched})
 }
 
 // packet is one stream result; a non-nil err ends the stream.
@@ -431,6 +452,15 @@ func (g *guildPlayer) onPacket(ctx context.Context, p packet) {
 		// A write error means voice dropped; Disconnected reports it and run reconnects.
 		_ = g.conn.WriteOpus(p.data)
 		g.play.sent++
+		if t := g.timing; t != nil {
+			g.timing = nil
+			if t.id == g.nowPlaying.ID { // else it was skipped or replaced before playing
+				now := g.d.Clock.Now()
+				ms := func(d time.Duration) time.Duration { return d.Round(time.Millisecond) }
+				g.d.Log.Info("play timing", "search", ms(t.searched.Sub(t.start)), "join", ms(t.joined.Sub(t.searched)),
+					"first_audio", ms(now.Sub(t.joined)), "total", ms(now.Sub(t.start)))
+			}
+		}
 		return
 	case errors.Is(p.err, io.EOF):
 		g.stopStream()

@@ -39,6 +39,7 @@ type guildPlayer struct {
 	play      *playback     // nowPlaying's open stream; nil when none
 	startedAt time.Time     // when nowPlaying started, for history
 	retried   bool          // nowPlaying has used its one retry
+	timing    *timing       // the /play that started nowPlaying, logged on its first packet
 	wake      chan struct{} // a timeout timer fired; buffered 1
 	rejoin    *rejoin       // a voice reconnect in progress; nil when none
 	resume    int           // packets of nowPlaying already sent when voice dropped

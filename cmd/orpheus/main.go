@@ -110,6 +110,7 @@ func run(ctx context.Context, cfg config.Config, logger *slog.Logger) error {
 			Popularity: &search.CachedPopularity{Popularity: &lastfm.Client{Key: cfg.LastFMKey.Reveal()}, Clock: clk},
 			Audio:      &search.FallbackAudio{Primary: &youtube.Client{}, Fallback: &audio.YtDlp{Path: tools.YtDlp, Deno: tools.Deno}, Clock: clk, Log: logger},
 			Clock:      clk,
+			Log:        logger,
 		},
 		Clock: clk,
 		Log:   logger,

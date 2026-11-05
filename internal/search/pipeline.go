@@ -5,6 +5,7 @@ import (
 	"context"
 	"errors"
 	"fmt"
+	"log/slog"
 	"net/netip"
 	"net/url"
 	"slices"
@@ -46,6 +47,7 @@ type Searcher struct {
 	Popularity Popularity
 	Audio      AudioSearch
 	Clock      clock.Clock
+	Log        *slog.Logger // per-step timings at Debug (SPEC §9 Latency); nil uses slog.Default
 	// LookupHost resolves a URL's host for the local-network check; nil uses the system resolver.
 	LookupHost func(ctx context.Context, host string) ([]netip.Addr, error)
 }
@@ -61,7 +63,9 @@ func (s *Searcher) Search(ctx context.Context, input string) (*Track, SearchResu
 		if err := s.checkPublic(ctx, u); err != nil {
 			return nil, SearchResult{}, fmt.Errorf("%w: %w", ErrBadURL, err)
 		}
+		start := s.Clock.Now()
 		ref, err := s.Audio.Resolve(ctx, u)
+		s.took("resolve url", start, "err", err)
 		if err != nil {
 			return nil, SearchResult{}, fmt.Errorf("%w: %w", ErrBadURL, err)
 		}
@@ -88,7 +92,9 @@ func (s *Searcher) Search(ctx context.Context, input string) (*Track, SearchResu
 
 // exact resolves an autocomplete pick: catalog track id, then its audio (SPEC §7.1 step 8).
 func (s *Searcher) exact(ctx context.Context, id string) (*Track, error) {
+	start := s.Clock.Now()
 	ct, err := s.Catalog.Track(ctx, id)
+	s.took("deezer track", start, "err", err)
 	if err != nil {
 		return nil, fmt.Errorf("catalog track %s: %w", id, err)
 	}
@@ -113,13 +119,17 @@ func (s *Searcher) FindAudio(ctx context.Context, t CatalogTrack) (AudioRef, err
 	w := defaultWeights()
 	q := t.Artist + " " + t.Title
 	// A YouTube Music failure still tries regular YouTube; its error is kept only if that fails too.
+	start := s.Clock.Now()
 	songs, songsErr := s.Audio.SearchSongs(ctx, q, songsLimit)
+	s.took("audio search songs", start, "results", len(songs), "err", songsErr)
 	for _, r := range songs {
 		if audioMatches(t, r, w) {
 			return s.withStream(ctx, r), nil
 		}
 	}
+	start = s.Clock.Now()
 	videos, err := s.Audio.SearchVideos(ctx, q, videosLimit)
+	s.took("audio search videos", start, "results", len(videos), "err", err)
 	if err != nil {
 		if songsErr != nil {
 			err = errors.Join(fmt.Errorf("search songs: %w", songsErr), err)
@@ -137,10 +147,18 @@ func (s *Searcher) FindAudio(ctx context.Context, t CatalogTrack) (AudioRef, err
 // withStream adds r's direct audio URL so playback skips yt-dlp's extraction (SPEC §9 Latency).
 // Without one the Streamer runs yt-dlp, so a failure here is not an error.
 func (s *Searcher) withStream(ctx context.Context, r AudioRef) AudioRef {
-	if u, err := s.Audio.StreamURL(ctx, r); err == nil {
+	start := s.Clock.Now()
+	u, err := s.Audio.StreamURL(ctx, r)
+	s.took("stream url", start, "err", err)
+	if err == nil {
 		r.Stream = u
 	}
 	return r
+}
+
+// took logs a search step's duration at Debug (SPEC §9 Latency).
+func (s *Searcher) took(msg string, start time.Time, args ...any) {
+	cmp.Or(s.Log, slog.Default()).Debug(msg, append([]any{"took", s.Clock.Now().Sub(start).Round(time.Millisecond)}, args...)...)
 }
 
 // score scores tracks with Last.fm listeners (SPEC §7.1 steps 5, 6), looked up for the first
@@ -177,6 +195,7 @@ func (s *Searcher) score(ctx context.Context, q Query, tracks []CatalogTrack, li
 	defer cancel()
 	timer := s.Clock.AfterFunc(popularityTimeout, cancel)
 	defer timer.Stop()
+	start := s.Clock.Now()
 	type lookup struct {
 		k song
 		n int64
@@ -202,9 +221,11 @@ func (s *Searcher) score(ctx context.Context, q Query, tracks []CatalogTrack, li
 		case <-ctx.Done():
 			// Counts are relative to the top one, so a partial set could hand a cover the full
 			// score while the original's lookup is still out. Score without Last.fm instead.
+			s.took("lastfm listeners", start, "lookups", len(songs), "timedOut", true)
 			return cands
 		}
 	}
+	s.took("lastfm listeners", start, "lookups", len(songs), "timedOut", false)
 	var top int64
 	for _, n := range listeners {
 		top = max(top, n)
@@ -222,7 +243,9 @@ func (s *Searcher) score(ctx context.Context, q Query, tracks []CatalogTrack, li
 // "Mr. Brightside", Adele's "Rolling in the Deep") that its artist top tracks have.
 // The likely tracks (the song by a likely artist) come first; likely is their count.
 func (s *Searcher) candidates(ctx context.Context, q Query, input string) (tracks []CatalogTrack, likely int, err error) {
+	start := s.Clock.Now()
 	tracks, err = s.Catalog.Search(ctx, input, catalogLimit)
+	s.took("deezer search", start, "results", len(tracks), "err", err)
 	if err != nil || len(tracks) == 0 {
 		return tracks, 0, err
 	}
@@ -235,9 +258,12 @@ func (s *Searcher) candidates(ctx context.Context, q Query, input string) (track
 	if s.Popularity != nil {
 		func() {
 			defer func() { recover() }() // optional service (SPEC §5)
+			start := s.Clock.Now()
 			hints, _ = s.Popularity.TrackArtists(ctx, input, 1)
+			s.took("lastfm artist hints", start, "results", len(hints))
 		}()
 	}
+	start = s.Clock.Now()
 	artists := likelyArtists(q, tracks, hints)
 	found := make(chan []CatalogTrack, len(artists)) // buffered: late lookups never block
 	for _, a := range artists {
@@ -269,6 +295,7 @@ wait:
 			break wait // use the lookups that arrived
 		}
 	}
+	s.took("artist top tracks", start, "artists", len(artists), "added", len(extra))
 	var first, rest []CatalogTrack
 	for _, t := range append(extra, tracks...) {
 		if songInQuery(q, t) && slices.ContainsFunc(artists, func(a string) bool { return SameArtist(a, t.Artist) }) {
