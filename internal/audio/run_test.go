@@ -46,7 +46,8 @@ func TestMain(m *testing.M) {
 	case "directdrop": // as ffmpeg on a direct URL: the fixture, then the connection fails
 		f, _ := os.ReadFile(toneFixture)
 		os.Stdout.Write(f)
-		fmt.Fprintln(os.Stderr, "[https @ 0x1] "+leakyURL+": Connection reset by peer")
+		// Only the last stderr line reaches the error, so it names both an https and a tcp URL.
+		fmt.Fprintln(os.Stderr, "[https @ 0x1] "+leakyURL+" via tcp://203.0.113.7:443: Connection reset by peer")
 		os.Exit(1)
 	case "streamfail": // yt-dlp fails; ffmpeg, like the real one, fails once its input ends
 		if os.Args[len(os.Args)-1] == "pipe:1" {

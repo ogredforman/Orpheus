@@ -46,8 +46,8 @@ type Streamer struct {
 
 var _ player.Streamer = (*Streamer)(nil)
 
-// streamURLs matches URLs in ffmpeg's errors on a direct stream: they hold the bot's IP.
-var streamURLs = regexp.MustCompile(`https?://\S+`)
+// streamURLs matches URLs of any scheme (https, tcp, ...) in ffmpeg's errors on a direct stream: they hold the bot's IP.
+var streamURLs = regexp.MustCompile(`\w+://\S+`)
 
 // Open starts the pipeline and reads the Ogg header, so a dead source URL fails here. A direct
 // Stream that fails before the header (expired, refused, unsupported) falls back to yt-dlp.
