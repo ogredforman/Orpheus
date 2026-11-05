@@ -3,6 +3,8 @@ package youtube
 import (
 	"context"
 	"errors"
+	"net/http"
+	"path"
 	"strings"
 	"testing"
 	"time"
@@ -117,21 +119,45 @@ func TestHTTPErrorHidesBody(t *testing.T) {
 	}
 }
 
+// countingTransport counts requests by endpoint (the last path element, e.g. "player").
+type countingTransport struct {
+	next http.RoundTripper
+	n    map[string]int
+}
+
+func (c countingTransport) RoundTrip(r *http.Request) (*http.Response, error) {
+	c.n[path.Base(r.URL.Path)]++
+	return c.next.RoundTrip(r)
+}
+
 func TestVisitorRefetchedAfterLoginRequired(t *testing.T) {
 	c := fixtureServer(t)
-	c.visitor = "STALE"
-	if _, err := c.StreamURL(context.Background(), "BSTsnWoslP4"); err != nil {
-		t.Fatalf("stale visitor id: %v, want one retry with a fresh id", err)
+	n := map[string]int{}
+	c.HTTP.Transport = countingTransport{c.HTTP.Transport, n}
+	tests := []struct {
+		name, cached, id, wantCached string
+		wantErr                      error
+		visitor, player              int
+	}{
+		{"stale cached id retries once", "STALE", "BSTsnWoslP4", "FAKEVISITOR", nil, 1, 2},
+		{"sign-in video with cached id retries once", "FAKEVISITOR", "LOGINREQ001", "FAKEVISITOR", ErrUnplayable, 1, 2},
+		// The refused fresh id is dropped, so the next call fetches another.
+		{"sign-in video with fresh id does not retry", "", "LOGINREQ001", "", ErrUnplayable, 1, 1},
 	}
-	if c.visitor != "FAKEVISITOR" {
-		t.Errorf("visitor = %q, want a fresh one from visitor_id", c.visitor)
-	}
-	// A video that needs sign-in fails after one retry, with or without a cached id.
-	if _, err := c.StreamURL(context.Background(), "LOGINREQ001"); !errors.Is(err, ErrUnplayable) {
-		t.Errorf("cached id: err = %v", err)
-	}
-	if _, err := c.StreamURL(context.Background(), "LOGINREQ001"); !errors.Is(err, ErrUnplayable) {
-		t.Errorf("fresh id: err = %v", err)
+	for _, tt := range tests {
+		t.Run(tt.name, func(t *testing.T) {
+			c.visitor = tt.cached
+			clear(n)
+			if _, err := c.StreamURL(context.Background(), tt.id); !errors.Is(err, tt.wantErr) {
+				t.Fatalf("err = %v, want %v", err, tt.wantErr)
+			}
+			if n["visitor_id"] != tt.visitor || n["player"] != tt.player {
+				t.Errorf("requests visitor_id=%d player=%d, want %d and %d", n["visitor_id"], n["player"], tt.visitor, tt.player)
+			}
+			if c.visitor != tt.wantCached {
+				t.Errorf("cached visitor = %q, want %q", c.visitor, tt.wantCached)
+			}
+		})
 	}
 }
 
