@@ -160,7 +160,7 @@ Guild 1─0..1 GuildSettings
 - [M] Idle and alone timeouts with defaults of 5 min and 2 min, overridable per guild.
 
 **Commands and interactions**
-- [M] `/play <query>` with autocomplete from Deezer (up to 25 entries, "Title — Artist (m:ss)", value `dz:<id>`), responding within Discord's 3 s autocomplete limit and returning nothing rather than erroring on timeout.
+- [M] `/play <query>` with autocomplete from Deezer, ranked like search (§7.1 steps 3–7; without Last.fm if it is too slow) so the top entry is what the typed query plays (up to 25 entries, "Title — Artist (m:ss)", value `dz:<id>`), responding within Discord's 3 s autocomplete limit and returning nothing rather than erroring on timeout.
 - [M] "Not this one?" button and the low-confidence choice menu (7.2, 7.3).
 - [M] `/pause`, `/resume`, `/skip`, `/stop` (stops playback, clears the queue, leaves voice).
 - [M] `/queue show` shows now playing plus the queue (Discord allows no bare `/queue` next to subcommands), 10 per page, with previous/next buttons.

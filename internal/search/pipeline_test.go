@@ -447,3 +447,37 @@ func TestSuggest(t *testing.T) {
 		}
 	}
 }
+
+// TestSuggestLastfmTimeout: a stuck Last.fm still gets a ranked list once suggestBudget passes,
+// with the variant penalty applied (studio above its club mix, though Deezer lists the mix first).
+func TestSuggestLastfmTimeout(t *testing.T) {
+	dir := writeFixtures(t, map[string]string{
+		deezerFile("cupids chokehold"): `{"data":[
+			{"id":1,"title":"Cupid's Chokehold (Club Mix)","duration":200,"rank":900000,"artist":{"name":"Gym Class Heroes"}},
+			{"id":2,"title":"Cupid's Chokehold","duration":240,"rank":500000,"artist":{"name":"Gym Class Heroes"}}]}`,
+	})
+	clk := clock.NewFake(time.Time{})
+	pop := blockingPopularity{started: make(chan struct{}, 25)}
+	s := newSearcher(dir, nil, pop)
+	s.Clock = clk
+
+	type result struct {
+		tracks []search.CatalogTrack
+		err    error
+	}
+	done := make(chan result, 1)
+	go func() {
+		tracks, err := s.Suggest(context.Background(), "cupids chokehold")
+		done <- result{tracks, err}
+	}()
+	<-pop.started // the budget timer is scheduled before any lookup starts
+	clk.Advance(time.Minute)
+	select {
+	case r := <-done:
+		if r.err != nil || len(r.tracks) != 2 || r.tracks[0].ID != "2" {
+			t.Fatalf("Suggest = %+v, %v; want the studio track (2) first", r.tracks, r.err)
+		}
+	case <-time.After(5 * time.Second):
+		t.Fatal("Suggest did not return after its budget")
+	}
+}

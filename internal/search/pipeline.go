@@ -39,6 +39,7 @@ const (
 	expandArtists  = 3               // artists whose top tracks join the candidates (step 3)
 	artistTopLimit = 50              // top tracks fetched per artist
 	expandTimeout  = 2 * time.Second // artist lookups slower than this are skipped
+	suggestBudget  = 2 * time.Second // autocomplete ranking cut-off, under the bot's 2.5 s (SPEC §9 Latency)
 )
 
 // Searcher resolves user input to a Track (SPEC §7.1). Popularity may be nil.
@@ -105,12 +106,29 @@ func (s *Searcher) exact(ctx context.Context, id string) (*Track, error) {
 	return &Track{Title: ct.Title, Artist: ct.Artist, Duration: ct.Duration, Audio: ref, Catalog: &ct}, nil
 }
 
-// Suggest lists catalog tracks for /play autocomplete: none for an empty query or a URL.
+// Suggest lists catalog tracks for /play autocomplete, ranked the way Search ranks them (SPEC
+// §7.1 steps 3–7) so the top suggestion is what a typed query plays: none for an empty query or
+// a URL. After suggestBudget it ranks with what has arrived (no Last.fm), not nothing.
 func (s *Searcher) Suggest(ctx context.Context, query string) ([]CatalogTrack, error) {
 	if _, ok := asURL(query); ok || strings.TrimSpace(query) == "" {
 		return nil, nil
 	}
-	return s.Catalog.Search(ctx, query, catalogLimit)
+	ctx, cancel := context.WithCancel(ctx)
+	defer cancel()
+	timer := s.Clock.AfterFunc(suggestBudget, cancel)
+	defer timer.Stop()
+	w := defaultWeights()
+	q := Normalize(query)
+	tracks, likely, err := s.candidates(ctx, q, query)
+	if err != nil {
+		return nil, err
+	}
+	res := decide(s.score(ctx, q, tracks, likely, w), w)
+	out := make([]CatalogTrack, len(res.Candidates))
+	for i, c := range res.Candidates {
+		out[i] = c.Track
+	}
+	return out, nil
 }
 
 // FindAudio finds playable audio for t: YouTube Music songs first, then regular YouTube

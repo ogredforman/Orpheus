@@ -273,3 +273,46 @@ func recordDeezer(t *testing.T, query string) {
 		t.Fatalf("record %q: %v", query, err)
 	}
 }
+
+// TestSuggestMatchesPlay checks that autocomplete's top suggestion is the track a typed /play
+// would pick, for every golden query /play is confident about (PLAN 3.6).
+func TestSuggestMatchesPlay(t *testing.T) {
+	data, err := os.ReadFile("../../testdata/search/golden.json")
+	if err != nil {
+		t.Fatal(err)
+	}
+	var g goldenSet
+	if err := json.Unmarshal(data, &g); err != nil {
+		t.Fatal(err)
+	}
+	s := &search.Searcher{
+		Catalog:    &deezer.Fake{Dir: sharedFixtures},
+		Popularity: &lastfm.Fake{Dir: sharedFixtures},
+		Audio:      &audio.FakeSearch{Dir: sharedFixtures},
+		Clock:      clock.NewFake(time.Unix(0, 0)),
+	}
+	checked := map[string]bool{}
+	for _, q := range g.Queries {
+		res, err := s.Rank(context.Background(), q.Query)
+		if err != nil || !res.Confident {
+			continue
+		}
+		got, err := s.Suggest(context.Background(), q.Query)
+		if err != nil || len(got) == 0 || got[0].ID != res.Chosen.Track.ID {
+			t.Errorf("Suggest(%q) top = %v, %v; /play picks %s - %s", q.Query, firstTrack(got), err, res.Chosen.Track.Artist, res.Chosen.Track.Title)
+		}
+		checked[q.Query] = true
+	}
+	for _, q := range []string{"ninja", "open arms", "bonfire", "cupids chokehold"} {
+		if !checked[q] {
+			t.Errorf("golden query %q was not compared (no fixture or not confident)", q)
+		}
+	}
+}
+
+func firstTrack(ts []search.CatalogTrack) string {
+	if len(ts) == 0 {
+		return "none"
+	}
+	return ts[0].Artist + " - " + ts[0].Title
+}
