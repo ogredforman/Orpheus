@@ -213,7 +213,7 @@ func TestSpike(t *testing.T) {
 	}
 
 	played := false
-	for _, c := range spikeClients {
+	for i, c := range spikeClients {
 		b, d, err := call(ctx, c, "player", visitor, map[string]any{"videoId": id, "contentCheckOk": true, "racyCheckOk": true})
 		if err != nil {
 			t.Logf("%-20s player %v: %v", c.name, d, err)
@@ -231,10 +231,10 @@ func TestSpike(t *testing.T) {
 		}
 		first, all, err := firstAudio(ctx, c.ua, url)
 		t.Logf("%-20s ffmpeg first Ogg bytes %v, 30 s of audio in %v, err %v", c.name, first, all, err)
-		played = played || err == nil
+		played = played || (i == 0 && err == nil) // ADR 0001 rests on VISIONOS alone
 	}
 	if !played {
-		t.Errorf("no client gave a URL ffmpeg could play")
+		t.Errorf("%s (spikeClients[0]) gave no URL ffmpeg could play", spikeClients[0].name)
 	}
 
 	// One video proves little: run the first client over more songs (YouTube Music hits) and the video search's hit.
@@ -254,6 +254,9 @@ func TestSpike(t *testing.T) {
 			first, _, err = firstAudio(ctx, spikeClients[0].ua, url)
 		}
 		t.Logf("%s %s: player %v %s, %s, ffmpeg first bytes %v, err %v", spikeClients[0].name, v, d, p.PlayabilityStatus.Status, how, first, err)
+		if err != nil || url == "" {
+			t.Errorf("%s %s: not playable: %s, err %v", spikeClients[0].name, v, how, err)
+		}
 	}
 }
 
