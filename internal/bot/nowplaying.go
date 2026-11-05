@@ -76,7 +76,7 @@ func (n *nowPlaying) onEvent(e player.Event) {
 		text := fmt.Sprintf("Skipped %q: I couldn't play its audio.", or(e.Entry.Track.Title, "Unknown song"))
 		n.run(func() {
 			if ch != 0 {
-				_, err := n.post(ch, discord.MessageCreate{Embeds: []discord.Embed{{Description: text, Color: colorError}}})
+				_, err := n.post(ch, textCreate(colorError, text))
 				n.warn("post a skipped notice", err)
 			}
 		})
@@ -210,7 +210,9 @@ func npMessage(e player.Event) discord.MessageCreate {
 
 // npText is a one-line now-playing message with the buttons cleared.
 func npText(color int, text string) discord.MessageCreate {
-	return discord.MessageCreate{Embeds: []discord.Embed{{Description: text, Color: color}}, Components: []discord.LayoutComponent{}}
+	m := textCreate(color, text)
+	m.Components = []discord.LayoutComponent{}
+	return m
 }
 
 // sentence capitalizes s and ends it with a period.

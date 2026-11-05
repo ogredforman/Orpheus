@@ -16,9 +16,16 @@ func textMsg(color int, text string) discord.MessageUpdate {
 	return discord.MessageUpdate{Content: &empty, Embeds: &[]discord.Embed{{Description: text, Color: color}}}
 }
 
+// textCreate is a new one-line message as a colored embed.
+func textCreate(color int, text string) discord.MessageCreate {
+	return discord.MessageCreate{Embeds: []discord.Embed{{Description: text, Color: color}}}
+}
+
 // ephemeral is a private one-line answer to the caller, as a colored embed.
 func ephemeral(color int, text string) discord.MessageCreate {
-	return discord.MessageCreate{Embeds: []discord.Embed{{Description: text, Color: color}}, Flags: discord.MessageFlagEphemeral}
+	m := textCreate(color, text)
+	m.Flags = discord.MessageFlagEphemeral
+	return m
 }
 
 // followup sends reply message m privately, as a follow-up to a deferred interaction.
