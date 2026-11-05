@@ -19,7 +19,7 @@ import (
 )
 
 // ErrUnsupported means a URL isn't a YouTube video link; the caller should try another resolver.
-var ErrUnsupported = errors.New("not a YouTube video URL")
+var ErrUnsupported = search.ErrUnsupportedURL
 
 // ErrUnplayable means YouTube refused to play a video to the VISIONOS client (sign-in, age, region, made for kids).
 var ErrUnplayable = errors.New("video not playable")
@@ -184,10 +184,32 @@ type playerResponse struct {
 }
 
 func (c *Client) player(ctx context.Context, id string) (playerResponse, error) {
-	visitor, err := c.visitorID(ctx)
+	visitor, cached, err := c.visitorID(ctx)
 	if err != nil {
 		return playerResponse{}, err
 	}
+	p, err := c.playerOnce(ctx, id, visitor)
+	if !errors.Is(err, errLoginRequired) {
+		return p, err
+	}
+	c.mu.Lock()
+	if c.visitor == visitor {
+		c.visitor = ""
+	}
+	c.mu.Unlock()
+	if !cached { // a fresh id was refused too: the video itself needs sign-in
+		return p, err
+	}
+	if visitor, _, err = c.visitorID(ctx); err != nil { // maybe a stale id: retry once with a new one
+		return playerResponse{}, err
+	}
+	return c.playerOnce(ctx, id, visitor)
+}
+
+// errLoginRequired wraps ErrUnplayable for a LOGIN_REQUIRED status, which a stale visitor id can cause.
+var errLoginRequired = fmt.Errorf("login required: %w", ErrUnplayable)
+
+func (c *Client) playerOnce(ctx context.Context, id, visitor string) (playerResponse, error) {
 	body, err := c.post(ctx, visionOS, "player", map[string]any{"videoId": id, "contentCheckOk": true, "racyCheckOk": true}, visitor)
 	if err != nil {
 		return playerResponse{}, err
@@ -197,36 +219,35 @@ func (c *Client) player(ctx context.Context, id string) (playerResponse, error) 
 		return playerResponse{}, fmt.Errorf("parse youtube player %s: %w", id, err)
 	}
 	if s := p.PlayabilityStatus; s.Status != "OK" {
-		if s.Status == "LOGIN_REQUIRED" { // maybe a stale visitor id: fetch a new one next time
-			c.mu.Lock()
-			c.visitor = ""
-			c.mu.Unlock()
+		cause := ErrUnplayable
+		if s.Status == "LOGIN_REQUIRED" {
+			cause = errLoginRequired
 		}
-		return playerResponse{}, fmt.Errorf("youtube player %s: %s %q: %w", id, s.Status, s.Reason, ErrUnplayable)
+		return playerResponse{}, fmt.Errorf("youtube player %s: %s %q: %w", id, s.Status, s.Reason, cause)
 	}
 	return p, nil
 }
 
-// visitorID returns the cached visitor id, fetching one when there is none.
-func (c *Client) visitorID(ctx context.Context) (string, error) {
+// visitorID returns the cached visitor id (cached = true), fetching one when there is none.
+func (c *Client) visitorID(ctx context.Context) (id string, cached bool, err error) {
 	c.mu.Lock()
 	v := c.visitor
 	c.mu.Unlock()
 	if v != "" {
-		return v, nil
+		return v, true, nil
 	}
 	body, err := c.post(ctx, web, "visitor_id", map[string]any{}, "")
 	if err != nil {
-		return "", err
+		return "", false, err
 	}
 	var r struct{ ResponseContext struct{ VisitorData string } }
 	if json.Unmarshal(body, &r) != nil || r.ResponseContext.VisitorData == "" {
-		return "", errors.New("youtube visitor_id: no visitor data in response")
+		return "", false, errors.New("youtube visitor_id: no visitor data in response")
 	}
 	c.mu.Lock()
 	c.visitor = r.ResponseContext.VisitorData
 	c.mu.Unlock()
-	return r.ResponseContext.VisitorData, nil
+	return r.ResponseContext.VisitorData, false, nil
 }
 
 // post sends one InnerTube request. Errors never carry the response body: stream URLs in it hold the caller's IP.

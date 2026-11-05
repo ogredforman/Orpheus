@@ -1,10 +1,12 @@
 package search
 
 import (
+	"bytes"
 	"context"
 	"errors"
 	"io"
 	"log/slog"
+	"strings"
 	"testing"
 	"time"
 
@@ -56,6 +58,7 @@ func TestFallbackAudio(t *testing.T) {
 		{"primary answers", stubAudio{refs: native}, stubAudio{refs: ytdlp}, "native", false},
 		{"primary fails", stubAudio{err: boom}, stubAudio{refs: ytdlp}, "ytdlp", true},
 		{"primary empty", stubAudio{}, stubAudio{refs: ytdlp}, "ytdlp", true},
+		{"primary unsupported", stubAudio{err: ErrUnsupportedURL}, stubAudio{refs: ytdlp}, "ytdlp", true},
 		{"both fail", stubAudio{err: boom}, stubAudio{err: io.EOF}, "", true},
 	}
 	for _, tt := range tests {
@@ -93,6 +96,23 @@ func TestFallbackAudio(t *testing.T) {
 					t.Errorf("fallback calls = %d, want called %v", fb.calls, tt.wantFallback)
 				}
 			})
+		}
+	}
+}
+
+func TestFallbackAudioLogLevel(t *testing.T) {
+	for _, tt := range []struct {
+		err      error
+		wantWarn bool
+	}{{ErrUnsupportedURL, false}, {errors.New("boom"), true}} {
+		var buf bytes.Buffer
+		f := &FallbackAudio{Primary: &stubAudio{err: tt.err}, Fallback: &stubAudio{refs: []AudioRef{{URL: "ytdlp"}}},
+			Clock: clock.NewFake(time.Unix(0, 0)), Log: slog.New(slog.NewTextHandler(&buf, &slog.HandlerOptions{Level: slog.LevelDebug}))}
+		if _, err := f.Resolve(context.Background(), "https://soundcloud.com/a/b"); err != nil {
+			t.Fatal(err)
+		}
+		if got := strings.Contains(buf.String(), "level=WARN"); got != tt.wantWarn {
+			t.Errorf("%v: warned %v, want %v; log: %s", tt.err, got, tt.wantWarn, buf.String())
 		}
 	}
 }

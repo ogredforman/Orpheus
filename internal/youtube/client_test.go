@@ -120,14 +120,18 @@ func TestHTTPErrorHidesBody(t *testing.T) {
 func TestVisitorRefetchedAfterLoginRequired(t *testing.T) {
 	c := fixtureServer(t)
 	c.visitor = "STALE"
-	if _, err := c.StreamURL(context.Background(), "LOGINREQ001"); !errors.Is(err, ErrUnplayable) {
-		t.Fatalf("err = %v", err)
-	}
 	if _, err := c.StreamURL(context.Background(), "BSTsnWoslP4"); err != nil {
-		t.Fatal(err)
+		t.Fatalf("stale visitor id: %v, want one retry with a fresh id", err)
 	}
 	if c.visitor != "FAKEVISITOR" {
 		t.Errorf("visitor = %q, want a fresh one from visitor_id", c.visitor)
+	}
+	// A video that needs sign-in fails after one retry, with or without a cached id.
+	if _, err := c.StreamURL(context.Background(), "LOGINREQ001"); !errors.Is(err, ErrUnplayable) {
+		t.Errorf("cached id: err = %v", err)
+	}
+	if _, err := c.StreamURL(context.Background(), "LOGINREQ001"); !errors.Is(err, ErrUnplayable) {
+		t.Errorf("fresh id: err = %v", err)
 	}
 }
 

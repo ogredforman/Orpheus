@@ -60,8 +60,8 @@ func fixtureServer(t *testing.T) *Client {
 		if got := req.Context.Client.ClientName; got != want {
 			t.Errorf("%s used client %q, want %q", r.URL.Path, got, want)
 		}
-		if path.Base(r.URL.Path) == "player" && r.Header.Get("X-Goog-Visitor-Id") == "" {
-			w.Write([]byte(`{"playabilityStatus":{"status":"LOGIN_REQUIRED","reason":"no visitor id"}}`))
+		if v := r.Header.Get("X-Goog-Visitor-Id"); path.Base(r.URL.Path) == "player" && (v == "" || v == "STALE") {
+			w.Write([]byte(`{"playabilityStatus":{"status":"LOGIN_REQUIRED","reason":"no or stale visitor id"}}`))
 			return
 		}
 		if req.VideoID == "SERVERERR01" {

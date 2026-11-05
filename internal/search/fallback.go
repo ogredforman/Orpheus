@@ -13,6 +13,10 @@ import (
 // primaryTimeout bounds each Primary call; the native client answers in about 1 s (ADR 0001).
 const primaryTimeout = 3 * time.Second
 
+// ErrUnsupportedURL means an AudioSearch doesn't handle a link's site (the native client only knows
+// YouTube); FallbackAudio passes such links to Fallback quietly.
+var ErrUnsupportedURL = errors.New("audio search can't handle that link")
+
 // FallbackAudio is an AudioSearch that asks Primary (the native YouTube client) first and Fallback
 // (yt-dlp) when Primary errors, finds nothing, or takes longer than primaryTimeout (ADR 0001).
 // Set its fields before use; it is then safe for concurrent use if both searches are.
@@ -61,9 +65,12 @@ func try[T any](ctx context.Context, f *FallbackAudio, op string, call func(cont
 	if log == nil {
 		log = slog.Default()
 	}
-	if err != nil {
+	switch {
+	case errors.Is(err, ErrUnsupportedURL):
+		log.Debug("not a native audio link, using yt-dlp", "op", op)
+	case err != nil:
 		log.Warn("native audio search failed, using yt-dlp", "op", op, "err", err)
-	} else {
+	default:
 		log.Debug("native audio search found nothing, trying yt-dlp", "op", op)
 	}
 	v2, err2 := call(ctx, f.Fallback)
