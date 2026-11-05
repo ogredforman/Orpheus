@@ -17,6 +17,8 @@ saved to disk.
 
 1. Download the program for your system from the releases page, for example
    `orpheus-windows-amd64.exe` or `orpheus-linux-arm64`. Put it in a folder of its own.
+   (There's no published release yet. Until there is, build the programs yourself with
+   `scripts/build.sh` or, on Windows, `scripts/build.ps1`; see [Building](#building-from-source).)
 2. Run it from a terminal in that folder (on Windows you can double-click it).
 3. The setup wizard walks you through creating your bot on Discord's Developer Portal, checks
    your token, saves it to `orpheus.env`, and gives you a link to add the bot to your server.
@@ -33,7 +35,7 @@ Docker has no terminal for the wizard, so you create the bot yourself first
 (see [Setup](#setup), about five minutes).
 
 ```sh
-git clone <this repository> orpheus && cd orpheus
+git clone https://github.com/<owner>/orpheus orpheus && cd orpheus
 echo "DISCORD_TOKEN=<your token>" > orpheus.env
 docker compose up -d
 ```
