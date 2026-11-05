@@ -13,18 +13,6 @@
       }
     },
     {
-      "id": 68094696,
-      "title": "Witchy Woman (2013 Remaster)",
-      "duration": 250,
-      "rank": 532599,
-      "artist": {
-        "name": "Eagles"
-      },
-      "album": {
-        "title": "Their Greatest Hits 1971-1975 (2013 Remaster)"
-      }
-    },
-    {
       "id": 68094695,
       "title": "Take It Easy (2013 Remaster)",
       "duration": 211,
@@ -61,15 +49,15 @@
       }
     },
     {
-      "id": 426703692,
-      "title": "New Kid in Town (2013 Remaster)",
-      "duration": 304,
-      "rank": 681463,
+      "id": 68094696,
+      "title": "Witchy Woman (2013 Remaster)",
+      "duration": 250,
+      "rank": 436909,
       "artist": {
         "name": "Eagles"
       },
       "album": {
-        "title": "Hotel California (40th Anniversary Expanded Edition)"
+        "title": "Their Greatest Hits 1971-1975 (2013 Remaster)"
       }
     },
     {
@@ -85,22 +73,46 @@
       }
     },
     {
-      "id": 68097823,
-      "title": "Desperado (2013 Remaster)",
-      "duration": 213,
-      "rank": 424636,
-      "artist": {
-        "name": "Eagles"
-      },
-      "album": {
-        "title": "Desperado (2013 Remaster)"
-      }
-    },
-    {
       "id": 68094703,
       "title": "Peaceful Easy Feeling (2013 Remaster)",
       "duration": 257,
       "rank": 356175,
+      "artist": {
+        "name": "Eagles"
+      },
+      "album": {
+        "title": "Their Greatest Hits 1971-1975 (2013 Remaster)"
+      }
+    },
+    {
+      "id": 68094426,
+      "title": "Lyin' Eyes (2013 Remaster)",
+      "duration": 381,
+      "rank": 450288,
+      "artist": {
+        "name": "Eagles"
+      },
+      "album": {
+        "title": "One of These Nights (2013 Remaster)"
+      }
+    },
+    {
+      "id": 426703692,
+      "title": "New Kid in Town (2013 Remaster)",
+      "duration": 304,
+      "rank": 681463,
+      "artist": {
+        "name": "Eagles"
+      },
+      "album": {
+        "title": "Hotel California (40th Anniversary Expanded Edition)"
+      }
+    },
+    {
+      "id": 68094701,
+      "title": "Tequila Sunrise (2013 Remaster)",
+      "duration": 173,
+      "rank": 345538,
       "artist": {
         "name": "Eagles"
       },
@@ -118,30 +130,6 @@
       },
       "album": {
         "title": "Hell Freezes Over (Remaster 2018)"
-      }
-    },
-    {
-      "id": 68094426,
-      "title": "Lyin' Eyes (2013 Remaster)",
-      "duration": 381,
-      "rank": 418947,
-      "artist": {
-        "name": "Eagles"
-      },
-      "album": {
-        "title": "One of These Nights (2013 Remaster)"
-      }
-    },
-    {
-      "id": 68094701,
-      "title": "Tequila Sunrise (2013 Remaster)",
-      "duration": 173,
-      "rank": 345538,
-      "artist": {
-        "name": "Eagles"
-      },
-      "album": {
-        "title": "Their Greatest Hits 1971-1975 (2013 Remaster)"
       }
     },
     {
@@ -169,15 +157,27 @@
       }
     },
     {
-      "id": 642692292,
-      "title": "Love Will Keep Us Alive",
-      "duration": 243,
-      "rank": 508653,
+      "id": 68095481,
+      "title": "In the City (2013 Remaster)",
+      "duration": 224,
+      "rank": 222785,
       "artist": {
         "name": "Eagles"
       },
       "album": {
-        "title": "Hell Freezes Over (Remaster 2018)"
+        "title": "The Very Best of the Eagles (2013 Remaster)"
+      }
+    },
+    {
+      "id": 68097823,
+      "title": "Desperado (2013 Remaster)",
+      "duration": 213,
+      "rank": 424636,
+      "artist": {
+        "name": "Eagles"
+      },
+      "album": {
+        "title": "Desperado (2013 Remaster)"
       }
     },
     {
@@ -193,10 +193,34 @@
       }
     },
     {
-      "id": 68095481,
-      "title": "In the City (2013 Remaster)",
-      "duration": 224,
-      "rank": 222785,
+      "id": 14611332,
+      "title": "Seven Bridges Road (Live; 1999 Remaster)",
+      "duration": 184,
+      "rank": 296102,
+      "artist": {
+        "name": "Eagles"
+      },
+      "album": {
+        "title": "Eagles Live"
+      }
+    },
+    {
+      "id": 68097794,
+      "title": "Try and Love Again (2013 Remaster)",
+      "duration": 311,
+      "rank": 482430,
+      "artist": {
+        "name": "Eagles"
+      },
+      "album": {
+        "title": "Hotel California (2013 Remaster)"
+      }
+    },
+    {
+      "id": 68095461,
+      "title": "The Best of My Love (2013 Remaster)",
+      "duration": 274,
+      "rank": 262906,
       "artist": {
         "name": "Eagles"
       },
@@ -205,15 +229,27 @@
       }
     },
     {
-      "id": 68097794,
-      "title": "Try and Love Again (2013 Remaster)",
-      "duration": 311,
-      "rank": 512896,
+      "id": 68097790,
+      "title": "Wasted Time (2013 Remaster)",
+      "duration": 296,
+      "rank": 419573,
       "artist": {
         "name": "Eagles"
       },
       "album": {
         "title": "Hotel California (2013 Remaster)"
+      }
+    },
+    {
+      "id": 642692292,
+      "title": "Love Will Keep Us Alive",
+      "duration": 243,
+      "rank": 508653,
+      "artist": {
+        "name": "Eagles"
+      },
+      "album": {
+        "title": "Hell Freezes Over (Remaster 2018)"
       }
     },
     {
@@ -229,15 +265,51 @@
       }
     },
     {
-      "id": 68099545,
+      "id": 68095476,
       "title": "Please Come Home for Christmas (2013 Remaster)",
       "duration": 177,
-      "rank": 474322,
+      "rank": 171655,
       "artist": {
         "name": "Eagles"
       },
       "album": {
-        "title": "Please Come Home for Christmas / Funky New Year (2013 Remaster)"
+        "title": "The Very Best of the Eagles (2013 Remaster)"
+      }
+    },
+    {
+      "id": 68095469,
+      "title": "After the Thrill Is Gone (2013 Remaster)",
+      "duration": 236,
+      "rank": 193725,
+      "artist": {
+        "name": "Eagles"
+      },
+      "album": {
+        "title": "The Very Best of the Eagles (2013 Remaster)"
+      }
+    },
+    {
+      "id": 426703852,
+      "title": "Hotel California (Live at The Forum, Los Angeles, CA, 10/20-22/1976)",
+      "duration": 409,
+      "rank": 580916,
+      "artist": {
+        "name": "Eagles"
+      },
+      "album": {
+        "title": "Hotel California (40th Anniversary Expanded Edition)"
+      }
+    },
+    {
+      "id": 642692282,
+      "title": "Get Over It",
+      "duration": 211,
+      "rank": 387857,
+      "artist": {
+        "name": "Eagles"
+      },
+      "album": {
+        "title": "Hell Freezes Over (Remaster 2018)"
       }
     },
     {
@@ -253,22 +325,34 @@
       }
     },
     {
-      "id": 14611332,
-      "title": "Seven Bridges Road (Live; 1999 Remaster)",
-      "duration": 184,
-      "rank": 296102,
+      "id": 68098343,
+      "title": "The Long Run (2013 Remaster)",
+      "duration": 221,
+      "rank": 378217,
       "artist": {
         "name": "Eagles"
       },
       "album": {
-        "title": "Eagles Live"
+        "title": "The Long Run (2013 Remaster)"
       }
     },
     {
-      "id": 68097790,
-      "title": "Wasted Time (2013 Remaster)",
-      "duration": 296,
-      "rank": 419573,
+      "id": 3911756931,
+      "title": "One of These Nights (2026 Remaster)",
+      "duration": 291,
+      "rank": 357601,
+      "artist": {
+        "name": "Eagles"
+      },
+      "album": {
+        "title": "One of These Nights"
+      }
+    },
+    {
+      "id": 68097793,
+      "title": "Pretty Maids All in a Row (2013 Remaster)",
+      "duration": 239,
+      "rank": 452635,
       "artist": {
         "name": "Eagles"
       },
@@ -289,34 +373,10 @@
       }
     },
     {
-      "id": 68095469,
-      "title": "After the Thrill Is Gone (2013 Remaster)",
-      "duration": 236,
-      "rank": 236154,
-      "artist": {
-        "name": "Eagles"
-      },
-      "album": {
-        "title": "The Very Best of the Eagles (2013 Remaster)"
-      }
-    },
-    {
-      "id": 68094082,
-      "title": "The Best of My Love (2013 Remaster)",
-      "duration": 274,
-      "rank": 241009,
-      "artist": {
-        "name": "Eagles"
-      },
-      "album": {
-        "title": "On the Border (2013 Remaster)"
-      }
-    },
-    {
       "id": 2647645742,
       "title": "Ol' 55 (2013 Remaster)",
       "duration": 261,
-      "rank": 243299,
+      "rank": 212798,
       "artist": {
         "name": "Eagles"
       },
@@ -337,6 +397,30 @@
       }
     },
     {
+      "id": 642692312,
+      "title": "Learn To Be Still",
+      "duration": 268,
+      "rank": 330402,
+      "artist": {
+        "name": "Eagles"
+      },
+      "album": {
+        "title": "Hell Freezes Over (Remaster 2018)"
+      }
+    },
+    {
+      "id": 68098346,
+      "title": "The Disco Strangler (2013 Remaster)",
+      "duration": 164,
+      "rank": 248616,
+      "artist": {
+        "name": "Eagles"
+      },
+      "album": {
+        "title": "The Long Run (2013 Remaster)"
+      }
+    },
+    {
       "id": 68094425,
       "title": "Journey of the Sorcerer (2013 Remaster)",
       "duration": 397,
@@ -346,18 +430,6 @@
       },
       "album": {
         "title": "One of These Nights (2013 Remaster)"
-      }
-    },
-    {
-      "id": 68098343,
-      "title": "The Long Run (2013 Remaster)",
-      "duration": 221,
-      "rank": 378217,
-      "artist": {
-        "name": "Eagles"
-      },
-      "album": {
-        "title": "The Long Run (2013 Remaster)"
       }
     },
     {
@@ -385,10 +457,70 @@
       }
     },
     {
-      "id": 426703852,
-      "title": "Hotel California (Live at The Forum, Los Angeles, CA, 10/20-22/1976)",
-      "duration": 409,
-      "rank": 580916,
+      "id": 68094423,
+      "title": "Too Many Hands (2013 Remaster)",
+      "duration": 280,
+      "rank": 316813,
+      "artist": {
+        "name": "Eagles"
+      },
+      "album": {
+        "title": "One of These Nights (2013 Remaster)"
+      }
+    },
+    {
+      "id": 426703782,
+      "title": "Take It to the Limit (Live at The Forum, Los Angeles, CA, 10/20-22/1976)",
+      "duration": 318,
+      "rank": 309400,
+      "artist": {
+        "name": "Eagles"
+      },
+      "album": {
+        "title": "Hotel California (40th Anniversary Expanded Edition)"
+      }
+    },
+    {
+      "id": 68095486,
+      "title": "Hole in the World (2013 Remaster)",
+      "duration": 256,
+      "rank": 102006,
+      "artist": {
+        "name": "Eagles"
+      },
+      "album": {
+        "title": "The Very Best of the Eagles (2013 Remaster)"
+      }
+    },
+    {
+      "id": 426703802,
+      "title": "James Dean (Live at The Forum, Los Angeles, CA, 10/20-22/1976)",
+      "duration": 229,
+      "rank": 289466,
+      "artist": {
+        "name": "Eagles"
+      },
+      "album": {
+        "title": "Hotel California (40th Anniversary Expanded Edition)"
+      }
+    },
+    {
+      "id": 426703832,
+      "title": "Funk #49 (Live at The Forum, Los Angeles, CA, 10/20-22/1976)",
+      "duration": 243,
+      "rank": 272715,
+      "artist": {
+        "name": "Eagles"
+      },
+      "album": {
+        "title": "Hotel California (40th Anniversary Expanded Edition)"
+      }
+    },
+    {
+      "id": 426703772,
+      "title": "Take It Easy (Live at The Forum, Los Angeles, CA, 10/20-22/1976)",
+      "duration": 287,
+      "rank": 391841,
       "artist": {
         "name": "Eagles"
       },
@@ -409,10 +541,10 @@
       }
     },
     {
-      "id": 642692282,
-      "title": "Get Over It",
-      "duration": 211,
-      "rank": 423048,
+      "id": 642692422,
+      "title": "Desperado (Live On MTV, 1994)",
+      "duration": 257,
+      "rank": 329690,
       "artist": {
         "name": "Eagles"
       },
@@ -421,39 +553,27 @@
       }
     },
     {
-      "id": 479991032,
-      "title": "How Long",
-      "duration": 196,
-      "rank": 364071,
+      "id": 642692412,
+      "title": "Life In The Fast Lane (Live On MTV, 1994)",
+      "duration": 361,
+      "rank": 414707,
       "artist": {
         "name": "Eagles"
       },
       "album": {
-        "title": "Long Road out of Eden"
+        "title": "Hell Freezes Over (Remaster 2018)"
       }
     },
     {
-      "id": 14611326,
-      "title": "Hotel California (Live; 1999 Remaster)",
-      "duration": 420,
-      "rank": 484815,
+      "id": 68098352,
+      "title": "The Sad Cafe (2013 Remaster)",
+      "duration": 332,
+      "rank": 334440,
       "artist": {
         "name": "Eagles"
       },
       "album": {
-        "title": "Eagles Live"
-      }
-    },
-    {
-      "id": 426703782,
-      "title": "Take It to the Limit (Live at The Forum, Los Angeles, CA, 10/20-22/1976)",
-      "duration": 318,
-      "rank": 342138,
-      "artist": {
-        "name": "Eagles"
-      },
-      "album": {
-        "title": "Hotel California (40th Anniversary Expanded Edition)"
+        "title": "The Long Run (2013 Remaster)"
       }
     },
     {
@@ -469,135 +589,15 @@
       }
     },
     {
-      "id": 68095462,
-      "title": "James Dean (2013 Remaster)",
-      "duration": 218,
-      "rank": 162229,
+      "id": 14611326,
+      "title": "Hotel California (Live; 1999 Remaster)",
+      "duration": 420,
+      "rank": 484815,
       "artist": {
         "name": "Eagles"
       },
       "album": {
-        "title": "The Very Best of the Eagles (2013 Remaster)"
-      }
-    },
-    {
-      "id": 68097793,
-      "title": "Pretty Maids All in a Row (2013 Remaster)",
-      "duration": 239,
-      "rank": 452635,
-      "artist": {
-        "name": "Eagles"
-      },
-      "album": {
-        "title": "Hotel California (2013 Remaster)"
-      }
-    },
-    {
-      "id": 642692322,
-      "title": "Tequila Sunrise (Live On MTV, 1994)",
-      "duration": 207,
-      "rank": 378838,
-      "artist": {
-        "name": "Eagles"
-      },
-      "album": {
-        "title": "Hell Freezes Over (Remaster 2018)"
-      }
-    },
-    {
-      "id": 68097828,
-      "title": "Bitter Creek (2013 Remaster)",
-      "duration": 301,
-      "rank": 296989,
-      "artist": {
-        "name": "Eagles"
-      },
-      "album": {
-        "title": "Desperado (2013 Remaster)"
-      }
-    },
-    {
-      "id": 2647646022,
-      "title": "Heartache Tonight (Live at Santa Monica Civic Auditorium, Santa Monica, CA, 7/27/1980; 2018 Remaster)",
-      "duration": 274,
-      "rank": 181182,
-      "artist": {
-        "name": "Eagles"
-      },
-      "album": {
-        "title": "To the Limit: The Essential Collection"
-      }
-    },
-    {
-      "id": 68094423,
-      "title": "Too Many Hands (2013 Remaster)",
-      "duration": 280,
-      "rank": 316813,
-      "artist": {
-        "name": "Eagles"
-      },
-      "album": {
-        "title": "One of These Nights (2013 Remaster)"
-      }
-    },
-    {
-      "id": 68095478,
-      "title": "The Sad Cafe (2013 Remaster)",
-      "duration": 332,
-      "rank": 101183,
-      "artist": {
-        "name": "Eagles"
-      },
-      "album": {
-        "title": "The Very Best of the Eagles (2013 Remaster)"
-      }
-    },
-    {
-      "id": 426703772,
-      "title": "Take It Easy (Live at The Forum, Los Angeles, CA, 10/20-22/1976)",
-      "duration": 287,
-      "rank": 391841,
-      "artist": {
-        "name": "Eagles"
-      },
-      "album": {
-        "title": "Hotel California (40th Anniversary Expanded Edition)"
-      }
-    },
-    {
-      "id": 68098790,
-      "title": "Train Leaves Here This Morning (2013 Remaster)",
-      "duration": 250,
-      "rank": 440531,
-      "artist": {
-        "name": "Eagles"
-      },
-      "album": {
-        "title": "Eagles (2013 Remaster)"
-      }
-    },
-    {
-      "id": 642692312,
-      "title": "Learn To Be Still",
-      "duration": 268,
-      "rank": 330402,
-      "artist": {
-        "name": "Eagles"
-      },
-      "album": {
-        "title": "Hell Freezes Over (Remaster 2018)"
-      }
-    },
-    {
-      "id": 479991072,
-      "title": "I Don't Want to Hear Any More",
-      "duration": 261,
-      "rank": 274914,
-      "artist": {
-        "name": "Eagles"
-      },
-      "album": {
-        "title": "Long Road out of Eden"
+        "title": "Eagles Live"
       }
     }
   ]

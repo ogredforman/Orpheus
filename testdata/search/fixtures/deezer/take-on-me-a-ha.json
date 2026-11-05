@@ -40,19 +40,6 @@
       }
     },
     {
-      "id": 107369408,
-      "title": "Take on Me (Kygo Remix)",
-      "duration": 226,
-      "rank": 507213,
-      "isrc": "USRH11502698",
-      "artist": {
-        "name": "a-ha"
-      },
-      "album": {
-        "title": "Take on Me (Kygo Remix)"
-      }
-    },
-    {
       "id": 410099442,
       "title": "Take On Me (MTV Unplugged / Edit)",
       "duration": 222,
@@ -63,6 +50,19 @@
       },
       "album": {
         "title": "Take On Me (MTV Unplugged / Edit)"
+      }
+    },
+    {
+      "id": 107369408,
+      "title": "Take on Me (Kygo Remix)",
+      "duration": 226,
+      "rank": 463178,
+      "isrc": "USRH11502698",
+      "artist": {
+        "name": "a-ha"
+      },
+      "album": {
+        "title": "Take on Me (Kygo Remix)"
       }
     },
     {
@@ -95,7 +95,7 @@
       "id": 6592999,
       "title": "Take on Me (Single Version)",
       "duration": 198,
-      "rank": 277544,
+      "rank": 310033,
       "isrc": "USWB11001082",
       "artist": {
         "name": "a-ha"
@@ -118,11 +118,11 @@
       }
     },
     {
-      "id": 6593029,
-      "title": "Take on Me (Instrumental)",
-      "duration": 228,
-      "rank": 228395,
-      "isrc": "USWB11001110",
+      "id": 6593003,
+      "title": "Take on Me (Demo)",
+      "duration": 191,
+      "rank": 217617,
+      "isrc": "USWB11001086",
       "artist": {
         "name": "a-ha"
       },
@@ -131,11 +131,11 @@
       }
     },
     {
-      "id": 6593003,
-      "title": "Take on Me (Demo)",
-      "duration": 191,
-      "rank": 226721,
-      "isrc": "USWB11001086",
+      "id": 6593029,
+      "title": "Take on Me (Instrumental)",
+      "duration": 228,
+      "rank": 187359,
+      "isrc": "USWB11001110",
       "artist": {
         "name": "a-ha"
       },
@@ -147,7 +147,7 @@
       "id": 6593031,
       "title": "Take on Me (Single Mix)",
       "duration": 226,
-      "rank": 197372,
+      "rank": 161910,
       "isrc": "USWB11001112",
       "artist": {
         "name": "a-ha"
@@ -186,7 +186,7 @@
       "id": 15739711,
       "title": "Detroit Medley: Devil with the Blue Dress On / Good Golly Miss Molly / C.C. Rider / Jenny Take A Ride (Live at the Hammersmith Odeon, London, UK - November 1975)",
       "duration": 422,
-      "rank": 177831,
+      "rank": 145880,
       "isrc": "USSM10507132",
       "artist": {
         "name": "Bruce Springsteen"
@@ -235,6 +235,19 @@
       }
     },
     {
+      "id": 1830738987,
+      "title": "Take On Me (A-HA)",
+      "duration": 201,
+      "rank": 20108,
+      "isrc": "QZMEM2235431",
+      "artist": {
+        "name": "Ken Tamplin Vocal Academy"
+      },
+      "album": {
+        "title": "Take On Me (A-HA)"
+      }
+    },
+    {
       "id": 72876622,
       "title": "Abba Goes Brass: Mamma Mia / The Winner Take's It All / Super Trouper / Take a Chance On Me / I Have a Dream / Fernando / Thank Yo",
       "duration": 523,
@@ -258,19 +271,6 @@
       },
       "album": {
         "title": "Abba Songs for Dancing"
-      }
-    },
-    {
-      "id": 1830738987,
-      "title": "Take On Me (A-HA)",
-      "duration": 201,
-      "rank": 20108,
-      "isrc": "QZMEM2235431",
-      "artist": {
-        "name": "Ken Tamplin Vocal Academy"
-      },
-      "album": {
-        "title": "Take On Me (A-HA)"
       }
     },
     {
@@ -316,7 +316,7 @@
       "id": 1904022927,
       "title": "TAKE ON ME HARDSTYLE",
       "duration": 175,
-      "rank": 258368,
+      "rank": 288606,
       "isrc": "GX89G2235573",
       "artist": {
         "name": "SICK LEGEND"

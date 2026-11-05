@@ -25,6 +25,18 @@
       }
     },
     {
+      "id": 4126793101,
+      "title": "Let's Bang",
+      "duration": 244,
+      "rank": 706047,
+      "artist": {
+        "name": "Shaka Ponk"
+      },
+      "album": {
+        "title": "The Geeks and the Jerkin' Socks"
+      }
+    },
+    {
       "id": 2589964032,
       "title": "I'm Picky (Unplugged)",
       "duration": 205,
@@ -37,6 +49,42 @@
       }
     },
     {
+      "id": 605637302,
+      "title": "Bunker",
+      "duration": 234,
+      "rank": 489336,
+      "artist": {
+        "name": "Shaka Ponk"
+      },
+      "album": {
+        "title": "The Evol'"
+      }
+    },
+    {
+      "id": 605633832,
+      "title": "How We Kill Stars",
+      "duration": 223,
+      "rank": 504788,
+      "artist": {
+        "name": "Shaka Ponk"
+      },
+      "album": {
+        "title": "Bad Porn Movie Trax"
+      }
+    },
+    {
+      "id": 605634282,
+      "title": "Lucky G1rl",
+      "duration": 192,
+      "rank": 445443,
+      "artist": {
+        "name": "Shaka Ponk"
+      },
+      "album": {
+        "title": "The White Pixel Ape (Smoking Isolate to Keep in Shape)"
+      }
+    },
+    {
       "id": 4126793141,
       "title": "Sex Ball",
       "duration": 253,
@@ -46,6 +94,18 @@
       },
       "album": {
         "title": "The Geeks and the Jerkin' Socks"
+      }
+    },
+    {
+      "id": 605637272,
+      "title": "Gung Ho",
+      "duration": 306,
+      "rank": 520621,
+      "artist": {
+        "name": "Shaka Ponk"
+      },
+      "album": {
+        "title": "The Evol'"
       }
     },
     {
@@ -73,22 +133,10 @@
       }
     },
     {
-      "id": 4126793101,
-      "title": "Let's Bang",
-      "duration": 244,
-      "rank": 706047,
-      "artist": {
-        "name": "Shaka Ponk"
-      },
-      "album": {
-        "title": "The Geeks and the Jerkin' Socks"
-      }
-    },
-    {
       "id": 2894176151,
       "title": "Resign (2024)",
       "duration": 222,
-      "rank": 670985,
+      "rank": 632296,
       "artist": {
         "name": "Shaka Ponk"
       },
@@ -97,15 +145,63 @@
       }
     },
     {
-      "id": 605633832,
-      "title": "How We Kill Stars",
-      "duration": 223,
-      "rank": 504788,
+      "id": 605637502,
+      "title": "Twisted Minda (Live)",
+      "duration": 272,
+      "rank": 317869,
+      "artist": {
+        "name": "Shaka Ponk"
+      },
+      "album": {
+        "title": "Monkeys in Bercy"
+      }
+    },
+    {
+      "id": 605634392,
+      "title": "Heal Me Kill Me",
+      "duration": 296,
+      "rank": 380534,
+      "artist": {
+        "name": "Shaka Ponk"
+      },
+      "album": {
+        "title": "The White Pixel Ape (Smoking Isolate to Keep in Shape)"
+      }
+    },
+    {
+      "id": 605633932,
+      "title": "Stop the Bot",
+      "duration": 208,
+      "rank": 455964,
       "artist": {
         "name": "Shaka Ponk"
       },
       "album": {
         "title": "Bad Porn Movie Trax"
+      }
+    },
+    {
+      "id": 2224414487,
+      "title": "Resign",
+      "duration": 222,
+      "rank": 548421,
+      "artist": {
+        "name": "Shaka Ponk"
+      },
+      "album": {
+        "title": "Shaka Ponk"
+      }
+    },
+    {
+      "id": 2224414417,
+      "title": "Dad’Algorhythm",
+      "duration": 158,
+      "rank": 643561,
+      "artist": {
+        "name": "Shaka Ponk"
+      },
+      "album": {
+        "title": "Shaka Ponk"
       }
     },
     {
@@ -136,12 +232,24 @@
       "id": 605637542,
       "title": "Let's Bang (Live)",
       "duration": 300,
-      "rank": 329900,
+      "rank": 298798,
       "artist": {
         "name": "Shaka Ponk"
       },
       "album": {
         "title": "Monkeys in Bercy"
+      }
+    },
+    {
+      "id": 605637282,
+      "title": "Fear Ya",
+      "duration": 234,
+      "rank": 527244,
+      "artist": {
+        "name": "Shaka Ponk"
+      },
+      "album": {
+        "title": "The Evol'"
       }
     },
     {
@@ -154,18 +262,6 @@
       },
       "album": {
         "title": "The Geeks and the Jerkin' Socks"
-      }
-    },
-    {
-      "id": 605637272,
-      "title": "Gung Ho",
-      "duration": 306,
-      "rank": 520621,
-      "artist": {
-        "name": "Shaka Ponk"
-      },
-      "album": {
-        "title": "The Evol'"
       }
     },
     {
@@ -217,18 +313,6 @@
       }
     },
     {
-      "id": 2224414417,
-      "title": "Dad’Algorhythm",
-      "duration": 158,
-      "rank": 643561,
-      "artist": {
-        "name": "Shaka Ponk"
-      },
-      "album": {
-        "title": "Shaka Ponk"
-      }
-    },
-    {
       "id": 605634352,
       "title": "Story o' My Lf",
       "duration": 294,
@@ -256,7 +340,7 @@
       "id": 605634032,
       "title": "Dot.Coma",
       "duration": 208,
-      "rank": 321581,
+      "rank": 342375,
       "artist": {
         "name": "Shaka Ponk"
       },
@@ -280,7 +364,7 @@
       "id": 605634042,
       "title": "My Boom Is Bumping",
       "duration": 179,
-      "rank": 351610,
+      "rank": 318461,
       "artist": {
         "name": "Shaka Ponk"
       },
@@ -328,7 +412,7 @@
       "id": 605633992,
       "title": "Body Cult",
       "duration": 243,
-      "rank": 324146,
+      "rank": 293586,
       "artist": {
         "name": "Shaka Ponk"
       },
@@ -349,30 +433,6 @@
       }
     },
     {
-      "id": 2224414487,
-      "title": "Resign",
-      "duration": 222,
-      "rank": 548421,
-      "artist": {
-        "name": "Shaka Ponk"
-      },
-      "album": {
-        "title": "Shaka Ponk"
-      }
-    },
-    {
-      "id": 605637302,
-      "title": "Bunker",
-      "duration": 234,
-      "rank": 489336,
-      "artist": {
-        "name": "Shaka Ponk"
-      },
-      "album": {
-        "title": "The Evol'"
-      }
-    },
-    {
       "id": 2224414457,
       "title": "Il y a",
       "duration": 257,
@@ -385,22 +445,10 @@
       }
     },
     {
-      "id": 605633932,
-      "title": "Stop the Bot",
-      "duration": 208,
-      "rank": 455964,
-      "artist": {
-        "name": "Shaka Ponk"
-      },
-      "album": {
-        "title": "Bad Porn Movie Trax"
-      }
-    },
-    {
       "id": 605636722,
       "title": "On the Ro'",
       "duration": 174,
-      "rank": 284179,
+      "rank": 324310,
       "artist": {
         "name": "Shaka Ponk"
       },
@@ -424,7 +472,7 @@
       "id": 605634022,
       "title": "Watch'ha",
       "duration": 257,
-      "rank": 312741,
+      "rank": 278503,
       "artist": {
         "name": "Shaka Ponk"
       },
@@ -469,18 +517,6 @@
       }
     },
     {
-      "id": 605637502,
-      "title": "Twisted Minda (Live)",
-      "duration": 272,
-      "rank": 317869,
-      "artist": {
-        "name": "Shaka Ponk"
-      },
-      "album": {
-        "title": "Monkeys in Bercy"
-      }
-    },
-    {
       "id": 4126793121,
       "title": "Brunette Localicious",
       "duration": 224,
@@ -508,24 +544,12 @@
       "id": 605637532,
       "title": "I'm Picky (Live)",
       "duration": 240,
-      "rank": 464995,
+      "rank": 425828,
       "artist": {
         "name": "Shaka Ponk"
       },
       "album": {
         "title": "Monkeys in Bercy"
-      }
-    },
-    {
-      "id": 605637282,
-      "title": "Fear Ya",
-      "duration": 234,
-      "rank": 527244,
-      "artist": {
-        "name": "Shaka Ponk"
-      },
-      "album": {
-        "title": "The Evol'"
       }
     },
     {
@@ -574,30 +598,6 @@
       },
       "album": {
         "title": "The White Pixel Ape (Smoking Isolate to Keep in Shape)"
-      }
-    },
-    {
-      "id": 3046683601,
-      "title": "Hell of a Sad Song",
-      "duration": 127,
-      "rank": 399264,
-      "artist": {
-        "name": "Shaka Ponk"
-      },
-      "album": {
-        "title": "Shaka Ponk (Deluxe)"
-      }
-    },
-    {
-      "id": 605637382,
-      "title": "Mysterious Ways",
-      "duration": 271,
-      "rank": 502052,
-      "artist": {
-        "name": "Shaka Ponk"
-      },
-      "album": {
-        "title": "The Evol'"
       }
     }
   ]

@@ -25,6 +25,18 @@
       }
     },
     {
+      "id": 1703004377,
+      "title": "The Devil Never Sleeps (Fiddle)",
+      "duration": 202,
+      "rank": 195003,
+      "artist": {
+        "name": "The Ghost of Johnny Cash"
+      },
+      "album": {
+        "title": "The Devil Never Sleeps (Fiddle)"
+      }
+    },
+    {
       "id": 2152951327,
       "title": "Turn the Page",
       "duration": 301,
@@ -37,34 +49,10 @@
       }
     },
     {
-      "id": 2272046227,
-      "title": "When the Man Comes Around",
-      "duration": 243,
-      "rank": 165759,
-      "artist": {
-        "name": "The Ghost of Johnny Cash"
-      },
-      "album": {
-        "title": "When the Man Comes Around"
-      }
-    },
-    {
-      "id": 1703004377,
-      "title": "The Devil Never Sleeps (Fiddle)",
-      "duration": 202,
-      "rank": 134026,
-      "artist": {
-        "name": "The Ghost of Johnny Cash"
-      },
-      "album": {
-        "title": "The Devil Never Sleeps (Fiddle)"
-      }
-    },
-    {
-      "id": 517336962,
-      "title": "Blind and the Dead",
-      "duration": 225,
-      "rank": 105685,
+      "id": 517337052,
+      "title": "House of the Rising Sun",
+      "duration": 284,
+      "rank": 397158,
       "artist": {
         "name": "The Ghost of Johnny Cash"
       },
@@ -73,10 +61,34 @@
       }
     },
     {
-      "id": 517337052,
-      "title": "House of the Rising Sun",
-      "duration": 284,
-      "rank": 397158,
+      "id": 517336932,
+      "title": "Let It Heal You",
+      "duration": 255,
+      "rank": 176267,
+      "artist": {
+        "name": "The Ghost of Johnny Cash"
+      },
+      "album": {
+        "title": "Lost Archive"
+      }
+    },
+    {
+      "id": 2272046227,
+      "title": "When the Man Comes Around",
+      "duration": 243,
+      "rank": 135615,
+      "artist": {
+        "name": "The Ghost of Johnny Cash"
+      },
+      "album": {
+        "title": "When the Man Comes Around"
+      }
+    },
+    {
+      "id": 517336962,
+      "title": "Blind and the Dead",
+      "duration": 225,
+      "rank": 105685,
       "artist": {
         "name": "The Ghost of Johnny Cash"
       },
@@ -124,7 +136,7 @@
       "id": 517337042,
       "title": "Ain't No Grave",
       "duration": 178,
-      "rank": 233191,
+      "rank": 253982,
       "artist": {
         "name": "The Ghost of Johnny Cash"
       },
@@ -160,7 +172,7 @@
       "id": 2239923047,
       "title": "Hurt (Acoustic)",
       "duration": 232,
-      "rank": 149220,
+      "rank": 180899,
       "artist": {
         "name": "The Ghost of Johnny Cash"
       },
@@ -232,31 +244,7 @@
       "id": 517336982,
       "title": "Branded Man",
       "duration": 281,
-      "rank": 152495,
-      "artist": {
-        "name": "The Ghost of Johnny Cash"
-      },
-      "album": {
-        "title": "Lost Archive"
-      }
-    },
-    {
-      "id": 517336932,
-      "title": "Let It Heal You",
-      "duration": 255,
-      "rank": 176267,
-      "artist": {
-        "name": "The Ghost of Johnny Cash"
-      },
-      "album": {
-        "title": "Lost Archive"
-      }
-    },
-    {
-      "id": 517337012,
-      "title": "Lord Have Mercy",
-      "duration": 183,
-      "rank": 151581,
+      "rank": 113302,
       "artist": {
         "name": "The Ghost of Johnny Cash"
       },

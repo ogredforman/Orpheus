@@ -30,7 +30,7 @@
       "id": 132658242,
       "title": "La vie en rose",
       "duration": 206,
-      "rank": 122751,
+      "rank": 91202,
       "isrc": "FR43D1553268",
       "artist": {
         "name": "Edith Piaf"
@@ -43,26 +43,13 @@
       "id": 3129941,
       "title": "La Vie en rose",
       "duration": 205,
-      "rank": 228064,
+      "rank": 188469,
       "isrc": "FRZ115000230",
       "artist": {
         "name": "Edith Piaf"
       },
       "album": {
         "title": "30ème Anniversaire"
-      }
-    },
-    {
-      "id": 2006910877,
-      "title": "La vie en rose (Live Paris 03/04/1954 Restauración 2022)",
-      "duration": 206,
-      "rank": 75453,
-      "isrc": "ARU8P2200207",
-      "artist": {
-        "name": "Edith Piaf"
-      },
-      "album": {
-        "title": "Au Public Paris 3 Avril 1954 (Live Restauración 2022)"
       }
     },
     {
@@ -76,6 +63,19 @@
       },
       "album": {
         "title": "La Vie En Rose"
+      }
+    },
+    {
+      "id": 2006910877,
+      "title": "La vie en rose (Live Paris 03/04/1954 Restauración 2022)",
+      "duration": 206,
+      "rank": 75453,
+      "isrc": "ARU8P2200207",
+      "artist": {
+        "name": "Edith Piaf"
+      },
+      "album": {
+        "title": "Au Public Paris 3 Avril 1954 (Live Restauración 2022)"
       }
     },
     {
@@ -108,7 +108,7 @@
       "id": 3688177442,
       "title": "EDITH PIAF x DJ KELTON (La Vie En Rose (ZOUK 2025) FTNAISLAND PROD)",
       "duration": 235,
-      "rank": 306021,
+      "rank": 255083,
       "isrc": "QT6F82599803",
       "artist": {
         "name": "DJ Kelton"
@@ -121,7 +121,7 @@
       "id": 1671948387,
       "title": "Edith Piaf emporte autant que le vent \"La vie en rose... (Live)",
       "duration": 193,
-      "rank": 15796,
+      "rank": 94622,
       "isrc": "ITE011800753",
       "artist": {
         "name": "Hubert Stuppner"

@@ -69,13 +69,26 @@
       "id": 3089391,
       "title": "Harder, Better, Faster, Stronger (Jess \u0026 Crabbe Remix)",
       "duration": 361,
-      "rank": 321293,
+      "rank": 322667,
       "isrc": "GBDUW0100023",
       "artist": {
         "name": "Daft Punk"
       },
       "album": {
         "title": "Daft Club"
+      }
+    },
+    {
+      "id": 73954242,
+      "title": "Harder, Better, Faster, Stronger (Breakers Break Remix)",
+      "duration": 278,
+      "rank": 180800,
+      "isrc": "GBDUW0100016",
+      "artist": {
+        "name": "Daft Punk"
+      },
+      "album": {
+        "title": "Harder, Better, Faster, Stronger"
       }
     },
     {
@@ -92,23 +105,10 @@
       }
     },
     {
-      "id": 3138879,
-      "title": "Harder, Better, Faster, Stronger (Breakers Break Remix)",
-      "duration": 278,
-      "rank": 106010,
-      "isrc": "GBDUW0100016",
-      "artist": {
-        "name": "Daft Punk"
-      },
-      "album": {
-        "title": "Harder, Better, Faster, Stronger"
-      }
-    },
-    {
       "id": 3814502202,
       "title": "Harder, Better, Faster, Stronger",
       "duration": 161,
-      "rank": 468950,
+      "rank": 456018,
       "isrc": "CA5KR2614156",
       "artist": {
         "name": "Charles B"

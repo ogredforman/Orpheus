@@ -1,0 +1,604 @@
+{
+  "data": [
+    {
+      "id": 4342358342,
+      "title": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard \u0026 the Lizard Wizard) [From GTAVI: Original Score]",
+      "duration": 224,
+      "rank": 977567,
+      "artist": {
+        "name": "Justice"
+      },
+      "album": {
+        "title": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard \u0026 the Lizard Wizard) [From GTAVI: Original Score]"
+      }
+    },
+    {
+      "id": 3106586641,
+      "title": "luther",
+      "duration": 178,
+      "rank": 783391,
+      "artist": {
+        "name": "Kendrick Lamar"
+      },
+      "album": {
+        "title": "GNX"
+      }
+    },
+    {
+      "id": 456965032,
+      "title": "All The Stars (From \"Black Panther: The Album\")",
+      "duration": 235,
+      "rank": 676576,
+      "artist": {
+        "name": "Kendrick Lamar"
+      },
+      "album": {
+        "title": "Black Panther The Album Music From And Inspired By"
+      }
+    },
+    {
+      "id": 2055292087,
+      "title": "Snooze",
+      "duration": 201,
+      "rank": 845535,
+      "artist": {
+        "name": "SZA"
+      },
+      "album": {
+        "title": "SOS"
+      }
+    },
+    {
+      "id": 1410738172,
+      "title": "Kiss Me More (feat. SZA)",
+      "duration": 208,
+      "rank": 827816,
+      "artist": {
+        "name": "Doja Cat"
+      },
+      "album": {
+        "title": "Planet Her"
+      }
+    },
+    {
+      "id": 2055292027,
+      "title": "Kill Bill",
+      "duration": 153,
+      "rank": 834517,
+      "artist": {
+        "name": "SZA"
+      },
+      "album": {
+        "title": "SOS"
+      }
+    },
+    {
+      "id": 2672689962,
+      "title": "Saturn",
+      "duration": 181,
+      "rank": 706724,
+      "artist": {
+        "name": "SZA"
+      },
+      "album": {
+        "title": "Saturn"
+      }
+    },
+    {
+      "id": 1189202982,
+      "title": "Good Days",
+      "duration": 279,
+      "rank": 733843,
+      "artist": {
+        "name": "SZA"
+      },
+      "album": {
+        "title": "Good Days"
+      }
+    },
+    {
+      "id": 3152680431,
+      "title": "30 For 30 (with Kendrick Lamar)",
+      "duration": 278,
+      "rank": 628507,
+      "artist": {
+        "name": "SZA"
+      },
+      "album": {
+        "title": "SOS Deluxe: LANA"
+      }
+    },
+    {
+      "id": 4151325382,
+      "title": "is it cool? (feat. SZA)",
+      "duration": 174,
+      "rank": 625016,
+      "artist": {
+        "name": "Steve Lacy"
+      },
+      "album": {
+        "title": "Oh yeah?"
+      }
+    },
+    {
+      "id": 370426001,
+      "title": "Love Galore (feat. Travis Scott)",
+      "duration": 275,
+      "rank": 646280,
+      "artist": {
+        "name": "SZA"
+      },
+      "album": {
+        "title": "Ctrl"
+      }
+    },
+    {
+      "id": 3571747681,
+      "title": "Take Me Dancing (feat. SZA)",
+      "duration": 224,
+      "rank": 507327,
+      "artist": {
+        "name": "Doja Cat"
+      },
+      "album": {
+        "title": "Vie"
+      }
+    },
+    {
+      "id": 370426041,
+      "title": "The Weekend",
+      "duration": 272,
+      "rank": 590379,
+      "artist": {
+        "name": "SZA"
+      },
+      "album": {
+        "title": "Ctrl"
+      }
+    },
+    {
+      "id": 2055292047,
+      "title": "Low",
+      "duration": 181,
+      "rank": 658611,
+      "artist": {
+        "name": "SZA"
+      },
+      "album": {
+        "title": "SOS"
+      }
+    },
+    {
+      "id": 2055292147,
+      "title": "Nobody Gets Me",
+      "duration": 180,
+      "rank": 644145,
+      "artist": {
+        "name": "SZA"
+      },
+      "album": {
+        "title": "SOS"
+      }
+    },
+    {
+      "id": 1068098412,
+      "title": "Hit Different (feat. Ty Dolla $ign, The Neptunes \u0026 Pharrell Williams)",
+      "duration": 202,
+      "rank": 538057,
+      "artist": {
+        "name": "SZA"
+      },
+      "album": {
+        "title": "Hit Different (feat. Ty Dolla $ign, The Neptunes \u0026 Pharrell Williams)"
+      }
+    },
+    {
+      "id": 2055292057,
+      "title": "Love Language",
+      "duration": 183,
+      "rank": 538233,
+      "artist": {
+        "name": "SZA"
+      },
+      "album": {
+        "title": "SOS"
+      }
+    },
+    {
+      "id": 3747508602,
+      "title": "girl, get up.",
+      "duration": 191,
+      "rank": 570664,
+      "artist": {
+        "name": "Doechii"
+      },
+      "album": {
+        "title": "girl, get up."
+      }
+    },
+    {
+      "id": 1573079962,
+      "title": "I Hate U",
+      "duration": 174,
+      "rank": 485625,
+      "artist": {
+        "name": "SZA"
+      },
+      "album": {
+        "title": "I Hate U"
+      }
+    },
+    {
+      "id": 370426071,
+      "title": "Broken Clocks",
+      "duration": 231,
+      "rank": 566418,
+      "artist": {
+        "name": "SZA"
+      },
+      "album": {
+        "title": "Ctrl"
+      }
+    },
+    {
+      "id": 2055292077,
+      "title": "Used (feat. Don Toliver)",
+      "duration": 146,
+      "rank": 544286,
+      "artist": {
+        "name": "SZA"
+      },
+      "album": {
+        "title": "SOS"
+      }
+    },
+    {
+      "id": 370426101,
+      "title": "Normal Girl",
+      "duration": 253,
+      "rank": 564840,
+      "artist": {
+        "name": "SZA"
+      },
+      "album": {
+        "title": "Ctrl"
+      }
+    },
+    {
+      "id": 2237825177,
+      "title": "Kill Bill (feat. Doja Cat)",
+      "duration": 175,
+      "rank": 575329,
+      "artist": {
+        "name": "SZA"
+      },
+      "album": {
+        "title": "Kill Bill (feat. Doja Cat)"
+      }
+    },
+    {
+      "id": 3106586731,
+      "title": "gloria",
+      "duration": 288,
+      "rank": 582434,
+      "artist": {
+        "name": "Kendrick Lamar"
+      },
+      "album": {
+        "title": "GNX"
+      }
+    },
+    {
+      "id": 2055292207,
+      "title": "Open Arms (feat. Travis Scott)",
+      "duration": 239,
+      "rank": 725473,
+      "artist": {
+        "name": "SZA"
+      },
+      "album": {
+        "title": "SOS"
+      }
+    },
+    {
+      "id": 2454261345,
+      "title": "Snooze (Acoustic) (feat. Justin Bieber)",
+      "duration": 190,
+      "rank": 740543,
+      "artist": {
+        "name": "SZA"
+      },
+      "album": {
+        "title": "Snooze (Acoustic) (feat. Justin Bieber)"
+      }
+    },
+    {
+      "id": 1503648372,
+      "title": "fue mejor",
+      "duration": 230,
+      "rank": 625457,
+      "artist": {
+        "name": "Kali Uchis"
+      },
+      "album": {
+        "title": "fue mejor"
+      }
+    },
+    {
+      "id": 2055292127,
+      "title": "Ghost in the Machine (feat. Phoebe Bridgers)",
+      "duration": 218,
+      "rank": 506186,
+      "artist": {
+        "name": "SZA"
+      },
+      "album": {
+        "title": "SOS"
+      }
+    },
+    {
+      "id": 1543741742,
+      "title": "No Love",
+      "duration": 231,
+      "rank": 612189,
+      "artist": {
+        "name": "Summer Walker"
+      },
+      "album": {
+        "title": "Still Over It"
+      }
+    },
+    {
+      "id": 2700721162,
+      "title": "Never Lose Me (feat. SZA \u0026 Cardi B)",
+      "duration": 166,
+      "rank": 543973,
+      "artist": {
+        "name": "Flo Milli"
+      },
+      "album": {
+        "title": "Fine Ho, Stay"
+      }
+    },
+    {
+      "id": 1959441337,
+      "title": "Shirt",
+      "duration": 181,
+      "rank": 538607,
+      "artist": {
+        "name": "SZA"
+      },
+      "album": {
+        "title": "Shirt"
+      }
+    },
+    {
+      "id": 2055292067,
+      "title": "Blind",
+      "duration": 150,
+      "rank": 597454,
+      "artist": {
+        "name": "SZA"
+      },
+      "album": {
+        "title": "SOS"
+      }
+    },
+    {
+      "id": 370425991,
+      "title": "Supermodel",
+      "duration": 181,
+      "rank": 487432,
+      "artist": {
+        "name": "SZA"
+      },
+      "album": {
+        "title": "Ctrl"
+      }
+    },
+    {
+      "id": 370426011,
+      "title": "Doves In The Wind (feat. Kendrick Lamar)",
+      "duration": 266,
+      "rank": 488238,
+      "artist": {
+        "name": "SZA"
+      },
+      "album": {
+        "title": "Ctrl"
+      }
+    },
+    {
+      "id": 370426121,
+      "title": "20 Something",
+      "duration": 198,
+      "rank": 434862,
+      "artist": {
+        "name": "SZA"
+      },
+      "album": {
+        "title": "Ctrl"
+      }
+    },
+    {
+      "id": 3223113971,
+      "title": "Open Arms (just SZA)",
+      "duration": 216,
+      "rank": 521669,
+      "artist": {
+        "name": "SZA"
+      },
+      "album": {
+        "title": "SOS Deluxe: LANA"
+      }
+    },
+    {
+      "id": 370426061,
+      "title": "Garden (Say It Like Dat)",
+      "duration": 208,
+      "rank": 463950,
+      "artist": {
+        "name": "SZA"
+      },
+      "album": {
+        "title": "Ctrl"
+      }
+    },
+    {
+      "id": 3152680501,
+      "title": "Crybaby",
+      "duration": 242,
+      "rank": 533936,
+      "artist": {
+        "name": "SZA"
+      },
+      "album": {
+        "title": "SOS Deluxe: LANA"
+      }
+    },
+    {
+      "id": 2055292197,
+      "title": "Shirt",
+      "duration": 181,
+      "rank": 485277,
+      "artist": {
+        "name": "SZA"
+      },
+      "album": {
+        "title": "SOS"
+      }
+    },
+    {
+      "id": 370426031,
+      "title": "Prom",
+      "duration": 196,
+      "rank": 452876,
+      "artist": {
+        "name": "SZA"
+      },
+      "album": {
+        "title": "Ctrl"
+      }
+    },
+    {
+      "id": 3152680451,
+      "title": "BMF",
+      "duration": 181,
+      "rank": 532682,
+      "artist": {
+        "name": "SZA"
+      },
+      "album": {
+        "title": "SOS Deluxe: LANA"
+      }
+    },
+    {
+      "id": 2055292107,
+      "title": "Gone Girl",
+      "duration": 244,
+      "rank": 462394,
+      "artist": {
+        "name": "SZA"
+      },
+      "album": {
+        "title": "SOS"
+      }
+    },
+    {
+      "id": 3990948881,
+      "title": "BOY IN RED",
+      "duration": 189,
+      "rank": 414234,
+      "artist": {
+        "name": "Isaiah Rashad"
+      },
+      "album": {
+        "title": "IT'S BEEN AWFUL"
+      }
+    },
+    {
+      "id": 667570632,
+      "title": "Power is Power",
+      "duration": 211,
+      "rank": 647885,
+      "artist": {
+        "name": "The Weeknd"
+      },
+      "album": {
+        "title": "Power is Power"
+      }
+    },
+    {
+      "id": 2055292017,
+      "title": "SOS",
+      "duration": 117,
+      "rank": 430078,
+      "artist": {
+        "name": "SZA"
+      },
+      "album": {
+        "title": "SOS"
+      }
+    },
+    {
+      "id": 440224672,
+      "title": "The Weekend (Funk Wav Remix)",
+      "duration": 171,
+      "rank": 584179,
+      "artist": {
+        "name": "SZA"
+      },
+      "album": {
+        "title": "The Weekend (Funk Wav Remix)"
+      }
+    },
+    {
+      "id": 370426111,
+      "title": "Pretty Little Birds (feat. Isaiah Rashad)",
+      "duration": 245,
+      "rank": 443828,
+      "artist": {
+        "name": "SZA"
+      },
+      "album": {
+        "title": "Ctrl"
+      }
+    },
+    {
+      "id": 1782698127,
+      "title": "2AM",
+      "duration": 242,
+      "rank": 456969,
+      "artist": {
+        "name": "SZA"
+      },
+      "album": {
+        "title": "Ctrl (Deluxe)"
+      }
+    },
+    {
+      "id": 370426021,
+      "title": "Drew Barrymore",
+      "duration": 231,
+      "rank": 579543,
+      "artist": {
+        "name": "SZA"
+      },
+      "album": {
+        "title": "Ctrl"
+      }
+    },
+    {
+      "id": 3223113961,
+      "title": "Take You Down",
+      "duration": 160,
+      "rank": 393734,
+      "artist": {
+        "name": "SZA"
+      },
+      "album": {
+        "title": "SOS Deluxe: LANA"
+      }
+    }
+  ]
+}

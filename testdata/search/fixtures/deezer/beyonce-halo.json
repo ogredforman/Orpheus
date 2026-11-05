@@ -17,7 +17,7 @@
       "id": 15593283,
       "title": "Halo (Radio Edit)",
       "duration": 224,
-      "rank": 189217,
+      "rank": 281125,
       "isrc": "USSM10806020",
       "artist": {
         "name": "Beyoncé"
@@ -30,7 +30,7 @@
       "id": 127031771,
       "title": "Halo (Acoustic)",
       "duration": 198,
-      "rank": 399637,
+      "rank": 401224,
       "isrc": "GBDMT1600160",
       "artist": {
         "name": "Madilyn Bailey"
@@ -43,8 +43,21 @@
       "id": 15593284,
       "title": "Halo (Dave Audé Club Remix)",
       "duration": 534,
-      "rank": 83130,
+      "rank": 50667,
       "isrc": "USSM10900874",
+      "artist": {
+        "name": "Beyoncé"
+      },
+      "album": {
+        "title": "Halo - Single \u0026 Remixes"
+      }
+    },
+    {
+      "id": 15593287,
+      "title": "Halo (Lost Daze Club Remix)",
+      "duration": 482,
+      "rank": 21223,
+      "isrc": "USSM10900877",
       "artist": {
         "name": "Beyoncé"
       },
@@ -56,7 +69,7 @@
       "id": 15593285,
       "title": "Halo (Gomi Club Remix)",
       "duration": 537,
-      "rank": 32878,
+      "rank": 2760,
       "isrc": "USSM10900875",
       "artist": {
         "name": "Beyoncé"
@@ -66,16 +79,16 @@
       }
     },
     {
-      "id": 1842063477,
-      "title": "ALIEN SUPERSTAR",
-      "duration": 215,
-      "rank": 852075,
-      "isrc": "USSM12206231",
+      "id": 15593286,
+      "title": "Halo (Karmatronic Club Remix)",
+      "duration": 433,
+      "rank": 22391,
+      "isrc": "USSM10900876",
       "artist": {
         "name": "Beyoncé"
       },
       "album": {
-        "title": "RENAISSANCE"
+        "title": "Halo - Single \u0026 Remixes"
       }
     },
     {
@@ -92,6 +105,32 @@
       }
     },
     {
+      "id": 90408871,
+      "title": "Haunted",
+      "duration": 369,
+      "rank": 782631,
+      "isrc": "USSM11307799",
+      "artist": {
+        "name": "Beyoncé"
+      },
+      "album": {
+        "title": "BEYONCÉ [Platinum Edition]"
+      }
+    },
+    {
+      "id": 2485113,
+      "title": "Ave Maria",
+      "duration": 222,
+      "rank": 727507,
+      "isrc": "USSM10804728",
+      "artist": {
+        "name": "Beyoncé"
+      },
+      "album": {
+        "title": "I AM...SASHA FIERCE"
+      }
+    },
+    {
       "id": 715555812,
       "title": "ALREADY",
       "duration": 222,
@@ -102,32 +141,6 @@
       },
       "album": {
         "title": "The Lion King: The Gift"
-      }
-    },
-    {
-      "id": 2485113,
-      "title": "Ave Maria",
-      "duration": 222,
-      "rank": 615131,
-      "isrc": "USSM10804728",
-      "artist": {
-        "name": "Beyoncé"
-      },
-      "album": {
-        "title": "I AM...SASHA FIERCE"
-      }
-    },
-    {
-      "id": 90533149,
-      "title": "Young Forever",
-      "duration": 253,
-      "rank": 645949,
-      "isrc": "USJZ10900041",
-      "artist": {
-        "name": "JAŸ-Z"
-      },
-      "album": {
-        "title": "The Blueprint 3"
       }
     },
     {
@@ -157,10 +170,23 @@
       }
     },
     {
+      "id": 90408875,
+      "title": "Blow",
+      "duration": 309,
+      "rank": 451087,
+      "isrc": "USSM11307801",
+      "artist": {
+        "name": "Beyoncé"
+      },
+      "album": {
+        "title": "BEYONCÉ [Platinum Edition]"
+      }
+    },
+    {
       "id": 90408881,
       "title": "Jealous",
       "duration": 184,
-      "rank": 461631,
+      "rank": 418521,
       "isrc": "USSM11307804",
       "artist": {
         "name": "Beyoncé"
@@ -183,19 +209,6 @@
       }
     },
     {
-      "id": 90408871,
-      "title": "Haunted",
-      "duration": 369,
-      "rank": 766113,
-      "isrc": "USSM11307799",
-      "artist": {
-        "name": "Beyoncé"
-      },
-      "album": {
-        "title": "BEYONCÉ [Platinum Edition]"
-      }
-    },
-    {
       "id": 669486722,
       "title": "All Night",
       "duration": 322,
@@ -206,6 +219,19 @@
       },
       "album": {
         "title": "Lemonade"
+      }
+    },
+    {
+      "id": 1842063477,
+      "title": "ALIEN SUPERSTAR",
+      "duration": 215,
+      "rank": 771744,
+      "isrc": "USSM12206231",
+      "artist": {
+        "name": "Beyoncé"
+      },
+      "album": {
+        "title": "RENAISSANCE"
       }
     },
     {
@@ -222,19 +248,6 @@
       }
     },
     {
-      "id": 124343500,
-      "title": "Halo (Piano Version) [Originally Performed by Beyoncé]",
-      "duration": 261,
-      "rank": 117783,
-      "isrc": "USE831560515",
-      "artist": {
-        "name": "Piano Learning Tracks"
-      },
-      "album": {
-        "title": "Halo (Piano Version) [Originally Performed by Beyoncé]"
-      }
-    },
-    {
       "id": 669486682,
       "title": "Love Drought",
       "duration": 237,
@@ -248,29 +261,16 @@
       }
     },
     {
-      "id": 68923625,
-      "title": "Halo (In the Style of Beyonce) [Karaoke Instrumental Version]",
-      "duration": 263,
-      "rank": 100395,
-      "isrc": "QMFME1338342",
+      "id": 124343500,
+      "title": "Halo (Piano Version) [Originally Performed by Beyoncé]",
+      "duration": 261,
+      "rank": 117783,
+      "isrc": "USE831560515",
       "artist": {
-        "name": "All Hits Gold"
+        "name": "Piano Learning Tracks"
       },
       "album": {
-        "title": "Pop Instrumentals: Noughties Classics, Vol. 24"
-      }
-    },
-    {
-      "id": 73428519,
-      "title": "Halo (Originally Performed By Beyoncé) (Karaoke Version)",
-      "duration": 265,
-      "rank": 68637,
-      "isrc": "QMBZ91306336",
-      "artist": {
-        "name": "The Backing Tracks "
-      },
-      "album": {
-        "title": "Beyoncé Songs for Solo Singers (Karaoke)"
+        "title": "Halo (Piano Version) [Originally Performed by Beyoncé]"
       }
     },
     {
@@ -284,6 +284,19 @@
       },
       "album": {
         "title": "Lemonade"
+      }
+    },
+    {
+      "id": 73428519,
+      "title": "Halo (Originally Performed By Beyoncé) (Karaoke Version)",
+      "duration": 265,
+      "rank": 68637,
+      "isrc": "QMBZ91306336",
+      "artist": {
+        "name": "The Backing Tracks "
+      },
+      "album": {
+        "title": "Beyoncé Songs for Solo Singers (Karaoke)"
       }
     },
     {
@@ -310,19 +323,6 @@
       },
       "album": {
         "title": "Halo (Beyoncé Cover)"
-      }
-    },
-    {
-      "id": 4326127,
-      "title": "Halo (as made famous by Beyonce)",
-      "duration": 251,
-      "rank": 37243,
-      "isrc": "USA560966056",
-      "artist": {
-        "name": "Sweet Sixteen Girls"
-      },
-      "album": {
-        "title": "Sweet Sixteen Party"
       }
     }
   ]

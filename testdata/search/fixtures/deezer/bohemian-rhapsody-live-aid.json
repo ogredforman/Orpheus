@@ -14,11 +14,11 @@
       }
     },
     {
-      "id": 4091936801,
-      "title": "Hammer To Fall (Live Aid)",
-      "duration": 244,
-      "rank": 505736,
-      "isrc": "GBUM71805984",
+      "id": 4091936671,
+      "title": "Bohemian Rhapsody",
+      "duration": 354,
+      "rank": 715777,
+      "isrc": "GBUM71029604",
       "artist": {
         "name": "Queen"
       },
@@ -40,11 +40,193 @@
       }
     },
     {
+      "id": 4091936801,
+      "title": "Hammer To Fall (Live Aid)",
+      "duration": 244,
+      "rank": 505736,
+      "isrc": "GBUM71805984",
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Bohemian Rhapsody (The Original Soundtrack)"
+      }
+    },
+    {
       "id": 4091936791,
       "title": "Ay-Oh (Live Aid)",
       "duration": 41,
       "rank": 462096,
       "isrc": "GBUM71805981",
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Bohemian Rhapsody (The Original Soundtrack)"
+      }
+    },
+    {
+      "id": 4091936641,
+      "title": "Killer Queen",
+      "duration": 182,
+      "rank": 828086,
+      "isrc": "GBUM71029606",
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Bohemian Rhapsody (The Original Soundtrack)"
+      }
+    },
+    {
+      "id": 4091936591,
+      "title": "20th Century Fox Fanfare",
+      "duration": 25,
+      "rank": 166052,
+      "isrc": "GBUM71805969",
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Bohemian Rhapsody (The Original Soundtrack)"
+      }
+    },
+    {
+      "id": 4091936631,
+      "title": "Keep Yourself Alive (Live At The Rainbow, London / March 1974)",
+      "duration": 236,
+      "rank": 506758,
+      "isrc": "GBUM71805972",
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Bohemian Rhapsody (The Original Soundtrack)"
+      }
+    },
+    {
+      "id": 4091936651,
+      "title": "Fat Bottomed Girls (Live In Paris, France, 27 February 1979)",
+      "duration": 278,
+      "rank": 493925,
+      "isrc": "GBUM71805973",
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Bohemian Rhapsody (The Original Soundtrack)"
+      }
+    },
+    {
+      "id": 4091936681,
+      "title": "Now I'm Here (Live At The Hammersmith Odeon, London / 1975)",
+      "duration": 266,
+      "rank": 454404,
+      "isrc": "GBUM71805974",
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Bohemian Rhapsody (The Original Soundtrack)"
+      }
+    },
+    {
+      "id": 4091936611,
+      "title": "Somebody To Love",
+      "duration": 298,
+      "rank": 832516,
+      "isrc": "GBUM71029613",
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Bohemian Rhapsody (The Original Soundtrack)"
+      }
+    },
+    {
+      "id": 4091936741,
+      "title": "I Want To Break Free",
+      "duration": 223,
+      "rank": 734051,
+      "isrc": "GBUM71805978",
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Bohemian Rhapsody (The Original Soundtrack)"
+      }
+    },
+    {
+      "id": 4091936761,
+      "title": "Who Wants to Live Forever",
+      "duration": 316,
+      "rank": 738109,
+      "isrc": "GBUM71106193",
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Bohemian Rhapsody (The Original Soundtrack)"
+      }
+    },
+    {
+      "id": 4091936841,
+      "title": "The Show Must Go On",
+      "duration": 271,
+      "rank": 714934,
+      "isrc": "GBUM71106221",
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Bohemian Rhapsody (The Original Soundtrack)"
+      }
+    },
+    {
+      "id": 4091936831,
+      "title": "Don't Stop Me Now (...Revisited)",
+      "duration": 218,
+      "rank": 705197,
+      "isrc": "GBUM71805977",
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Bohemian Rhapsody (The Original Soundtrack)"
+      }
+    },
+    {
+      "id": 4091936691,
+      "title": "Crazy Little Thing Called Love",
+      "duration": 164,
+      "rank": 769459,
+      "isrc": "GBUM71029612",
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Bohemian Rhapsody (The Original Soundtrack)"
+      }
+    },
+    {
+      "id": 4091936701,
+      "title": "Love Of My Life (Live At Rock In Rio Festival, 18 January 1985)",
+      "duration": 269,
+      "rank": 583741,
+      "isrc": "GBUM71805975",
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Bohemian Rhapsody (The Original Soundtrack)"
+      }
+    },
+    {
+      "id": 4091936721,
+      "title": "Another One Bites The Dust",
+      "duration": 217,
+      "rank": 577322,
+      "isrc": "GBUM71029605",
       "artist": {
         "name": "Queen"
       },
@@ -66,6 +248,19 @@
       }
     },
     {
+      "id": 4091936811,
+      "title": "We Are The Champions (Live Aid)",
+      "duration": 237,
+      "rank": 601210,
+      "isrc": "GBUM71805985",
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Bohemian Rhapsody (The Original Soundtrack)"
+      }
+    },
+    {
       "id": 3343921431,
       "title": "Bohemian Rhapsody (From \"Just For One Day - The Live Aid Musical\")",
       "duration": 208,
@@ -79,11 +274,24 @@
       }
     },
     {
-      "id": 4091936811,
-      "title": "We Are The Champions (Live Aid)",
-      "duration": 237,
-      "rank": 601210,
-      "isrc": "GBUM71805985",
+      "id": 4091936711,
+      "title": "We Will Rock You (Movie Mix)",
+      "duration": 129,
+      "rank": 721092,
+      "isrc": "GBUM71805976",
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Bohemian Rhapsody (The Original Soundtrack)"
+      }
+    },
+    {
+      "id": 4091936751,
+      "title": "Under Pressure (feat. David Bowie)",
+      "duration": 247,
+      "rank": 601294,
+      "isrc": "GBUM71029622",
       "artist": {
         "name": "Queen"
       },
@@ -115,123 +323,6 @@
       },
       "album": {
         "title": "Bohemian Rhapsody (Live)"
-      }
-    },
-    {
-      "id": 519061952,
-      "title": "Bohemian Rhapsody (Live)",
-      "duration": 395,
-      "rank": 131514,
-      "isrc": "QZDA51851478",
-      "artist": {
-        "name": "Miguel Montalban"
-      },
-      "album": {
-        "title": "Live and Loud Vienna"
-      }
-    },
-    {
-      "id": 3294788691,
-      "title": "Bohemian Rhapsody (Live)",
-      "duration": 396,
-      "rank": 58906,
-      "isrc": "USDY42527512",
-      "artist": {
-        "name": "God Save the Queen"
-      },
-      "album": {
-        "title": "Live at Luna Park Stadium"
-      }
-    },
-    {
-      "id": 3297452771,
-      "title": "Bohemian Rhapsody (Live)",
-      "duration": 384,
-      "rank": 54991,
-      "isrc": "FR9W12368222",
-      "artist": {
-        "name": "Idle Fingers"
-      },
-      "album": {
-        "title": "Bohemian Rhapsody (Live)"
-      }
-    },
-    {
-      "id": 2875414392,
-      "title": "Bohemian Rhapsody (Live at Wembley 1986 Arrangement) (Karaoke Version Originally Performed by Queen)",
-      "duration": 323,
-      "rank": 120664,
-      "isrc": "AUXN22475345",
-      "artist": {
-        "name": "Singer's Best"
-      },
-      "album": {
-        "title": "Karaoke Version - A Tribute to Queen"
-      }
-    },
-    {
-      "id": 1800903157,
-      "title": "Bohemian Rhapsody (Live Aid)",
-      "duration": 136,
-      "rank": 25553,
-      "isrc": "FR3Z81901470",
-      "artist": {
-        "name": "Heaven is Shining"
-      },
-      "album": {
-        "title": "Bohemian Rhapsody"
-      }
-    },
-    {
-      "id": 1800903267,
-      "title": "Hammer to Fall (Live Aid)",
-      "duration": 250,
-      "rank": 2891,
-      "isrc": "FR3Z81904257",
-      "artist": {
-        "name": "Heaven is Shining"
-      },
-      "album": {
-        "title": "Bohemian Rhapsody"
-      }
-    },
-    {
-      "id": 1800903197,
-      "title": "Crazy Little Thing Called Love (Live Aid)",
-      "duration": 215,
-      "rank": 15312,
-      "isrc": "FR3Z81905102",
-      "artist": {
-        "name": "Heaven is Shining"
-      },
-      "album": {
-        "title": "Bohemian Rhapsody"
-      }
-    },
-    {
-      "id": 2869378702,
-      "title": "Bohemian Rhapsody / Radio Ga Ga (Live Aid Version) (Karaoke Version Originally Performed by Queen)",
-      "duration": 374,
-      "rank": 18226,
-      "isrc": "AUXN22468091",
-      "artist": {
-        "name": "Singer's Best"
-      },
-      "album": {
-        "title": "Bohemian Rhapsody / Radio Ga Ga (Live Aid Version) (Karaoke Version Originally Performed by Queen)"
-      }
-    },
-    {
-      "id": 4145228382,
-      "title": "Bohemian Rhapsody (Live Aid) (By Queen) (Melody Karaoke Version)",
-      "duration": 140,
-      "rank": 100000,
-      "isrc": "KSB012311995",
-      "artist": {
-        "name": "ZZang KARAOKE"
-      },
-      "album": {
-        "title": "ZZang KARAOKE 2024 Old POP Vol.52"
       }
     }
   ]

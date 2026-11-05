@@ -56,7 +56,7 @@
       "id": 4091818831,
       "title": "Don't Stop Believin'",
       "duration": 184,
-      "rank": 459294,
+      "rank": 415384,
       "isrc": "QZZ7T2657161",
       "artist": {
         "name": "Josh Fawaz"
@@ -79,19 +79,6 @@
       }
     },
     {
-      "id": 3015242241,
-      "title": "Don't Stop Believin'",
-      "duration": 232,
-      "rank": 412213,
-      "isrc": "NL8RL2437811",
-      "artist": {
-        "name": "Acoustix"
-      },
-      "album": {
-        "title": "Rock Classics"
-      }
-    },
-    {
       "id": 1034604342,
       "title": "Don't Stop Believin' (Acoustic)",
       "duration": 215,
@@ -102,45 +89,6 @@
       },
       "album": {
         "title": "Don't Stop Believin' (Acoustic)"
-      }
-    },
-    {
-      "id": 1730389227,
-      "title": "Don't Stop Believin'",
-      "duration": 287,
-      "rank": 372297,
-      "isrc": "SEBGA2200797",
-      "artist": {
-        "name": "Changes"
-      },
-      "album": {
-        "title": "Don't Stop Believin'"
-      }
-    },
-    {
-      "id": 3267005571,
-      "title": "Don't Stop Believin'",
-      "duration": 166,
-      "rank": 362164,
-      "isrc": "QZHNA2524822",
-      "artist": {
-        "name": "Nora Van Elken"
-      },
-      "album": {
-        "title": "Don't Stop Believin'"
-      }
-    },
-    {
-      "id": 2823698672,
-      "title": "Don't Stop Believin' (Felix Harrer Remix)",
-      "duration": 207,
-      "rank": 340562,
-      "isrc": "DEWM92200910",
-      "artist": {
-        "name": "R.I.O."
-      },
-      "album": {
-        "title": "Don't Stop Believin' (Felix Harrer Remix)"
       }
     },
     {
@@ -170,6 +118,58 @@
       }
     },
     {
+      "id": 3015242241,
+      "title": "Don't Stop Believin'",
+      "duration": 232,
+      "rank": 373351,
+      "isrc": "NL8RL2437811",
+      "artist": {
+        "name": "Acoustix"
+      },
+      "album": {
+        "title": "Rock Classics"
+      }
+    },
+    {
+      "id": 1730389227,
+      "title": "Don't Stop Believin'",
+      "duration": 287,
+      "rank": 372297,
+      "isrc": "SEBGA2200797",
+      "artist": {
+        "name": "Changes"
+      },
+      "album": {
+        "title": "Don't Stop Believin'"
+      }
+    },
+    {
+      "id": 2823698672,
+      "title": "Don't Stop Believin' (Felix Harrer Remix)",
+      "duration": 207,
+      "rank": 343139,
+      "isrc": "DEWM92200910",
+      "artist": {
+        "name": "R.I.O."
+      },
+      "album": {
+        "title": "Don't Stop Believin' (Felix Harrer Remix)"
+      }
+    },
+    {
+      "id": 3267005571,
+      "title": "Don't Stop Believin'",
+      "duration": 166,
+      "rank": 362164,
+      "isrc": "QZHNA2524822",
+      "artist": {
+        "name": "Nora Van Elken"
+      },
+      "album": {
+        "title": "Don't Stop Believin'"
+      }
+    },
+    {
       "id": 1013918,
       "title": "Don't Stop Believin' (Live at The Summit, Houston, Texas, November 5, 1981)",
       "duration": 250,
@@ -180,19 +180,6 @@
       },
       "album": {
         "title": "Greatest Hits Live"
-      }
-    },
-    {
-      "id": 3962997271,
-      "title": "Don't Stop Believin'",
-      "duration": 209,
-      "rank": 340795,
-      "isrc": "GBMA22595455",
-      "artist": {
-        "name": "The Whiskey Brothers"
-      },
-      "album": {
-        "title": "On My Way"
       }
     },
     {
@@ -212,13 +199,26 @@
       "id": 3697441172,
       "title": "Don't Stop Believin'",
       "duration": 165,
-      "rank": 355020,
+      "rank": 296663,
       "isrc": "DEUM72510790",
       "artist": {
         "name": "LIZOT"
       },
       "album": {
         "title": "Don't Stop Believin'"
+      }
+    },
+    {
+      "id": 3962997271,
+      "title": "Don't Stop Believin'",
+      "duration": 209,
+      "rank": 340795,
+      "isrc": "GBMA22595455",
+      "artist": {
+        "name": "The Whiskey Brothers"
+      },
+      "album": {
+        "title": "On My Way"
       }
     },
     {
@@ -235,49 +235,10 @@
       }
     },
     {
-      "id": 1818529937,
-      "title": "Don't Stop Believin' (Cover of Journey)",
-      "duration": 232,
-      "rank": 377248,
-      "isrc": "USQX90900224",
-      "artist": {
-        "name": "Glee Cast"
-      },
-      "album": {
-        "title": "Glee LGBTQIA+ Pride"
-      }
-    },
-    {
-      "id": 2827256042,
-      "title": "Don't Stop Believin'",
-      "duration": 131,
-      "rank": 318104,
-      "isrc": "ATB152400167",
-      "artist": {
-        "name": "Flip Capella"
-      },
-      "album": {
-        "title": "Don't Stop Believin'"
-      }
-    },
-    {
-      "id": 3141174561,
-      "title": "Don't Stop Believin'",
-      "duration": 148,
-      "rank": 283296,
-      "isrc": "GXF972488467",
-      "artist": {
-        "name": "Lone Tusker"
-      },
-      "album": {
-        "title": "Don't Stop Believin'"
-      }
-    },
-    {
       "id": 3670943192,
       "title": "Don't Stop Believin' (feat. Jolie)",
       "duration": 211,
-      "rank": 295212,
+      "rank": 255654,
       "isrc": "BEI662025006",
       "artist": {
         "name": "Black Domino"
@@ -287,13 +248,26 @@
       }
     },
     {
-      "id": 3624348562,
+      "id": 2827256042,
       "title": "Don't Stop Believin'",
-      "duration": 216,
-      "rank": 273970,
-      "isrc": "QT6622590169",
+      "duration": 131,
+      "rank": 278678,
+      "isrc": "ATB152400167",
       "artist": {
-        "name": "Music Travel Love"
+        "name": "Flip Capella"
+      },
+      "album": {
+        "title": "Don't Stop Believin'"
+      }
+    },
+    {
+      "id": 831712552,
+      "title": "Don't Stop Believin'",
+      "duration": 175,
+      "rank": 261916,
+      "isrc": "SEBGA1902652",
+      "artist": {
+        "name": "Leontine"
       },
       "album": {
         "title": "Don't Stop Believin'"
@@ -313,13 +287,39 @@
       }
     },
     {
-      "id": 1178253202,
+      "id": 3624348562,
       "title": "Don't Stop Believin'",
-      "duration": 243,
-      "rank": 245063,
-      "isrc": "QZHN52088491",
+      "duration": 216,
+      "rank": 273970,
+      "isrc": "QT6622590169",
       "artist": {
-        "name": "Scott Bradlee's Postmodern Jukebox"
+        "name": "Music Travel Love"
+      },
+      "album": {
+        "title": "Don't Stop Believin'"
+      }
+    },
+    {
+      "id": 3199384091,
+      "title": "Don't Stop Believin'",
+      "duration": 220,
+      "rank": 245554,
+      "isrc": "NL8RL2502471",
+      "artist": {
+        "name": "Acoustix"
+      },
+      "album": {
+        "title": "Party Time"
+      }
+    },
+    {
+      "id": 3141174561,
+      "title": "Don't Stop Believin'",
+      "duration": 148,
+      "rank": 242160,
+      "isrc": "GXF972488467",
+      "artist": {
+        "name": "Lone Tusker"
       },
       "album": {
         "title": "Don't Stop Believin'"

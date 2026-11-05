@@ -82,7 +82,7 @@
       "id": 73485610,
       "title": "Hotel California (Live at the Millennium Concert, Staples Center, Los Angeles, CA, 12/31/1999; 2013 Remaster)",
       "duration": 416,
-      "rank": 259246,
+      "rank": 211313,
       "isrc": "USEE11300799",
       "artist": {
         "name": "Eagles"
@@ -92,16 +92,42 @@
       }
     },
     {
+      "id": 1013158352,
+      "title": "HOTEL CALIFORNIA (加州旅館)",
+      "duration": 313,
+      "rank": 176409,
+      "isrc": "FR96X2041281",
+      "artist": {
+        "name": "Eagles"
+      },
+      "album": {
+        "title": "白羽毛の戀 (ONE) (The Best Of Forever Love)"
+      }
+    },
+    {
       "id": 63186811,
       "title": "Hotel California (Eagles - Instrumental)",
       "duration": 311,
-      "rank": 118596,
+      "rank": 86396,
       "isrc": "TCAAS1035201",
       "artist": {
         "name": "Michael Marc"
       },
       "album": {
         "title": "Popular Romantic Hits on Spanish Acoustic Guitar, Vol. 2"
+      }
+    },
+    {
+      "id": 852810882,
+      "title": "Hotel California (Eagles)",
+      "duration": 404,
+      "rank": 63559,
+      "isrc": "ES18B2002651",
+      "artist": {
+        "name": "Asunción Blues"
+      },
+      "album": {
+        "title": "Recordando Las Mejores Músicas Retro CD 2"
       }
     },
     {
@@ -118,32 +144,6 @@
       }
     },
     {
-      "id": 1013158352,
-      "title": "HOTEL CALIFORNIA (加州旅館)",
-      "duration": 313,
-      "rank": 105474,
-      "isrc": "FR96X2041281",
-      "artist": {
-        "name": "Eagles"
-      },
-      "album": {
-        "title": "白羽毛の戀 (ONE) (The Best Of Forever Love)"
-      }
-    },
-    {
-      "id": 852810882,
-      "title": "Hotel California (Eagles)",
-      "duration": 404,
-      "rank": 32368,
-      "isrc": "ES18B2002651",
-      "artist": {
-        "name": "Asunción Blues"
-      },
-      "album": {
-        "title": "Recordando Las Mejores Músicas Retro CD 2"
-      }
-    },
-    {
       "id": 11542007,
       "title": "Hotel California (Originally By Eagles)",
       "duration": 316,
@@ -157,63 +157,11 @@
       }
     },
     {
-      "id": 68097790,
-      "title": "Wasted Time (2013 Remaster)",
-      "duration": 296,
-      "rank": 419573,
-      "isrc": "USEE11300356",
-      "artist": {
-        "name": "Eagles"
-      },
-      "album": {
-        "title": "Hotel California (2013 Remaster)"
-      }
-    },
-    {
-      "id": 68097791,
-      "title": "Wasted Time (Reprise) (2013 Remaster)",
-      "duration": 83,
-      "rank": 361149,
-      "isrc": "USEE11300357",
-      "artist": {
-        "name": "Eagles"
-      },
-      "album": {
-        "title": "Hotel California (2013 Remaster)"
-      }
-    },
-    {
       "id": 68097793,
       "title": "Pretty Maids All in a Row (2013 Remaster)",
       "duration": 239,
       "rank": 452635,
       "isrc": "USEE11300359",
-      "artist": {
-        "name": "Eagles"
-      },
-      "album": {
-        "title": "Hotel California (2013 Remaster)"
-      }
-    },
-    {
-      "id": 68097795,
-      "title": "The Last Resort (2013 Remaster)",
-      "duration": 444,
-      "rank": 402217,
-      "isrc": "USEE11300361",
-      "artist": {
-        "name": "Eagles"
-      },
-      "album": {
-        "title": "Hotel California (2013 Remaster)"
-      }
-    },
-    {
-      "id": 68097792,
-      "title": "Victim of Love (2013 Remaster)",
-      "duration": 250,
-      "rank": 382391,
-      "isrc": "USEE11300358",
       "artist": {
         "name": "Eagles"
       },
@@ -235,11 +183,11 @@
       }
     },
     {
-      "id": 68097794,
-      "title": "Try and Love Again (2013 Remaster)",
-      "duration": 311,
-      "rank": 512896,
-      "isrc": "USEE11300360",
+      "id": 68097791,
+      "title": "Wasted Time (Reprise) (2013 Remaster)",
+      "duration": 83,
+      "rank": 325697,
+      "isrc": "USEE11300357",
       "artist": {
         "name": "Eagles"
       },
@@ -248,23 +196,36 @@
       }
     },
     {
-      "id": 426703792,
-      "title": "New Kid in Town",
-      "duration": 292,
-      "rank": 365587,
-      "isrc": "USRH11703172",
+      "id": 68097795,
+      "title": "The Last Resort (2013 Remaster)",
+      "duration": 444,
+      "rank": 402217,
+      "isrc": "USEE11300361",
       "artist": {
         "name": "Eagles"
       },
       "album": {
-        "title": "Hotel California (40th Anniversary Expanded Edition)"
+        "title": "Hotel California (2013 Remaster)"
+      }
+    },
+    {
+      "id": 68097790,
+      "title": "Wasted Time (2013 Remaster)",
+      "duration": 296,
+      "rank": 419573,
+      "isrc": "USEE11300356",
+      "artist": {
+        "name": "Eagles"
+      },
+      "album": {
+        "title": "Hotel California (2013 Remaster)"
       }
     },
     {
       "id": 4437172,
       "title": "Hotel California (as made famous by The Eagles)",
       "duration": 302,
-      "rank": 109754,
+      "rank": 73857,
       "isrc": "USA560930155",
       "artist": {
         "name": "The Soaring Eagle Players"
@@ -287,16 +248,16 @@
       }
     },
     {
-      "id": 426703862,
-      "title": "Already Gone (Live at The Forum, Los Angeles, CA, 10/20-22/1976)",
-      "duration": 315,
-      "rank": 286767,
-      "isrc": "USRH11703162",
+      "id": 68097792,
+      "title": "Victim of Love (2013 Remaster)",
+      "duration": 250,
+      "rank": 382391,
+      "isrc": "USEE11300358",
       "artist": {
         "name": "Eagles"
       },
       "album": {
-        "title": "Hotel California (40th Anniversary Expanded Edition)"
+        "title": "Hotel California (2013 Remaster)"
       }
     },
     {
@@ -323,6 +284,45 @@
       },
       "album": {
         "title": "Hotel California (Karaoke Version Originally Performed by The Eagles)"
+      }
+    },
+    {
+      "id": 5891236,
+      "title": "Hotel California (Minus Guitar Solos) [In The Style Of 'The Eagles']",
+      "duration": 405,
+      "rank": 19471,
+      "isrc": "USQY50931985",
+      "artist": {
+        "name": "Backing Tracks For Guitarists"
+      },
+      "album": {
+        "title": "Backing Tracks For Guitarists - Volume 18"
+      }
+    },
+    {
+      "id": 68097794,
+      "title": "Try and Love Again (2013 Remaster)",
+      "duration": 311,
+      "rank": 482430,
+      "isrc": "USEE11300360",
+      "artist": {
+        "name": "Eagles"
+      },
+      "album": {
+        "title": "Hotel California (2013 Remaster)"
+      }
+    },
+    {
+      "id": 3746776752,
+      "title": "Hotel California (The Eagles) [Metal Cover]",
+      "duration": 295,
+      "rank": 1995,
+      "isrc": "QT6672518433",
+      "artist": {
+        "name": "Mayhem Munim"
+      },
+      "album": {
+        "title": "Covers and Oddities"
       }
     }
   ]

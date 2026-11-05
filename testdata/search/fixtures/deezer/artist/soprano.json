@@ -1,0 +1,604 @@
+{
+  "data": [
+    {
+      "id": 576822232,
+      "title": "Fresh Prince (feat. Uncle Phil)",
+      "duration": 199,
+      "rank": 756898,
+      "artist": {
+        "name": "Soprano"
+      },
+      "album": {
+        "title": "Cosmopolitanie (Deluxe Edition)"
+      }
+    },
+    {
+      "id": 581222452,
+      "title": "Le coach (feat. Vincenzo)",
+      "duration": 200,
+      "rank": 824201,
+      "artist": {
+        "name": "Soprano"
+      },
+      "album": {
+        "title": "Phoenix"
+      }
+    },
+    {
+      "id": 4051076881,
+      "title": "DJ",
+      "duration": 189,
+      "rank": 804269,
+      "artist": {
+        "name": "Soprano"
+      },
+      "album": {
+        "title": "DJ"
+      }
+    },
+    {
+      "id": 576857882,
+      "title": "En feu",
+      "duration": 205,
+      "rank": 878488,
+      "artist": {
+        "name": "Soprano"
+      },
+      "album": {
+        "title": "L'Everest (Deluxe Edition)"
+      }
+    },
+    {
+      "id": 4336507602,
+      "title": "HIBERNATUS",
+      "duration": 158,
+      "rank": 784942,
+      "artist": {
+        "name": "Soprano"
+      },
+      "album": {
+        "title": "HIBERNATUS"
+      }
+    },
+    {
+      "id": 576857922,
+      "title": "Roule",
+      "duration": 238,
+      "rank": 835680,
+      "artist": {
+        "name": "Soprano"
+      },
+      "album": {
+        "title": "L'Everest (Deluxe Edition)"
+      }
+    },
+    {
+      "id": 770294422,
+      "title": "À nos héros du quotidien",
+      "duration": 233,
+      "rank": 782394,
+      "artist": {
+        "name": "Soprano"
+      },
+      "album": {
+        "title": "Phoenix"
+      }
+    },
+    {
+      "id": 576822222,
+      "title": "Clown",
+      "duration": 270,
+      "rank": 801597,
+      "artist": {
+        "name": "Soprano"
+      },
+      "album": {
+        "title": "Cosmopolitanie (Deluxe Edition)"
+      }
+    },
+    {
+      "id": 2389689195,
+      "title": "Je suis fou",
+      "duration": 226,
+      "rank": 853463,
+      "artist": {
+        "name": "Vianney"
+      },
+      "album": {
+        "title": "à 2 à 3"
+      }
+    },
+    {
+      "id": 576822202,
+      "title": "Cosmo",
+      "duration": 183,
+      "rank": 904313,
+      "artist": {
+        "name": "Soprano"
+      },
+      "album": {
+        "title": "Cosmopolitanie (Deluxe Edition)"
+      }
+    },
+    {
+      "id": 136806224,
+      "title": "No Me Mires Más",
+      "duration": 251,
+      "rank": 841745,
+      "artist": {
+        "name": "Kendji Girac"
+      },
+      "album": {
+        "title": "Ensemble (Deluxe Version)"
+      }
+    },
+    {
+      "id": 3615856112,
+      "title": "Tema Love",
+      "duration": 178,
+      "rank": 680697,
+      "artist": {
+        "name": "Soprano"
+      },
+      "album": {
+        "title": "Tema Love"
+      }
+    },
+    {
+      "id": 1480707702,
+      "title": "Dingue",
+      "duration": 206,
+      "rank": 799174,
+      "artist": {
+        "name": "Soprano"
+      },
+      "album": {
+        "title": "Chasseur d'étoiles"
+      }
+    },
+    {
+      "id": 576857892,
+      "title": "Le Diable ne s'habille plus en Prada",
+      "duration": 260,
+      "rank": 716840,
+      "artist": {
+        "name": "Soprano"
+      },
+      "album": {
+        "title": "L'Everest (Deluxe Edition)"
+      }
+    },
+    {
+      "id": 576891442,
+      "title": "Ferme les yeux et imagine toi (feat.Blacko)",
+      "duration": 276,
+      "rank": 741067,
+      "artist": {
+        "name": "Soprano"
+      },
+      "album": {
+        "title": "Puisqu'il faut vivre (Deluxe Edition)"
+      }
+    },
+    {
+      "id": 576822352,
+      "title": "Millionnaire",
+      "duration": 182,
+      "rank": 736943,
+      "artist": {
+        "name": "Soprano"
+      },
+      "album": {
+        "title": "Cosmopolitanie (Deluxe Edition)"
+      }
+    },
+    {
+      "id": 576822402,
+      "title": "Barman",
+      "duration": 195,
+      "rank": 738203,
+      "artist": {
+        "name": "Soprano"
+      },
+      "album": {
+        "title": "Cosmopolitanie (Deluxe Edition)"
+      }
+    },
+    {
+      "id": 576822212,
+      "title": "Ils nous connaissent pas",
+      "duration": 246,
+      "rank": 609077,
+      "artist": {
+        "name": "Soprano"
+      },
+      "album": {
+        "title": "Cosmopolitanie (Deluxe Edition)"
+      }
+    },
+    {
+      "id": 576857872,
+      "title": "Mon Everest (feat. Marina Kaye)",
+      "duration": 268,
+      "rank": 797094,
+      "artist": {
+        "name": "Soprano"
+      },
+      "album": {
+        "title": "L'Everest (Deluxe Edition)"
+      }
+    },
+    {
+      "id": 354537121,
+      "title": "Hiro (feat. Indila)",
+      "duration": 281,
+      "rank": 807031,
+      "artist": {
+        "name": "Soprano"
+      },
+      "album": {
+        "title": "La colombe et le corbeau"
+      }
+    },
+    {
+      "id": 576891412,
+      "title": "À la bien",
+      "duration": 239,
+      "rank": 669755,
+      "artist": {
+        "name": "Soprano"
+      },
+      "album": {
+        "title": "Puisqu'il faut vivre (Deluxe Edition)"
+      }
+    },
+    {
+      "id": 581222372,
+      "title": "Ninja",
+      "duration": 185,
+      "rank": 736542,
+      "artist": {
+        "name": "Soprano"
+      },
+      "album": {
+        "title": "Phoenix"
+      }
+    },
+    {
+      "id": 2833625382,
+      "title": "Facile à danser",
+      "duration": 193,
+      "rank": 410200,
+      "artist": {
+        "name": "Soprano"
+      },
+      "album": {
+        "title": "Freedom - Pt. I"
+      }
+    },
+    {
+      "id": 797348632,
+      "title": "Musica (feat. Ninho)",
+      "duration": 202,
+      "rank": 754900,
+      "artist": {
+        "name": "Soprano"
+      },
+      "album": {
+        "title": "Du Phoenix aux étoiles..."
+      }
+    },
+    {
+      "id": 393832822,
+      "title": "Mon précieux",
+      "duration": 263,
+      "rank": 57116,
+      "artist": {
+        "name": "Soprano"
+      },
+      "album": {
+        "title": "L'Everest (Édition spéciale 2017)"
+      }
+    },
+    {
+      "id": 3231050851,
+      "title": "COMPTE DOUBLE",
+      "duration": 236,
+      "rank": 421914,
+      "artist": {
+        "name": "Souffrance"
+      },
+      "album": {
+        "title": "COMPTE DOUBLE"
+      }
+    },
+    {
+      "id": 3957444861,
+      "title": "VIDA",
+      "duration": 187,
+      "rank": 572160,
+      "artist": {
+        "name": "Guizmo"
+      },
+      "album": {
+        "title": "La Tanière"
+      }
+    },
+    {
+      "id": 2728604491,
+      "title": "Ma totalité (feat. Soprano)",
+      "duration": 168,
+      "rank": 294486,
+      "artist": {
+        "name": "Gaëtan Roussel"
+      },
+      "album": {
+        "title": "Eclect!que (Deluxe Edition)"
+      }
+    },
+    {
+      "id": 797348622,
+      "title": "Chasseur d'étoiles",
+      "duration": 175,
+      "rank": 522145,
+      "artist": {
+        "name": "Soprano"
+      },
+      "album": {
+        "title": "Du Phoenix aux étoiles..."
+      }
+    },
+    {
+      "id": 770294342,
+      "title": "Zoum (feat. Niska)",
+      "duration": 246,
+      "rank": 338872,
+      "artist": {
+        "name": "Soprano"
+      },
+      "album": {
+        "title": "Phoenix"
+      }
+    },
+    {
+      "id": 1480707722,
+      "title": "Forrest",
+      "duration": 169,
+      "rank": 699746,
+      "artist": {
+        "name": "Soprano"
+      },
+      "album": {
+        "title": "Chasseur d'étoiles"
+      }
+    },
+    {
+      "id": 1759560277,
+      "title": "Venga Mi",
+      "duration": 169,
+      "rank": 681760,
+      "artist": {
+        "name": "Soprano"
+      },
+      "album": {
+        "title": "Venga Mi"
+      }
+    },
+    {
+      "id": 2007089517,
+      "title": "3615 Bonheur",
+      "duration": 214,
+      "rank": 548107,
+      "artist": {
+        "name": "Soprano"
+      },
+      "album": {
+        "title": "Chasseur d’étoiles : Multiverse Edition"
+      }
+    },
+    {
+      "id": 576857912,
+      "title": "Rihanna (feat. Alonzo)",
+      "duration": 239,
+      "rank": 511518,
+      "artist": {
+        "name": "Soprano"
+      },
+      "album": {
+        "title": "L'Everest (Deluxe Edition)"
+      }
+    },
+    {
+      "id": 1480707692,
+      "title": "Près des étoiles",
+      "duration": 258,
+      "rank": 689771,
+      "artist": {
+        "name": "Soprano"
+      },
+      "album": {
+        "title": "Chasseur d'étoiles"
+      }
+    },
+    {
+      "id": 2125799457,
+      "title": "J’ai tendance",
+      "duration": 192,
+      "rank": 272522,
+      "artist": {
+        "name": "Kendji Girac"
+      },
+      "album": {
+        "title": "L'école de la vie"
+      }
+    },
+    {
+      "id": 4332132592,
+      "title": "La chance ou l’talent",
+      "duration": 155,
+      "rank": 561120,
+      "artist": {
+        "name": "Typhee"
+      },
+      "album": {
+        "title": "La chance ou l’talent"
+      }
+    },
+    {
+      "id": 576857972,
+      "title": "Marseille c'est... (feat. Jul)",
+      "duration": 271,
+      "rank": 691757,
+      "artist": {
+        "name": "Soprano"
+      },
+      "album": {
+        "title": "L'Everest (Deluxe Edition)"
+      }
+    },
+    {
+      "id": 4173157312,
+      "title": "KHABIB",
+      "duration": 388,
+      "rank": 732236,
+      "artist": {
+        "name": "Scylla"
+      },
+      "album": {
+        "title": "KHABIB"
+      }
+    },
+    {
+      "id": 576891362,
+      "title": "Moi j'ai pas",
+      "duration": 223,
+      "rank": 608385,
+      "artist": {
+        "name": "Soprano"
+      },
+      "album": {
+        "title": "Puisqu'il faut vivre (Deluxe Edition)"
+      }
+    },
+    {
+      "id": 354537141,
+      "title": "Châteaux de sable (feat. Awa Imani)",
+      "duration": 262,
+      "rank": 544843,
+      "artist": {
+        "name": "Soprano"
+      },
+      "album": {
+        "title": "La colombe et le corbeau"
+      }
+    },
+    {
+      "id": 576822322,
+      "title": "Luna",
+      "duration": 226,
+      "rank": 608229,
+      "artist": {
+        "name": "Soprano"
+      },
+      "album": {
+        "title": "Cosmopolitanie (Deluxe Edition)"
+      }
+    },
+    {
+      "id": 581222272,
+      "title": "À la vie à l'amour",
+      "duration": 199,
+      "rank": 660619,
+      "artist": {
+        "name": "Soprano"
+      },
+      "album": {
+        "title": "Phoenix"
+      }
+    },
+    {
+      "id": 408980492,
+      "title": "Chez nous (Plan d'Aou, Air Bel) (with Soprano)",
+      "duration": 247,
+      "rank": 674187,
+      "artist": {
+        "name": "Patrick Fiori"
+      },
+      "album": {
+        "title": "Promesse"
+      }
+    },
+    {
+      "id": 2367194375,
+      "title": "YEMMA (Extrait de la Bande Originale du film « Les Déguns 2 »)",
+      "duration": 179,
+      "rank": 518840,
+      "artist": {
+        "name": "4.4.2"
+      },
+      "album": {
+        "title": "YEMMA"
+      }
+    },
+    {
+      "id": 797348642,
+      "title": "Cabeza (feat. JuL)",
+      "duration": 240,
+      "rank": 548697,
+      "artist": {
+        "name": "Soprano"
+      },
+      "album": {
+        "title": "Du Phoenix aux étoiles..."
+      }
+    },
+    {
+      "id": 2833625402,
+      "title": "En équipe (feat. Vacra)",
+      "duration": 206,
+      "rank": 535538,
+      "artist": {
+        "name": "Soprano"
+      },
+      "album": {
+        "title": "Freedom - Pt. I"
+      }
+    },
+    {
+      "id": 3938451101,
+      "title": "Miroir",
+      "duration": 136,
+      "rank": 588375,
+      "artist": {
+        "name": "La Fouine"
+      },
+      "album": {
+        "title": "Miroir"
+      }
+    },
+    {
+      "id": 3397687181,
+      "title": "Marius",
+      "duration": 155,
+      "rank": 457516,
+      "artist": {
+        "name": "Soprano"
+      },
+      "album": {
+        "title": "Marius"
+      }
+    },
+    {
+      "id": 3066343941,
+      "title": "Tour du Monde",
+      "duration": 151,
+      "rank": 441694,
+      "artist": {
+        "name": "Soprano"
+      },
+      "album": {
+        "title": "Tour du Monde"
+      }
+    }
+  ]
+}

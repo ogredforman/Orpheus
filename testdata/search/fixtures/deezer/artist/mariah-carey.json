@@ -1,0 +1,604 @@
+{
+  "data": [
+    {
+      "id": 62710442,
+      "title": "All I Want for Christmas Is You",
+      "duration": 239,
+      "rank": 986710,
+      "artist": {
+        "name": "Mariah Carey"
+      },
+      "album": {
+        "title": "Merry Christmas"
+      }
+    },
+    {
+      "id": 1217611482,
+      "title": "We Belong Together",
+      "duration": 202,
+      "rank": 547891,
+      "artist": {
+        "name": "Mariah Carey"
+      },
+      "album": {
+        "title": "The Emancipation Of Mimi (Ultra Platinum Edition)"
+      }
+    },
+    {
+      "id": 1013792,
+      "title": "Fantasy",
+      "duration": 244,
+      "rank": 796129,
+      "artist": {
+        "name": "Mariah Carey"
+      },
+      "album": {
+        "title": "Daydream"
+      }
+    },
+    {
+      "id": 4109366,
+      "title": "Obsessed",
+      "duration": 245,
+      "rank": 445273,
+      "artist": {
+        "name": "Mariah Carey"
+      },
+      "album": {
+        "title": "Obsessed"
+      }
+    },
+    {
+      "id": 1225539462,
+      "title": "Touch My Body",
+      "duration": 205,
+      "rank": 723964,
+      "artist": {
+        "name": "Mariah Carey"
+      },
+      "album": {
+        "title": "E=MC2 (Deluxe Version)"
+      }
+    },
+    {
+      "id": 1012940,
+      "title": "Always Be My Baby",
+      "duration": 258,
+      "rank": 664275,
+      "artist": {
+        "name": "Mariah Carey"
+      },
+      "album": {
+        "title": "Daydream"
+      }
+    },
+    {
+      "id": 15175178,
+      "title": "My All",
+      "duration": 231,
+      "rank": 538322,
+      "artist": {
+        "name": "Mariah Carey"
+      },
+      "album": {
+        "title": "Butterfly"
+      }
+    },
+    {
+      "id": 13202000,
+      "title": "I Know What You Want (feat. Flipmode Squad)",
+      "duration": 324,
+      "rank": 824326,
+      "artist": {
+        "name": "Busta Rhymes"
+      },
+      "album": {
+        "title": "It Ain't Safe No More. . ."
+      }
+    },
+    {
+      "id": 1911482167,
+      "title": "Honey",
+      "duration": 299,
+      "rank": 598015,
+      "artist": {
+        "name": "Mariah Carey"
+      },
+      "album": {
+        "title": "Butterfly: 25th Anniversary Expanded Edition"
+      }
+    },
+    {
+      "id": 1013811,
+      "title": "One Sweet Day",
+      "duration": 281,
+      "rank": 607621,
+      "artist": {
+        "name": "Mariah Carey"
+      },
+      "album": {
+        "title": "Daydream"
+      }
+    },
+    {
+      "id": 1054624,
+      "title": "Emotions",
+      "duration": 248,
+      "rank": 576174,
+      "artist": {
+        "name": "Mariah Carey"
+      },
+      "album": {
+        "title": "Emotions"
+      }
+    },
+    {
+      "id": 830200,
+      "title": "Heartbreaker (feat. JAŸ-Z)",
+      "duration": 286,
+      "rank": 755654,
+      "artist": {
+        "name": "Mariah Carey"
+      },
+      "album": {
+        "title": "Rainbow"
+      }
+    },
+    {
+      "id": 1217611472,
+      "title": "It's Like That",
+      "duration": 203,
+      "rank": 344987,
+      "artist": {
+        "name": "Mariah Carey"
+      },
+      "album": {
+        "title": "The Emancipation Of Mimi (Ultra Platinum Edition)"
+      }
+    },
+    {
+      "id": 15177511,
+      "title": "Breakdown (feat. Krayzie Bone \u0026 Wish Bone)",
+      "duration": 284,
+      "rank": 435060,
+      "artist": {
+        "name": "Mariah Carey"
+      },
+      "album": {
+        "title": "Butterfly"
+      }
+    },
+    {
+      "id": 1055713,
+      "title": "Vision of Love",
+      "duration": 209,
+      "rank": 397030,
+      "artist": {
+        "name": "Mariah Carey"
+      },
+      "album": {
+        "title": "Mariah Carey"
+      }
+    },
+    {
+      "id": 1217611492,
+      "title": "Shake It Off",
+      "duration": 232,
+      "rank": 386346,
+      "artist": {
+        "name": "Mariah Carey"
+      },
+      "album": {
+        "title": "The Emancipation Of Mimi (Ultra Platinum Edition)"
+      }
+    },
+    {
+      "id": 15219917,
+      "title": "Fantasy (feat. O.D.B.)",
+      "duration": 290,
+      "rank": 356057,
+      "artist": {
+        "name": "Mariah Carey"
+      },
+      "album": {
+        "title": "The Remixes"
+      }
+    },
+    {
+      "id": 15220661,
+      "title": "I Know What You Want (feat. Flipmode Squad)",
+      "duration": 255,
+      "rank": 724608,
+      "artist": {
+        "name": "Busta Rhymes"
+      },
+      "album": {
+        "title": "The Remixes"
+      }
+    },
+    {
+      "id": 62710444,
+      "title": "Christmas (Baby Please Come Home)",
+      "duration": 153,
+      "rank": 741241,
+      "artist": {
+        "name": "Mariah Carey"
+      },
+      "album": {
+        "title": "Merry Christmas"
+      }
+    },
+    {
+      "id": 2442239035,
+      "title": "Without You",
+      "duration": 215,
+      "rank": 418874,
+      "artist": {
+        "name": "Mariah Carey"
+      },
+      "album": {
+        "title": "Music Box"
+      }
+    },
+    {
+      "id": 14882236,
+      "title": "When You Believe (from The Prince of Egypt)",
+      "duration": 272,
+      "rank": 416529,
+      "artist": {
+        "name": "Whitney Houston"
+      },
+      "album": {
+        "title": "My Love Is Your Love"
+      }
+    },
+    {
+      "id": 1217611612,
+      "title": "Don't Forget About Us",
+      "duration": 233,
+      "rank": 318973,
+      "artist": {
+        "name": "Mariah Carey"
+      },
+      "album": {
+        "title": "The Emancipation Of Mimi (Ultra Platinum Edition)"
+      }
+    },
+    {
+      "id": 2442224775,
+      "title": "Hero",
+      "duration": 257,
+      "rank": 361060,
+      "artist": {
+        "name": "Mariah Carey"
+      },
+      "album": {
+        "title": "Music Box: 30th Anniversary Edition"
+      }
+    },
+    {
+      "id": 4337354852,
+      "title": "Loverboy (Remix)",
+      "duration": 270,
+      "rank": 480775,
+      "artist": {
+        "name": "Mariah Carey"
+      },
+      "album": {
+        "title": "Loverboy (Remix)"
+      }
+    },
+    {
+      "id": 2442224765,
+      "title": "Dreamlover",
+      "duration": 233,
+      "rank": 383966,
+      "artist": {
+        "name": "Mariah Carey"
+      },
+      "album": {
+        "title": "Music Box: 30th Anniversary Edition"
+      }
+    },
+    {
+      "id": 2305654,
+      "title": "We Are The World (Live)",
+      "duration": 353,
+      "rank": 656250,
+      "artist": {
+        "name": "Luciano Pavarotti"
+      },
+      "album": {
+        "title": "Pavarotti \u0026 Friends For The Children Of Guatemala And Kosovo (Live)"
+      }
+    },
+    {
+      "id": 78562077,
+      "title": "It's A Wrap",
+      "duration": 244,
+      "rank": 257182,
+      "artist": {
+        "name": "Mariah Carey"
+      },
+      "album": {
+        "title": "Me. I Am Mariah…The Elusive Chanteuse (Deluxe)"
+      }
+    },
+    {
+      "id": 1054629,
+      "title": "Make It Happen",
+      "duration": 308,
+      "rank": 553285,
+      "artist": {
+        "name": "Mariah Carey"
+      },
+      "album": {
+        "title": "Emotions"
+      }
+    },
+    {
+      "id": 62710443,
+      "title": "O Holy Night",
+      "duration": 267,
+      "rank": 700119,
+      "artist": {
+        "name": "Mariah Carey"
+      },
+      "album": {
+        "title": "Merry Christmas"
+      }
+    },
+    {
+      "id": 1056637,
+      "title": "Someday",
+      "duration": 246,
+      "rank": 381308,
+      "artist": {
+        "name": "Mariah Carey"
+      },
+      "album": {
+        "title": "Mariah Carey"
+      }
+    },
+    {
+      "id": 1217611532,
+      "title": "Get Your Number",
+      "duration": 195,
+      "rank": 324056,
+      "artist": {
+        "name": "Mariah Carey"
+      },
+      "album": {
+        "title": "The Emancipation Of Mimi (Ultra Platinum Edition)"
+      }
+    },
+    {
+      "id": 62710441,
+      "title": "Silent Night",
+      "duration": 219,
+      "rank": 479209,
+      "artist": {
+        "name": "Mariah Carey"
+      },
+      "album": {
+        "title": "Merry Christmas"
+      }
+    },
+    {
+      "id": 60722545,
+      "title": "Boy (I Need You)",
+      "duration": 315,
+      "rank": 168059,
+      "artist": {
+        "name": "Mariah Carey"
+      },
+      "album": {
+        "title": "Charmbracelet"
+      }
+    },
+    {
+      "id": 786100732,
+      "title": "Oh Santa!",
+      "duration": 211,
+      "rank": 513922,
+      "artist": {
+        "name": "Mariah Carey"
+      },
+      "album": {
+        "title": "Merry Christmas (Deluxe Anniversary Edition)"
+      }
+    },
+    {
+      "id": 1056721,
+      "title": "Love Takes Time",
+      "duration": 229,
+      "rank": 326978,
+      "artist": {
+        "name": "Mariah Carey"
+      },
+      "album": {
+        "title": "Mariah Carey"
+      }
+    },
+    {
+      "id": 62710448,
+      "title": "Santa Claus Is Comin' to Town",
+      "duration": 204,
+      "rank": 571801,
+      "artist": {
+        "name": "Mariah Carey"
+      },
+      "album": {
+        "title": "Merry Christmas"
+      }
+    },
+    {
+      "id": 1013813,
+      "title": "Melt Away",
+      "duration": 220,
+      "rank": 367921,
+      "artist": {
+        "name": "Mariah Carey"
+      },
+      "album": {
+        "title": "Daydream"
+      }
+    },
+    {
+      "id": 62710446,
+      "title": "Joy to the World",
+      "duration": 258,
+      "rank": 458932,
+      "artist": {
+        "name": "Mariah Carey"
+      },
+      "album": {
+        "title": "Merry Christmas"
+      }
+    },
+    {
+      "id": 1056815,
+      "title": "I Don't Wanna Cry",
+      "duration": 288,
+      "rank": 351573,
+      "artist": {
+        "name": "Mariah Carey"
+      },
+      "album": {
+        "title": "Mariah Carey"
+      }
+    },
+    {
+      "id": 1014196,
+      "title": "Underneath the Stars",
+      "duration": 213,
+      "rank": 477161,
+      "artist": {
+        "name": "Mariah Carey"
+      },
+      "album": {
+        "title": "Daydream"
+      }
+    },
+    {
+      "id": 78562066,
+      "title": "#Beautiful",
+      "duration": 202,
+      "rank": 467167,
+      "artist": {
+        "name": "Mariah Carey"
+      },
+      "album": {
+        "title": "Me. I Am Mariah…The Elusive Chanteuse (Deluxe)"
+      }
+    },
+    {
+      "id": 1166772522,
+      "title": "Oh Santa! (feat. Ariana Grande \u0026 Jennifer Hudson)",
+      "duration": 200,
+      "rank": 614176,
+      "artist": {
+        "name": "Mariah Carey"
+      },
+      "album": {
+        "title": "Mariah Carey's Magical Christmas Special (Apple TV+ Original Soundtrack)"
+      }
+    },
+    {
+      "id": 1217611512,
+      "title": "Say Somethin'",
+      "duration": 224,
+      "rank": 273966,
+      "artist": {
+        "name": "Mariah Carey"
+      },
+      "album": {
+        "title": "The Emancipation Of Mimi (Ultra Platinum Edition)"
+      }
+    },
+    {
+      "id": 1013876,
+      "title": "Open Arms",
+      "duration": 209,
+      "rank": 431923,
+      "artist": {
+        "name": "Mariah Carey"
+      },
+      "album": {
+        "title": "Daydream"
+      }
+    },
+    {
+      "id": 1758946807,
+      "title": "I Want To Know What Love Is",
+      "duration": 207,
+      "rank": 226759,
+      "artist": {
+        "name": "Mariah Carey"
+      },
+      "album": {
+        "title": "Memoirs of an imperfect Angel"
+      }
+    },
+    {
+      "id": 15178492,
+      "title": "I'll Be There (feat. Trey Lorenz) (Live at MTV Unplugged, Kaufman Astoria Studios, New York - March 1992)",
+      "duration": 264,
+      "rank": 291526,
+      "artist": {
+        "name": "Mariah Carey"
+      },
+      "album": {
+        "title": "Greatest Hits"
+      }
+    },
+    {
+      "id": 1217611502,
+      "title": "Mine Again",
+      "duration": 241,
+      "rank": 297900,
+      "artist": {
+        "name": "Mariah Carey"
+      },
+      "album": {
+        "title": "The Emancipation Of Mimi (Ultra Platinum Edition)"
+      }
+    },
+    {
+      "id": 133104000,
+      "title": "Infamous",
+      "duration": 215,
+      "rank": 196237,
+      "artist": {
+        "name": "Empire Cast"
+      },
+      "album": {
+        "title": "Infamous"
+      }
+    },
+    {
+      "id": 3564324341,
+      "title": "In Your Feelings",
+      "duration": 202,
+      "rank": 379945,
+      "artist": {
+        "name": "Mariah Carey"
+      },
+      "album": {
+        "title": "Here For It All"
+      }
+    },
+    {
+      "id": 62710450,
+      "title": "Jesus Oh What a Wonderful Child",
+      "duration": 266,
+      "rank": 408777,
+      "artist": {
+        "name": "Mariah Carey"
+      },
+      "album": {
+        "title": "Merry Christmas"
+      }
+    }
+  ]
+}

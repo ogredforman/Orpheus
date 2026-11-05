@@ -17,7 +17,7 @@
       "id": 851937072,
       "title": "Blinding Lights (Acoustic Version)",
       "duration": 241,
-      "rank": 660087,
+      "rank": 627159,
       "isrc": "SE5IB1901680",
       "artist": {
         "name": "Victoria Voss"
@@ -27,10 +27,23 @@
       }
     },
     {
+      "id": 1486911192,
+      "title": "Blinding Lights",
+      "duration": 147,
+      "rank": 598292,
+      "isrc": "DEA622100968",
+      "artist": {
+        "name": "Loi"
+      },
+      "album": {
+        "title": "Blinding Lights"
+      }
+    },
+    {
       "id": 2177992817,
       "title": "Blinding Lights",
       "duration": 204,
-      "rank": 633006,
+      "rank": 584837,
       "isrc": "SEBGA2300260",
       "artist": {
         "name": "Pablo Cepeda"
@@ -53,16 +66,16 @@
       }
     },
     {
-      "id": 1486911192,
+      "id": 1584368692,
       "title": "Blinding Lights",
-      "duration": 147,
-      "rank": 598292,
-      "isrc": "DEA622100968",
+      "duration": 252,
+      "rank": 496977,
+      "isrc": "FRS182119862",
       "artist": {
-        "name": "Loi"
+        "name": "Marianne"
       },
       "album": {
-        "title": "Blinding Lights"
+        "title": "Coverz"
       }
     },
     {
@@ -79,32 +92,6 @@
       }
     },
     {
-      "id": 1584368692,
-      "title": "Blinding Lights",
-      "duration": 252,
-      "rank": 496977,
-      "isrc": "FRS182119862",
-      "artist": {
-        "name": "Marianne"
-      },
-      "album": {
-        "title": "Coverz"
-      }
-    },
-    {
-      "id": 1161752782,
-      "title": "Blinding Lights (Remix)",
-      "duration": 216,
-      "rank": 471337,
-      "isrc": "USUG12004507",
-      "artist": {
-        "name": "The Weeknd"
-      },
-      "album": {
-        "title": "Blinding Lights (Remix)"
-      }
-    },
-    {
       "id": 1260978162,
       "title": "Blinding Lights",
       "duration": 177,
@@ -118,29 +105,16 @@
       }
     },
     {
-      "id": 3130146151,
-      "title": "Blinding Lights",
-      "duration": 176,
-      "rank": 478091,
-      "isrc": "SE6HN2076241",
+      "id": 1161752782,
+      "title": "Blinding Lights (Remix)",
+      "duration": 216,
+      "rank": 471337,
+      "isrc": "USUG12004507",
       "artist": {
-        "name": "Revelries"
+        "name": "The Weeknd"
       },
       "album": {
-        "title": "Blinding Lights"
-      }
-    },
-    {
-      "id": 2203579527,
-      "title": "Blinding Lights",
-      "duration": 228,
-      "rank": 427356,
-      "isrc": "SEBGA2300631",
-      "artist": {
-        "name": "The Northern Lights Quintet"
-      },
-      "album": {
-        "title": "Songs Vol. 2"
+        "title": "Blinding Lights (Remix)"
       }
     },
     {
@@ -160,10 +134,88 @@
       "id": 1876126737,
       "title": "Blinding Lights",
       "duration": 173,
-      "rank": 398902,
+      "rank": 443851,
       "isrc": "GBKPL2150965",
       "artist": {
         "name": "BAWK"
+      },
+      "album": {
+        "title": "Blinding Lights"
+      }
+    },
+    {
+      "id": 3553744751,
+      "title": "Blinding Lights (Tabata)",
+      "duration": 241,
+      "rank": 433404,
+      "isrc": "TCAES2032405",
+      "artist": {
+        "name": "Tabata Songs"
+      },
+      "album": {
+        "title": "2010s Tabata Mixtape"
+      }
+    },
+    {
+      "id": 3130146151,
+      "title": "Blinding Lights",
+      "duration": 176,
+      "rank": 447636,
+      "isrc": "SE6HN2076241",
+      "artist": {
+        "name": "Revelries"
+      },
+      "album": {
+        "title": "Blinding Lights"
+      }
+    },
+    {
+      "id": 2695430402,
+      "title": "Blinding Lights (Country Version)",
+      "duration": 186,
+      "rank": 432665,
+      "isrc": "CALZP2400006",
+      "artist": {
+        "name": "Tebey"
+      },
+      "album": {
+        "title": "Blinding Lights (Country Version)"
+      }
+    },
+    {
+      "id": 2531041661,
+      "title": "Blinding Lights (Piano Arrangement)",
+      "duration": 225,
+      "rank": 395945,
+      "isrc": "CALVP2094185",
+      "artist": {
+        "name": "Alexandre Pachabezian"
+      },
+      "album": {
+        "title": "Piano Covers, Vol.1"
+      }
+    },
+    {
+      "id": 2203579527,
+      "title": "Blinding Lights",
+      "duration": 228,
+      "rank": 391229,
+      "isrc": "SEBGA2300631",
+      "artist": {
+        "name": "The Northern Lights Quintet"
+      },
+      "album": {
+        "title": "Songs Vol. 2"
+      }
+    },
+    {
+      "id": 1043884262,
+      "title": "Blinding Lights",
+      "duration": 218,
+      "rank": 369515,
+      "isrc": "SE5IB2001090",
+      "artist": {
+        "name": "Ouvindo"
       },
       "album": {
         "title": "Blinding Lights"
@@ -183,68 +235,42 @@
       }
     },
     {
-      "id": 2695430402,
-      "title": "Blinding Lights (Country Version)",
-      "duration": 186,
-      "rank": 427453,
-      "isrc": "CALZP2400006",
+      "id": 2438931115,
+      "title": "Blinding Lights (Techno)",
+      "duration": 104,
+      "rank": 317036,
+      "isrc": "GX4R52383762",
       "artist": {
-        "name": "Tebey"
+        "name": "Astech"
       },
       "album": {
-        "title": "Blinding Lights (Country Version)"
+        "title": "Blinding Lights (Techno)"
       }
     },
     {
-      "id": 1043884262,
+      "id": 1776729137,
       "title": "Blinding Lights",
-      "duration": 218,
-      "rank": 369515,
-      "isrc": "SE5IB2001090",
+      "duration": 193,
+      "rank": 369460,
+      "isrc": "USAT22206882",
       "artist": {
-        "name": "Ouvindo"
+        "name": "All Time Low"
       },
       "album": {
         "title": "Blinding Lights"
-      }
-    },
-    {
-      "id": 2531041661,
-      "title": "Blinding Lights (Piano Arrangement)",
-      "duration": 225,
-      "rank": 392361,
-      "isrc": "CALVP2094185",
-      "artist": {
-        "name": "Alexandre Pachabezian"
-      },
-      "album": {
-        "title": "Piano Covers, Vol.1"
       }
     },
     {
       "id": 2074005367,
       "title": "Blinding Lights",
       "duration": 183,
-      "rank": 392672,
+      "rank": 342249,
       "isrc": "GBUM72107472",
       "artist": {
         "name": "Saint Asonia"
       },
       "album": {
         "title": "Blinding Lights"
-      }
-    },
-    {
-      "id": 1267006962,
-      "title": "Blinding Lights (Joris Voorn Remix)",
-      "duration": 313,
-      "rank": 354022,
-      "isrc": "NLEW22100004",
-      "artist": {
-        "name": "Alex Kennon"
-      },
-      "album": {
-        "title": "Blinding Lights (Joris Voorn Remix)"
       }
     },
     {
@@ -261,6 +287,32 @@
       }
     },
     {
+      "id": 1267006962,
+      "title": "Blinding Lights (Joris Voorn Remix)",
+      "duration": 313,
+      "rank": 320646,
+      "isrc": "NLEW22100004",
+      "artist": {
+        "name": "Alex Kennon"
+      },
+      "album": {
+        "title": "Blinding Lights (Joris Voorn Remix)"
+      }
+    },
+    {
+      "id": 850197602,
+      "title": "Blinding Lights",
+      "duration": 190,
+      "rank": 329913,
+      "isrc": "DEA452000100",
+      "artist": {
+        "name": "Rising Insane"
+      },
+      "album": {
+        "title": "Blinding Lights"
+      }
+    },
+    {
       "id": 1036873572,
       "title": "Blinding Lights",
       "duration": 254,
@@ -268,58 +320,6 @@
       "isrc": "IT2GN2000044",
       "artist": {
         "name": "Addal"
-      },
-      "album": {
-        "title": "Blinding Lights"
-      }
-    },
-    {
-      "id": 4301894892,
-      "title": "Blinding Lights",
-      "duration": 112,
-      "rank": 317619,
-      "isrc": "CA5KR2674823",
-      "artist": {
-        "name": "ordinary mondays"
-      },
-      "album": {
-        "title": "Blinding Lights"
-      }
-    },
-    {
-      "id": 3553744751,
-      "title": "Blinding Lights (Tabata)",
-      "duration": 241,
-      "rank": 348809,
-      "isrc": "TCAES2032405",
-      "artist": {
-        "name": "Tabata Songs"
-      },
-      "album": {
-        "title": "2010s Tabata Mixtape"
-      }
-    },
-    {
-      "id": 2531404101,
-      "title": "Blinding Lights",
-      "duration": 163,
-      "rank": 323234,
-      "isrc": "SEBGA2304473",
-      "artist": {
-        "name": "Afterlife 7"
-      },
-      "album": {
-        "title": "Blinding Lights"
-      }
-    },
-    {
-      "id": 1078622722,
-      "title": "Blinding Lights (Major Lazer Remix)",
-      "duration": 198,
-      "rank": 340882,
-      "isrc": "USUG12001402",
-      "artist": {
-        "name": "The Weeknd"
       },
       "album": {
         "title": "Blinding Lights"

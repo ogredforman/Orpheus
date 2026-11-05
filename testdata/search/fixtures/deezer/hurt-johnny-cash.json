@@ -40,6 +40,19 @@
       }
     },
     {
+      "id": 2239923047,
+      "title": "Hurt (Acoustic)",
+      "duration": 232,
+      "rank": 180899,
+      "isrc": "TCAHA2310486",
+      "artist": {
+        "name": "The Ghost of Johnny Cash"
+      },
+      "album": {
+        "title": "Hurt (Acoustic)"
+      }
+    },
+    {
       "id": 1488328662,
       "title": "Hurt",
       "duration": 232,
@@ -50,19 +63,6 @@
       },
       "album": {
         "title": "Hurt"
-      }
-    },
-    {
-      "id": 14990882,
-      "title": "Hurt",
-      "duration": 267,
-      "rank": 167890,
-      "isrc": "ATR981126347",
-      "artist": {
-        "name": "Johnny Crash"
-      },
-      "album": {
-        "title": "Beyond the Highway to Hell"
       }
     },
     {
@@ -92,42 +92,29 @@
       }
     },
     {
-      "id": 2239923047,
-      "title": "Hurt (Acoustic)",
-      "duration": 232,
-      "rank": 149220,
-      "isrc": "TCAHA2310486",
+      "id": 14990882,
+      "title": "Hurt",
+      "duration": 267,
+      "rank": 167890,
+      "isrc": "ATR981126347",
       "artist": {
-        "name": "The Ghost of Johnny Cash"
+        "name": "Johnny Crash"
       },
       "album": {
-        "title": "Hurt (Acoustic)"
+        "title": "Beyond the Highway to Hell"
       }
     },
     {
       "id": 75388828,
       "title": "Hurt so Bad",
       "duration": 152,
-      "rank": 17778,
+      "rank": 134388,
       "isrc": "USSM19902013",
       "artist": {
         "name": "Johnny Cash"
       },
       "album": {
         "title": "I Would Like to See You Again"
-      }
-    },
-    {
-      "id": 62936534,
-      "title": "Hurt (As Made Famous By Nine Inch Nails and Johnny Cash)",
-      "duration": 198,
-      "rank": 105055,
-      "isrc": "GB8XC1058656",
-      "artist": {
-        "name": "Simon James"
-      },
-      "album": {
-        "title": "Unplugged - 50 Acoustic Favourites"
       }
     },
     {
@@ -141,6 +128,19 @@
       },
       "album": {
         "title": "Hurt"
+      }
+    },
+    {
+      "id": 62936534,
+      "title": "Hurt (As Made Famous By Nine Inch Nails and Johnny Cash)",
+      "duration": 198,
+      "rank": 105055,
+      "isrc": "GB8XC1058656",
+      "artist": {
+        "name": "Simon James"
+      },
+      "album": {
+        "title": "Unplugged - 50 Acoustic Favourites"
       }
     },
     {
@@ -183,6 +183,45 @@
       }
     },
     {
+      "id": 3897358851,
+      "title": "Wanna Be Big Bad Johnny Cash",
+      "duration": 201,
+      "rank": 250056,
+      "isrc": "NLB932400005",
+      "artist": {
+        "name": "Beth Hart"
+      },
+      "album": {
+        "title": "You Still Got Me (Deluxe)"
+      }
+    },
+    {
+      "id": 3897359091,
+      "title": "Wanna Be Big Bad Johnny Cash (Extended version)",
+      "duration": 218,
+      "rank": 200742,
+      "isrc": "NLB932400020",
+      "artist": {
+        "name": "Beth Hart"
+      },
+      "album": {
+        "title": "You Still Got Me (Deluxe)"
+      }
+    },
+    {
+      "id": 372538491,
+      "title": "Johnny Cash",
+      "duration": 240,
+      "rank": 54181,
+      "isrc": "GBCFB1700093",
+      "artist": {
+        "name": "RAC"
+      },
+      "album": {
+        "title": "EGO"
+      }
+    },
+    {
       "id": 1762337977,
       "title": "Doin' My Time (Album Version)",
       "duration": 205,
@@ -196,49 +235,10 @@
       }
     },
     {
-      "id": 3897358851,
-      "title": "Wanna Be Big Bad Johnny Cash",
-      "duration": 201,
-      "rank": 254771,
-      "isrc": "NLB932400005",
-      "artist": {
-        "name": "Beth Hart"
-      },
-      "album": {
-        "title": "You Still Got Me (Deluxe)"
-      }
-    },
-    {
-      "id": 3897359091,
-      "title": "Wanna Be Big Bad Johnny Cash (Extended version)",
-      "duration": 218,
-      "rank": 233261,
-      "isrc": "NLB932400020",
-      "artist": {
-        "name": "Beth Hart"
-      },
-      "album": {
-        "title": "You Still Got Me (Deluxe)"
-      }
-    },
-    {
-      "id": 372538491,
-      "title": "Johnny Cash",
-      "duration": 240,
-      "rank": 88895,
-      "isrc": "GBCFB1700093",
-      "artist": {
-        "name": "RAC"
-      },
-      "album": {
-        "title": "EGO"
-      }
-    },
-    {
       "id": 123813686,
       "title": "The Man Comes Around",
       "duration": 267,
-      "rank": 32840,
+      "rank": 72365,
       "isrc": "US3M50345017",
       "artist": {
         "name": "Johnny Cash"
@@ -248,10 +248,23 @@
       }
     },
     {
+      "id": 108784144,
+      "title": "Hurt",
+      "duration": 233,
+      "rank": 133120,
+      "isrc": "GBDMT1300933",
+      "artist": {
+        "name": "Runaground"
+      },
+      "album": {
+        "title": "Hurt (originally by Nine Inch Nails and then Johnny Cash)"
+      }
+    },
+    {
       "id": 998833072,
       "title": "Birth Of Rock And Roll",
       "duration": 261,
-      "rank": 370202,
+      "rank": 340110,
       "isrc": "USPR39401513",
       "artist": {
         "name": "Carl Perkins"
@@ -261,16 +274,29 @@
       }
     },
     {
-      "id": 108784144,
-      "title": "Hurt",
-      "duration": 233,
-      "rank": 174296,
-      "isrc": "GBDMT1300933",
+      "id": 2804945522,
+      "title": "Redemption",
+      "duration": 498,
+      "rank": 172741,
+      "isrc": "SEWAT0800108",
       "artist": {
-        "name": "Runaground"
+        "name": "Ebbot Lundberg"
       },
       "album": {
-        "title": "Hurt (originally by Nine Inch Nails and then Johnny Cash)"
+        "title": "Hurt – En mässa med sånger av Johnny Cash"
+      }
+    },
+    {
+      "id": 4645111,
+      "title": "Johnny Cash",
+      "duration": 177,
+      "rank": 75492,
+      "isrc": "GBCEL0300387",
+      "artist": {
+        "name": "Sons and Daughters"
+      },
+      "album": {
+        "title": "Johnny Cash / Hunt"
       }
     },
     {
@@ -287,42 +313,16 @@
       }
     },
     {
-      "id": 4645112,
-      "title": "Hunt",
-      "duration": 188,
-      "rank": 60525,
-      "isrc": "GBCEL0300388",
+      "id": 2758683701,
+      "title": "Hurt Johnny Cash",
+      "duration": 231,
+      "rank": 6939,
+      "isrc": "FRX452436918",
       "artist": {
-        "name": "Sons and Daughters"
+        "name": "Aiden Yoo"
       },
       "album": {
-        "title": "Johnny Cash / Hunt"
-      }
-    },
-    {
-      "id": 3941081871,
-      "title": "Johnny Cash",
-      "duration": 162,
-      "rank": 65322,
-      "isrc": "TCADI1705230",
-      "artist": {
-        "name": "Upchurch"
-      },
-      "album": {
-        "title": "King of Dixie"
-      }
-    },
-    {
-      "id": 4645111,
-      "title": "Johnny Cash",
-      "duration": 177,
-      "rank": 111980,
-      "isrc": "GBCEL0300387",
-      "artist": {
-        "name": "Sons and Daughters"
-      },
-      "album": {
-        "title": "Johnny Cash / Hunt"
+        "title": "Neck Lsu"
       }
     }
   ]

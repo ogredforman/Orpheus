@@ -43,7 +43,7 @@
       "id": 4298783512,
       "title": "Bohemian Rhapsody",
       "duration": 148,
-      "rank": 499348,
+      "rank": 533488,
       "isrc": "QZFYY2065104",
       "artist": {
         "name": "Angelina Jordan"
@@ -66,16 +66,16 @@
       }
     },
     {
-      "id": 4092314011,
-      "title": "Bohemian Rhapsody (Live At Milton Keynes Bowl / June 1982)",
-      "duration": 338,
-      "rank": 446864,
-      "isrc": "GBCEE0400076",
+      "id": 343545021,
+      "title": "Bohemian Rhapsody",
+      "duration": 355,
+      "rank": 431207,
+      "isrc": "USRC11700356",
       "artist": {
-        "name": "Queen"
+        "name": "Pentatonix"
       },
       "album": {
-        "title": "On Fire: Live At The Bowl"
+        "title": "PTX Vol. IV - Classics"
       }
     },
     {
@@ -95,13 +95,26 @@
       "id": 94973468,
       "title": "Bohemian Rhapsody (feat. The White Buffalo, Billy Valentine \u0026 Franky Perez) (From Sons of Anarchy)",
       "duration": 402,
-      "rank": 458996,
+      "rank": 419591,
       "isrc": "USQX91401767",
       "artist": {
         "name": "The Forest Rangers"
       },
       "album": {
         "title": "Songs of Anarchy, Vol. 4 (Music from Sons of Anarchy)"
+      }
+    },
+    {
+      "id": 4092314011,
+      "title": "Bohemian Rhapsody (Live At Milton Keynes Bowl / June 1982)",
+      "duration": 338,
+      "rank": 446864,
+      "isrc": "GBCEE0400076",
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "On Fire: Live At The Bowl"
       }
     },
     {
@@ -118,19 +131,6 @@
       }
     },
     {
-      "id": 343545021,
-      "title": "Bohemian Rhapsody",
-      "duration": 355,
-      "rank": 431207,
-      "isrc": "USRC11700356",
-      "artist": {
-        "name": "Pentatonix"
-      },
-      "album": {
-        "title": "PTX Vol. IV - Classics"
-      }
-    },
-    {
       "id": 129568048,
       "title": "Bohemian Rhapsody",
       "duration": 361,
@@ -141,19 +141,6 @@
       },
       "album": {
         "title": "Suicide Squad: The Album"
-      }
-    },
-    {
-      "id": 1372667642,
-      "title": "Bohemian Rhapsody (Live)",
-      "duration": 349,
-      "rank": 379387,
-      "isrc": "USRC12100846",
-      "artist": {
-        "name": "P!nk"
-      },
-      "album": {
-        "title": "All I Know So Far: Setlist"
       }
     },
     {
@@ -170,6 +157,19 @@
       }
     },
     {
+      "id": 1372667642,
+      "title": "Bohemian Rhapsody (Live)",
+      "duration": 349,
+      "rank": 379387,
+      "isrc": "USRC12100846",
+      "artist": {
+        "name": "P!nk"
+      },
+      "album": {
+        "title": "All I Know So Far: Setlist"
+      }
+    },
+    {
       "id": 572356962,
       "title": "Bohemian Rhapsody (Acoustic)",
       "duration": 173,
@@ -180,19 +180,6 @@
       },
       "album": {
         "title": "Bohemian Rhapsody (Acoustic)"
-      }
-    },
-    {
-      "id": 1282734072,
-      "title": "Bohemian Rhapsody (Live at the Casino de Paris)",
-      "duration": 393,
-      "rank": 354193,
-      "isrc": "FR1Q01900015",
-      "artist": {
-        "name": "Imany"
-      },
-      "album": {
-        "title": "Live at the Casino de Paris"
       }
     },
     {
@@ -209,16 +196,16 @@
       }
     },
     {
-      "id": 2207842367,
-      "title": "Bohemian Rhapsody",
-      "duration": 193,
-      "rank": 336437,
-      "isrc": "SEBGA2300998",
+      "id": 1282734072,
+      "title": "Bohemian Rhapsody (Live at the Casino de Paris)",
+      "duration": 393,
+      "rank": 354193,
+      "isrc": "FR1Q01900015",
       "artist": {
-        "name": "Junity"
+        "name": "Imany"
       },
       "album": {
-        "title": "Ivory"
+        "title": "Live at the Casino de Paris"
       }
     },
     {
@@ -235,16 +222,16 @@
       }
     },
     {
-      "id": 4092345051,
-      "title": "Bohemian Rhapsody (Live)",
-      "duration": 330,
-      "rank": 315231,
-      "isrc": "GBUM71205813",
+      "id": 4314193952,
+      "title": "Bohemian Rhapsody (Piano Version)",
+      "duration": 147,
+      "rank": 336877,
+      "isrc": "QZNWR2633866",
       "artist": {
-        "name": "Queen"
+        "name": "Antonio Mardini"
       },
       "album": {
-        "title": "Hungarian Rhapsody (Live In Budapest / 1986)"
+        "title": "Bohemian Night at Home (Piano Version)"
       }
     },
     {
@@ -258,6 +245,19 @@
       },
       "album": {
         "title": "Guitar Rhapsody (Live)"
+      }
+    },
+    {
+      "id": 2207842367,
+      "title": "Bohemian Rhapsody",
+      "duration": 193,
+      "rank": 336437,
+      "isrc": "SEBGA2300998",
+      "artist": {
+        "name": "Junity"
+      },
+      "album": {
+        "title": "Ivory"
       }
     },
     {
@@ -277,13 +277,26 @@
       "id": 3920929171,
       "title": "Bohemian Rhapsody",
       "duration": 358,
-      "rank": 306032,
+      "rank": 307028,
       "isrc": "QT6622668551",
       "artist": {
         "name": "Julien cohen"
       },
       "album": {
         "title": "Bohemian Rhapsody"
+      }
+    },
+    {
+      "id": 4092345051,
+      "title": "Bohemian Rhapsody (Live)",
+      "duration": 330,
+      "rank": 315231,
+      "isrc": "GBUM71205813",
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Hungarian Rhapsody (Live In Budapest / 1986)"
       }
     },
     {
@@ -300,29 +313,16 @@
       }
     },
     {
-      "id": 1876645617,
-      "title": "Bohemian Rhapsody (French)",
-      "duration": 229,
-      "rank": 262723,
-      "isrc": "GBKPL2149329",
-      "artist": {
-        "name": "Freedom Fry"
-      },
-      "album": {
-        "title": "Reprises II"
-      }
-    },
-    {
-      "id": 2984007251,
-      "title": "Bohemian Rhapsody (In the style of System Of A Down)",
+      "id": 874192022,
+      "title": "Bohemian Rhapsody",
       "duration": 357,
-      "rank": 255426,
-      "isrc": "QZES71874443",
+      "rank": 267310,
+      "isrc": "QZFZ22087699",
       "artist": {
-        "name": "Anthony Vincent"
+        "name": "ChuggaBoom"
       },
       "album": {
-        "title": "Bohemian Rhapsody (In the style of System Of A Down)"
+        "title": "Bohemian Rhapsody"
       }
     }
   ]

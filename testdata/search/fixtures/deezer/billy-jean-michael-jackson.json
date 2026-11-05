@@ -30,7 +30,7 @@
       "id": 3494561921,
       "title": "Billie Jean - His Eyes Were Like Mine (Hoodtrap)",
       "duration": 301,
-      "rank": 426997,
+      "rank": 413794,
       "isrc": "MXA3V2445665",
       "artist": {
         "name": "HoodTrapJerk"
@@ -43,13 +43,13 @@
       "id": 3853458701,
       "title": "Billie Jean Indian Remix",
       "duration": 96,
-      "rank": 358716,
+      "rank": 325368,
       "isrc": "AUXN22607223",
       "artist": {
         "name": "Vindaloo Singh"
       },
       "album": {
-        "title": "Billie Jean"
+        "title": "Billie Jean Indian Remix"
       }
     },
     {
@@ -69,7 +69,7 @@
       "id": 4504272,
       "title": "Billy Jean (as made famous by Michael Jackson)",
       "duration": 217,
-      "rank": 38141,
+      "rank": 7819,
       "isrc": "USA370919438",
       "artist": {
         "name": "The Symphonic Pop Orchestra"
@@ -95,7 +95,7 @@
       "id": 555655,
       "title": "Billie Jean (1981 Home Demo)",
       "duration": 140,
-      "rank": 415512,
+      "rank": 377215,
       "isrc": "USSM10107865",
       "artist": {
         "name": "Michael Jackson"
@@ -147,7 +147,7 @@
       "id": 555650,
       "title": "Billie Jean (2008 Kanye West Mix) (feat. Kanye West) (Thriller 25th Anniversary Remix)",
       "duration": 275,
-      "rank": 412507,
+      "rank": 371059,
       "isrc": "USSM10705931",
       "artist": {
         "name": "Michael Jackson"
@@ -180,6 +180,84 @@
       },
       "album": {
         "title": "Jonas"
+      }
+    },
+    {
+      "id": 4339886912,
+      "title": "Billie Jean(ガイド無しカラオケ) +1Key[原曲歌手:Michael Jackson]",
+      "duration": 293,
+      "rank": 100000,
+      "isrc": "JP92Y2615356",
+      "artist": {
+        "name": "歌っちゃ王"
+      },
+      "album": {
+        "title": "Billie Jean(ガイド無しカラオケ)[原曲歌手:Michael Jackson]"
+      }
+    },
+    {
+      "id": 4339886922,
+      "title": "Billie Jean(ガイド無しカラオケ) +2Key[原曲歌手:Michael Jackson]",
+      "duration": 293,
+      "rank": 100000,
+      "isrc": "JP92Y2615357",
+      "artist": {
+        "name": "歌っちゃ王"
+      },
+      "album": {
+        "title": "Billie Jean(ガイド無しカラオケ)[原曲歌手:Michael Jackson]"
+      }
+    },
+    {
+      "id": 4339886932,
+      "title": "Billie Jean(ガイド無しカラオケ) +3Key[原曲歌手:Michael Jackson]",
+      "duration": 294,
+      "rank": 100000,
+      "isrc": "JP92Y2615358",
+      "artist": {
+        "name": "歌っちゃ王"
+      },
+      "album": {
+        "title": "Billie Jean(ガイド無しカラオケ)[原曲歌手:Michael Jackson]"
+      }
+    },
+    {
+      "id": 4339886942,
+      "title": "Billie Jean(ガイド無しカラオケ) +4Key[原曲歌手:Michael Jackson]",
+      "duration": 294,
+      "rank": 100000,
+      "isrc": "JP92Y2615359",
+      "artist": {
+        "name": "歌っちゃ王"
+      },
+      "album": {
+        "title": "Billie Jean(ガイド無しカラオケ)[原曲歌手:Michael Jackson]"
+      }
+    },
+    {
+      "id": 4339886902,
+      "title": "Billie Jean(ガイド無しカラオケ) [原曲歌手:Michael Jackson]",
+      "duration": 293,
+      "rank": 100000,
+      "isrc": "JP92Y2615355",
+      "artist": {
+        "name": "歌っちゃ王"
+      },
+      "album": {
+        "title": "Billie Jean(ガイド無しカラオケ)[原曲歌手:Michael Jackson]"
+      }
+    },
+    {
+      "id": 2292926005,
+      "title": "Billie Jean (Acoustic)",
+      "duration": 185,
+      "rank": 146295,
+      "isrc": "UK42F2300096",
+      "artist": {
+        "name": "Amber Leigh Irish"
+      },
+      "album": {
+        "title": "Billie Jean (Acoustic)"
       }
     },
     {
@@ -222,68 +300,16 @@
       }
     },
     {
-      "id": 66998454,
-      "title": "Billie Jean (Instrumental)",
-      "duration": 282,
-      "rank": 120343,
-      "isrc": "USA561293840",
-      "artist": {
-        "name": "William King Band"
-      },
-      "album": {
-        "title": "Kings of Pop Tribute: Michael Jackson (Instrumental)"
-      }
-    },
-    {
       "id": 4029600301,
       "title": "Michael Jackson: Billie Jean (Acoustic Cover)",
       "duration": 194,
-      "rank": 25287,
+      "rank": 57141,
       "isrc": "QZHZ42632144",
       "artist": {
         "name": "Austin Miles"
       },
       "album": {
         "title": "Michael Jackson: Billie Jean (Acoustic Cover)"
-      }
-    },
-    {
-      "id": 65183542,
-      "title": "Billie Jean (Karaoke Version) (Originally Performed by Mickael Jackson)",
-      "duration": 278,
-      "rank": 64379,
-      "isrc": "FR6V81620704",
-      "artist": {
-        "name": "A.P.C. Band"
-      },
-      "album": {
-        "title": "A.P.C. Karaoke (Karaoke Version)"
-      }
-    },
-    {
-      "id": 2874087452,
-      "title": "Billie Jean (Karaoke Version Originally Performed by Michael Jackson)",
-      "duration": 303,
-      "rank": 37575,
-      "isrc": "AUXN22475042",
-      "artist": {
-        "name": "Singer's Best"
-      },
-      "album": {
-        "title": "Karaoke Version - A Tribute to Michael Jackson"
-      }
-    },
-    {
-      "id": 99321908,
-      "title": "Billie Jean - Fingerstyle Cover (2015 edition)",
-      "duration": 130,
-      "rank": 22038,
-      "isrc": "SEYOK1512530",
-      "artist": {
-        "name": "Mark D. Caribé"
-      },
-      "album": {
-        "title": "Symphonies (Musics covered by a Fingerstyle heart.)"
       }
     },
     {
@@ -297,32 +323,6 @@
       },
       "album": {
         "title": "80's at the Piano Vol. 1"
-      }
-    },
-    {
-      "id": 85614374,
-      "title": "Billie Jean",
-      "duration": 212,
-      "rank": 83514,
-      "isrc": "ARA820900272",
-      "artist": {
-        "name": "Sweet Little Band"
-      },
-      "album": {
-        "title": "Michael Jackson Para bebes"
-      }
-    },
-    {
-      "id": 108013360,
-      "title": "Billie Jean",
-      "duration": 327,
-      "rank": 468257,
-      "isrc": "BRITK0900045",
-      "artist": {
-        "name": "Judson Mancebo"
-      },
-      "album": {
-        "title": "Babies Love Michael Jackson"
       }
     }
   ]

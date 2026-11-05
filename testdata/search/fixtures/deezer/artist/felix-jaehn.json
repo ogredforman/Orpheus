@@ -1,0 +1,604 @@
+{
+  "data": [
+    {
+      "id": 460184472,
+      "title": "Ain't Nobody (Loves Me Better)",
+      "duration": 185,
+      "rank": 412288,
+      "artist": {
+        "name": "felix jaehn"
+      },
+      "album": {
+        "title": "I"
+      }
+    },
+    {
+      "id": 575897032,
+      "title": "So Close",
+      "duration": 190,
+      "rank": 525822,
+      "artist": {
+        "name": "NOTD"
+      },
+      "album": {
+        "title": "So Close"
+      }
+    },
+    {
+      "id": 1906354687,
+      "title": "Call It Love",
+      "duration": 154,
+      "rank": 668341,
+      "artist": {
+        "name": "felix jaehn"
+      },
+      "album": {
+        "title": "Call It Love"
+      }
+    },
+    {
+      "id": 3261092671,
+      "title": "It's Not Right But It's Okay",
+      "duration": 215,
+      "rank": 749613,
+      "artist": {
+        "name": "felix jaehn"
+      },
+      "album": {
+        "title": "It's Not Right But It's Okay"
+      }
+    },
+    {
+      "id": 4153360142,
+      "title": "siren (ABSOLUTE. Remix)",
+      "duration": 184,
+      "rank": 226915,
+      "artist": {
+        "name": "felix jaehn"
+      },
+      "album": {
+        "title": "siren (ABSOLUTE. Remix)"
+      }
+    },
+    {
+      "id": 4081963211,
+      "title": "siren",
+      "duration": 165,
+      "rank": 402838,
+      "artist": {
+        "name": "felix jaehn"
+      },
+      "album": {
+        "title": "siren"
+      }
+    },
+    {
+      "id": 3584524761,
+      "title": "NOW'S A GOOD TIME TO BE",
+      "duration": 147,
+      "rank": 536636,
+      "artist": {
+        "name": "felix jaehn"
+      },
+      "album": {
+        "title": "NOW'S A GOOD TIME TO BE"
+      }
+    },
+    {
+      "id": 2126039307,
+      "title": "Weekends",
+      "duration": 127,
+      "rank": 455036,
+      "artist": {
+        "name": "Jonas Blue"
+      },
+      "album": {
+        "title": "Weekends"
+      }
+    },
+    {
+      "id": 1208938512,
+      "title": "Where The Lights Are Low",
+      "duration": 136,
+      "rank": 560620,
+      "artist": {
+        "name": "Toby Romeo"
+      },
+      "album": {
+        "title": "Where The Lights Are Low"
+      }
+    },
+    {
+      "id": 3870267371,
+      "title": "boy you turn me",
+      "duration": 192,
+      "rank": 488975,
+      "artist": {
+        "name": "felix jaehn"
+      },
+      "album": {
+        "title": "boy you turn me"
+      }
+    },
+    {
+      "id": 107403790,
+      "title": "Book Of Love",
+      "duration": 198,
+      "rank": 226008,
+      "artist": {
+        "name": "felix jaehn"
+      },
+      "album": {
+        "title": "Book Of Love"
+      }
+    },
+    {
+      "id": 460184362,
+      "title": "Hot2Touch",
+      "duration": 160,
+      "rank": 175837,
+      "artist": {
+        "name": "felix jaehn"
+      },
+      "album": {
+        "title": "I"
+      }
+    },
+    {
+      "id": 2454784625,
+      "title": "Past Life",
+      "duration": 196,
+      "rank": 439356,
+      "artist": {
+        "name": "felix jaehn"
+      },
+      "album": {
+        "title": "Past Life"
+      }
+    },
+    {
+      "id": 2144609767,
+      "title": "Lavender Haze (Felix Jaehn Remix)",
+      "duration": 172,
+      "rank": 196383,
+      "artist": {
+        "name": "Taylor Swift"
+      },
+      "album": {
+        "title": "Lavender Haze (Felix Jaehn Remix)"
+      }
+    },
+    {
+      "id": 1463283842,
+      "title": "I Got A Feeling",
+      "duration": 143,
+      "rank": 567128,
+      "artist": {
+        "name": "felix jaehn"
+      },
+      "album": {
+        "title": "I Got A Feeling"
+      }
+    },
+    {
+      "id": 2688394652,
+      "title": "Monster",
+      "duration": 144,
+      "rank": 365008,
+      "artist": {
+        "name": "Don Diablo"
+      },
+      "album": {
+        "title": "Monster"
+      }
+    },
+    {
+      "id": 1952801867,
+      "title": "Bad Memories (Felix Jaehn Remix)",
+      "duration": 149,
+      "rank": 475566,
+      "artist": {
+        "name": "MEDUZA"
+      },
+      "album": {
+        "title": "Bad Memories (Felix Jaehn Remix)"
+      }
+    },
+    {
+      "id": 460184322,
+      "title": "Cool",
+      "duration": 190,
+      "rank": 199437,
+      "artist": {
+        "name": "felix jaehn"
+      },
+      "album": {
+        "title": "I"
+      }
+    },
+    {
+      "id": 2153938187,
+      "title": "Weekends (Anton Powers Remix)",
+      "duration": 169,
+      "rank": 189114,
+      "artist": {
+        "name": "Jonas Blue"
+      },
+      "album": {
+        "title": "Weekends (Remixes)"
+      }
+    },
+    {
+      "id": 4208695672,
+      "title": "bonfire (booty bounce)",
+      "duration": 101,
+      "rank": 371504,
+      "artist": {
+        "name": "felix jaehn"
+      },
+      "album": {
+        "title": "bonfire (booty bounce)"
+      }
+    },
+    {
+      "id": 810583002,
+      "title": "Close Your Eyes",
+      "duration": 160,
+      "rank": 551707,
+      "artist": {
+        "name": "felix jaehn"
+      },
+      "album": {
+        "title": "Close Your Eyes"
+      }
+    },
+    {
+      "id": 1371779642,
+      "title": "Shine",
+      "duration": 189,
+      "rank": 128072,
+      "artist": {
+        "name": "felix jaehn"
+      },
+      "album": {
+        "title": "Tropical Hits"
+      }
+    },
+    {
+      "id": 3995926711,
+      "title": "believe in",
+      "duration": 120,
+      "rank": 387014,
+      "artist": {
+        "name": "felix jaehn"
+      },
+      "album": {
+        "title": "believe in"
+      }
+    },
+    {
+      "id": 3105274201,
+      "title": "Walk With Me",
+      "duration": 267,
+      "rank": 395592,
+      "artist": {
+        "name": "felix jaehn"
+      },
+      "album": {
+        "title": "Walk With Me"
+      }
+    },
+    {
+      "id": 1761429017,
+      "title": "Do It Better",
+      "duration": 170,
+      "rank": 473834,
+      "artist": {
+        "name": "felix jaehn"
+      },
+      "album": {
+        "title": "Do It Better"
+      }
+    },
+    {
+      "id": 2781825932,
+      "title": "Monster (VIP Mix)",
+      "duration": 184,
+      "rank": 238416,
+      "artist": {
+        "name": "Don Diablo"
+      },
+      "album": {
+        "title": "Monster (VIP Mix)"
+      }
+    },
+    {
+      "id": 128548331,
+      "title": "Bonfire",
+      "duration": 183,
+      "rank": 475669,
+      "artist": {
+        "name": "felix jaehn"
+      },
+      "album": {
+        "title": "Bonfire"
+      }
+    },
+    {
+      "id": 2256747197,
+      "title": "Lose You (Felix Jaehn Remix)",
+      "duration": 156,
+      "rank": 294772,
+      "artist": {
+        "name": "Sam Smith"
+      },
+      "album": {
+        "title": "Lose You (Felix Jaehn Remix)"
+      }
+    },
+    {
+      "id": 2609007222,
+      "title": "Waking Up",
+      "duration": 154,
+      "rank": 476545,
+      "artist": {
+        "name": "felix jaehn"
+      },
+      "album": {
+        "title": "Waking Up"
+      }
+    },
+    {
+      "id": 3105274191,
+      "title": "Walk With Me (Edit)",
+      "duration": 153,
+      "rank": 489604,
+      "artist": {
+        "name": "felix jaehn"
+      },
+      "album": {
+        "title": "Walk With Me"
+      }
+    },
+    {
+      "id": 2970849141,
+      "title": "Dream Come True (Edit)",
+      "duration": 154,
+      "rank": 405128,
+      "artist": {
+        "name": "felix jaehn"
+      },
+      "album": {
+        "title": "Dream Come True"
+      }
+    },
+    {
+      "id": 1233990342,
+      "title": "One More Time (feat. Alida)",
+      "duration": 199,
+      "rank": 523249,
+      "artist": {
+        "name": "Robin Schulz"
+      },
+      "album": {
+        "title": "IIII"
+      }
+    },
+    {
+      "id": 113983416,
+      "title": "Stimme",
+      "duration": 186,
+      "rank": 454916,
+      "artist": {
+        "name": "EFF"
+      },
+      "album": {
+        "title": "Stimme"
+      }
+    },
+    {
+      "id": 1396570392,
+      "title": "Heard About Me (feat. Nea)",
+      "duration": 134,
+      "rank": 324328,
+      "artist": {
+        "name": "Dimitri Vegas \u0026 Like Mike"
+      },
+      "album": {
+        "title": "Heard About Me (feat. Nea)"
+      }
+    },
+    {
+      "id": 646292942,
+      "title": "All The Lies",
+      "duration": 179,
+      "rank": 264659,
+      "artist": {
+        "name": "Alok"
+      },
+      "album": {
+        "title": "All The Lies"
+      }
+    },
+    {
+      "id": 3329782731,
+      "title": "Without You",
+      "duration": 202,
+      "rank": 54356,
+      "artist": {
+        "name": "felix jaehn"
+      },
+      "album": {
+        "title": "Bar · Chill · Lounge Music"
+      }
+    },
+    {
+      "id": 460184442,
+      "title": "Figure You Out",
+      "duration": 172,
+      "rank": 223838,
+      "artist": {
+        "name": "felix jaehn"
+      },
+      "album": {
+        "title": "I"
+      }
+    },
+    {
+      "id": 2376924025,
+      "title": "Nonstop",
+      "duration": 183,
+      "rank": 393177,
+      "artist": {
+        "name": "felix jaehn"
+      },
+      "album": {
+        "title": "Nonstop"
+      }
+    },
+    {
+      "id": 514453092,
+      "title": "Keep Your Head Up",
+      "duration": 181,
+      "rank": 241446,
+      "artist": {
+        "name": "felix jaehn"
+      },
+      "album": {
+        "title": "I Remixed"
+      }
+    },
+    {
+      "id": 100031896,
+      "title": "Ain't Nobody (Loves Me Better) (Extended Mix)",
+      "duration": 307,
+      "rank": 440241,
+      "artist": {
+        "name": "felix jaehn"
+      },
+      "album": {
+        "title": "Ain't Nobody (Loves Me Better) (Remix EP)"
+      }
+    },
+    {
+      "id": 4265125222,
+      "title": "why you mad",
+      "duration": 98,
+      "rank": 251748,
+      "artist": {
+        "name": "felix jaehn"
+      },
+      "album": {
+        "title": "why you mad"
+      }
+    },
+    {
+      "id": 1964227117,
+      "title": "Call It Love (Klingande Remix)",
+      "duration": 149,
+      "rank": 170819,
+      "artist": {
+        "name": "felix jaehn"
+      },
+      "album": {
+        "title": "Call It Love (Klingande Remix)"
+      }
+    },
+    {
+      "id": 461015082,
+      "title": "Eagle Eyes (feat. Lost Frequencies \u0026 Linying)",
+      "duration": 298,
+      "rank": 287318,
+      "artist": {
+        "name": "felix jaehn"
+      },
+      "album": {
+        "title": "Eagle Eyes (feat. Lost Frequencies \u0026 Linying)"
+      }
+    },
+    {
+      "id": 2867502912,
+      "title": "Ready For Your Love",
+      "duration": 159,
+      "rank": 510150,
+      "artist": {
+        "name": "felix jaehn"
+      },
+      "album": {
+        "title": "Ready For Your Love"
+      }
+    },
+    {
+      "id": 1363491232,
+      "title": "Without You",
+      "duration": 151,
+      "rank": 331324,
+      "artist": {
+        "name": "Mike Williams"
+      },
+      "album": {
+        "title": "Without You"
+      }
+    },
+    {
+      "id": 898855682,
+      "title": "SICKO",
+      "duration": 158,
+      "rank": 313419,
+      "artist": {
+        "name": "felix jaehn"
+      },
+      "album": {
+        "title": "SICKO"
+      }
+    },
+    {
+      "id": 3380569441,
+      "title": "PRIDE",
+      "duration": 158,
+      "rank": 455542,
+      "artist": {
+        "name": "felix jaehn"
+      },
+      "album": {
+        "title": "PRIDE"
+      }
+    },
+    {
+      "id": 2501535511,
+      "title": "On My Love (Felix Jaehn Remix)",
+      "duration": 210,
+      "rank": 268096,
+      "artist": {
+        "name": "David Guetta"
+      },
+      "album": {
+        "title": "On My Love (Felix Jaehn Remix)"
+      }
+    },
+    {
+      "id": 460184332,
+      "title": "Jennie",
+      "duration": 184,
+      "rank": 353685,
+      "artist": {
+        "name": "felix jaehn"
+      },
+      "album": {
+        "title": "I"
+      }
+    },
+    {
+      "id": 2546022412,
+      "title": "Past Life (Koven Remix)",
+      "duration": 150,
+      "rank": 199850,
+      "artist": {
+        "name": "felix jaehn"
+      },
+      "album": {
+        "title": "Past Life (Koven Remix)"
+      }
+    }
+  ]
+}

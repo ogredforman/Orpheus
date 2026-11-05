@@ -17,7 +17,7 @@
       "id": 1913421727,
       "title": "papaoutai",
       "duration": 231,
-      "rank": 496040,
+      "rank": 465862,
       "isrc": "BE67E1300023",
       "artist": {
         "name": "Stromae"
@@ -30,7 +30,7 @@
       "id": 85403960,
       "title": "Papaoutai (Stromae Cover) (feat. Lindsey Stirling)",
       "duration": 213,
-      "rank": 407447,
+      "rank": 371688,
       "isrc": "USRC11401839",
       "artist": {
         "name": "Pentatonix"
@@ -43,7 +43,7 @@
       "id": 71428558,
       "title": "papaoutai (Mystique Remix)",
       "duration": 300,
-      "rank": 315616,
+      "rank": 318341,
       "isrc": "BET671300197",
       "artist": {
         "name": "Stromae"
@@ -56,7 +56,7 @@
       "id": 71428560,
       "title": "papaoutai (Liam Summers Remix)",
       "duration": 245,
-      "rank": 345953,
+      "rank": 354578,
       "isrc": "BET671300195",
       "artist": {
         "name": "Stromae"
@@ -105,6 +105,32 @@
       }
     },
     {
+      "id": 4311859332,
+      "title": "Stromae,Papaoutai (Amapiano soul)",
+      "duration": 139,
+      "rank": 104403,
+      "isrc": "QZDA72657095",
+      "artist": {
+        "name": "PatKun"
+      },
+      "album": {
+        "title": "Stromae,Papaoutai (Amapiano soul)"
+      }
+    },
+    {
+      "id": 4375237451,
+      "title": "Stromae - PAPAOUTAI - Afrohouse",
+      "duration": 225,
+      "rank": 100000,
+      "isrc": "QTA9T2613349",
+      "artist": {
+        "name": "Geka Record"
+      },
+      "album": {
+        "title": "AFRORA"
+      }
+    },
+    {
       "id": 3922854231,
       "title": "Papaoutai (Afro Soul) Stromae",
       "duration": 190,
@@ -131,19 +157,6 @@
       }
     },
     {
-      "id": 4311859332,
-      "title": "Stromae,Papaoutai (Amapiano soul)",
-      "duration": 139,
-      "rank": 16438,
-      "isrc": "QZDA72657095",
-      "artist": {
-        "name": "PatKun"
-      },
-      "album": {
-        "title": "Stromae,Papaoutai (Amapiano soul)"
-      }
-    },
-    {
       "id": 2815084732,
       "title": "Papaoutai (8-Bit Stromae Emulation)",
       "duration": 212,
@@ -154,6 +167,19 @@
       },
       "album": {
         "title": "By Request, Vol. 259"
+      }
+    },
+    {
+      "id": 4300246762,
+      "title": "PAPAOUTAI (TECHNO)",
+      "duration": 169,
+      "rank": 100000,
+      "isrc": "GX8KD2397747",
+      "artist": {
+        "name": "BassTon"
+      },
+      "album": {
+        "title": "PAPAOUTAI (TECHNO)"
       }
     },
     {
@@ -209,19 +235,6 @@
       }
     },
     {
-      "id": 89306951,
-      "title": "Papaoutai (Club Extended Version)",
-      "duration": 244,
-      "rank": 39341,
-      "isrc": "BET231450124",
-      "artist": {
-        "name": "Ron Page"
-      },
-      "album": {
-        "title": "Papaoutai : Tribute to Stromae, Cut"
-      }
-    },
-    {
       "id": 71246304,
       "title": "Papaoutai (In the Style of Stromae) [Karaoke Version]",
       "duration": 217,
@@ -232,6 +245,19 @@
       },
       "album": {
         "title": "Top 40 Karaoke 2013, Vol. 6"
+      }
+    },
+    {
+      "id": 89306951,
+      "title": "Papaoutai (Club Extended Version)",
+      "duration": 244,
+      "rank": 39341,
+      "isrc": "BET231450124",
+      "artist": {
+        "name": "Ron Page"
+      },
+      "album": {
+        "title": "Papaoutai : Tribute to Stromae, Cut"
       }
     },
     {

@@ -56,21 +56,8 @@
       "id": 3813311982,
       "title": "Du hast (Remix By Clawfinger)",
       "duration": 324,
-      "rank": 41474,
+      "rank": 86831,
       "isrc": "DED579704410",
-      "artist": {
-        "name": "Rammstein"
-      },
-      "album": {
-        "title": "Du hast"
-      }
-    },
-    {
-      "id": 3813311962,
-      "title": "Bück dich",
-      "duration": 201,
-      "rank": 34105,
-      "isrc": "DED579704020",
       "artist": {
         "name": "Rammstein"
       },
@@ -82,7 +69,7 @@
       "id": 2269937627,
       "title": "Spiel mit mir (2023 Mix)",
       "duration": 287,
-      "rank": 333733,
+      "rank": 369460,
       "isrc": "DEUM72300140",
       "artist": {
         "name": "Rammstein"
@@ -95,7 +82,7 @@
       "id": 3454468991,
       "title": "Rammstein / Mein Teil / Du hast",
       "duration": 251,
-      "rank": 109419,
+      "rank": 73631,
       "isrc": "ATR981346435",
       "artist": {
         "name": "Mandowar"
@@ -134,7 +121,7 @@
       "id": 2270398847,
       "title": "Du hast",
       "duration": 133,
-      "rank": 183876,
+      "rank": 150839,
       "isrc": "FR9W12319924",
       "artist": {
         "name": "ABÉLARD"
@@ -160,13 +147,26 @@
       "id": 64836314,
       "title": "Du Hast",
       "duration": 283,
-      "rank": 139135,
+      "rank": 103375,
       "isrc": "USI4R0701435",
       "artist": {
         "name": "J.P. Melen"
       },
       "album": {
         "title": "Battery: A Tribute to Rammstein"
+      }
+    },
+    {
+      "id": 118506712,
+      "title": "Du hast",
+      "duration": 235,
+      "rank": 88351,
+      "isrc": "USA2P1611388",
+      "artist": {
+        "name": "Twinkle Twinkle Little Rock Star"
+      },
+      "album": {
+        "title": "Lullaby Versions of Rammstein"
       }
     },
     {
@@ -193,6 +193,19 @@
       },
       "album": {
         "title": "Das Beste im Leben"
+      }
+    },
+    {
+      "id": 3813311962,
+      "title": "Bück dich",
+      "duration": 201,
+      "rank": 34105,
+      "isrc": "DED579704020",
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Du hast"
       }
     },
     {
@@ -235,19 +248,6 @@
       }
     },
     {
-      "id": 1850194797,
-      "title": "Du hast",
-      "duration": 173,
-      "rank": 18168,
-      "isrc": "USA2P2234550",
-      "artist": {
-        "name": "8-Bit Misfits"
-      },
-      "album": {
-        "title": "Arcade Versions of Rammstein"
-      }
-    },
-    {
       "id": 4049350511,
       "title": "Du Hast",
       "duration": 277,
@@ -258,6 +258,19 @@
       },
       "album": {
         "title": "Acoustix Sessions: RAMMSTEIN"
+      }
+    },
+    {
+      "id": 1850194797,
+      "title": "Du hast",
+      "duration": 173,
+      "rank": 18168,
+      "isrc": "USA2P2234550",
+      "artist": {
+        "name": "8-Bit Misfits"
+      },
+      "album": {
+        "title": "Arcade Versions of Rammstein"
       }
     },
     {
@@ -310,19 +323,6 @@
       },
       "album": {
         "title": "Stylophone Heavy Covers"
-      }
-    },
-    {
-      "id": 118506712,
-      "title": "Du hast",
-      "duration": 235,
-      "rank": 10581,
-      "isrc": "USA2P1611388",
-      "artist": {
-        "name": "Twinkle Twinkle Little Rock Star"
-      },
-      "album": {
-        "title": "Lullaby Versions of Rammstein"
       }
     }
   ]

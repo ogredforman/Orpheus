@@ -1,0 +1,604 @@
+{
+  "data": [
+    {
+      "id": 858371,
+      "title": "The Final Countdown",
+      "duration": 310,
+      "rank": 847358,
+      "artist": {
+        "name": "Europe"
+      },
+      "album": {
+        "title": "The Final Countdown (Expanded Edition)"
+      }
+    },
+    {
+      "id": 858447,
+      "title": "Carrie",
+      "duration": 272,
+      "rank": 543061,
+      "artist": {
+        "name": "Europe"
+      },
+      "album": {
+        "title": "The Final Countdown (Expanded Edition)"
+      }
+    },
+    {
+      "id": 848262,
+      "title": "Rock the Night",
+      "duration": 247,
+      "rank": 522866,
+      "artist": {
+        "name": "Europe"
+      },
+      "album": {
+        "title": "The Final Countdown (Expanded Edition)"
+      }
+    },
+    {
+      "id": 3348770971,
+      "title": "The Final Countdown 2025 (Extended Mix)",
+      "duration": 270,
+      "rank": 373511,
+      "artist": {
+        "name": "David Guetta"
+      },
+      "album": {
+        "title": "The Final Countdown 2025"
+      }
+    },
+    {
+      "id": 3348770961,
+      "title": "The Final Countdown 2025",
+      "duration": 182,
+      "rank": 718303,
+      "artist": {
+        "name": "David Guetta"
+      },
+      "album": {
+        "title": "The Final Countdown 2025"
+      }
+    },
+    {
+      "id": 4295765102,
+      "title": "Come This Madness",
+      "duration": 242,
+      "rank": 316347,
+      "artist": {
+        "name": "Europe"
+      },
+      "album": {
+        "title": "Come This Madness"
+      }
+    },
+    {
+      "id": 1015690,
+      "title": "Superstitious",
+      "duration": 273,
+      "rank": 127751,
+      "artist": {
+        "name": "Europe"
+      },
+      "album": {
+        "title": "1982-1992"
+      }
+    },
+    {
+      "id": 1015688,
+      "title": "Open Your Heart (Album Version)",
+      "duration": 241,
+      "rank": 146034,
+      "artist": {
+        "name": "Europe"
+      },
+      "album": {
+        "title": "1982-1992"
+      }
+    },
+    {
+      "id": 858566,
+      "title": "Cherokee",
+      "duration": 250,
+      "rank": 460134,
+      "artist": {
+        "name": "Europe"
+      },
+      "album": {
+        "title": "The Final Countdown (Expanded Edition)"
+      }
+    },
+    {
+      "id": 858440,
+      "title": "Danger On the Track",
+      "duration": 224,
+      "rank": 350083,
+      "artist": {
+        "name": "Europe"
+      },
+      "album": {
+        "title": "The Final Countdown (Expanded Edition)"
+      }
+    },
+    {
+      "id": 382893081,
+      "title": "Rock the Night (Live)",
+      "duration": 313,
+      "rank": 160627,
+      "artist": {
+        "name": "Europe"
+      },
+      "album": {
+        "title": "The Final Countdown 30th Anniversary Show (Live At The Roundhouse)"
+      }
+    },
+    {
+      "id": 852372,
+      "title": "Danger On the Track (Live Version)",
+      "duration": 240,
+      "rank": 230685,
+      "artist": {
+        "name": "Europe"
+      },
+      "album": {
+        "title": "The Final Countdown (Expanded Edition)"
+      }
+    },
+    {
+      "id": 382893111,
+      "title": "Ninja (Live)",
+      "duration": 259,
+      "rank": 162443,
+      "artist": {
+        "name": "Europe"
+      },
+      "album": {
+        "title": "The Final Countdown 30th Anniversary Show (Live At The Roundhouse)"
+      }
+    },
+    {
+      "id": 855506,
+      "title": "The Final Countdown (Live Version)",
+      "duration": 312,
+      "rank": 357603,
+      "artist": {
+        "name": "Europe"
+      },
+      "album": {
+        "title": "The Final Countdown (Expanded Edition)"
+      }
+    },
+    {
+      "id": 3965658611,
+      "title": "Scandinavian Eyes",
+      "duration": 291,
+      "rank": 408683,
+      "artist": {
+        "name": "Europe"
+      },
+      "album": {
+        "title": "Come This Madness"
+      }
+    },
+    {
+      "id": 1081338,
+      "title": "Farewell (Album Version)",
+      "duration": 239,
+      "rank": 112198,
+      "artist": {
+        "name": "Europe"
+      },
+      "album": {
+        "title": "EUROPE"
+      }
+    },
+    {
+      "id": 1057126,
+      "title": "Dreamer",
+      "duration": 260,
+      "rank": 295846,
+      "artist": {
+        "name": "Europe"
+      },
+      "album": {
+        "title": "Wings Of Tomorrow"
+      }
+    },
+    {
+      "id": 3965658561,
+      "title": "One on One",
+      "duration": 221,
+      "rank": 487131,
+      "artist": {
+        "name": "Europe"
+      },
+      "album": {
+        "title": "Come This Madness"
+      }
+    },
+    {
+      "id": 848178,
+      "title": "Heart of Stone",
+      "duration": 227,
+      "rank": 333715,
+      "artist": {
+        "name": "Europe"
+      },
+      "album": {
+        "title": "The Final Countdown (Expanded Edition)"
+      }
+    },
+    {
+      "id": 1057116,
+      "title": "Lyin' Eyes",
+      "duration": 228,
+      "rank": 210844,
+      "artist": {
+        "name": "Europe"
+      },
+      "album": {
+        "title": "Wings Of Tomorrow"
+      }
+    },
+    {
+      "id": 1057091,
+      "title": "Scream of Anger",
+      "duration": 244,
+      "rank": 227088,
+      "artist": {
+        "name": "Europe"
+      },
+      "album": {
+        "title": "Wings Of Tomorrow"
+      }
+    },
+    {
+      "id": 123905068,
+      "title": "The Final Countdown (Remixed)",
+      "duration": 297,
+      "rank": 246941,
+      "artist": {
+        "name": "Europe"
+      },
+      "album": {
+        "title": "The Final Countdown (Remixed)"
+      }
+    },
+    {
+      "id": 859044,
+      "title": "Ninja",
+      "duration": 226,
+      "rank": 370811,
+      "artist": {
+        "name": "Europe"
+      },
+      "album": {
+        "title": "The Final Countdown (Expanded Edition)"
+      }
+    },
+    {
+      "id": 858873,
+      "title": "On the Loose",
+      "duration": 188,
+      "rank": 307664,
+      "artist": {
+        "name": "Europe"
+      },
+      "album": {
+        "title": "The Final Countdown (Expanded Edition)"
+      }
+    },
+    {
+      "id": 1080305,
+      "title": "In The Future To Come (Album Version)",
+      "duration": 300,
+      "rank": 144772,
+      "artist": {
+        "name": "Europe"
+      },
+      "album": {
+        "title": "EUROPE"
+      }
+    },
+    {
+      "id": 1080309,
+      "title": "Seven Doors Hotel (Album Version)",
+      "duration": 315,
+      "rank": 201827,
+      "artist": {
+        "name": "Europe"
+      },
+      "album": {
+        "title": "EUROPE"
+      }
+    },
+    {
+      "id": 858895,
+      "title": "Time Has Come",
+      "duration": 241,
+      "rank": 304212,
+      "artist": {
+        "name": "Europe"
+      },
+      "album": {
+        "title": "The Final Countdown (Expanded Edition)"
+      }
+    },
+    {
+      "id": 1057105,
+      "title": "Wings of Tomorrow",
+      "duration": 237,
+      "rank": 180783,
+      "artist": {
+        "name": "Europe"
+      },
+      "album": {
+        "title": "Wings Of Tomorrow"
+      }
+    },
+    {
+      "id": 1057591,
+      "title": "Aphasia",
+      "duration": 150,
+      "rank": 167165,
+      "artist": {
+        "name": "Europe"
+      },
+      "album": {
+        "title": "Wings Of Tomorrow"
+      }
+    },
+    {
+      "id": 1030104,
+      "title": "Sign of the Times",
+      "duration": 254,
+      "rank": 41368,
+      "artist": {
+        "name": "Europe"
+      },
+      "album": {
+        "title": "Super Hits"
+      }
+    },
+    {
+      "id": 1057590,
+      "title": "Stormwind",
+      "duration": 264,
+      "rank": 256754,
+      "artist": {
+        "name": "Europe"
+      },
+      "album": {
+        "title": "Wings Of Tomorrow"
+      }
+    },
+    {
+      "id": 1071705,
+      "title": "Girl From Lebanon (Album Version)",
+      "duration": 261,
+      "rank": 234333,
+      "artist": {
+        "name": "Europe"
+      },
+      "album": {
+        "title": "Prisoners In Paradise"
+      }
+    },
+    {
+      "id": 382893071,
+      "title": "The Final Countdown (Live)",
+      "duration": 375,
+      "rank": 337575,
+      "artist": {
+        "name": "Europe"
+      },
+      "album": {
+        "title": "The Final Countdown 30th Anniversary Show (Live At The Roundhouse)"
+      }
+    },
+    {
+      "id": 3965658601,
+      "title": "In a Different World",
+      "duration": 225,
+      "rank": 431972,
+      "artist": {
+        "name": "Europe"
+      },
+      "album": {
+        "title": "Come This Madness"
+      }
+    },
+    {
+      "id": 4029384631,
+      "title": "The Cult of Ignorance",
+      "duration": 211,
+      "rank": 308743,
+      "artist": {
+        "name": "Europe"
+      },
+      "album": {
+        "title": "The Cult of Ignorance"
+      }
+    },
+    {
+      "id": 95720946,
+      "title": "Hole In My Pocket",
+      "duration": 222,
+      "rank": 115936,
+      "artist": {
+        "name": "Europe"
+      },
+      "album": {
+        "title": "War Of Kings (Deluxe Version)"
+      }
+    },
+    {
+      "id": 414757652,
+      "title": "GTO",
+      "duration": 209,
+      "rank": 141229,
+      "artist": {
+        "name": "Europe"
+      },
+      "album": {
+        "title": "Walk The Earth"
+      }
+    },
+    {
+      "id": 414757592,
+      "title": "Walk The Earth",
+      "duration": 255,
+      "rank": 332988,
+      "artist": {
+        "name": "Europe"
+      },
+      "album": {
+        "title": "Walk The Earth"
+      }
+    },
+    {
+      "id": 13185718,
+      "title": "Halfway to Heaven",
+      "duration": 246,
+      "rank": 119973,
+      "artist": {
+        "name": "Europe"
+      },
+      "album": {
+        "title": "Prisoners In Paradise"
+      }
+    },
+    {
+      "id": 382893171,
+      "title": "The Final Countdown (Reprise) (Live)",
+      "duration": 176,
+      "rank": 117111,
+      "artist": {
+        "name": "Europe"
+      },
+      "album": {
+        "title": "The Final Countdown 30th Anniversary Show (Live At The Roundhouse)"
+      }
+    },
+    {
+      "id": 1071683,
+      "title": "I'll Cry For You",
+      "duration": 321,
+      "rank": 265456,
+      "artist": {
+        "name": "Europe"
+      },
+      "album": {
+        "title": "Prisoners In Paradise"
+      }
+    },
+    {
+      "id": 1057596,
+      "title": "Dance the Night Away",
+      "duration": 217,
+      "rank": 150424,
+      "artist": {
+        "name": "Europe"
+      },
+      "album": {
+        "title": "Wings Of Tomorrow"
+      }
+    },
+    {
+      "id": 1012828,
+      "title": "Seven Doors Hotel (Album Version)",
+      "duration": 315,
+      "rank": 120414,
+      "artist": {
+        "name": "Europe"
+      },
+      "album": {
+        "title": "1982-1992"
+      }
+    },
+    {
+      "id": 858724,
+      "title": "Love Chaser",
+      "duration": 208,
+      "rank": 270238,
+      "artist": {
+        "name": "Europe"
+      },
+      "album": {
+        "title": "The Final Countdown (Expanded Edition)"
+      }
+    },
+    {
+      "id": 95720944,
+      "title": "War Of Kings",
+      "duration": 276,
+      "rank": 222616,
+      "artist": {
+        "name": "Europe"
+      },
+      "album": {
+        "title": "War Of Kings (Deluxe Version)"
+      }
+    },
+    {
+      "id": 1012826,
+      "title": "Ready Or Not (Album Version)",
+      "duration": 243,
+      "rank": 114149,
+      "artist": {
+        "name": "Europe"
+      },
+      "album": {
+        "title": "1982-1992"
+      }
+    },
+    {
+      "id": 414757622,
+      "title": "Pictures",
+      "duration": 288,
+      "rank": 178598,
+      "artist": {
+        "name": "Europe"
+      },
+      "album": {
+        "title": "Walk The Earth"
+      }
+    },
+    {
+      "id": 3965658591,
+      "title": "This Time of Year",
+      "duration": 245,
+      "rank": 460839,
+      "artist": {
+        "name": "Europe"
+      },
+      "album": {
+        "title": "Come This Madness"
+      }
+    },
+    {
+      "id": 1012824,
+      "title": "On Broken Wings (Album Version)",
+      "duration": 223,
+      "rank": 122506,
+      "artist": {
+        "name": "Europe"
+      },
+      "album": {
+        "title": "1982-1992"
+      }
+    },
+    {
+      "id": 13185723,
+      "title": "Prisoners In Paradise",
+      "duration": 336,
+      "rank": 311402,
+      "artist": {
+        "name": "Europe"
+      },
+      "album": {
+        "title": "Prisoners In Paradise"
+      }
+    }
+  ]
+}

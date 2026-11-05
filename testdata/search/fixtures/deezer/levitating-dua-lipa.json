@@ -118,6 +118,19 @@
       }
     },
     {
+      "id": 2217283147,
+      "title": "Levitating",
+      "duration": 156,
+      "rank": 100332,
+      "isrc": "USA2P2316812",
+      "artist": {
+        "name": "Acoustic Heartstrings"
+      },
+      "album": {
+        "title": "Acoustic Guitar Renditions of Dua Lipa"
+      }
+    },
+    {
       "id": 2196994757,
       "title": "Levitating",
       "duration": 169,
@@ -170,19 +183,6 @@
       }
     },
     {
-      "id": 2217283147,
-      "title": "Levitating",
-      "duration": 156,
-      "rank": 22392,
-      "isrc": "USA2P2316812",
-      "artist": {
-        "name": "Acoustic Heartstrings"
-      },
-      "album": {
-        "title": "Acoustic Guitar Renditions of Dua Lipa"
-      }
-    },
-    {
       "id": 2872074092,
       "title": "Levitating (Karaoke Version Originally Performed by Dua Lipa)",
       "duration": 203,
@@ -209,19 +209,6 @@
       }
     },
     {
-      "id": 1125236702,
-      "title": "Levitating + chorus (As originally performed by Dua Lipa)",
-      "duration": 206,
-      "rank": 26259,
-      "isrc": "ITC092000426",
-      "artist": {
-        "name": "BT Band"
-      },
-      "album": {
-        "title": "RADIO HITS vol. 31- K A R A O K E"
-      }
-    },
-    {
       "id": 1095538882,
       "title": "Levitating (Originally Performed by Dua Lipa) (Instrumental Version)",
       "duration": 207,
@@ -235,11 +222,24 @@
       }
     },
     {
-      "id": 4005012481,
-      "title": "Levitating (Originally Perfomed By Dua Lipa) (Instrumental Karaoke Version)",
+      "id": 1125236702,
+      "title": "Levitating + chorus (As originally performed by Dua Lipa)",
+      "duration": 206,
+      "rank": 26259,
+      "isrc": "ITC092000426",
+      "artist": {
+        "name": "BT Band"
+      },
+      "album": {
+        "title": "RADIO HITS vol. 31- K A R A O K E"
+      }
+    },
+    {
+      "id": 4005012471,
+      "title": "Levitating (Originally Perfomed By Dua Lipa) (Melody Karaoke Version)",
       "duration": 204,
       "rank": 100000,
-      "isrc": "KSB012309451",
+      "isrc": "KSB012309450",
       "artist": {
         "name": "ZZang KARAOKE"
       },
@@ -258,6 +258,19 @@
       },
       "album": {
         "title": "Levitating (Originally Performed by Dua Lipa) (Acoustic Guitar Karaoke)"
+      }
+    },
+    {
+      "id": 1536188502,
+      "title": "Levitating (Made Popular By Dua Lipa ft. DaBaby) [Karaoke Version]",
+      "duration": 213,
+      "rank": 10128,
+      "isrc": "USSYS1003708",
+      "artist": {
+        "name": "Party Tyme Karaoke"
+      },
+      "album": {
+        "title": "Party Tyme 108 (Karaoke Versions)"
       }
     },
     {
@@ -300,24 +313,11 @@
       }
     },
     {
-      "id": 1055858832,
-      "title": "Levitating (The Blessed Madonna Remix) [Originally Performed by Dua Lipa, Madonna and Missy Elliot] [Instrumental]",
-      "duration": 242,
-      "rank": 25257,
-      "isrc": "QZGWX2005986",
-      "artist": {
-        "name": "Vox Freaks"
-      },
-      "album": {
-        "title": "Levitating (The Blessed Madonna Remix) [Originally Performed by Dua Lipa, Madonna and Missy Elliot] [Instrumental]"
-      }
-    },
-    {
-      "id": 1056968772,
-      "title": "Levitating (The Blessed Madonna Remix) (Originally Performed by Dua Lipa, Madonna and Missy Elliot) (Karaoke)",
-      "duration": 244,
-      "rank": 25517,
-      "isrc": "USLZJ2003425",
+      "id": 1056968762,
+      "title": "Levitating (The Blessed Madonna Remix) (Originally Performed by Dua Lipa, Madonna and Missy Elliot) (Instrumental)",
+      "duration": 243,
+      "rank": 20905,
+      "isrc": "USLZJ2003421",
       "artist": {
         "name": "Karaoke Pro"
       },

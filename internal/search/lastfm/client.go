@@ -35,16 +35,26 @@ type Client struct {
 
 var _ search.Popularity = (*Client)(nil)
 
-// Listeners returns Last.fm's listener count for the track; an unknown track has 0.
+// Listeners returns Last.fm's listener count for the track; an unknown track has 0. It asks for
+// the exact name first and autocorrects only when that finds nothing: autocorrect can move a
+// popular page to a near-empty one ("Jason Derulo" → "Jason Derülo": 533k → 11k listeners).
 func (c *Client) Listeners(ctx context.Context, artist, title string) (int64, error) {
-	var info trackInfoResponse
-	ok, err := c.call(ctx, url.Values{
-		"method": {"track.getInfo"}, "artist": {artist}, "track": {title}, "autocorrect": {"1"},
-	}, &info)
-	if err != nil || !ok {
-		return 0, err
+	var n int64
+	for _, autocorrect := range []string{"0", "1"} {
+		var info trackInfoResponse
+		ok, err := c.call(ctx, url.Values{
+			"method": {"track.getInfo"}, "artist": {artist}, "track": {title}, "autocorrect": {autocorrect},
+		}, &info)
+		if err != nil {
+			return 0, err
+		}
+		if ok {
+			if n, err = info.listeners(artist); err != nil || n > 0 {
+				return n, err
+			}
+		}
 	}
-	return info.listeners(artist)
+	return n, nil
 }
 
 // TrackArtists returns the artists of up to limit track.search results for query, most

@@ -14,16 +14,16 @@
       }
     },
     {
-      "id": 3879366691,
-      "title": "Mr. Brightside",
-      "duration": 230,
-      "rank": 360141,
-      "isrc": "DEA612600339",
+      "id": 511061402,
+      "title": "Mr. Brightside (Live From The Royal Albert Hall / 2009)",
+      "duration": 233,
+      "rank": 340512,
+      "isrc": "USUM70997811",
       "artist": {
-        "name": "Part Time Killer"
+        "name": "The Killers"
       },
       "album": {
-        "title": "Mr. Brightside"
+        "title": "Live From The Royal Albert Hall"
       }
     },
     {
@@ -40,16 +40,29 @@
       }
     },
     {
-      "id": 3853156901,
-      "title": "MR BRIGHTSIDE (CHIEF Remix)",
-      "duration": 178,
-      "rank": 374516,
-      "isrc": "CA5KR2637713",
+      "id": 3036869401,
+      "title": "Mr. Brightside (From \"Tell Me Lies Season 2 \")",
+      "duration": 247,
+      "rank": 353522,
+      "isrc": "USHR12448762",
       "artist": {
-        "name": "Chief"
+        "name": "Tell Me Lies – Cast"
       },
       "album": {
-        "title": "MR BRIGHTSIDE (CHIEF Remix)"
+        "title": "Mr. Brightside (From \"Tell Me Lies Season 2 \")"
+      }
+    },
+    {
+      "id": 3879366691,
+      "title": "Mr. Brightside",
+      "duration": 230,
+      "rank": 360141,
+      "isrc": "DEA612600339",
+      "artist": {
+        "name": "Part Time Killer"
+      },
+      "album": {
+        "title": "Mr. Brightside"
       }
     },
     {
@@ -66,29 +79,55 @@
       }
     },
     {
-      "id": 511061402,
-      "title": "Mr. Brightside (Live From The Royal Albert Hall / 2009)",
-      "duration": 233,
-      "rank": 340512,
-      "isrc": "USUM70997811",
+      "id": 3853156901,
+      "title": "MR BRIGHTSIDE (CHIEF Remix)",
+      "duration": 178,
+      "rank": 337479,
+      "isrc": "CA5KR2637713",
       "artist": {
-        "name": "The Killers"
+        "name": "Chief"
       },
       "album": {
-        "title": "Live From The Royal Albert Hall"
+        "title": "MR BRIGHTSIDE (CHIEF Remix)"
       }
     },
     {
-      "id": 3036869401,
-      "title": "Mr. Brightside (From \"Tell Me Lies Season 2 \")",
-      "duration": 247,
-      "rank": 337909,
-      "isrc": "USHR12448762",
+      "id": 3962997281,
+      "title": "Mr. Brightside",
+      "duration": 206,
+      "rank": 306825,
+      "isrc": "GBMA22396681",
       "artist": {
-        "name": "Tell Me Lies – Cast"
+        "name": "The Whiskey Brothers"
       },
       "album": {
-        "title": "Mr. Brightside (From \"Tell Me Lies Season 2 \")"
+        "title": "On My Way"
+      }
+    },
+    {
+      "id": 3553744181,
+      "title": "Mr. Brightside (Tabata)",
+      "duration": 242,
+      "rank": 306762,
+      "isrc": "TCAGC2228965",
+      "artist": {
+        "name": "Tabata Songs"
+      },
+      "album": {
+        "title": "2000s Tabata Mixtape"
+      }
+    },
+    {
+      "id": 2672783852,
+      "title": "Mr. Brightside",
+      "duration": 184,
+      "rank": 298385,
+      "isrc": "QM4TX2401597",
+      "artist": {
+        "name": "Nerds At Raves"
+      },
+      "album": {
+        "title": "Mr. Brightside"
       }
     },
     {
@@ -105,62 +144,49 @@
       }
     },
     {
-      "id": 3962997281,
+      "id": 2964302151,
       "title": "Mr. Brightside",
-      "duration": 206,
-      "rank": 311390,
-      "isrc": "GBMA22396681",
+      "duration": 182,
+      "rank": 269279,
+      "isrc": "NL4VT2100426",
       "artist": {
-        "name": "The Whiskey Brothers"
-      },
-      "album": {
-        "title": "On My Way"
-      }
-    },
-    {
-      "id": 2672783852,
-      "title": "Mr. Brightside",
-      "duration": 184,
-      "rank": 299931,
-      "isrc": "QM4TX2401597",
-      "artist": {
-        "name": "Nerds At Raves"
+        "name": "STVW"
       },
       "album": {
         "title": "Mr. Brightside"
       }
     },
     {
-      "id": 3553744181,
-      "title": "Mr. Brightside (Tabata)",
-      "duration": 242,
-      "rank": 297391,
-      "isrc": "TCAGC2228965",
+      "id": 689411492,
+      "title": "Mr. Brightside (Jacques Lu Cont's Thin White Duke Short Version)",
+      "duration": 374,
+      "rank": 235837,
+      "isrc": "USUM71906079",
       "artist": {
-        "name": "Tabata Songs"
+        "name": "The Killers"
       },
       "album": {
-        "title": "2000s Tabata Mixtape"
+        "title": "Mr. Brightside (Remixes)"
       }
     },
     {
-      "id": 3195858591,
-      "title": "Mr. Brightside",
-      "duration": 194,
-      "rank": 256577,
-      "isrc": "SEBGA2500034",
+      "id": 899266482,
+      "title": "Mr Brightside (Acoustic)",
+      "duration": 219,
+      "rank": 228194,
+      "isrc": "UK42F2000092",
       "artist": {
-        "name": "Bear Serenity"
+        "name": "Matt Johnson"
       },
       "album": {
-        "title": "Mr. Brightside"
+        "title": "Mr Brightside (Acoustic)"
       }
     },
     {
       "id": 2566178042,
       "title": "Mr. Brightside",
       "duration": 165,
-      "rank": 267327,
+      "rank": 223201,
       "isrc": "QZZEB2314551",
       "artist": {
         "name": "Arcando"
@@ -170,26 +196,26 @@
       }
     },
     {
-      "id": 2124628797,
+      "id": 3195858591,
       "title": "Mr. Brightside",
-      "duration": 216,
-      "rank": 287082,
-      "isrc": "QZTL92394049",
+      "duration": 194,
+      "rank": 271085,
+      "isrc": "SEBGA2500034",
       "artist": {
-        "name": "Izzy Perri"
+        "name": "Bear Serenity"
       },
       "album": {
         "title": "Mr. Brightside"
       }
     },
     {
-      "id": 2964302151,
+      "id": 2124628797,
       "title": "Mr. Brightside",
-      "duration": 182,
-      "rank": 262250,
-      "isrc": "NL4VT2100426",
+      "duration": 216,
+      "rank": 235502,
+      "isrc": "QZTL92394049",
       "artist": {
-        "name": "STVW"
+        "name": "Izzy Perri"
       },
       "album": {
         "title": "Mr. Brightside"
@@ -209,81 +235,42 @@
       }
     },
     {
-      "id": 689411492,
-      "title": "Mr. Brightside (Jacques Lu Cont's Thin White Duke Short Version)",
-      "duration": 374,
-      "rank": 247311,
-      "isrc": "USUM71906079",
-      "artist": {
-        "name": "The Killers"
-      },
-      "album": {
-        "title": "Mr. Brightside (Remixes)"
-      }
-    },
-    {
-      "id": 1547965712,
+      "id": 1720548387,
       "title": "Mr. Brightside",
-      "duration": 228,
-      "rank": 202497,
-      "isrc": "USAT22106956",
+      "duration": 124,
+      "rank": 229473,
+      "isrc": "NLT2H2200271",
       "artist": {
-        "name": "Hayley Kiyoko"
+        "name": "Peaceful Melody"
       },
       "album": {
         "title": "Mr. Brightside"
-      }
-    },
-    {
-      "id": 3031531121,
-      "title": "Mr. Brightside (In the style of Avenged Sevenfold)",
-      "duration": 238,
-      "rank": 226634,
-      "isrc": "QT2VB2451472",
-      "artist": {
-        "name": "Anthony Vincent"
-      },
-      "album": {
-        "title": "Mr. Brightside (In the style of Avenged Sevenfold)"
-      }
-    },
-    {
-      "id": 3265831241,
-      "title": "Mr Brightside",
-      "duration": 116,
-      "rank": 199253,
-      "isrc": "NL3M12418661",
-      "artist": {
-        "name": "Otto Zara"
-      },
-      "album": {
-        "title": "Mr Brightside"
-      }
-    },
-    {
-      "id": 139379997,
-      "title": "Mr Brightside",
-      "duration": 256,
-      "rank": 182435,
-      "isrc": "GBDMT1600274",
-      "artist": {
-        "name": "Postmodern Jukebox"
-      },
-      "album": {
-        "title": "33 Resolutions Per Minute"
       }
     },
     {
       "id": 2427113875,
       "title": "Mr. Brightside",
       "duration": 172,
-      "rank": 236179,
+      "rank": 192855,
       "isrc": "DEA622302211",
       "artist": {
         "name": "Paradigm"
       },
       "album": {
         "title": "Mr. Brightside"
+      }
+    },
+    {
+      "id": 3795106262,
+      "title": "Mr. Brightside (Hyperpop Version)",
+      "duration": 173,
+      "rank": 182008,
+      "isrc": "QZ93L2128751",
+      "artist": {
+        "name": "Boy Jr."
+      },
+      "album": {
+        "title": "Simping For The Villain / Mr. Brightside (Hyperpop Version)"
       }
     },
     {
@@ -313,16 +300,29 @@
       }
     },
     {
-      "id": 899266482,
-      "title": "Mr Brightside (Acoustic)",
-      "duration": 219,
-      "rank": 147180,
-      "isrc": "UK42F2000092",
+      "id": 3031531121,
+      "title": "Mr. Brightside (In the style of Avenged Sevenfold)",
+      "duration": 238,
+      "rank": 231111,
+      "isrc": "QT2VB2451472",
       "artist": {
-        "name": "Matt Johnson"
+        "name": "Anthony Vincent"
       },
       "album": {
-        "title": "Mr Brightside (Acoustic)"
+        "title": "Mr. Brightside (In the style of Avenged Sevenfold)"
+      }
+    },
+    {
+      "id": 1547965712,
+      "title": "Mr. Brightside",
+      "duration": 228,
+      "rank": 165973,
+      "isrc": "USAT22106956",
+      "artist": {
+        "name": "Hayley Kiyoko"
+      },
+      "album": {
+        "title": "Mr. Brightside"
       }
     }
   ]

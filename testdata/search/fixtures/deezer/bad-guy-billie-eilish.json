@@ -4,7 +4,7 @@
       "id": 655095912,
       "title": "bad guy",
       "duration": 194,
-      "rank": 996688,
+      "rank": 931287,
       "isrc": "USUM71900764",
       "artist": {
         "name": "Billie Eilish"
@@ -30,7 +30,7 @@
       "id": 1913593597,
       "title": "Bad Guy (Billie Eilish)",
       "duration": 192,
-      "rank": 113509,
+      "rank": 78707,
       "isrc": "UK2PJ2021418",
       "artist": {
         "name": "Elephant Music"
@@ -43,7 +43,7 @@
       "id": 1178448282,
       "title": "Bad Guy (Billie Eilish Cover)",
       "duration": 184,
-      "rank": 88658,
+      "rank": 54231,
       "isrc": "DEYQ12000041",
       "artist": {
         "name": "Russo Turisto"
@@ -56,7 +56,7 @@
       "id": 661235352,
       "title": "Bad Guy",
       "duration": 193,
-      "rank": 176862,
+      "rank": 146835,
       "isrc": "ATR981195822",
       "artist": {
         "name": "Elijah Eilish"
@@ -82,7 +82,7 @@
       "id": 664195122,
       "title": "Bad Guy (16-Bit Billie Eilish Emulation)",
       "duration": 192,
-      "rank": 51786,
+      "rank": 86462,
       "isrc": "AUXN21906572",
       "artist": {
         "name": "Arcade Player"
@@ -144,6 +144,19 @@
       }
     },
     {
+      "id": 825358732,
+      "title": "bad guy",
+      "duration": 302,
+      "rank": 58476,
+      "isrc": "USA2P1961647",
+      "artist": {
+        "name": "Ambient Light Orchestra"
+      },
+      "album": {
+        "title": "Ambient Translations of Billie Eilish"
+      }
+    },
+    {
       "id": 761779072,
       "title": "Bad Guy",
       "duration": 161,
@@ -170,159 +183,146 @@
       }
     },
     {
-      "id": 1015959522,
-      "title": "bad guy",
-      "duration": 313,
-      "rank": 66659,
-      "isrc": "USA2P2025720",
+      "id": 3429667961,
+      "title": "ocean eyes",
+      "duration": 196,
+      "rank": 120632,
+      "isrc": "USEWC2523011",
       "artist": {
-        "name": "Yoga Pop Ups"
+        "name": "Vitamin String Quartet"
       },
       "album": {
-        "title": "Yogi Translations of Billie Eilish"
+        "title": "VSQ Performs Billie Eilish"
       }
     },
     {
-      "id": 3452801501,
-      "title": "Mad May (Parody of Bad Guy by Billie Eilish)",
-      "duration": 153,
-      "rank": 23579,
-      "isrc": "QZWFE2546961",
+      "id": 3429667861,
+      "title": "you should see me in a crown",
+      "duration": 170,
+      "rank": 142987,
+      "isrc": "USEWC2523001",
       "artist": {
-        "name": "Mat Ryxx"
+        "name": "Vitamin String Quartet"
       },
       "album": {
-        "title": "Don't Be Fooled"
+        "title": "VSQ Performs Billie Eilish"
       }
     },
     {
-      "id": 781411652,
-      "title": "bad guy",
-      "duration": 228,
-      "rank": 37543,
-      "isrc": "USA2P1955703",
+      "id": 3429667891,
+      "title": "BIRDS OF A FEATHER",
+      "duration": 185,
+      "rank": 203860,
+      "isrc": "USEWC2523004",
       "artist": {
-        "name": "Midnite String Quartet"
+        "name": "Vitamin String Quartet"
       },
       "album": {
-        "title": "MSQ Performs Billie Eilish"
+        "title": "VSQ Performs Billie Eilish"
       }
     },
     {
-      "id": 2597913292,
-      "title": "Bad Tinder Bios III (A parody of \"Bad Guy\" by Billie Eilish)",
-      "duration": 63,
-      "rank": 10042,
-      "isrc": "QZWFP2360839",
+      "id": 3429667921,
+      "title": "CHIHIRO",
+      "duration": 200,
+      "rank": 86862,
+      "isrc": "USEWC2523007",
       "artist": {
-        "name": "Sam Strake"
+        "name": "Vitamin String Quartet"
       },
       "album": {
-        "title": "Bad Tinder Bios III (A parody of \"Bad Guy\" by Billie Eilish)"
+        "title": "VSQ Performs Billie Eilish"
       }
     },
     {
-      "id": 985224672,
-      "title": "Bad Guy",
-      "duration": 149,
-      "rank": 15497,
-      "isrc": "QZGWW2034242",
+      "id": 3429667941,
+      "title": "bury a friend",
+      "duration": 190,
+      "rank": 65116,
+      "isrc": "USEWC2523009",
       "artist": {
-        "name": "Piano Project"
+        "name": "Vitamin String Quartet"
       },
       "album": {
-        "title": "Piano Renditions of Billie Eilish"
+        "title": "VSQ Performs Billie Eilish"
       }
     },
     {
-      "id": 1004810952,
-      "title": "bad guy",
-      "duration": 287,
-      "rank": 25807,
-      "isrc": "USA2P2024848",
+      "id": 3429668001,
+      "title": "What Was I Made For?",
+      "duration": 216,
+      "rank": 65941,
+      "isrc": "USEWC2523015",
       "artist": {
-        "name": "Music Box Mania"
+        "name": "Vitamin String Quartet"
       },
       "album": {
-        "title": "MBM Performs Billie Eilish"
+        "title": "VSQ Performs Billie Eilish"
       }
     },
     {
-      "id": 2689733762,
-      "title": "Bad Guy",
-      "duration": 193,
-      "rank": 21995,
-      "isrc": "QM4TX2423516",
+      "id": 3429667981,
+      "title": "when the party's over",
+      "duration": 192,
+      "rank": 142283,
+      "isrc": "USEWC2523013",
       "artist": {
-        "name": "LORDFI"
+        "name": "Vitamin String Quartet"
       },
       "album": {
-        "title": "LoFi Meets Billie Eilish."
+        "title": "VSQ Performs Billie Eilish"
       }
     },
     {
-      "id": 1068148432,
-      "title": "bad guy",
-      "duration": 195,
-      "rank": 50403,
-      "isrc": "USA2P2032287",
+      "id": 3429667991,
+      "title": "Happier Than Ever",
+      "duration": 286,
+      "rank": 66223,
+      "isrc": "USEWC2200005",
       "artist": {
-        "name": "8-Bit Misfits"
+        "name": "Vitamin String Quartet"
       },
       "album": {
-        "title": "Arcade Versions of Billie Eilish"
+        "title": "VSQ Performs Billie Eilish"
       }
     },
     {
-      "id": 1351293742,
-      "title": "bad guy",
-      "duration": 234,
-      "rank": 25936,
-      "isrc": "USA2P2114475",
+      "id": 3429667881,
+      "title": "Therefore I Am",
+      "duration": 173,
+      "rank": 77559,
+      "isrc": "USEWC2523003",
       "artist": {
-        "name": "Roma Symphony Orchestra"
+        "name": "Vitamin String Quartet"
       },
       "album": {
-        "title": "RSO Performs Billie Eilish"
+        "title": "VSQ Performs Billie Eilish"
       }
     },
     {
-      "id": 2875256912,
-      "title": "bad guy",
-      "duration": 146,
-      "rank": 25136,
-      "isrc": "USANG2401508",
+      "id": 3429667901,
+      "title": "everything i wanted",
+      "duration": 214,
+      "rank": 61945,
+      "isrc": "USEWC2523005",
       "artist": {
-        "name": "Amor Acústico"
+        "name": "Vitamin String Quartet"
       },
       "album": {
-        "title": "Billie Eilish in Spanish"
+        "title": "VSQ Performs Billie Eilish"
       }
     },
     {
-      "id": 825358732,
-      "title": "bad guy",
-      "duration": 302,
-      "rank": 20832,
-      "isrc": "USA2P1961647",
+      "id": 4319377062,
+      "title": "Bad Guy Billie Eilish",
+      "duration": 151,
+      "rank": 100000,
+      "isrc": "GXLEZ2612190",
       "artist": {
-        "name": "Ambient Light Orchestra"
+        "name": "Charmaine Pezzuto"
       },
       "album": {
-        "title": "Ambient Translations of Billie Eilish"
-      }
-    },
-    {
-      "id": 965250062,
-      "title": "bad guy",
-      "duration": 215,
-      "rank": 30780,
-      "isrc": "USA2P2020020",
-      "artist": {
-        "name": "Acoustic Heartstrings"
-      },
-      "album": {
-        "title": "Acoustic Guitar Renditions of Billie Eilish"
+        "title": "Almost Forever"
       }
     }
   ]

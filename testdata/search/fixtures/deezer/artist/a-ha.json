@@ -37,6 +37,30 @@
       }
     },
     {
+      "id": 6463613,
+      "title": "Crying in the Rain",
+      "duration": 262,
+      "rank": 711397,
+      "artist": {
+        "name": "a-ha"
+      },
+      "album": {
+        "title": "East of the Sun, West of the Moon"
+      }
+    },
+    {
+      "id": 4094802,
+      "title": "Stay on These Roads",
+      "duration": 284,
+      "rank": 703764,
+      "artist": {
+        "name": "a-ha"
+      },
+      "album": {
+        "title": "Stay on These Roads"
+      }
+    },
+    {
       "id": 412539792,
       "title": "Take On Me (MTV Unplugged)",
       "duration": 253,
@@ -61,51 +85,15 @@
       }
     },
     {
-      "id": 6463613,
-      "title": "Crying in the Rain",
-      "duration": 262,
-      "rank": 711397,
+      "id": 120434346,
+      "title": "I've Been Losing You (2016 Remaster)",
+      "duration": 264,
+      "rank": 575532,
       "artist": {
         "name": "a-ha"
       },
       "album": {
-        "title": "East of the Sun, West of the Moon"
-      }
-    },
-    {
-      "id": 664110,
-      "title": "Hunting High and Low",
-      "duration": 228,
-      "rank": 709936,
-      "artist": {
-        "name": "a-ha"
-      },
-      "album": {
-        "title": "Hunting High and Low"
-      }
-    },
-    {
-      "id": 4094807,
-      "title": "The Living Daylights",
-      "duration": 287,
-      "rank": 558276,
-      "artist": {
-        "name": "a-ha"
-      },
-      "album": {
-        "title": "Stay on These Roads"
-      }
-    },
-    {
-      "id": 4094802,
-      "title": "Stay on These Roads",
-      "duration": 284,
-      "rank": 703764,
-      "artist": {
-        "name": "a-ha"
-      },
-      "album": {
-        "title": "Stay on These Roads"
+        "title": "Time and Again: The Ultimate a-ha"
       }
     },
     {
@@ -121,39 +109,15 @@
       }
     },
     {
-      "id": 6592991,
-      "title": "Hunting High and Low",
-      "duration": 224,
-      "rank": 671675,
-      "artist": {
-        "name": "a-ha"
-      },
-      "album": {
-        "title": "Hunting High and Low (Deluxe Edition)"
-      }
-    },
-    {
-      "id": 4094810,
-      "title": "You Are the One",
-      "duration": 230,
-      "rank": 575087,
+      "id": 4094807,
+      "title": "The Living Daylights",
+      "duration": 287,
+      "rank": 558276,
       "artist": {
         "name": "a-ha"
       },
       "album": {
         "title": "Stay on These Roads"
-      }
-    },
-    {
-      "id": 410099442,
-      "title": "Take On Me (MTV Unplugged / Edit)",
-      "duration": 222,
-      "rank": 456938,
-      "artist": {
-        "name": "a-ha"
-      },
-      "album": {
-        "title": "Take On Me (MTV Unplugged / Edit)"
       }
     },
     {
@@ -169,15 +133,87 @@
       }
     },
     {
-      "id": 120434346,
-      "title": "I've Been Losing You (2016 Remaster)",
-      "duration": 264,
-      "rank": 575532,
+      "id": 664110,
+      "title": "Hunting High and Low",
+      "duration": 228,
+      "rank": 709936,
       "artist": {
         "name": "a-ha"
       },
       "album": {
-        "title": "Time and Again: The Ultimate a-ha"
+        "title": "Hunting High and Low"
+      }
+    },
+    {
+      "id": 565208182,
+      "title": "Take on Me (Symphonic Version)",
+      "duration": 231,
+      "rank": 424527,
+      "artist": {
+        "name": "a-ha"
+      },
+      "album": {
+        "title": "Take on Me (Symphonic Version)"
+      }
+    },
+    {
+      "id": 107369408,
+      "title": "Take on Me (Kygo Remix)",
+      "duration": 226,
+      "rank": 463178,
+      "artist": {
+        "name": "a-ha"
+      },
+      "album": {
+        "title": "Take on Me (Kygo Remix)"
+      }
+    },
+    {
+      "id": 4094810,
+      "title": "You Are the One",
+      "duration": 230,
+      "rank": 575087,
+      "artist": {
+        "name": "a-ha"
+      },
+      "album": {
+        "title": "Stay on These Roads"
+      }
+    },
+    {
+      "id": 1791053247,
+      "title": "I'm In",
+      "duration": 306,
+      "rank": 280998,
+      "artist": {
+        "name": "a-ha"
+      },
+      "album": {
+        "title": "I'm In"
+      }
+    },
+    {
+      "id": 6592991,
+      "title": "Hunting High and Low",
+      "duration": 224,
+      "rank": 671675,
+      "artist": {
+        "name": "a-ha"
+      },
+      "album": {
+        "title": "Hunting High and Low (Deluxe Edition)"
+      }
+    },
+    {
+      "id": 410099442,
+      "title": "Take On Me (MTV Unplugged / Edit)",
+      "duration": 222,
+      "rank": 456938,
+      "artist": {
+        "name": "a-ha"
+      },
+      "album": {
+        "title": "Take On Me (MTV Unplugged / Edit)"
       }
     },
     {
@@ -193,15 +229,15 @@
       }
     },
     {
-      "id": 107369408,
-      "title": "Take on Me (Kygo Remix)",
-      "duration": 226,
-      "rank": 507213,
+      "id": 120434350,
+      "title": "Manhattan Skyline (2016 Remaster)",
+      "duration": 287,
+      "rank": 393686,
       "artist": {
         "name": "a-ha"
       },
       "album": {
-        "title": "Take on Me (Kygo Remix)"
+        "title": "Time and Again: The Ultimate a-ha"
       }
     },
     {
@@ -220,7 +256,7 @@
       "id": 412539632,
       "title": "The Sun Always Shines On TV (MTV Unplugged)",
       "duration": 267,
-      "rank": 503123,
+      "rank": 537432,
       "artist": {
         "name": "a-ha"
       },
@@ -229,10 +265,34 @@
       }
     },
     {
+      "id": 6593028,
+      "title": "The Sun Always Shines on T.V. (Extended Version)",
+      "duration": 505,
+      "rank": 334951,
+      "artist": {
+        "name": "a-ha"
+      },
+      "album": {
+        "title": "Hunting High and Low (Deluxe Edition)"
+      }
+    },
+    {
+      "id": 762334322,
+      "title": "Minor Earth, Major Sky (2019 Remaster)",
+      "duration": 323,
+      "rank": 323190,
+      "artist": {
+        "name": "a-ha"
+      },
+      "album": {
+        "title": "Minor Earth, Major Sky (Deluxe Edition)"
+      }
+    },
+    {
       "id": 6592709,
       "title": "Scoundrel Days",
       "duration": 240,
-      "rank": 508274,
+      "rank": 542765,
       "artist": {
         "name": "a-ha"
       },
@@ -241,27 +301,27 @@
       }
     },
     {
-      "id": 1949698087,
-      "title": "As If",
-      "duration": 296,
-      "rank": 278390,
+      "id": 6463614,
+      "title": "Early Morning",
+      "duration": 179,
+      "rank": 265805,
       "artist": {
         "name": "a-ha"
       },
       "album": {
-        "title": "True North"
+        "title": "East of the Sun, West of the Moon"
       }
     },
     {
-      "id": 1791053247,
-      "title": "I'm In",
-      "duration": 306,
-      "rank": 228860,
+      "id": 105720028,
+      "title": "The Wake",
+      "duration": 226,
+      "rank": 414988,
       "artist": {
         "name": "a-ha"
       },
       "album": {
-        "title": "I'm In"
+        "title": "Cast In Steel"
       }
     },
     {
@@ -289,15 +349,15 @@
       }
     },
     {
-      "id": 109119640,
-      "title": "Early Morning (2015 Remaster)",
-      "duration": 178,
-      "rank": 515448,
+      "id": 6592719,
+      "title": "I've Been Losing You (Extended Version)",
+      "duration": 423,
+      "rank": 293220,
       "artist": {
         "name": "a-ha"
       },
       "album": {
-        "title": "East of the Sun, West of the Moon (Deluxe Edition)"
+        "title": "Scoundrel Days (Deluxe Edition)"
       }
     },
     {
@@ -340,7 +400,7 @@
       "id": 7574494,
       "title": "Analogue (All I Want)",
       "duration": 228,
-      "rank": 340624,
+      "rank": 376644,
       "artist": {
         "name": "a-ha"
       },
@@ -409,18 +469,6 @@
       }
     },
     {
-      "id": 120434350,
-      "title": "Manhattan Skyline (2016 Remaster)",
-      "duration": 287,
-      "rank": 393686,
-      "artist": {
-        "name": "a-ha"
-      },
-      "album": {
-        "title": "Time and Again: The Ultimate a-ha"
-      }
-    },
-    {
       "id": 664113,
       "title": "Living a Boy's Adventure Tale",
       "duration": 302,
@@ -457,15 +505,15 @@
       }
     },
     {
-      "id": 105720028,
-      "title": "The Wake",
-      "duration": 226,
-      "rank": 414988,
+      "id": 859733182,
+      "title": "The Sun Always Shines on T.V. (Extended Version #1; 2015 Remaster)",
+      "duration": 429,
+      "rank": 141070,
       "artist": {
         "name": "a-ha"
       },
       "album": {
-        "title": "Cast In Steel"
+        "title": "Hunting High and Low (30th Anniversary Edition)"
       }
     },
     {
@@ -532,7 +580,7 @@
       "id": 664248,
       "title": "October",
       "duration": 235,
-      "rank": 352729,
+      "rank": 315060,
       "artist": {
         "name": "a-ha"
       },
@@ -541,63 +589,15 @@
       }
     },
     {
-      "id": 762334422,
-      "title": "You'll Never Get Over Me (2019 Remaster)",
-      "duration": 338,
-      "rank": 377833,
+      "id": 109106274,
+      "title": "The Blood That Moves the Body (2015 Remaster)",
+      "duration": 247,
+      "rank": 394933,
       "artist": {
         "name": "a-ha"
       },
       "album": {
-        "title": "Minor Earth, Major Sky (Deluxe Edition)"
-      }
-    },
-    {
-      "id": 664118,
-      "title": "Love Is Reason",
-      "duration": 187,
-      "rank": 343956,
-      "artist": {
-        "name": "a-ha"
-      },
-      "album": {
-        "title": "Hunting High and Low"
-      }
-    },
-    {
-      "id": 581279672,
-      "title": "Take on Me (Symphonic Version)",
-      "duration": 231,
-      "rank": 79446,
-      "artist": {
-        "name": "a-ha"
-      },
-      "album": {
-        "title": "80s Symphonic"
-      }
-    },
-    {
-      "id": 762334342,
-      "title": "Velvet (2019 Remaster)",
-      "duration": 259,
-      "rank": 382718,
-      "artist": {
-        "name": "a-ha"
-      },
-      "album": {
-        "title": "Minor Earth, Major Sky (Deluxe Edition)"
-      }
-    },
-    {
-      "id": 6592995,
-      "title": "And You Tell Me",
-      "duration": 112,
-      "rank": 318268,
-      "artist": {
-        "name": "a-ha"
-      },
-      "album": {
-        "title": "Hunting High and Low (Deluxe Edition)"
+        "title": "Stay on These Roads (Deluxe Edition)"
       }
     }
   ]

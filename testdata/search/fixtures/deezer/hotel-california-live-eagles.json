@@ -69,7 +69,7 @@
       "id": 68097794,
       "title": "Try and Love Again (2013 Remaster)",
       "duration": 311,
-      "rank": 512896,
+      "rank": 482430,
       "isrc": "USEE11300360",
       "artist": {
         "name": "Eagles"
@@ -79,55 +79,16 @@
       }
     },
     {
-      "id": 426703862,
-      "title": "Already Gone (Live at The Forum, Los Angeles, CA, 10/20-22/1976)",
-      "duration": 315,
-      "rank": 286767,
-      "isrc": "USRH11703162",
-      "artist": {
-        "name": "Eagles"
-      },
-      "album": {
-        "title": "Hotel California (40th Anniversary Expanded Edition)"
-      }
-    },
-    {
       "id": 73485610,
       "title": "Hotel California (Live at the Millennium Concert, Staples Center, Los Angeles, CA, 12/31/1999; 2013 Remaster)",
       "duration": 416,
-      "rank": 259246,
+      "rank": 211313,
       "isrc": "USEE11300799",
       "artist": {
         "name": "Eagles"
       },
       "album": {
         "title": "Selected Works 1972-1999"
-      }
-    },
-    {
-      "id": 426703802,
-      "title": "James Dean (Live at The Forum, Los Angeles, CA, 10/20-22/1976)",
-      "duration": 229,
-      "rank": 319597,
-      "isrc": "USRH11703170",
-      "artist": {
-        "name": "Eagles"
-      },
-      "album": {
-        "title": "Hotel California (40th Anniversary Expanded Edition)"
-      }
-    },
-    {
-      "id": 426703772,
-      "title": "Take It Easy (Live at The Forum, Los Angeles, CA, 10/20-22/1976)",
-      "duration": 287,
-      "rank": 391841,
-      "isrc": "USRH11703165",
-      "artist": {
-        "name": "Eagles"
-      },
-      "album": {
-        "title": "Hotel California (40th Anniversary Expanded Edition)"
       }
     },
     {
@@ -144,11 +105,24 @@
       }
     },
     {
-      "id": 426703832,
-      "title": "Funk #49 (Live at The Forum, Los Angeles, CA, 10/20-22/1976)",
-      "duration": 243,
-      "rank": 311309,
-      "isrc": "USRH11703169",
+      "id": 426703772,
+      "title": "Take It Easy (Live at The Forum, Los Angeles, CA, 10/20-22/1976)",
+      "duration": 287,
+      "rank": 391841,
+      "isrc": "USRH11703165",
+      "artist": {
+        "name": "Eagles"
+      },
+      "album": {
+        "title": "Hotel California (40th Anniversary Expanded Edition)"
+      }
+    },
+    {
+      "id": 426703862,
+      "title": "Already Gone (Live at The Forum, Los Angeles, CA, 10/20-22/1976)",
+      "duration": 315,
+      "rank": 286767,
+      "isrc": "USRH11703162",
       "artist": {
         "name": "Eagles"
       },
@@ -170,11 +144,37 @@
       }
     },
     {
+      "id": 426703832,
+      "title": "Funk #49 (Live at The Forum, Los Angeles, CA, 10/20-22/1976)",
+      "duration": 243,
+      "rank": 272715,
+      "isrc": "USRH11703169",
+      "artist": {
+        "name": "Eagles"
+      },
+      "album": {
+        "title": "Hotel California (40th Anniversary Expanded Edition)"
+      }
+    },
+    {
       "id": 426703842,
       "title": "One of These Nights (Live at The Forum, Los Angeles, CA, 10/20-22/1976)",
       "duration": 232,
       "rank": 329123,
       "isrc": "USRH11703174",
+      "artist": {
+        "name": "Eagles"
+      },
+      "album": {
+        "title": "Hotel California (40th Anniversary Expanded Edition)"
+      }
+    },
+    {
+      "id": 426703802,
+      "title": "James Dean (Live at The Forum, Los Angeles, CA, 10/20-22/1976)",
+      "duration": 229,
+      "rank": 289466,
+      "isrc": "USRH11703170",
       "artist": {
         "name": "Eagles"
       },

@@ -61,39 +61,27 @@
       }
     },
     {
-      "id": 2359788195,
-      "title": "Bubble Butt",
-      "duration": 227,
-      "rank": 235597,
+      "id": 2347317325,
+      "title": "Titans",
+      "duration": 199,
+      "rank": 277766,
       "artist": {
         "name": "Major Lazer"
       },
       "album": {
-        "title": "Major Lazer Essentials"
+        "title": "Titans"
       }
     },
     {
-      "id": 2330323215,
-      "title": "Particula",
-      "duration": 204,
-      "rank": 239797,
+      "id": 4158961532,
+      "title": "pAPi wiTH tOKisCha",
+      "duration": 162,
+      "rank": 99103,
       "artist": {
-        "name": "Major Lazer"
+        "name": "Diplo"
       },
       "album": {
-        "title": "Know No Better"
-      }
-    },
-    {
-      "id": 2523324911,
-      "title": "Closer to You (feat. Major Lazer)",
-      "duration": 170,
-      "rank": 605571,
-      "artist": {
-        "name": "JUNG KOOK"
-      },
-      "album": {
-        "title": "GOLDEN"
+        "title": "RoTATe wiTh aMeRiCa FOsTeR, sKiLLiBeNg aNd bEAM"
       }
     },
     {
@@ -109,6 +97,18 @@
       }
     },
     {
+      "id": 2523324911,
+      "title": "Closer to You (feat. Major Lazer)",
+      "duration": 170,
+      "rank": 605571,
+      "artist": {
+        "name": "JUNG KOOK"
+      },
+      "album": {
+        "title": "GOLDEN"
+      }
+    },
+    {
       "id": 2346860455,
       "title": "Get Free",
       "duration": 289,
@@ -121,39 +121,15 @@
       }
     },
     {
-      "id": 4114929241,
-      "title": "pAPi wiTH tOKisCha",
-      "duration": 162,
-      "rank": 198323,
-      "artist": {
-        "name": "Diplo"
-      },
-      "album": {
-        "title": "pAPi (BAMBY REMIX)"
-      }
-    },
-    {
-      "id": 2330323195,
-      "title": "Know No Better",
-      "duration": 225,
-      "rank": 286312,
+      "id": 2359788195,
+      "title": "Bubble Butt",
+      "duration": 227,
+      "rank": 235597,
       "artist": {
         "name": "Major Lazer"
       },
       "album": {
-        "title": "Know No Better"
-      }
-    },
-    {
-      "id": 876295002,
-      "title": "Rave de Favela (feat. BEAM)",
-      "duration": 154,
-      "rank": 538346,
-      "artist": {
-        "name": "Major Lazer"
-      },
-      "album": {
-        "title": "Rave de Favela (feat. BEAM)"
+        "title": "Major Lazer Essentials"
       }
     },
     {
@@ -169,58 +145,58 @@
       }
     },
     {
-      "id": 2347317325,
-      "title": "Titans",
-      "duration": 199,
-      "rank": 313113,
+      "id": 2330323195,
+      "title": "Know No Better",
+      "duration": 225,
+      "rank": 286312,
       "artist": {
         "name": "Major Lazer"
       },
       "album": {
-        "title": "Titans"
+        "title": "Know No Better"
       }
     },
     {
-      "id": 2347316775,
-      "title": "Run Up",
-      "duration": 203,
-      "rank": 257760,
+      "id": 2359788225,
+      "title": "Boom",
+      "duration": 186,
+      "rank": 187921,
       "artist": {
         "name": "Major Lazer"
       },
       "album": {
-        "title": "Run Up"
+        "title": "Major Lazer Essentials"
       }
     },
     {
-      "id": 2174312187,
-      "title": "Pon De Floor",
-      "duration": 214,
-      "rank": 175319,
+      "id": 2330323215,
+      "title": "Particula",
+      "duration": 204,
+      "rank": 209535,
       "artist": {
         "name": "Major Lazer"
       },
       "album": {
-        "title": "Guns Don't Kill People... Lazers Do"
+        "title": "Know No Better"
       }
     },
     {
-      "id": 2347317075,
-      "title": "All My Love (Remix)",
-      "duration": 229,
-      "rank": 188097,
+      "id": 2330323205,
+      "title": "Buscando Huellas",
+      "duration": 173,
+      "rank": 211659,
       "artist": {
         "name": "Major Lazer"
       },
       "album": {
-        "title": "Peace Is The Mission"
+        "title": "Know No Better"
       }
     },
     {
-      "id": 3644467612,
-      "title": "PEPPA POT",
-      "duration": 145,
-      "rank": 142031,
+      "id": 3644467602,
+      "title": "GUAYANDO",
+      "duration": 139,
+      "rank": 238236,
       "artist": {
         "name": "Major Lazer"
       },
@@ -241,22 +217,22 @@
       }
     },
     {
-      "id": 2330323205,
-      "title": "Buscando Huellas",
-      "duration": 173,
-      "rank": 258016,
+      "id": 876295002,
+      "title": "Rave de Favela (feat. BEAM)",
+      "duration": 154,
+      "rank": 538346,
       "artist": {
         "name": "Major Lazer"
       },
       "album": {
-        "title": "Know No Better"
+        "title": "Rave de Favela (feat. BEAM)"
       }
     },
     {
       "id": 3644467592,
       "title": "GOAT",
       "duration": 182,
-      "rank": 100519,
+      "rank": 172926,
       "artist": {
         "name": "Major Lazer"
       },
@@ -265,10 +241,190 @@
       }
     },
     {
+      "id": 2347317435,
+      "title": "Night Riders",
+      "duration": 233,
+      "rank": 130160,
+      "artist": {
+        "name": "Major Lazer"
+      },
+      "album": {
+        "title": "Peace Is The Mission"
+      }
+    },
+    {
+      "id": 2347316775,
+      "title": "Run Up",
+      "duration": 203,
+      "rank": 257760,
+      "artist": {
+        "name": "Major Lazer"
+      },
+      "album": {
+        "title": "Run Up"
+      }
+    },
+    {
+      "id": 2174312187,
+      "title": "Pon De Floor",
+      "duration": 214,
+      "rank": 206447,
+      "artist": {
+        "name": "Major Lazer"
+      },
+      "album": {
+        "title": "Guns Don't Kill People... Lazers Do"
+      }
+    },
+    {
+      "id": 132322150,
+      "title": "Believer",
+      "duration": 223,
+      "rank": 282450,
+      "artist": {
+        "name": "Major Lazer"
+      },
+      "album": {
+        "title": "Believer"
+      }
+    },
+    {
+      "id": 2347317075,
+      "title": "All My Love (Remix)",
+      "duration": 229,
+      "rank": 187217,
+      "artist": {
+        "name": "Major Lazer"
+      },
+      "album": {
+        "title": "Peace Is The Mission"
+      }
+    },
+    {
+      "id": 3644467612,
+      "title": "PEPPA POT",
+      "duration": 145,
+      "rank": 142031,
+      "artist": {
+        "name": "Major Lazer"
+      },
+      "album": {
+        "title": "GYALGEBRA"
+      }
+    },
+    {
+      "id": 2347317375,
+      "title": "Too Original",
+      "duration": 207,
+      "rank": 175080,
+      "artist": {
+        "name": "Major Lazer"
+      },
+      "album": {
+        "title": "Peace Is The Mission"
+      }
+    },
+    {
+      "id": 2191016477,
+      "title": "Mamgobhozi",
+      "duration": 236,
+      "rank": 123461,
+      "artist": {
+        "name": "Major Lazer"
+      },
+      "album": {
+        "title": "Piano Republik"
+      }
+    },
+    {
+      "id": 2359788215,
+      "title": "Come On To Me",
+      "duration": 212,
+      "rank": 61725,
+      "artist": {
+        "name": "Major Lazer"
+      },
+      "album": {
+        "title": "Major Lazer Essentials"
+      }
+    },
+    {
+      "id": 779464122,
+      "title": "Trigger",
+      "duration": 172,
+      "rank": 340975,
+      "artist": {
+        "name": "Major Lazer"
+      },
+      "album": {
+        "title": "Trigger"
+      }
+    },
+    {
+      "id": 2347018985,
+      "title": "Loyal",
+      "duration": 185,
+      "rank": 81112,
+      "artist": {
+        "name": "Major Lazer"
+      },
+      "album": {
+        "title": "Loyal"
+      }
+    },
+    {
+      "id": 2690049002,
+      "title": "Mwaki (Major Lazer Remix)",
+      "duration": 195,
+      "rank": 443956,
+      "artist": {
+        "name": "Zerb"
+      },
+      "album": {
+        "title": "MWAKI: REFRESHED"
+      }
+    },
+    {
+      "id": 2347015705,
+      "title": "Let Me Live",
+      "duration": 205,
+      "rank": 102975,
+      "artist": {
+        "name": "Rudimental"
+      },
+      "album": {
+        "title": "Let Me Live"
+      }
+    },
+    {
+      "id": 448618872,
+      "title": "Miss You",
+      "duration": 186,
+      "rank": 425595,
+      "artist": {
+        "name": "Cashmere Cat"
+      },
+      "album": {
+        "title": "Miss You"
+      }
+    },
+    {
+      "id": 405039852,
+      "title": "Leg Over (feat. French Montana \u0026 Ty Dolla $ign) (Remix)",
+      "duration": 190,
+      "rank": 205948,
+      "artist": {
+        "name": "Mr Eazi"
+      },
+      "album": {
+        "title": "Leg Over (feat. French Montana \u0026 Ty Dolla $ign) (Remix)"
+      }
+    },
+    {
       "id": 2346695605,
       "title": "Diplomatico",
       "duration": 144,
-      "rank": 196675,
+      "rank": 161339,
       "artist": {
         "name": "Major Lazer"
       },
@@ -280,7 +436,7 @@
       "id": 2347316975,
       "title": "Tied Up",
       "duration": 187,
-      "rank": 70920,
+      "rank": 125296,
       "artist": {
         "name": "Major Lazer"
       },
@@ -289,10 +445,34 @@
       }
     },
     {
+      "id": 2359788015,
+      "title": "Blow That Smoke",
+      "duration": 223,
+      "rank": 160617,
+      "artist": {
+        "name": "Major Lazer"
+      },
+      "album": {
+        "title": "Major Lazer Essentials"
+      }
+    },
+    {
+      "id": 2346859145,
+      "title": "Oh My Gawd",
+      "duration": 180,
+      "rank": 142826,
+      "artist": {
+        "name": "Mr Eazi"
+      },
+      "album": {
+        "title": "Oh My Gawd"
+      }
+    },
+    {
       "id": 2346696445,
       "title": "Bubble Butt (Remix)",
       "duration": 207,
-      "rank": 195425,
+      "rank": 160313,
       "artist": {
         "name": "Major Lazer"
       },
@@ -316,60 +496,12 @@
       "id": 2533227391,
       "title": "QueLoQue",
       "duration": 165,
-      "rank": 207068,
+      "rank": 170232,
       "artist": {
         "name": "Major Lazer"
       },
       "album": {
         "title": "Music Is The Weapon (Reloaded)"
-      }
-    },
-    {
-      "id": 132322150,
-      "title": "Believer",
-      "duration": 223,
-      "rank": 282450,
-      "artist": {
-        "name": "Major Lazer"
-      },
-      "album": {
-        "title": "Believer"
-      }
-    },
-    {
-      "id": 2346696455,
-      "title": "All My Life",
-      "duration": 174,
-      "rank": 104123,
-      "artist": {
-        "name": "Major Lazer"
-      },
-      "album": {
-        "title": "All My Life"
-      }
-    },
-    {
-      "id": 3644467602,
-      "title": "GUAYANDO",
-      "duration": 139,
-      "rank": 170954,
-      "artist": {
-        "name": "Major Lazer"
-      },
-      "album": {
-        "title": "GYALGEBRA"
-      }
-    },
-    {
-      "id": 2346859145,
-      "title": "Oh My Gawd",
-      "duration": 180,
-      "rank": 181415,
-      "artist": {
-        "name": "Mr Eazi"
-      },
-      "album": {
-        "title": "Oh My Gawd"
       }
     },
     {
@@ -382,6 +514,54 @@
       },
       "album": {
         "title": "Mad Love The Prequel"
+      }
+    },
+    {
+      "id": 2359788445,
+      "title": "Watch Out For This (Bumaye) (Daddy Yankee Remix)",
+      "duration": 266,
+      "rank": 221400,
+      "artist": {
+        "name": "Major Lazer"
+      },
+      "album": {
+        "title": "Watch Out For This (Bumaye) (Remixes)"
+      }
+    },
+    {
+      "id": 2406404705,
+      "title": "Scare Me",
+      "duration": 180,
+      "rank": 61967,
+      "artist": {
+        "name": "Major Lazer"
+      },
+      "album": {
+        "title": "Free The Universe (Extended Version)"
+      }
+    },
+    {
+      "id": 2346696455,
+      "title": "All My Life",
+      "duration": 174,
+      "rank": 124618,
+      "artist": {
+        "name": "Major Lazer"
+      },
+      "album": {
+        "title": "All My Life"
+      }
+    },
+    {
+      "id": 2330323235,
+      "title": "Sua Cara",
+      "duration": 167,
+      "rank": 170990,
+      "artist": {
+        "name": "Major Lazer"
+      },
+      "album": {
+        "title": "Know No Better"
       }
     },
     {
@@ -409,195 +589,15 @@
       }
     },
     {
-      "id": 3866295501,
-      "title": "Lean On (Alfa Remix)",
-      "duration": 176,
-      "rank": 146993,
-      "artist": {
-        "name": "Major Lazer"
-      },
-      "album": {
-        "title": "Lean On (Alfa Remix)"
-      }
-    },
-    {
-      "id": 2359788445,
-      "title": "Watch Out For This (Bumaye) (Daddy Yankee Remix)",
-      "duration": 266,
-      "rank": 221400,
-      "artist": {
-        "name": "Major Lazer"
-      },
-      "album": {
-        "title": "Watch Out For This (Bumaye) (Remixes)"
-      }
-    },
-    {
-      "id": 405039852,
-      "title": "Leg Over (feat. French Montana \u0026 Ty Dolla $ign) (Remix)",
-      "duration": 190,
-      "rank": 238131,
-      "artist": {
-        "name": "Mr Eazi"
-      },
-      "album": {
-        "title": "Leg Over (feat. French Montana \u0026 Ty Dolla $ign) (Remix)"
-      }
-    },
-    {
-      "id": 448618872,
-      "title": "Miss You",
-      "duration": 186,
-      "rank": 425595,
-      "artist": {
-        "name": "Cashmere Cat"
-      },
-      "album": {
-        "title": "Miss You"
-      }
-    },
-    {
-      "id": 2359788225,
-      "title": "Boom",
-      "duration": 186,
-      "rank": 187921,
-      "artist": {
-        "name": "Major Lazer"
-      },
-      "album": {
-        "title": "Major Lazer Essentials"
-      }
-    },
-    {
-      "id": 2347317435,
-      "title": "Night Riders",
-      "duration": 233,
-      "rank": 161218,
-      "artist": {
-        "name": "Major Lazer"
-      },
-      "album": {
-        "title": "Peace Is The Mission"
-      }
-    },
-    {
-      "id": 1544582432,
-      "title": "La Mano (feat. Tavo Rayo)",
-      "duration": 187,
-      "rank": 417303,
-      "artist": {
-        "name": "Ghetto Kids"
-      },
-      "album": {
-        "title": "La Mano (feat. Tavo Rayo)"
-      }
-    },
-    {
-      "id": 2347017045,
-      "title": "Can't Take It From Me",
-      "duration": 175,
-      "rank": 84602,
-      "artist": {
-        "name": "Major Lazer"
-      },
-      "album": {
-        "title": "Music Is The Weapon"
-      }
-    },
-    {
-      "id": 2347317375,
-      "title": "Too Original",
-      "duration": 207,
-      "rank": 175080,
-      "artist": {
-        "name": "Major Lazer"
-      },
-      "album": {
-        "title": "Peace Is The Mission"
-      }
-    },
-    {
-      "id": 2347017505,
+      "id": 3654928262,
       "title": "Lean On (J Balvin \u0026 Farruko Remix)",
       "duration": 230,
-      "rank": 63532,
-      "artist": {
-        "name": "Major Lazer"
-      },
-      "album": {
-        "title": "Lean On (Remixes, Vol. 2)"
-      }
-    },
-    {
-      "id": 3654928212,
-      "title": "Lean On (Robin Schulz Remix)",
-      "duration": 135,
-      "rank": 187772,
+      "rank": 196800,
       "artist": {
         "name": "Major Lazer"
       },
       "album": {
         "title": "Lean On EP (10th Anniversary)"
-      }
-    },
-    {
-      "id": 2330323235,
-      "title": "Sua Cara",
-      "duration": 167,
-      "rank": 213533,
-      "artist": {
-        "name": "Major Lazer"
-      },
-      "album": {
-        "title": "Know No Better"
-      }
-    },
-    {
-      "id": 779464122,
-      "title": "Trigger",
-      "duration": 172,
-      "rank": 340975,
-      "artist": {
-        "name": "Major Lazer"
-      },
-      "album": {
-        "title": "Trigger"
-      }
-    },
-    {
-      "id": 2562296542,
-      "title": "Original Don",
-      "duration": 253,
-      "rank": 323288,
-      "artist": {
-        "name": "Major Lazer"
-      },
-      "album": {
-        "title": "Original Don (Remixes)"
-      }
-    },
-    {
-      "id": 2330323225,
-      "title": "Jump",
-      "duration": 183,
-      "rank": 122507,
-      "artist": {
-        "name": "Major Lazer"
-      },
-      "album": {
-        "title": "Know No Better"
-      }
-    },
-    {
-      "id": 2347317015,
-      "title": "Blaze Up The Fire",
-      "duration": 214,
-      "rank": 37303,
-      "artist": {
-        "name": "Major Lazer"
-      },
-      "album": {
-        "title": "Peace Is The Mission"
       }
     }
   ]

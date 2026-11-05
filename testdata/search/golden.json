@@ -49,6 +49,11 @@
     {"query": "hotel california live eagles", "artist": "Eagles", "title": "Hotel California (Live On MTV, 1994)", "kind": "live"},
     {"query": "nirvana about a girl unplugged", "artist": "Nirvana", "title": "About A Girl (Live)", "kind": "live"},
     {"query": "bohemian rhapsody live aid", "artist": "Queen", "title": "Bohemian Rhapsody (Live Aid)", "kind": "live"},
-    {"query": "blinding lights remix major lazer", "artist": "The Weeknd", "title": "Blinding Lights (Major Lazer Remix)", "kind": "remix"}
+    {"query": "blinding lights remix major lazer", "artist": "The Weeknd", "title": "Blinding Lights (Major Lazer Remix)", "kind": "remix"},
+    {"query": "it girl", "artist": "Jason Derulo", "title": "It Girl", "kind": "bare"},
+    {"query": "trumpets", "artist": "Jason Derulo", "title": "Trumpets", "kind": "bare"},
+    {"query": "ninja", "artist": "Young Thug", "title": "Ninja", "kind": "bare"},
+    {"query": "open arms", "artist": "Journey", "title": "Open Arms", "kind": "bare"},
+    {"query": "bonfire", "artist": "Childish Gambino", "title": "Bonfire", "kind": "bare"}
   ]
 }

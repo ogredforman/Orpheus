@@ -56,7 +56,7 @@
       "id": 1078622722,
       "title": "Blinding Lights (Major Lazer Remix)",
       "duration": 198,
-      "rank": 340882,
+      "rank": 297754,
       "isrc": "USUG12001402",
       "artist": {
         "name": "The Weeknd"
@@ -95,7 +95,7 @@
       "id": 906147422,
       "title": "Blinding Lights (Tabata)",
       "duration": 241,
-      "rank": 328464,
+      "rank": 382963,
       "isrc": "TCAES2032405",
       "artist": {
         "name": "Tabata Songs"
@@ -108,7 +108,7 @@
       "id": 1009830622,
       "title": "Blinding Lights (Instrumental)",
       "duration": 262,
-      "rank": 108086,
+      "rank": 72735,
       "isrc": "USG7D2020001",
       "artist": {
         "name": "Lo-Fi Dreamers"
@@ -131,6 +131,19 @@
       }
     },
     {
+      "id": 2194027887,
+      "title": "Blinding Lights (Extended Mix)",
+      "duration": 290,
+      "rank": 42375,
+      "isrc": "AUXN22302028",
+      "artist": {
+        "name": "The Weeknights"
+      },
+      "album": {
+        "title": "Blinding Lights"
+      }
+    },
+    {
       "id": 932302582,
       "title": "Blinding Lights (Originally Performed By The Weekend) (Karaoke Version)",
       "duration": 200,
@@ -147,26 +160,13 @@
       "id": 862500012,
       "title": "Blinding Lights (The Weeknd Cover Mix)",
       "duration": 197,
-      "rank": 64126,
+      "rank": 32433,
       "isrc": "FRX281966069",
       "artist": {
         "name": "Alba"
       },
       "album": {
         "title": "Blinding Lights (The Weeknd Cover Mix)"
-      }
-    },
-    {
-      "id": 2194027887,
-      "title": "Blinding Lights (Extended Mix)",
-      "duration": 290,
-      "rank": 42375,
-      "isrc": "AUXN22302028",
-      "artist": {
-        "name": "The Weeknights"
-      },
-      "album": {
-        "title": "Blinding Lights"
       }
     },
     {
@@ -186,7 +186,7 @@
       "id": 1207753142,
       "title": "Blinding Lights (8-Bit The Weeknd Emulation)",
       "duration": 197,
-      "rank": 32941,
+      "rank": 2861,
       "isrc": "AUXN22119845",
       "artist": {
         "name": "8-Bit Arcade"
@@ -209,16 +209,16 @@
       }
     },
     {
-      "id": 3772381962,
-      "title": "Blinding Lights",
-      "duration": 119,
-      "rank": 23948,
-      "isrc": "FIJPO2600001",
+      "id": 3562385121,
+      "title": "Binding Lights (feat. weekend) (Radio Edit)",
+      "duration": 184,
+      "rank": 64127,
+      "isrc": "QT3EX2557856",
       "artist": {
-        "name": "WKND"
+        "name": "Trilly"
       },
       "album": {
-        "title": "Blinding Lights"
+        "title": "Binding Lights (feat. weekend) [Radio Edit]"
       }
     },
     {
@@ -235,16 +235,16 @@
       }
     },
     {
-      "id": 3562385121,
-      "title": "Binding Lights (feat. weekend) (Radio Edit)",
-      "duration": 184,
-      "rank": 64127,
-      "isrc": "QT3EX2557856",
+      "id": 3772381962,
+      "title": "Blinding Lights",
+      "duration": 119,
+      "rank": 23948,
+      "isrc": "FIJPO2600001",
       "artist": {
-        "name": "Trilly"
+        "name": "WKND"
       },
       "album": {
-        "title": "Binding Lights (feat. weekend) [Radio Edit]"
+        "title": "Blinding Lights"
       }
     },
     {
@@ -303,7 +303,7 @@
       "id": 988637722,
       "title": "Blinding Lights (Instrumental)",
       "duration": 208,
-      "rank": 2470,
+      "rank": 56093,
       "isrc": "ATR981209891",
       "artist": {
         "name": "Weeknd Warriorz"

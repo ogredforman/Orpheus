@@ -13,10 +13,22 @@
       }
     },
     {
+      "id": 79088205,
+      "title": "Hangover",
+      "duration": 236,
+      "rank": 344307,
+      "artist": {
+        "name": "Psy"
+      },
+      "album": {
+        "title": "Hangover"
+      }
+    },
+    {
       "id": 1694737517,
       "title": "Gangnam Style / 2 Legit 2 Quit Mashup",
       "duration": 237,
-      "rank": 134374,
+      "rank": 95502,
       "artist": {
         "name": "Psy"
       },
@@ -40,36 +52,12 @@
       "id": 1868592027,
       "title": "I Love Sex",
       "duration": 231,
-      "rank": 57160,
+      "rank": 91224,
       "artist": {
         "name": "Psy"
       },
       "album": {
         "title": "Psy From The Psycho World"
-      }
-    },
-    {
-      "id": 79088205,
-      "title": "Hangover",
-      "duration": 236,
-      "rank": 344307,
-      "artist": {
-        "name": "Psy"
-      },
-      "album": {
-        "title": "Hangover"
-      }
-    },
-    {
-      "id": 1868666367,
-      "title": "챔피언",
-      "duration": 186,
-      "rank": 367634,
-      "artist": {
-        "name": "Psy"
-      },
-      "album": {
-        "title": "Psy 3"
       }
     },
     {
@@ -82,6 +70,18 @@
       },
       "album": {
         "title": "盖世英雄 第1期 (Live)"
+      }
+    },
+    {
+      "id": 1868666367,
+      "title": "챔피언",
+      "duration": 186,
+      "rank": 329534,
+      "artist": {
+        "name": "Psy"
+      },
+      "album": {
+        "title": "Psy 3"
       }
     },
     {
@@ -100,12 +100,24 @@
       "id": 65020954,
       "title": "Gangnam Style (강남스타일) (Diplo Remix Explicit Version)",
       "duration": 205,
-      "rank": 215181,
+      "rank": 177997,
       "artist": {
         "name": "Psy"
       },
       "album": {
         "title": "Gangnam Style (강남스타일) (Remix Style EP Explicit Version)"
+      }
+    },
+    {
+      "id": 1868666377,
+      "title": "빤빠라",
+      "duration": 197,
+      "rank": 90398,
+      "artist": {
+        "name": "Psy"
+      },
+      "album": {
+        "title": "Psy 3"
       }
     },
     {
@@ -133,6 +145,30 @@
       }
     },
     {
+      "id": 1868666457,
+      "title": "바쳐 (feat. 요한)",
+      "duration": 204,
+      "rank": 66122,
+      "artist": {
+        "name": "Psy"
+      },
+      "album": {
+        "title": "Psy 3"
+      }
+    },
+    {
+      "id": 1868666417,
+      "title": "난장 Blues",
+      "duration": 204,
+      "rank": 48602,
+      "artist": {
+        "name": "Psy"
+      },
+      "album": {
+        "title": "Psy 3"
+      }
+    },
+    {
       "id": 1868666477,
       "title": "안돼요 (feat. 김완선)",
       "duration": 253,
@@ -142,6 +178,54 @@
       },
       "album": {
         "title": "Psy 3"
+      }
+    },
+    {
+      "id": 1868666437,
+      "title": "Night (feat. Park Mi Kyung)",
+      "duration": 198,
+      "rank": 62153,
+      "artist": {
+        "name": "Psy"
+      },
+      "album": {
+        "title": "Psy 3"
+      }
+    },
+    {
+      "id": 1868666347,
+      "title": "Intro",
+      "duration": 154,
+      "rank": 73916,
+      "artist": {
+        "name": "Psy"
+      },
+      "album": {
+        "title": "Psy 3"
+      }
+    },
+    {
+      "id": 1868666397,
+      "title": "낙원 (feat. 이재훈)",
+      "duration": 220,
+      "rank": 123573,
+      "artist": {
+        "name": "Psy"
+      },
+      "album": {
+        "title": "Psy 3"
+      }
+    },
+    {
+      "id": 1868591947,
+      "title": "새",
+      "duration": 193,
+      "rank": 271908,
+      "artist": {
+        "name": "Psy"
+      },
+      "album": {
+        "title": "Psy From The Psycho World"
       }
     },
     {
@@ -157,27 +241,27 @@
       }
     },
     {
+      "id": 2153937227,
+      "title": "Gangnam Style (Sped Up)",
+      "duration": 199,
+      "rank": 304728,
+      "artist": {
+        "name": "Psy"
+      },
+      "album": {
+        "title": "Sped Up Hits Vol. 1"
+      }
+    },
+    {
       "id": 1637485702,
       "title": "연예인",
       "duration": 204,
-      "rank": 264001,
+      "rank": 216568,
       "artist": {
         "name": "Psy"
       },
       "album": {
         "title": "싸집"
-      }
-    },
-    {
-      "id": 1868591947,
-      "title": "새",
-      "duration": 193,
-      "rank": 205552,
-      "artist": {
-        "name": "Psy"
-      },
-      "album": {
-        "title": "Psy From The Psycho World"
       }
     },
     {
@@ -196,7 +280,7 @@
       "id": 1637485772,
       "title": "we are the one",
       "duration": 200,
-      "rank": 90123,
+      "rank": 54929,
       "artist": {
         "name": "Psy"
       },
@@ -217,18 +301,6 @@
       }
     },
     {
-      "id": 1868666397,
-      "title": "낙원 (feat. 이재훈)",
-      "duration": 220,
-      "rank": 166318,
-      "artist": {
-        "name": "Psy"
-      },
-      "album": {
-        "title": "Psy 3"
-      }
-    },
-    {
       "id": 1637485782,
       "title": "죽은 시인의 사회 (feat. 다이나믹듀오)",
       "duration": 274,
@@ -238,18 +310,6 @@
       },
       "album": {
         "title": "싸집"
-      }
-    },
-    {
-      "id": 2153937227,
-      "title": "Gangnam Style (Sped Up)",
-      "duration": 199,
-      "rank": 362322,
-      "artist": {
-        "name": "Psy"
-      },
-      "album": {
-        "title": "Sped Up Hits Vol. 1"
       }
     },
     {
@@ -268,7 +328,7 @@
       "id": 2375877275,
       "title": "챔피언",
       "duration": 266,
-      "rank": 112166,
+      "rank": 150438,
       "artist": {
         "name": "Psy"
       },
@@ -280,7 +340,7 @@
       "id": 2375877195,
       "title": "아버지",
       "duration": 208,
-      "rank": 107111,
+      "rank": 72854,
       "artist": {
         "name": "Psy"
       },
@@ -292,19 +352,7 @@
       "id": 1868666407,
       "title": "퀸 (feat. 박재은)",
       "duration": 182,
-      "rank": 71101,
-      "artist": {
-        "name": "Psy"
-      },
-      "album": {
-        "title": "Psy 3"
-      }
-    },
-    {
-      "id": 1868666417,
-      "title": "난장 Blues",
-      "duration": 204,
-      "rank": 114834,
+      "rank": 39248,
       "artist": {
         "name": "Psy"
       },
@@ -316,19 +364,7 @@
       "id": 1868666467,
       "title": "로얄패밀리 (feat. Kirk \u0026 김우근)",
       "duration": 203,
-      "rank": 71101,
-      "artist": {
-        "name": "Psy"
-      },
-      "album": {
-        "title": "Psy 3"
-      }
-    },
-    {
-      "id": 1868666437,
-      "title": "Night (feat. Park Mi Kyung)",
-      "duration": 198,
-      "rank": 92362,
+      "rank": 39248,
       "artist": {
         "name": "Psy"
       },
@@ -352,31 +388,7 @@
       "id": 1868666487,
       "title": "Back To The PSYcho World! (Outro)",
       "duration": 135,
-      "rank": 77279,
-      "artist": {
-        "name": "Psy"
-      },
-      "album": {
-        "title": "Psy 3"
-      }
-    },
-    {
-      "id": 1868666377,
-      "title": "빤빠라",
-      "duration": 197,
-      "rank": 90398,
-      "artist": {
-        "name": "Psy"
-      },
-      "album": {
-        "title": "Psy 3"
-      }
-    },
-    {
-      "id": 1868666457,
-      "title": "바쳐 (feat. 요한)",
-      "duration": 204,
-      "rank": 66122,
+      "rank": 47100,
       "artist": {
         "name": "Psy"
       },
@@ -389,18 +401,6 @@
       "title": "안녕히 (feat. 이선희)",
       "duration": 204,
       "rank": 69247,
-      "artist": {
-        "name": "Psy"
-      },
-      "album": {
-        "title": "Psy 3"
-      }
-    },
-    {
-      "id": 1868666347,
-      "title": "Intro",
-      "duration": 154,
-      "rank": 73916,
       "artist": {
         "name": "Psy"
       },
@@ -472,7 +472,7 @@
       "id": 1448873202,
       "title": "Basica 20.0",
       "duration": 233,
-      "rank": 113527,
+      "rank": 76397,
       "artist": {
         "name": "Psy"
       },
@@ -484,7 +484,7 @@
       "id": 1868592067,
       "title": "2세의 처",
       "duration": 227,
-      "rank": 66089,
+      "rank": 33041,
       "artist": {
         "name": "Psy"
       },

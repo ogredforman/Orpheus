@@ -4,7 +4,7 @@
       "id": 2817231,
       "title": "My Way",
       "duration": 260,
-      "rank": 249773,
+      "rank": 218751,
       "artist": {
         "name": "Northern Kings"
       },
@@ -13,10 +13,22 @@
       }
     },
     {
+      "id": 3587320,
+      "title": "Rebel Yell",
+      "duration": 449,
+      "rank": 61101,
+      "artist": {
+        "name": "Northern Kings"
+      },
+      "album": {
+        "title": "Reborn"
+      }
+    },
+    {
       "id": 2472219291,
       "title": "Creep",
       "duration": 337,
-      "rank": 26547,
+      "rank": 71794,
       "artist": {
         "name": "Northern Kings"
       },
@@ -25,10 +37,34 @@
       }
     },
     {
+      "id": 3926101,
+      "title": "We Don't Need Another Hero",
+      "duration": 287,
+      "rank": 215065,
+      "artist": {
+        "name": "Northern Kings"
+      },
+      "album": {
+        "title": "Reborn - Special Edition"
+      }
+    },
+    {
+      "id": 2817229,
+      "title": "A View to a Kill",
+      "duration": 318,
+      "rank": 30991,
+      "artist": {
+        "name": "Northern Kings"
+      },
+      "album": {
+        "title": "Rethroned"
+      }
+    },
+    {
       "id": 3587317,
       "title": "Don't Stop Believin'",
       "duration": 328,
-      "rank": 99152,
+      "rank": 152762,
       "artist": {
         "name": "Northern Kings"
       },
@@ -40,7 +76,7 @@
       "id": 6630724,
       "title": "They Don't Care About Us",
       "duration": 286,
-      "rank": 142581,
+      "rank": 105936,
       "artist": {
         "name": "Northern Kings"
       },
@@ -52,7 +88,7 @@
       "id": 2817233,
       "title": "Take on Me",
       "duration": 236,
-      "rank": 310561,
+      "rank": 263492,
       "artist": {
         "name": "Northern Kings"
       },
@@ -85,18 +121,6 @@
       }
     },
     {
-      "id": 3926101,
-      "title": "We Don't Need Another Hero",
-      "duration": 287,
-      "rank": 215065,
-      "artist": {
-        "name": "Northern Kings"
-      },
-      "album": {
-        "title": "Reborn - Special Edition"
-      }
-    },
-    {
       "id": 6630717,
       "title": "Nothing Compares 2 U",
       "duration": 400,
@@ -112,7 +136,7 @@
       "id": 6630713,
       "title": "Training Montage",
       "duration": 214,
-      "rank": 109603,
+      "rank": 73756,
       "artist": {
         "name": "Northern Kings"
       },
@@ -136,7 +160,7 @@
       "id": 3587324,
       "title": "Sledgehammer",
       "duration": 308,
-      "rank": 37993,
+      "rank": 71530,
       "artist": {
         "name": "Northern Kings"
       },
@@ -220,7 +244,7 @@
       "id": 3926106,
       "title": "I Just Died in Your Arms",
       "duration": 350,
-      "rank": 90063,
+      "rank": 58235,
       "artist": {
         "name": "Northern Kings"
       },

@@ -1,0 +1,329 @@
+{
+  "data": [
+    {
+      "id": 2055292207,
+      "title": "Open Arms (feat. Travis Scott)",
+      "duration": 239,
+      "rank": 725473,
+      "isrc": "USRC12204602",
+      "artist": {
+        "name": "SZA"
+      },
+      "album": {
+        "title": "SOS"
+      }
+    },
+    {
+      "id": 2867112772,
+      "title": "Open Arms",
+      "duration": 199,
+      "rank": 586649,
+      "isrc": "QZNWY2474844",
+      "artist": {
+        "name": "Jorge Rivera-Herrans"
+      },
+      "album": {
+        "title": "EPIC: The Troy Saga (Official Concept Album)"
+      }
+    },
+    {
+      "id": 3223113971,
+      "title": "Open Arms (just SZA)",
+      "duration": 216,
+      "rank": 521669,
+      "isrc": "USRC12500026",
+      "artist": {
+        "name": "SZA"
+      },
+      "album": {
+        "title": "SOS Deluxe: LANA"
+      }
+    },
+    {
+      "id": 625672,
+      "title": "Open Arms",
+      "duration": 199,
+      "rank": 567725,
+      "isrc": "USSM18100125",
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "The Essential Journey"
+      }
+    },
+    {
+      "id": 1013876,
+      "title": "Open Arms",
+      "duration": 209,
+      "rank": 431923,
+      "isrc": "USSM19501118",
+      "artist": {
+        "name": "Mariah Carey"
+      },
+      "album": {
+        "title": "Daydream"
+      }
+    },
+    {
+      "id": 2097617607,
+      "title": "open arms",
+      "duration": 371,
+      "rank": 450012,
+      "isrc": "FR9W12200677",
+      "artist": {
+        "name": "November Ultra"
+      },
+      "album": {
+        "title": "bedroom walls"
+      }
+    },
+    {
+      "id": 3980007761,
+      "title": "Open Arms (ft. DEELA)",
+      "duration": 211,
+      "rank": 409929,
+      "isrc": "QM6N22664824",
+      "artist": {
+        "name": "Little Simz"
+      },
+      "album": {
+        "title": "Sugar Girl"
+      }
+    },
+    {
+      "id": 111406308,
+      "title": "Open Arms (2015 Remaster)",
+      "duration": 274,
+      "rank": 446450,
+      "isrc": "USRH11508085",
+      "artist": {
+        "name": "Tracy Chapman"
+      },
+      "album": {
+        "title": "Greatest Hits"
+      }
+    },
+    {
+      "id": 3707554712,
+      "title": "Open Arms (Hallelujah)",
+      "duration": 225,
+      "rank": 367905,
+      "isrc": "QZHNC2490754",
+      "artist": {
+        "name": "Gavn!"
+      },
+      "album": {
+        "title": "Open Arms (Hallelujah)"
+      }
+    },
+    {
+      "id": 3120268,
+      "title": "Open Arms",
+      "duration": 240,
+      "rank": 328489,
+      "isrc": "GBTM10400001",
+      "artist": {
+        "name": "Tina Turner"
+      },
+      "album": {
+        "title": "All the Best - the Hits"
+      }
+    },
+    {
+      "id": 2408477475,
+      "title": "Open Arms",
+      "duration": 190,
+      "rank": 230393,
+      "isrc": "TCAHI2386323",
+      "artist": {
+        "name": "Music Travel Love"
+      },
+      "album": {
+        "title": "Open Arms"
+      }
+    },
+    {
+      "id": 75063719,
+      "title": "Open Arms",
+      "duration": 188,
+      "rank": 250217,
+      "isrc": "CAC221300017",
+      "artist": {
+        "name": "Céline Dion"
+      },
+      "album": {
+        "title": "Incredible feat. Ne-Yo"
+      }
+    },
+    {
+      "id": 541907302,
+      "title": "Open Arms (Plié)",
+      "duration": 122,
+      "rank": 231866,
+      "isrc": "TCACU1638487",
+      "artist": {
+        "name": "Nate Fifield"
+      },
+      "album": {
+        "title": "Pop Hits for Ballet Class, Vol. 2"
+      }
+    },
+    {
+      "id": 418274552,
+      "title": "Open Arms",
+      "duration": 186,
+      "rank": 225944,
+      "isrc": "GBHMU1700081",
+      "artist": {
+        "name": "PRETTYMUCH"
+      },
+      "album": {
+        "title": "Open Arms"
+      }
+    },
+    {
+      "id": 2763489171,
+      "title": "Open Arms",
+      "duration": 152,
+      "rank": 223432,
+      "isrc": "GBKPL2209838",
+      "artist": {
+        "name": "Ruby Waters"
+      },
+      "album": {
+        "title": "Open Arms"
+      }
+    },
+    {
+      "id": 1013916,
+      "title": "Open Arms (Live at The Summit, Houston, Texas, November 5, 1981)",
+      "duration": 194,
+      "rank": 223179,
+      "isrc": "USSM18100348",
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "Greatest Hits Live"
+      }
+    },
+    {
+      "id": 4146362482,
+      "title": "open arms",
+      "duration": 214,
+      "rank": 184459,
+      "isrc": "USAT22604500",
+      "artist": {
+        "name": "GAYLE"
+      },
+      "album": {
+        "title": "Observing Chaos"
+      }
+    },
+    {
+      "id": 2618549222,
+      "title": "Open Arms",
+      "duration": 196,
+      "rank": 165116,
+      "isrc": "QZRD92303071",
+      "artist": {
+        "name": "Dolly Parton"
+      },
+      "album": {
+        "title": "Rockstar (Deluxe)"
+      }
+    },
+    {
+      "id": 65013066,
+      "title": "Open Arms",
+      "duration": 221,
+      "rank": 160443,
+      "isrc": "TCABM1316926",
+      "artist": {
+        "name": "Piano Songs Music Guru"
+      },
+      "album": {
+        "title": "Piano Songs: Piano Music Favorites, Famous Piano Songs, Instrumental Piano, Relaxing Piano Songs, Piano Love Songs"
+      }
+    },
+    {
+      "id": 1827424737,
+      "title": "Open Arms",
+      "duration": 164,
+      "rank": 138662,
+      "isrc": "USUG12205283",
+      "artist": {
+        "name": "Mozzy"
+      },
+      "album": {
+        "title": "Survivor's Guilt"
+      }
+    },
+    {
+      "id": 3795089362,
+      "title": "Open Arms",
+      "duration": 197,
+      "rank": 152943,
+      "isrc": "USM952600003",
+      "artist": {
+        "name": "Boyce Avenue"
+      },
+      "album": {
+        "title": "Open Arms"
+      }
+    },
+    {
+      "id": 623092,
+      "title": "Open Arms",
+      "duration": 284,
+      "rank": 163873,
+      "isrc": "USSM10102378",
+      "artist": {
+        "name": "Ginuwine"
+      },
+      "album": {
+        "title": "The Life"
+      }
+    },
+    {
+      "id": 1866489737,
+      "title": "Open Arms",
+      "duration": 197,
+      "rank": 159241,
+      "isrc": "GBKPL1669570",
+      "artist": {
+        "name": "Jordan Mackampa"
+      },
+      "album": {
+        "title": "Open Arms"
+      }
+    },
+    {
+      "id": 4150031362,
+      "title": "Open Arms (Live at Rotterdam Ahoy)",
+      "duration": 225,
+      "rank": 141282,
+      "isrc": "USSM12603313",
+      "artist": {
+        "name": "Mariah Carey"
+      },
+      "album": {
+        "title": "Daydream (30th Anniversary Edition)"
+      }
+    },
+    {
+      "id": 3586138741,
+      "title": "Open Arms",
+      "duration": 312,
+      "rank": 165018,
+      "isrc": "BK4DA2551159",
+      "artist": {
+        "name": "KotoYono"
+      },
+      "album": {
+        "title": "Closer to You"
+      }
+    }
+  ]
+}

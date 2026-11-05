@@ -32,6 +32,18 @@ func newServer(t *testing.T) (*Client, *[]url.Values) {
 			w.Write([]byte(`{"track":{"name":"Harder, Better, Faster, Stronger","listeners":"1834567","playcount":"12000000"}}`))
 		case "autocorrected":
 			w.Write([]byte(`{"track":{"name":"Stairway to Heaven","listeners":"1488762","artist":{"name":"Led Zeppelin"}}}`))
+		case "renamed": // autocorrect moves the artist to a near-empty page
+			if q.Get("autocorrect") == "1" {
+				w.Write([]byte(`{"track":{"name":"renamed","listeners":"14661","artist":{"name":"Däft Punk"}}}`))
+			} else {
+				w.Write([]byte(`{"track":{"name":"renamed","listeners":"387978","artist":{"name":"Daft Punk"}}}`))
+			}
+		case "typo": // only the autocorrected name is known
+			if q.Get("autocorrect") == "1" {
+				w.Write([]byte(`{"track":{"name":"typo","listeners":"77","artist":{"name":"Daft Punk"}}}`))
+			} else {
+				w.Write([]byte(`{"error":6,"message":"Track not found","links":[]}`))
+			}
 		case "same artist":
 			w.Write([]byte(`{"track":{"name":"same artist","listeners":"42","artist":{"name":"Daft Punk"}}}`))
 		case "missing":
@@ -63,6 +75,8 @@ func TestListeners(t *testing.T) {
 		{"missing", 0, ""},
 		{"autocorrected", 0, ""}, // answered for another artist
 		{"same artist", 42, ""},
+		{"renamed", 387978, ""}, // exact name wins over autocorrect
+		{"typo", 77, ""},        // autocorrect only when the exact name is unknown
 		{"badkey", 0, "error 10"},
 		{"notanumber", 0, "parse listeners"},
 		{"broken", 0, "parse response"},
@@ -91,10 +105,13 @@ func TestListenersQuery(t *testing.T) {
 	if _, err := c.Listeners(context.Background(), "Daft Punk", "Harder, Better, Faster, Stronger"); err != nil {
 		t.Fatal(err)
 	}
+	if len(*queries) != 1 {
+		t.Fatalf("%d requests, want 1: an exact-name hit needs no autocorrect retry", len(*queries))
+	}
 	q := (*queries)[0]
 	want := map[string]string{
 		"method": "track.getInfo", "artist": "Daft Punk", "track": "Harder, Better, Faster, Stronger",
-		"api_key": testKey, "format": "json", "autocorrect": "1",
+		"api_key": testKey, "format": "json", "autocorrect": "0",
 	}
 	for k, v := range want {
 		if q.Get(k) != v {

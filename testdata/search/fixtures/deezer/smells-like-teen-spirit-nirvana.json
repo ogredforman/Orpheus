@@ -56,7 +56,7 @@
       "id": 1166334,
       "title": "Smells Like Teen Spirit (Rehearsal Demo)",
       "duration": 338,
-      "rank": 213852,
+      "rank": 170414,
       "isrc": "USIR10400870",
       "artist": {
         "name": "Nirvana"
@@ -66,23 +66,10 @@
       }
     },
     {
-      "id": 2506654421,
-      "title": "Smells Like Teen Spirit (Live In Los Angeles, Great Western Forum - December 30, 1993)",
-      "duration": 293,
-      "rank": 113261,
-      "isrc": "USUM72303634",
-      "artist": {
-        "name": "Nirvana"
-      },
-      "album": {
-        "title": "In Utero (30th Anniversary Super Deluxe)"
-      }
-    },
-    {
       "id": 1543592292,
       "title": "Smells Like Teen Spirit (Live In Amsterdam, Netherlands/1991)",
       "duration": 289,
-      "rank": 169556,
+      "rank": 139091,
       "isrc": "USUG12104002",
       "artist": {
         "name": "Nirvana"
@@ -92,16 +79,16 @@
       }
     },
     {
-      "id": 8631761,
-      "title": "Smells Like Teen Spirit (nirvana)",
-      "duration": 333,
-      "rank": 141864,
-      "isrc": "USCGH0613853",
+      "id": 2506654421,
+      "title": "Smells Like Teen Spirit (Live In Los Angeles, Great Western Forum - December 30, 1993)",
+      "duration": 293,
+      "rank": 187932,
+      "isrc": "USUM72303634",
       "artist": {
-        "name": "Scott D. Davis"
+        "name": "Nirvana"
       },
       "album": {
-        "title": "Rockfluence - solo piano"
+        "title": "In Utero (30th Anniversary Super Deluxe)"
       }
     },
     {
@@ -118,29 +105,42 @@
       }
     },
     {
-      "id": 78933810,
-      "title": "Smells Like Teen Spirit (Butch Vig Mix)",
-      "duration": 299,
-      "rank": 229748,
-      "isrc": "USIR10400932",
-      "artist": {
-        "name": "Nirvana"
-      },
-      "album": {
-        "title": "With The Lights Out - Box Set"
-      }
-    },
-    {
       "id": 13693577,
       "title": "Smells Like Teen Spirit (Devonshire Mix)",
       "duration": 301,
-      "rank": 223379,
+      "rank": 227772,
       "isrc": "USUM71113532",
       "artist": {
         "name": "Nirvana"
       },
       "album": {
         "title": "Nevermind (Super Deluxe Edition)"
+      }
+    },
+    {
+      "id": 8631761,
+      "title": "Smells Like Teen Spirit (nirvana)",
+      "duration": 333,
+      "rank": 105403,
+      "isrc": "USCGH0613853",
+      "artist": {
+        "name": "Scott D. Davis"
+      },
+      "album": {
+        "title": "Rockfluence - solo piano"
+      }
+    },
+    {
+      "id": 78933810,
+      "title": "Smells Like Teen Spirit (Butch Vig Mix)",
+      "duration": 299,
+      "rank": 199257,
+      "isrc": "USIR10400932",
+      "artist": {
+        "name": "Nirvana"
+      },
+      "album": {
+        "title": "With The Lights Out - Box Set"
       }
     },
     {
@@ -173,7 +173,7 @@
       "id": 3061746871,
       "title": "Smells Like Teen Spirit (Live 1991)",
       "duration": 273,
-      "rank": 113436,
+      "rank": 76335,
       "isrc": "GXESV2413944",
       "artist": {
         "name": "Nirvana"
@@ -222,16 +222,16 @@
       }
     },
     {
-      "id": 466241602,
-      "title": "Smells Like Teen Spirit",
-      "duration": 391,
-      "rank": 626374,
-      "isrc": "USSM10700245",
+      "id": 109136178,
+      "title": "Smells Like Teen Spirit (Lullaby Version of Nirvana)",
+      "duration": 252,
+      "rank": 80795,
+      "isrc": "USA2P1535376",
       "artist": {
-        "name": "Patti Smith"
+        "name": "Twinkle Twinkle Little Rock Star"
       },
       "album": {
-        "title": "Twelve"
+        "title": "Grunge Baby! Lullaby Versions of the Seattle Sound, Vol. 2"
       }
     },
     {
@@ -261,29 +261,16 @@
       }
     },
     {
-      "id": 109136178,
-      "title": "Smells Like Teen Spirit (Lullaby Version of Nirvana)",
-      "duration": 252,
-      "rank": 80795,
-      "isrc": "USA2P1535376",
+      "id": 86799251,
+      "title": "Smells Like Teen Spirit (Backing Track Minus Lead Guitar) [In the Style of Nirvana]",
+      "duration": 274,
+      "rank": 2488,
+      "isrc": "GBG7W1473715",
       "artist": {
-        "name": "Twinkle Twinkle Little Rock Star"
+        "name": "Zoom Entertainments Limited"
       },
       "album": {
-        "title": "Grunge Baby! Lullaby Versions of the Seattle Sound, Vol. 2"
-      }
-    },
-    {
-      "id": 1540470312,
-      "title": "Breed (Live In Amsterdam, Netherlands/1991)",
-      "duration": 219,
-      "rank": 161976,
-      "isrc": "USUG12104006",
-      "artist": {
-        "name": "Nirvana"
-      },
-      "album": {
-        "title": "Smells Like Teen Spirit / In Bloom / On A Plain / Lithium / Breed"
+        "title": "Backing Tracks For Guitarists, Vol. 39"
       }
     },
     {
@@ -292,6 +279,19 @@
       "duration": 192,
       "rank": 123876,
       "isrc": "USUM72114670",
+      "artist": {
+        "name": "Nirvana"
+      },
+      "album": {
+        "title": "Smells Like Teen Spirit / In Bloom / On A Plain / Lithium / Breed"
+      }
+    },
+    {
+      "id": 1540470312,
+      "title": "Breed (Live In Amsterdam, Netherlands/1991)",
+      "duration": 219,
+      "rank": 121472,
+      "isrc": "USUG12104006",
       "artist": {
         "name": "Nirvana"
       },

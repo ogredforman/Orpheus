@@ -1,0 +1,329 @@
+{
+  "data": [
+    {
+      "id": 4322508222,
+      "title": "It Girl (feat. 13Jenaya)",
+      "duration": 178,
+      "rank": 768970,
+      "isrc": "FRZ052600528",
+      "artist": {
+        "name": "Ronisia"
+      },
+      "album": {
+        "title": "Sensation"
+      }
+    },
+    {
+      "id": 13749633,
+      "title": "It Girl",
+      "duration": 192,
+      "rank": 665674,
+      "isrc": "USWB11102211",
+      "artist": {
+        "name": "Jason Derulo"
+      },
+      "album": {
+        "title": "It Girl"
+      }
+    },
+    {
+      "id": 2586923282,
+      "title": "IT GIRL (Sped up Version)",
+      "duration": 155,
+      "rank": 598814,
+      "isrc": "QZTB22394231",
+      "artist": {
+        "name": "Aliyah's Interlude"
+      },
+      "album": {
+        "title": "IT GIRL (Sped up Version)"
+      }
+    },
+    {
+      "id": 3058050231,
+      "title": "it girl",
+      "duration": 143,
+      "rank": 518229,
+      "isrc": "DECE72402402",
+      "artist": {
+        "name": "Shirin David"
+      },
+      "album": {
+        "title": "it girl"
+      }
+    },
+    {
+      "id": 3171831311,
+      "title": "IT girl",
+      "duration": 153,
+      "rank": 495005,
+      "isrc": "GBARL2401204",
+      "artist": {
+        "name": "JADE"
+      },
+      "album": {
+        "title": "IT girl"
+      }
+    },
+    {
+      "id": 2636074042,
+      "title": "IT GIRL (Fan Remix) (feat. Ve'ondre)",
+      "duration": 154,
+      "rank": 383639,
+      "isrc": "USRC12400203",
+      "artist": {
+        "name": "Aliyah's Interlude"
+      },
+      "album": {
+        "title": "IT GIRL (Fan Remix) (feat. Ve'ondre)"
+      }
+    },
+    {
+      "id": 701326612,
+      "title": "It Girl",
+      "duration": 289,
+      "rank": 377902,
+      "isrc": "USSM11400866",
+      "artist": {
+        "name": "Pharrell Williams"
+      },
+      "album": {
+        "title": "G I R L"
+      }
+    },
+    {
+      "id": 3588288641,
+      "title": "It Girl",
+      "duration": 202,
+      "rank": 336667,
+      "isrc": "GBAYE2500694",
+      "artist": {
+        "name": "Ashnikko"
+      },
+      "album": {
+        "title": "Smoochies"
+      }
+    },
+    {
+      "id": 3870137331,
+      "title": "It-girl",
+      "duration": 125,
+      "rank": 313050,
+      "isrc": "DE1OV2500088",
+      "artist": {
+        "name": "Mieze"
+      },
+      "album": {
+        "title": "It-girl"
+      }
+    },
+    {
+      "id": 2008724817,
+      "title": "It Girl",
+      "duration": 193,
+      "rank": 279331,
+      "isrc": "AUDCB1702240",
+      "artist": {
+        "name": "Kah-Lo"
+      },
+      "album": {
+        "title": "It Girl"
+      }
+    },
+    {
+      "id": 2523207411,
+      "title": "IT GIRL",
+      "duration": 234,
+      "rank": 252043,
+      "isrc": "QZTBC2360023",
+      "artist": {
+        "name": "Paraçek"
+      },
+      "album": {
+        "title": "IT GIRL"
+      }
+    },
+    {
+      "id": 10573024,
+      "title": "It Girl",
+      "duration": 131,
+      "rank": 217541,
+      "isrc": "GBSLX0810186",
+      "artist": {
+        "name": "The Brian Jonestown Massacre"
+      },
+      "album": {
+        "title": "Thank God For Mental Illness"
+      }
+    },
+    {
+      "id": 1692474127,
+      "title": "It Girl",
+      "duration": 135,
+      "rank": 210182,
+      "isrc": "SE5AJ2001073",
+      "artist": {
+        "name": "Bladee"
+      },
+      "album": {
+        "title": "333"
+      }
+    },
+    {
+      "id": 4089730291,
+      "title": "It Girl",
+      "duration": 254,
+      "rank": 204143,
+      "isrc": "QZPIR2678630",
+      "artist": {
+        "name": "Penelope Scott"
+      },
+      "album": {
+        "title": "Fear of God"
+      }
+    },
+    {
+      "id": 104181538,
+      "title": "It Girl",
+      "duration": 187,
+      "rank": 169282,
+      "isrc": "GBDMT1200073",
+      "artist": {
+        "name": "Megan Nicole \u0026 Jason Chen"
+      },
+      "album": {
+        "title": "It Girl (originally by Jason Derulo)"
+      }
+    },
+    {
+      "id": 3664532282,
+      "title": "It Girl",
+      "duration": 213,
+      "rank": 161144,
+      "isrc": "QMFMG2554073",
+      "artist": {
+        "name": "Balancing Act"
+      },
+      "album": {
+        "title": "Who've You Come As?, Pt. 2"
+      }
+    },
+    {
+      "id": 6678285,
+      "title": "It Girl",
+      "duration": 199,
+      "rank": 164391,
+      "isrc": "USHM21039407",
+      "artist": {
+        "name": "Twirl"
+      },
+      "album": {
+        "title": "It Girl - Single"
+      }
+    },
+    {
+      "id": 137591213,
+      "title": "It Girl",
+      "duration": 177,
+      "rank": 142125,
+      "isrc": "TCACU1616764",
+      "artist": {
+        "name": "Petric"
+      },
+      "album": {
+        "title": "It Girl (Stripped Down)"
+      }
+    },
+    {
+      "id": 3243680581,
+      "title": "IT GIRL",
+      "duration": 180,
+      "rank": 160283,
+      "isrc": "ITUM72401333",
+      "artist": {
+        "name": "M¥SS KETA"
+      },
+      "album": {
+        "title": "."
+      }
+    },
+    {
+      "id": 3112618411,
+      "title": "It Girl",
+      "duration": 143,
+      "rank": 127474,
+      "isrc": "NLZ7B2300398",
+      "artist": {
+        "name": "Gotu Jim"
+      },
+      "album": {
+        "title": "2 HIGH 2 SOCIETY"
+      }
+    },
+    {
+      "id": 1231227782,
+      "title": "It Girl",
+      "duration": 177,
+      "rank": 106139,
+      "isrc": "QZFYY2064600",
+      "artist": {
+        "name": "Wild Cards"
+      },
+      "album": {
+        "title": "It Girl"
+      }
+    },
+    {
+      "id": 564655672,
+      "title": "It Girl",
+      "duration": 158,
+      "rank": 104934,
+      "isrc": "QM24S1838020",
+      "artist": {
+        "name": "Fly By Nightcore"
+      },
+      "album": {
+        "title": "It Girl"
+      }
+    },
+    {
+      "id": 4319760892,
+      "title": "IT GIRL",
+      "duration": 179,
+      "rank": 140074,
+      "isrc": "SE6XY2620838",
+      "artist": {
+        "name": "Marije Bruinsma"
+      },
+      "album": {
+        "title": "IT GIRL"
+      }
+    },
+    {
+      "id": 460265082,
+      "title": "It Girl",
+      "duration": 189,
+      "rank": 112676,
+      "isrc": "NLS3R1800022",
+      "artist": {
+        "name": "Morello Twins"
+      },
+      "album": {
+        "title": "It Girl"
+      }
+    },
+    {
+      "id": 3887957361,
+      "title": "it girl",
+      "duration": 162,
+      "rank": 83512,
+      "isrc": "QZNWX2637116",
+      "artist": {
+        "name": "Flauschi"
+      },
+      "album": {
+        "title": "it girl"
+      }
+    }
+  ]
+}

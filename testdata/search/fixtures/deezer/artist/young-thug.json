@@ -1,0 +1,604 @@
+{
+  "data": [
+    {
+      "id": 954203752,
+      "title": "Go Crazy",
+      "duration": 176,
+      "rank": 684481,
+      "artist": {
+        "name": "Chris Brown"
+      },
+      "album": {
+        "title": "Slime \u0026 B"
+      }
+    },
+    {
+      "id": 2047662437,
+      "title": "Trance",
+      "duration": 194,
+      "rank": 826905,
+      "artist": {
+        "name": "Metro Boomin"
+      },
+      "album": {
+        "title": "HEROES \u0026 VILLAINS"
+      }
+    },
+    {
+      "id": 126092539,
+      "title": "pick up the phone (feat. Quavo)",
+      "duration": 252,
+      "rank": 743475,
+      "artist": {
+        "name": "Young Thug"
+      },
+      "album": {
+        "title": "pick up the phone (feat. Quavo)"
+      }
+    },
+    {
+      "id": 684538942,
+      "title": "The London (feat. J. Cole \u0026 Travis Scott)",
+      "duration": 200,
+      "rank": 712031,
+      "artist": {
+        "name": "Young Thug"
+      },
+      "album": {
+        "title": "The London (feat. J. Cole \u0026 Travis Scott)"
+      }
+    },
+    {
+      "id": 731858212,
+      "title": "Bad Bad Bad (feat. Lil Baby)",
+      "duration": 149,
+      "rank": 540253,
+      "artist": {
+        "name": "Young Thug"
+      },
+      "album": {
+        "title": "So Much Fun"
+      }
+    },
+    {
+      "id": 795077482,
+      "title": "Hot (Remix) [feat. Gunna and Travis Scott]",
+      "duration": 279,
+      "rank": 672863,
+      "artist": {
+        "name": "Young Thug"
+      },
+      "album": {
+        "title": "Hot (Remix) [feat. Gunna and Travis Scott]"
+      }
+    },
+    {
+      "id": 3160589381,
+      "title": "Dum, Dumb, and Dumber",
+      "duration": 227,
+      "rank": 533077,
+      "artist": {
+        "name": "Lil Baby"
+      },
+      "album": {
+        "title": "Dum, Dumb, and Dumber"
+      }
+    },
+    {
+      "id": 1089612082,
+      "title": "FRANCHISE (feat. Young Thug \u0026 M.I.A.)",
+      "duration": 202,
+      "rank": 621236,
+      "artist": {
+        "name": "Travis Scott"
+      },
+      "album": {
+        "title": "FRANCHISE (feat. Young Thug \u0026 M.I.A.)"
+      }
+    },
+    {
+      "id": 3339022671,
+      "title": "Money On Money (feat. Future)",
+      "duration": 236,
+      "rank": 492751,
+      "artist": {
+        "name": "Young Thug"
+      },
+      "album": {
+        "title": "Money On Money (feat. Future)"
+      }
+    },
+    {
+      "id": 1345531532,
+      "title": "Solid (feat. Drake)",
+      "duration": 215,
+      "rank": 619454,
+      "artist": {
+        "name": "Young Stoner Life"
+      },
+      "album": {
+        "title": "Slime Language 2"
+      }
+    },
+    {
+      "id": 731858182,
+      "title": "Hot (feat. Gunna)",
+      "duration": 193,
+      "rank": 648784,
+      "artist": {
+        "name": "Young Thug"
+      },
+      "album": {
+        "title": "So Much Fun"
+      }
+    },
+    {
+      "id": 3038485381,
+      "title": "Power ",
+      "duration": 195,
+      "rank": 592459,
+      "artist": {
+        "name": "Young Thug"
+      },
+      "album": {
+        "title": "Slime Season"
+      }
+    },
+    {
+      "id": 2972935461,
+      "title": "It’s Up",
+      "duration": 278,
+      "rank": 537054,
+      "artist": {
+        "name": "Drake"
+      },
+      "album": {
+        "title": "100 GIGS"
+      }
+    },
+    {
+      "id": 371988521,
+      "title": "Relationship (feat. Future)",
+      "duration": 215,
+      "rank": 561133,
+      "artist": {
+        "name": "Young Thug"
+      },
+      "album": {
+        "title": "Beautiful Thugger Girls"
+      }
+    },
+    {
+      "id": 2338704005,
+      "title": "Oh U Went (feat. Drake)",
+      "duration": 185,
+      "rank": 508498,
+      "artist": {
+        "name": "Young Thug"
+      },
+      "album": {
+        "title": "BUSINESS IS BUSINESS"
+      }
+    },
+    {
+      "id": 98544120,
+      "title": "Check",
+      "duration": 230,
+      "rank": 604548,
+      "artist": {
+        "name": "Young Thug"
+      },
+      "album": {
+        "title": "Barter 6"
+      }
+    },
+    {
+      "id": 1322502672,
+      "title": "My Nigga (Remix)",
+      "duration": 239,
+      "rank": 483365,
+      "artist": {
+        "name": "YG"
+      },
+      "album": {
+        "title": "My Krazy Life (Deluxe)"
+      }
+    },
+    {
+      "id": 1241773662,
+      "title": "That Go! (feat. T-Shyne)",
+      "duration": 225,
+      "rank": 558334,
+      "artist": {
+        "name": "Young Stoner Life"
+      },
+      "album": {
+        "title": "That Go! (feat. T-Shyne)"
+      }
+    },
+    {
+      "id": 2386586145,
+      "title": "SKITZO (feat. Young Thug)",
+      "duration": 366,
+      "rank": 534703,
+      "artist": {
+        "name": "Travis Scott"
+      },
+      "album": {
+        "title": "UTOPIA"
+      }
+    },
+    {
+      "id": 1345531512,
+      "title": "Ski",
+      "duration": 152,
+      "rank": 505975,
+      "artist": {
+        "name": "Young Stoner Life"
+      },
+      "album": {
+        "title": "Slime Language 2"
+      }
+    },
+    {
+      "id": 4277060052,
+      "title": "WOAH",
+      "duration": 145,
+      "rank": 519975,
+      "artist": {
+        "name": "NAV"
+      },
+      "album": {
+        "title": "WOAH"
+      }
+    },
+    {
+      "id": 485901722,
+      "title": "Anybody (feat. Nicki Minaj)",
+      "duration": 254,
+      "rank": 440011,
+      "artist": {
+        "name": "Young Thug"
+      },
+      "album": {
+        "title": "Hear No Evil"
+      }
+    },
+    {
+      "id": 121275010,
+      "title": "Digits",
+      "duration": 176,
+      "rank": 598371,
+      "artist": {
+        "name": "Young Thug"
+      },
+      "album": {
+        "title": "Slime Season 3"
+      }
+    },
+    {
+      "id": 4252687421,
+      "title": "Bvlgari (feat. Lito The Plug, Yung Kayo, Lil Unky)",
+      "duration": 463,
+      "rank": 465710,
+      "artist": {
+        "name": "Young Stoner Life"
+      },
+      "album": {
+        "title": "Slime Language 3"
+      }
+    },
+    {
+      "id": 371988561,
+      "title": "Feel It",
+      "duration": 236,
+      "rank": 461396,
+      "artist": {
+        "name": "Young Thug"
+      },
+      "album": {
+        "title": "Beautiful Thugger Girls"
+      }
+    },
+    {
+      "id": 1345531522,
+      "title": "Diamonds Dancing (feat. Travis Scott)",
+      "duration": 242,
+      "rank": 391090,
+      "artist": {
+        "name": "Young Stoner Life"
+      },
+      "album": {
+        "title": "Slime Language 2"
+      }
+    },
+    {
+      "id": 1209152962,
+      "title": "Bad Boy",
+      "duration": 157,
+      "rank": 499183,
+      "artist": {
+        "name": "Juice WRLD"
+      },
+      "album": {
+        "title": "Bad Boy"
+      }
+    },
+    {
+      "id": 3838488361,
+      "title": "Trimski",
+      "duration": 183,
+      "rank": 439551,
+      "artist": {
+        "name": "NAV"
+      },
+      "album": {
+        "title": "Trimski"
+      }
+    },
+    {
+      "id": 1102034702,
+      "title": "FRANCHISE (feat. Future, Young Thug \u0026 M.I.A.) (REMIX)",
+      "duration": 207,
+      "rank": 430616,
+      "artist": {
+        "name": "Travis Scott"
+      },
+      "album": {
+        "title": "FRANCHISE (feat. Future, Young Thug \u0026 M.I.A.) (REMIX)"
+      }
+    },
+    {
+      "id": 1955210667,
+      "title": "Never Hating",
+      "duration": 161,
+      "rank": 367820,
+      "artist": {
+        "name": "Lil Baby"
+      },
+      "album": {
+        "title": "It's Only Me"
+      }
+    },
+    {
+      "id": 1352244082,
+      "title": "Slam the Door",
+      "duration": 188,
+      "rank": 425784,
+      "artist": {
+        "name": "Young Stoner Life"
+      },
+      "album": {
+        "title": "Slime Language 2 (Deluxe)"
+      }
+    },
+    {
+      "id": 112856766,
+      "title": "Best Friend",
+      "duration": 213,
+      "rank": 541135,
+      "artist": {
+        "name": "Young Thug"
+      },
+      "album": {
+        "title": "Best Friend"
+      }
+    },
+    {
+      "id": 731858162,
+      "title": "Sup Mate (feat. Future)",
+      "duration": 238,
+      "rank": 454154,
+      "artist": {
+        "name": "Young Thug"
+      },
+      "album": {
+        "title": "So Much Fun"
+      }
+    },
+    {
+      "id": 3573921151,
+      "title": "Walk Down (feat. 21 Savage)",
+      "duration": 160,
+      "rank": 462068,
+      "artist": {
+        "name": "Young Thug"
+      },
+      "album": {
+        "title": "UY SCUTI"
+      }
+    },
+    {
+      "id": 731858202,
+      "title": "Surf (feat. Gunna)",
+      "duration": 184,
+      "rank": 497797,
+      "artist": {
+        "name": "Young Thug"
+      },
+      "album": {
+        "title": "So Much Fun"
+      }
+    },
+    {
+      "id": 3038514451,
+      "title": "Raw (Might Just)",
+      "duration": 210,
+      "rank": 443596,
+      "artist": {
+        "name": "Young Thug"
+      },
+      "album": {
+        "title": "Slime Season 2"
+      }
+    },
+    {
+      "id": 731858312,
+      "title": "Mannequin Challenge (feat. Juice WRLD)",
+      "duration": 162,
+      "rank": 481206,
+      "artist": {
+        "name": "Young Thug"
+      },
+      "album": {
+        "title": "So Much Fun"
+      }
+    },
+    {
+      "id": 1948382757,
+      "title": "Chocolate",
+      "duration": 208,
+      "rank": 427166,
+      "artist": {
+        "name": "Quavo"
+      },
+      "album": {
+        "title": "Only Built For Infinity Links"
+      }
+    },
+    {
+      "id": 3573921161,
+      "title": "Pipe Down (feat. Travis Scott)",
+      "duration": 210,
+      "rank": 417495,
+      "artist": {
+        "name": "Young Thug"
+      },
+      "album": {
+        "title": "UY SCUTI"
+      }
+    },
+    {
+      "id": 2047662457,
+      "title": "Metro Spider",
+      "duration": 174,
+      "rank": 499866,
+      "artist": {
+        "name": "Metro Boomin"
+      },
+      "album": {
+        "title": "HEROES \u0026 VILLAINS"
+      }
+    },
+    {
+      "id": 3038514281,
+      "title": "Thief in the Night (feat. Trouble)",
+      "duration": 219,
+      "rank": 363993,
+      "artist": {
+        "name": "Young Thug"
+      },
+      "album": {
+        "title": "Slime Season 2"
+      }
+    },
+    {
+      "id": 4252687291,
+      "title": "Eaters (feat. Travis Scott, Future, Yeat)",
+      "duration": 224,
+      "rank": 430356,
+      "artist": {
+        "name": "Young Stoner Life"
+      },
+      "album": {
+        "title": "Slime Language 3"
+      }
+    },
+    {
+      "id": 3584445311,
+      "title": "Yes You Can",
+      "duration": 203,
+      "rank": 492629,
+      "artist": {
+        "name": "Young Thug"
+      },
+      "album": {
+        "title": "UY SCUTI (Supernova Edition)"
+      }
+    },
+    {
+      "id": 121275002,
+      "title": "With Them",
+      "duration": 197,
+      "rank": 455019,
+      "artist": {
+        "name": "Young Thug"
+      },
+      "album": {
+        "title": "Slime Season 3"
+      }
+    },
+    {
+      "id": 4336593842,
+      "title": "Tell Her Nothing",
+      "duration": 224,
+      "rank": 417435,
+      "artist": {
+        "name": "Young Thug"
+      },
+      "album": {
+        "title": "Tell Her Nothing"
+      }
+    },
+    {
+      "id": 954203832,
+      "title": "City Girls",
+      "duration": 230,
+      "rank": 512908,
+      "artist": {
+        "name": "Chris Brown"
+      },
+      "album": {
+        "title": "Slime \u0026 B"
+      }
+    },
+    {
+      "id": 1522872382,
+      "title": "Bubbly (with Drake \u0026 Travis Scott)",
+      "duration": 165,
+      "rank": 486389,
+      "artist": {
+        "name": "Young Thug"
+      },
+      "album": {
+        "title": "Punk"
+      }
+    },
+    {
+      "id": 98544116,
+      "title": "With That (feat. Duke)",
+      "duration": 202,
+      "rank": 618869,
+      "artist": {
+        "name": "Young Thug"
+      },
+      "album": {
+        "title": "Barter 6"
+      }
+    },
+    {
+      "id": 1765270907,
+      "title": "Potion",
+      "duration": 214,
+      "rank": 641444,
+      "artist": {
+        "name": "Calvin Harris"
+      },
+      "album": {
+        "title": "Potion"
+      }
+    },
+    {
+      "id": 947861142,
+      "title": "D4L",
+      "duration": 189,
+      "rank": 423139,
+      "artist": {
+        "name": "Future"
+      },
+      "album": {
+        "title": "Dark Lane Demo Tapes"
+      }
+    }
+  ]
+}

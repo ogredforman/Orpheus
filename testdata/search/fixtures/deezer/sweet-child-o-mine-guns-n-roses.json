@@ -17,7 +17,7 @@
       "id": 1152042,
       "title": "Sweet Child O' Mine (Live In Paris / 1992)",
       "duration": 445,
-      "rank": 429005,
+      "rank": 398326,
       "isrc": "USIR19915143",
       "artist": {
         "name": "Guns N' Roses"
@@ -40,10 +40,23 @@
       }
     },
     {
+      "id": 1999303767,
+      "title": "Sweet Child O' Mine (Live In New York, Ritz Theatre - May 16, 1991)",
+      "duration": 469,
+      "rank": 218894,
+      "isrc": "USUG12200304",
+      "artist": {
+        "name": "Guns N' Roses"
+      },
+      "album": {
+        "title": "Use Your Illusion (Super Deluxe)"
+      }
+    },
+    {
       "id": 75813106,
       "title": "Sweet Child O' Mine (Live In Paris / 1992)",
       "duration": 445,
-      "rank": 137701,
+      "rank": 102310,
       "isrc": "USIR19915143",
       "artist": {
         "name": "Guns N' Roses"
@@ -56,21 +69,8 @@
       "id": 1999303997,
       "title": "Sweet Child O' Mine (Live In Las Vegas, Thomas \u0026 Mack Center - January 25, 1992)",
       "duration": 442,
-      "rank": 206622,
+      "rank": 175108,
       "isrc": "USUG12200411",
-      "artist": {
-        "name": "Guns N' Roses"
-      },
-      "album": {
-        "title": "Use Your Illusion (Super Deluxe)"
-      }
-    },
-    {
-      "id": 1999303767,
-      "title": "Sweet Child O' Mine (Live In New York, Ritz Theatre - May 16, 1991)",
-      "duration": 469,
-      "rank": 188426,
-      "isrc": "USUG12200304",
       "artist": {
         "name": "Guns N' Roses"
       },
@@ -144,6 +144,19 @@
       }
     },
     {
+      "id": 2631844582,
+      "title": "Sweet Child O' Mine",
+      "duration": 277,
+      "rank": 102159,
+      "isrc": "USA2P2404241",
+      "artist": {
+        "name": "Acoustic Heartstrings"
+      },
+      "album": {
+        "title": "Acoustic Guitar Renditions of Guns N' Roses"
+      }
+    },
+    {
       "id": 12037002,
       "title": "Sweet Child O Mine",
       "duration": 386,
@@ -183,19 +196,6 @@
       }
     },
     {
-      "id": 646002182,
-      "title": "Sweet Child O' Mine (8-Bit Guns N' Roses Emulation)",
-      "duration": 343,
-      "rank": 30033,
-      "isrc": "AUXN21816081",
-      "artist": {
-        "name": "8-Bit Arcade"
-      },
-      "album": {
-        "title": "The Ultimate Guns N' Roses"
-      }
-    },
-    {
       "id": 1308193,
       "title": "Sweet Child O' Mine (Made Famous By Guns N' Roses)",
       "duration": 259,
@@ -206,6 +206,19 @@
       },
       "album": {
         "title": "Baby Goes Hair Metal"
+      }
+    },
+    {
+      "id": 646002182,
+      "title": "Sweet Child O' Mine (8-Bit Guns N' Roses Emulation)",
+      "duration": 343,
+      "rank": 30033,
+      "isrc": "AUXN21816081",
+      "artist": {
+        "name": "8-Bit Arcade"
+      },
+      "album": {
+        "title": "The Ultimate Guns N' Roses"
       }
     },
     {
@@ -258,32 +271,6 @@
       },
       "album": {
         "title": "Backing Tracks For Guitarists - Volume 5"
-      }
-    },
-    {
-      "id": 101232236,
-      "title": "Sweet Child O' Mine",
-      "duration": 214,
-      "rank": 59915,
-      "isrc": "USQY51565232",
-      "artist": {
-        "name": "Midnite String Quartet"
-      },
-      "album": {
-        "title": "MSQ Performs Guns N' Roses"
-      }
-    },
-    {
-      "id": 6743313,
-      "title": "Sweet Child O' Mine (In The Style Of Guns N' Roses)",
-      "duration": 356,
-      "rank": 6908,
-      "isrc": "GBSMU0919579",
-      "artist": {
-        "name": "Lucky Voice Karaoke "
-      },
-      "album": {
-        "title": "Sweet Child O' Mine (In The Style Of Guns N' Roses) "
       }
     }
   ]

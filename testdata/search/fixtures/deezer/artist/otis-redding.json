@@ -4,36 +4,12 @@
       "id": 495824392,
       "title": "(Sittin' On) the Dock of the Bay",
       "duration": 160,
-      "rank": 846545,
+      "rank": 795943,
       "artist": {
         "name": "Otis Redding"
       },
       "album": {
         "title": "Dock of the Bay Sessions"
-      }
-    },
-    {
-      "id": 1109333752,
-      "title": "I've Got Dreams To Remember (Alternate Take)",
-      "duration": 223,
-      "rank": 74712,
-      "artist": {
-        "name": "Otis Redding"
-      },
-      "album": {
-        "title": "Remember Me"
-      }
-    },
-    {
-      "id": 722589,
-      "title": "These Arms of Mine",
-      "duration": 154,
-      "rank": 663739,
-      "artist": {
-        "name": "Otis Redding"
-      },
-      "album": {
-        "title": "The Very Best of Otis Redding"
       }
     },
     {
@@ -49,15 +25,15 @@
       }
     },
     {
-      "id": 133577432,
-      "title": "Trick Or Treat (Outtake)",
-      "duration": 197,
-      "rank": 217530,
+      "id": 722589,
+      "title": "These Arms of Mine",
+      "duration": 154,
+      "rank": 663739,
       "artist": {
         "name": "Otis Redding"
       },
       "album": {
-        "title": "Complete \u0026 Unbelievable: The Otis Redding Dictionary of Soul (50th Anniversary Edition)"
+        "title": "The Very Best of Otis Redding"
       }
     },
     {
@@ -73,6 +49,18 @@
       }
     },
     {
+      "id": 91240132,
+      "title": "Sitting on the Dock of the Bay",
+      "duration": 161,
+      "rank": 497043,
+      "artist": {
+        "name": "Otis Redding"
+      },
+      "album": {
+        "title": "Soul"
+      }
+    },
+    {
       "id": 757598,
       "title": "Stand by Me",
       "duration": 172,
@@ -82,6 +70,18 @@
       },
       "album": {
         "title": "Pain in My Heart"
+      }
+    },
+    {
+      "id": 1109333752,
+      "title": "I've Got Dreams To Remember (Alternate Take)",
+      "duration": 223,
+      "rank": 217948,
+      "artist": {
+        "name": "Otis Redding"
+      },
+      "album": {
+        "title": "Remember Me"
       }
     },
     {
@@ -97,15 +97,27 @@
       }
     },
     {
-      "id": 722595,
-      "title": "Pain in My Heart",
-      "duration": 146,
-      "rank": 566100,
+      "id": 3586905,
+      "title": "Love Man",
+      "duration": 139,
+      "rank": 565962,
       "artist": {
         "name": "Otis Redding"
       },
       "album": {
-        "title": "The Very Best of Otis Redding"
+        "title": "Pure Southern Soul"
+      }
+    },
+    {
+      "id": 74663372,
+      "title": "It's Too Late",
+      "duration": 183,
+      "rank": 495040,
+      "artist": {
+        "name": "Otis Redding"
+      },
+      "album": {
+        "title": "The King of Soul"
       }
     },
     {
@@ -133,51 +145,15 @@
       }
     },
     {
-      "id": 60795653,
-      "title": "You Don't Miss Your Water (Mono; 2008 Remaster)",
-      "duration": 186,
-      "rank": 78442,
+      "id": 133577432,
+      "title": "Trick Or Treat (Outtake)",
+      "duration": 197,
+      "rank": 290297,
       "artist": {
         "name": "Otis Redding"
       },
       "album": {
-        "title": "Atlantic Soul Legends : 20 Original Albums From The Iconic Atlantic Label"
-      }
-    },
-    {
-      "id": 1081196152,
-      "title": "Hard to Handle (2020 Remaster II)",
-      "duration": 139,
-      "rank": 522179,
-      "artist": {
-        "name": "Otis Redding"
-      },
-      "album": {
-        "title": "The Best Of Otis Redding"
-      }
-    },
-    {
-      "id": 722662,
-      "title": "I've Got Dreams to Remember",
-      "duration": 195,
-      "rank": 482254,
-      "artist": {
-        "name": "Otis Redding"
-      },
-      "album": {
-        "title": "The Very Best of Otis Redding"
-      }
-    },
-    {
-      "id": 91240132,
-      "title": "Sitting on the Dock of the Bay",
-      "duration": 161,
-      "rank": 497043,
-      "artist": {
-        "name": "Otis Redding"
-      },
-      "album": {
-        "title": "Soul"
+        "title": "Complete \u0026 Unbelievable: The Otis Redding Dictionary of Soul (50th Anniversary Edition)"
       }
     },
     {
@@ -193,18 +169,6 @@
       }
     },
     {
-      "id": 3586905,
-      "title": "Love Man",
-      "duration": 139,
-      "rank": 565962,
-      "artist": {
-        "name": "Otis Redding"
-      },
-      "album": {
-        "title": "Pure Southern Soul"
-      }
-    },
-    {
       "id": 759170,
       "title": "Merry Christmas Baby",
       "duration": 155,
@@ -217,34 +181,22 @@
       }
     },
     {
-      "id": 3586861,
-      "title": "Your One and Only Man",
-      "duration": 192,
-      "rank": 154474,
+      "id": 793246,
+      "title": "(I Can't Get No) Satisfaction (Mono; 2008 Remaster)",
+      "duration": 171,
+      "rank": 462418,
       "artist": {
         "name": "Otis Redding"
       },
       "album": {
-        "title": "Pure Southern Soul"
-      }
-    },
-    {
-      "id": 722631,
-      "title": "My Lover's Prayer",
-      "duration": 191,
-      "rank": 423994,
-      "artist": {
-        "name": "Otis Redding"
-      },
-      "album": {
-        "title": "The Very Best of Otis Redding"
+        "title": "Otis Blue: Otis Redding Sings Soul (Collector's Edition)"
       }
     },
     {
       "id": 1109333772,
       "title": "Try A Little Tenderness (Take 1)",
       "duration": 241,
-      "rank": 391894,
+      "rank": 416507,
       "artist": {
         "name": "Otis Redding"
       },
@@ -253,10 +205,22 @@
       }
     },
     {
-      "id": 74663372,
-      "title": "It's Too Late",
-      "duration": 183,
-      "rank": 495040,
+      "id": 1081196152,
+      "title": "Hard to Handle (2020 Remaster II)",
+      "duration": 139,
+      "rank": 522179,
+      "artist": {
+        "name": "Otis Redding"
+      },
+      "album": {
+        "title": "The Best Of Otis Redding"
+      }
+    },
+    {
+      "id": 74663419,
+      "title": "White Christmas",
+      "duration": 182,
+      "rank": 461085,
       "artist": {
         "name": "Otis Redding"
       },
@@ -265,207 +229,15 @@
       }
     },
     {
-      "id": 64601773,
-      "title": "Wonderful World",
-      "duration": 191,
-      "rank": 318789,
-      "artist": {
-        "name": "Otis Redding"
-      },
-      "album": {
-        "title": "Otis Blue"
-      }
-    },
-    {
-      "id": 722625,
-      "title": "(I Can't Get No) Satisfaction",
-      "duration": 164,
-      "rank": 475457,
-      "artist": {
-        "name": "Otis Redding"
-      },
-      "album": {
-        "title": "The Very Best of Otis Redding"
-      }
-    },
-    {
-      "id": 793206,
-      "title": "Down in the Valley (Mono; 2018 Remaster)",
-      "duration": 179,
-      "rank": 241050,
-      "artist": {
-        "name": "Otis Redding"
-      },
-      "album": {
-        "title": "Otis Blue: Otis Redding Sings Soul (Collector's Edition)"
-      }
-    },
-    {
-      "id": 495824502,
-      "title": "Amen",
-      "duration": 186,
-      "rank": 405251,
-      "artist": {
-        "name": "Otis Redding"
-      },
-      "album": {
-        "title": "Dock of the Bay Sessions"
-      }
-    },
-    {
-      "id": 111761804,
-      "title": "Open the Door",
-      "duration": 142,
-      "rank": 92102,
-      "artist": {
-        "name": "Otis Redding"
-      },
-      "album": {
-        "title": "The Complete Studio Albums Collection"
-      }
-    },
-    {
-      "id": 793187,
-      "title": "Respect (Mono; 2008 Remaster)",
-      "duration": 130,
-      "rank": 256297,
-      "artist": {
-        "name": "Otis Redding"
-      },
-      "album": {
-        "title": "Otis Blue: Otis Redding Sings Soul (Collector's Edition)"
-      }
-    },
-    {
-      "id": 3586869,
-      "title": "Ole Man Trouble",
-      "duration": 156,
-      "rank": 108372,
-      "artist": {
-        "name": "Otis Redding"
-      },
-      "album": {
-        "title": "Pure Southern Soul"
-      }
-    },
-    {
-      "id": 793233,
-      "title": "Wonderful World",
-      "duration": 210,
-      "rank": 375694,
-      "artist": {
-        "name": "Otis Redding"
-      },
-      "album": {
-        "title": "Otis Blue: Otis Redding Sings Soul (Collector's Edition)"
-      }
-    },
-    {
-      "id": 722635,
-      "title": "Fa-Fa-Fa-Fa-Fa (Sad Song)",
-      "duration": 166,
-      "rank": 490136,
-      "artist": {
-        "name": "Otis Redding"
-      },
-      "album": {
-        "title": "The Very Best of Otis Redding"
-      }
-    },
-    {
-      "id": 3586874,
-      "title": "You Don't Miss Your Water",
-      "duration": 172,
-      "rank": 122245,
-      "artist": {
-        "name": "Otis Redding"
-      },
-      "album": {
-        "title": "Pure Southern Soul"
-      }
-    },
-    {
-      "id": 39057241,
-      "title": "Knock on Wood",
-      "duration": 172,
-      "rank": 395851,
-      "artist": {
-        "name": "Otis Redding"
-      },
-      "album": {
-        "title": "King \u0026 Queen"
-      }
-    },
-    {
-      "id": 1109333602,
-      "title": "Remember Me",
+      "id": 722595,
+      "title": "Pain in My Heart",
       "duration": 146,
-      "rank": 359048,
-      "artist": {
-        "name": "Otis Redding"
-      },
-      "album": {
-        "title": "Remember Me"
-      }
-    },
-    {
-      "id": 3586872,
-      "title": "Shake",
-      "duration": 161,
-      "rank": 130024,
-      "artist": {
-        "name": "Otis Redding"
-      },
-      "album": {
-        "title": "Pure Southern Soul"
-      }
-    },
-    {
-      "id": 722649,
-      "title": "The Happy Song (Dum-Dum)",
-      "duration": 161,
-      "rank": 378517,
+      "rank": 519819,
       "artist": {
         "name": "Otis Redding"
       },
       "album": {
         "title": "The Very Best of Otis Redding"
-      }
-    },
-    {
-      "id": 26205431,
-      "title": "Papa's Got a Brand New Bag (Live at the Whisky a Go Go, 1966)",
-      "duration": 285,
-      "rank": 97543,
-      "artist": {
-        "name": "Otis Redding"
-      },
-      "album": {
-        "title": "In Person at the Whiskey a Go Go"
-      }
-    },
-    {
-      "id": 3586864,
-      "title": "Mr. Pitiful",
-      "duration": 164,
-      "rank": 128644,
-      "artist": {
-        "name": "Otis Redding"
-      },
-      "album": {
-        "title": "Pure Southern Soul"
-      }
-    },
-    {
-      "id": 3586868,
-      "title": "I'm Depending on You",
-      "duration": 149,
-      "rank": 115956,
-      "artist": {
-        "name": "Otis Redding"
-      },
-      "album": {
-        "title": "Pure Southern Soul"
       }
     },
     {
@@ -481,94 +253,58 @@
       }
     },
     {
-      "id": 3586862,
-      "title": "Chained and Bound",
-      "duration": 159,
-      "rank": 132599,
+      "id": 86490071,
+      "title": "Wonderful World (Mono)",
+      "duration": 191,
+      "rank": 432908,
       "artist": {
         "name": "Otis Redding"
       },
       "album": {
-        "title": "Pure Southern Soul"
+        "title": "Otis Blue (Mono)"
       }
     },
     {
-      "id": 793246,
-      "title": "(I Can't Get No) Satisfaction (Mono; 2008 Remaster)",
-      "duration": 171,
-      "rank": 502622,
+      "id": 64601769,
+      "title": "Down in the Valley",
+      "duration": 179,
+      "rank": 364697,
       "artist": {
         "name": "Otis Redding"
       },
       "album": {
-        "title": "Otis Blue: Otis Redding Sings Soul (Collector's Edition)"
+        "title": "Otis Blue"
       }
     },
     {
-      "id": 3586891,
-      "title": "New Year's Resolution",
-      "duration": 204,
-      "rank": 72967,
+      "id": 1109333602,
+      "title": "Remember Me",
+      "duration": 146,
+      "rank": 378958,
       "artist": {
         "name": "Otis Redding"
       },
       "album": {
-        "title": "Pure Southern Soul"
+        "title": "Remember Me"
       }
     },
     {
-      "id": 495824462,
-      "title": "Champagne and Wine",
-      "duration": 181,
-      "rank": 254607,
+      "id": 722615,
+      "title": "Respect",
+      "duration": 131,
+      "rank": 472724,
       "artist": {
         "name": "Otis Redding"
       },
       "album": {
-        "title": "Dock of the Bay Sessions"
+        "title": "The Very Best of Otis Redding"
       }
     },
     {
-      "id": 757591,
-      "title": "The Dog",
-      "duration": 156,
-      "rank": 171314,
-      "artist": {
-        "name": "Otis Redding"
-      },
-      "album": {
-        "title": "Pain in My Heart"
-      }
-    },
-    {
-      "id": 757650,
-      "title": "That's What My Heart Needs",
-      "duration": 161,
-      "rank": 102584,
-      "artist": {
-        "name": "Otis Redding"
-      },
-      "album": {
-        "title": "Pain in My Heart"
-      }
-    },
-    {
-      "id": 1128473,
-      "title": "I Want to Thank You",
-      "duration": 160,
-      "rank": 263163,
-      "artist": {
-        "name": "Otis Redding"
-      },
-      "album": {
-        "title": "The Great Otis Redding Sings Soul Ballads"
-      }
-    },
-    {
-      "id": 64757566,
-      "title": "Free Me",
-      "duration": 188,
-      "rank": 63624,
+      "id": 64757574,
+      "title": "Send Me Some Lovin'",
+      "duration": 137,
+      "rank": 426586,
       "artist": {
         "name": "Otis Redding"
       },
@@ -577,27 +313,291 @@
       }
     },
     {
-      "id": 1128455,
-      "title": "Tell the Truth",
-      "duration": 191,
-      "rank": 231663,
+      "id": 39057241,
+      "title": "Knock on Wood",
+      "duration": 172,
+      "rank": 395851,
       "artist": {
         "name": "Otis Redding"
       },
       "album": {
-        "title": "Tell the Truth"
+        "title": "King \u0026 Queen"
       }
     },
     {
-      "id": 5617093,
-      "title": "Just One More Day",
-      "duration": 210,
-      "rank": 197939,
+      "id": 793255,
+      "title": "You Don't Miss Your Water (Mono; 2008 Remaster)",
+      "duration": 186,
+      "rank": 361548,
       "artist": {
         "name": "Otis Redding"
       },
       "album": {
-        "title": "The Soul Album"
+        "title": "Otis Blue: Otis Redding Sings Soul (Collector's Edition)"
+      }
+    },
+    {
+      "id": 757631,
+      "title": "Louie Louie",
+      "duration": 127,
+      "rank": 155521,
+      "artist": {
+        "name": "Otis Redding"
+      },
+      "album": {
+        "title": "Pain in My Heart"
+      }
+    },
+    {
+      "id": 495824402,
+      "title": "Think About It",
+      "duration": 182,
+      "rank": 316121,
+      "artist": {
+        "name": "Otis Redding"
+      },
+      "album": {
+        "title": "Dock of the Bay Sessions"
+      }
+    },
+    {
+      "id": 722631,
+      "title": "My Lover's Prayer",
+      "duration": 191,
+      "rank": 423994,
+      "artist": {
+        "name": "Otis Redding"
+      },
+      "album": {
+        "title": "The Very Best of Otis Redding"
+      }
+    },
+    {
+      "id": 495824502,
+      "title": "Amen",
+      "duration": 186,
+      "rank": 354972,
+      "artist": {
+        "name": "Otis Redding"
+      },
+      "album": {
+        "title": "Dock of the Bay Sessions"
+      }
+    },
+    {
+      "id": 1128470,
+      "title": "Nothing Can Change This Love",
+      "duration": 181,
+      "rank": 318757,
+      "artist": {
+        "name": "Otis Redding"
+      },
+      "album": {
+        "title": "The Great Otis Redding Sings Soul Ballads"
+      }
+    },
+    {
+      "id": 495824442,
+      "title": "Direct Me",
+      "duration": 140,
+      "rank": 288345,
+      "artist": {
+        "name": "Otis Redding"
+      },
+      "album": {
+        "title": "Dock of the Bay Sessions"
+      }
+    },
+    {
+      "id": 2815674,
+      "title": "I Love You More Than Words Can Say",
+      "duration": 172,
+      "rank": 356554,
+      "artist": {
+        "name": "Otis Redding"
+      },
+      "album": {
+        "title": "The Dock of the Bay"
+      }
+    },
+    {
+      "id": 74663359,
+      "title": "That's What My Heart Needs",
+      "duration": 159,
+      "rank": 354439,
+      "artist": {
+        "name": "Otis Redding"
+      },
+      "album": {
+        "title": "The King of Soul"
+      }
+    },
+    {
+      "id": 722649,
+      "title": "The Happy Song (Dum-Dum)",
+      "duration": 161,
+      "rank": 341115,
+      "artist": {
+        "name": "Otis Redding"
+      },
+      "album": {
+        "title": "The Very Best of Otis Redding"
+      }
+    },
+    {
+      "id": 722662,
+      "title": "I've Got Dreams to Remember",
+      "duration": 195,
+      "rank": 450745,
+      "artist": {
+        "name": "Otis Redding"
+      },
+      "album": {
+        "title": "The Very Best of Otis Redding"
+      }
+    },
+    {
+      "id": 722635,
+      "title": "Fa-Fa-Fa-Fa-Fa (Sad Song)",
+      "duration": 166,
+      "rank": 490136,
+      "artist": {
+        "name": "Otis Redding"
+      },
+      "album": {
+        "title": "The Very Best of Otis Redding"
+      }
+    },
+    {
+      "id": 86490073,
+      "title": "Rock Me Baby (Mono)",
+      "duration": 204,
+      "rank": 178968,
+      "artist": {
+        "name": "Otis Redding"
+      },
+      "album": {
+        "title": "Otis Blue (Mono)"
+      }
+    },
+    {
+      "id": 722625,
+      "title": "(I Can't Get No) Satisfaction",
+      "duration": 164,
+      "rank": 428898,
+      "artist": {
+        "name": "Otis Redding"
+      },
+      "album": {
+        "title": "The Very Best of Otis Redding"
+      }
+    },
+    {
+      "id": 3586862,
+      "title": "Chained and Bound",
+      "duration": 159,
+      "rank": 102127,
+      "artist": {
+        "name": "Otis Redding"
+      },
+      "album": {
+        "title": "Pure Southern Soul"
+      }
+    },
+    {
+      "id": 3586861,
+      "title": "Your One and Only Man",
+      "duration": 192,
+      "rank": 115984,
+      "artist": {
+        "name": "Otis Redding"
+      },
+      "album": {
+        "title": "Pure Southern Soul"
+      }
+    },
+    {
+      "id": 86490057,
+      "title": "Ole Man Trouble (Mono)",
+      "duration": 158,
+      "rank": 139421,
+      "artist": {
+        "name": "Otis Redding"
+      },
+      "album": {
+        "title": "Otis Blue (Mono)"
+      }
+    },
+    {
+      "id": 64601776,
+      "title": "You Don't Miss Your Water",
+      "duration": 172,
+      "rank": 279910,
+      "artist": {
+        "name": "Otis Redding"
+      },
+      "album": {
+        "title": "Otis Blue"
+      }
+    },
+    {
+      "id": 722604,
+      "title": "Mr. Pitiful",
+      "duration": 162,
+      "rank": 444717,
+      "artist": {
+        "name": "Otis Redding"
+      },
+      "album": {
+        "title": "The Very Best of Otis Redding"
+      }
+    },
+    {
+      "id": 793262,
+      "title": "I've Been Loving You Too Long (Remastered Mono Mix of Stereo)",
+      "duration": 211,
+      "rank": 275614,
+      "artist": {
+        "name": "Otis Redding"
+      },
+      "album": {
+        "title": "Otis Blue: Otis Redding Sings Soul (Collector's Edition)"
+      }
+    },
+    {
+      "id": 3586859,
+      "title": "Come to Me",
+      "duration": 167,
+      "rank": 70093,
+      "artist": {
+        "name": "Otis Redding"
+      },
+      "album": {
+        "title": "Pure Southern Soul"
+      }
+    },
+    {
+      "id": 645126522,
+      "title": "I've Been Loving You Too Long (To Stop Now)",
+      "duration": 248,
+      "rank": 221278,
+      "artist": {
+        "name": "Otis Redding"
+      },
+      "album": {
+        "title": "Live at the Monterey International Pop Festival"
+      }
+    },
+    {
+      "id": 722646,
+      "title": "Shake",
+      "duration": 161,
+      "rank": 356808,
+      "artist": {
+        "name": "Otis Redding"
+      },
+      "album": {
+        "title": "The Very Best of Otis Redding"
       }
     }
   ]

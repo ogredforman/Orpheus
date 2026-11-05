@@ -30,7 +30,7 @@
       "id": 634475572,
       "title": "It's My Life (2003 Acoustic Version)",
       "duration": 222,
-      "rank": 613104,
+      "rank": 650389,
       "isrc": "USIR20300644",
       "artist": {
         "name": "Bon Jovi"
@@ -66,24 +66,11 @@
       }
     },
     {
-      "id": 2452974825,
-      "title": "It's My Life (Live Bounce Tour)",
-      "duration": 239,
-      "rank": 77235,
-      "isrc": "USIR20300238",
-      "artist": {
-        "name": "Bon Jovi"
-      },
-      "album": {
-        "title": "Live Music Always Is Better"
-      }
-    },
-    {
-      "id": 634475592,
-      "title": "Joey (Live At Yokohama Arena, Japan/2003)",
-      "duration": 322,
-      "rank": 134663,
-      "isrc": "USIR20300653",
+      "id": 634475582,
+      "title": "Wanted Dead Or Alive (2003 Acoustic Version)",
+      "duration": 223,
+      "rank": 257972,
+      "isrc": "USIR20300649",
       "artist": {
         "name": "Bon Jovi"
       },
@@ -92,11 +79,11 @@
       }
     },
     {
-      "id": 634475582,
-      "title": "Wanted Dead Or Alive (2003 Acoustic Version)",
-      "duration": 223,
-      "rank": 294128,
-      "isrc": "USIR20300649",
+      "id": 634475592,
+      "title": "Joey (Live At Yokohama Arena, Japan/2003)",
+      "duration": 322,
+      "rank": 98585,
+      "isrc": "USIR20300653",
       "artist": {
         "name": "Bon Jovi"
       },
@@ -108,7 +95,7 @@
       "id": 108231996,
       "title": "Living on a Prayer / You Give Love a Bad Name / It's My Life (Bon Jovi Medley)",
       "duration": 455,
-      "rank": 78628,
+      "rank": 47247,
       "isrc": "ZAC581400701",
       "artist": {
         "name": "Dewald Dippenaar"
@@ -144,6 +131,19 @@
       }
     },
     {
+      "id": 1671477312,
+      "title": "It's My Life -4Key(原曲歌手:BON JOVI)",
+      "duration": 222,
+      "rank": 100000,
+      "isrc": "JPW462204179",
+      "artist": {
+        "name": "歌っちゃ王"
+      },
+      "album": {
+        "title": "It's My Life(ガイド無しカラオケ)[原曲歌手:BON JOVI]"
+      }
+    },
+    {
       "id": 1671477162,
       "title": "It's My Life +1Key(原曲歌手:BON JOVI)",
       "duration": 222,
@@ -170,19 +170,6 @@
       }
     },
     {
-      "id": 1671477312,
-      "title": "It's My Life -4Key(原曲歌手:BON JOVI)",
-      "duration": 222,
-      "rank": 100000,
-      "isrc": "JPW462204179",
-      "artist": {
-        "name": "歌っちゃ王"
-      },
-      "album": {
-        "title": "It's My Life(ガイド無しカラオケ)[原曲歌手:BON JOVI]"
-      }
-    },
-    {
       "id": 1671477182,
       "title": "It's My Life +2Key(原曲歌手:BON JOVI)",
       "duration": 222,
@@ -201,6 +188,19 @@
       "duration": 222,
       "rank": 100000,
       "isrc": "JPW462204180",
+      "artist": {
+        "name": "歌っちゃ王"
+      },
+      "album": {
+        "title": "It's My Life(ガイド無しカラオケ)[原曲歌手:BON JOVI]"
+      }
+    },
+    {
+      "id": 1671477302,
+      "title": "It's My Life -3Key(原曲歌手:BON JOVI)",
+      "duration": 222,
+      "rank": 15467,
+      "isrc": "JPW462204178",
       "artist": {
         "name": "歌っちゃ王"
       },
@@ -240,19 +240,6 @@
       "duration": 222,
       "rank": 100000,
       "isrc": "JPW462204175",
-      "artist": {
-        "name": "歌っちゃ王"
-      },
-      "album": {
-        "title": "It's My Life(ガイド無しカラオケ)[原曲歌手:BON JOVI]"
-      }
-    },
-    {
-      "id": 1671477302,
-      "title": "It's My Life -3Key(原曲歌手:BON JOVI)",
-      "duration": 222,
-      "rank": 15467,
-      "isrc": "JPW462204178",
       "artist": {
         "name": "歌っちゃ王"
       },
@@ -323,6 +310,19 @@
       },
       "album": {
         "title": "Glee Ringtones"
+      }
+    },
+    {
+      "id": 86696743,
+      "title": "It's My Life (Backing Track Minus Lead and Solo Guitar) [In the Style of Bon Jovi]",
+      "duration": 228,
+      "rank": 1620,
+      "isrc": "GBG7W1473285",
+      "artist": {
+        "name": "Zoom Entertainments Limited"
+      },
+      "album": {
+        "title": "Backing Tracks for Guitarists, Vol. 10"
       }
     }
   ]

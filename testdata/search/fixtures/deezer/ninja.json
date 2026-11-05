@@ -1,0 +1,329 @@
+{
+  "data": [
+    {
+      "id": 581222372,
+      "title": "Ninja",
+      "duration": 185,
+      "rank": 736542,
+      "isrc": "FRZ041800862",
+      "artist": {
+        "name": "Soprano"
+      },
+      "album": {
+        "title": "Phoenix"
+      }
+    },
+    {
+      "id": 4093549491,
+      "title": "NINJA (feat. GIMS)",
+      "duration": 187,
+      "rank": 688073,
+      "isrc": "BEIY42600022",
+      "artist": {
+        "name": "ElGrandeToto"
+      },
+      "album": {
+        "title": "SALGOAT (Vol. 2 - Extension)"
+      }
+    },
+    {
+      "id": 3805738062,
+      "title": "Ninja",
+      "duration": 271,
+      "rank": 357095,
+      "isrc": "GBCEJ1300270",
+      "artist": {
+        "name": "Skindred"
+      },
+      "album": {
+        "title": "Kill The Power"
+      }
+    },
+    {
+      "id": 859044,
+      "title": "Ninja",
+      "duration": 226,
+      "rank": 370811,
+      "isrc": "USSM18600405",
+      "artist": {
+        "name": "Europe"
+      },
+      "album": {
+        "title": "The Final Countdown (Expanded Edition)"
+      }
+    },
+    {
+      "id": 616130232,
+      "title": "Ninja",
+      "duration": 263,
+      "rank": 332412,
+      "isrc": "FRR641900464",
+      "artist": {
+        "name": "The George Kaplan Conspiracy"
+      },
+      "album": {
+        "title": "Ninja"
+      }
+    },
+    {
+      "id": 804978652,
+      "title": "Ninja",
+      "duration": 176,
+      "rank": 295747,
+      "isrc": "AR6B51900094",
+      "artist": {
+        "name": "Potra"
+      },
+      "album": {
+        "title": "Ninja"
+      }
+    },
+    {
+      "id": 3265894581,
+      "title": "Ninja",
+      "duration": 145,
+      "rank": 309946,
+      "isrc": "DEKF22500377",
+      "artist": {
+        "name": "Dante YN"
+      },
+      "album": {
+        "title": "Ninja"
+      }
+    },
+    {
+      "id": 3175958481,
+      "title": "Ninja",
+      "duration": 173,
+      "rank": 269297,
+      "isrc": "QZFZ22511720",
+      "artist": {
+        "name": "THABITI"
+      },
+      "album": {
+        "title": "Ninja"
+      }
+    },
+    {
+      "id": 3211158711,
+      "title": "NINJA",
+      "duration": 147,
+      "rank": 265835,
+      "isrc": "QM4TW2535006",
+      "artist": {
+        "name": "Maria Hein"
+      },
+      "album": {
+        "title": "KATANA"
+      }
+    },
+    {
+      "id": 645846562,
+      "title": "Ninja",
+      "duration": 263,
+      "rank": 264482,
+      "isrc": "FRR641900464",
+      "artist": {
+        "name": "The George Kaplan Conspiracy"
+      },
+      "album": {
+        "title": "Recollected Memories"
+      }
+    },
+    {
+      "id": 1589693262,
+      "title": "La Vie (feat. Ninja)",
+      "duration": 159,
+      "rank": 260379,
+      "isrc": "QZRP52188426",
+      "artist": {
+        "name": "LIMIT-LESS"
+      },
+      "album": {
+        "title": "La Vie (feat. Ninja)"
+      }
+    },
+    {
+      "id": 3380688601,
+      "title": "NINJA",
+      "duration": 178,
+      "rank": 217491,
+      "isrc": "QZRP52553495",
+      "artist": {
+        "name": "Vernex"
+      },
+      "album": {
+        "title": "NINJA"
+      }
+    },
+    {
+      "id": 3573921011,
+      "title": "Ninja",
+      "duration": 230,
+      "rank": 214902,
+      "isrc": "USAT22507306",
+      "artist": {
+        "name": "Young Thug"
+      },
+      "album": {
+        "title": "UY SCUTI"
+      }
+    },
+    {
+      "id": 2512790591,
+      "title": "Ninja (Live au Stade de France, 2023)",
+      "duration": 150,
+      "rank": 194954,
+      "isrc": "FRZ042300639",
+      "artist": {
+        "name": "Soprano"
+      },
+      "album": {
+        "title": "Un peu plus près du Stade de France (Live au Stade de France, 2023)"
+      }
+    },
+    {
+      "id": 593715152,
+      "title": "Game Time",
+      "duration": 156,
+      "rank": 180697,
+      "isrc": "USUG11802760",
+      "artist": {
+        "name": "3LAU"
+      },
+      "album": {
+        "title": "Game Time"
+      }
+    },
+    {
+      "id": 2159723407,
+      "title": "Ninja",
+      "duration": 296,
+      "rank": 137328,
+      "isrc": "FR9W11909190",
+      "artist": {
+        "name": "Darktek"
+      },
+      "album": {
+        "title": "Ninja"
+      }
+    },
+    {
+      "id": 1218046842,
+      "title": "Ninja",
+      "duration": 171,
+      "rank": 166076,
+      "isrc": "NL4VT2100007",
+      "artist": {
+        "name": "Husman"
+      },
+      "album": {
+        "title": "Ninja"
+      }
+    },
+    {
+      "id": 382893111,
+      "title": "Ninja (Live)",
+      "duration": 259,
+      "rank": 162443,
+      "isrc": "DENV61600579",
+      "artist": {
+        "name": "Europe"
+      },
+      "album": {
+        "title": "The Final Countdown 30th Anniversary Show (Live At The Roundhouse)"
+      }
+    },
+    {
+      "id": 2640487262,
+      "title": "Ninja",
+      "duration": 131,
+      "rank": 138505,
+      "isrc": "QZHZ51918554",
+      "artist": {
+        "name": "Yung Buda"
+      },
+      "album": {
+        "title": "True Religion"
+      }
+    },
+    {
+      "id": 2076582837,
+      "title": "Ninja",
+      "duration": 253,
+      "rank": 148381,
+      "isrc": "PLV401700203",
+      "artist": {
+        "name": "Guzior"
+      },
+      "album": {
+        "title": "EVIL_THINGS"
+      }
+    },
+    {
+      "id": 3619756212,
+      "title": "Ninja",
+      "duration": 186,
+      "rank": 160450,
+      "isrc": "CAGOO2035114",
+      "artist": {
+        "name": "Holy Kidd"
+      },
+      "album": {
+        "title": "Akatsu'Kidd"
+      }
+    },
+    {
+      "id": 2180173857,
+      "title": "Ninja",
+      "duration": 157,
+      "rank": 156185,
+      "isrc": "FR9W12308698",
+      "artist": {
+        "name": "Djeiz"
+      },
+      "album": {
+        "title": "Ninja"
+      }
+    },
+    {
+      "id": 1195647932,
+      "title": "Ninja",
+      "duration": 161,
+      "rank": 148793,
+      "isrc": "FR8GV2022860",
+      "artist": {
+        "name": "Moro"
+      },
+      "album": {
+        "title": "Ninja"
+      }
+    },
+    {
+      "id": 2602481512,
+      "title": "Ninja",
+      "duration": 159,
+      "rank": 108726,
+      "isrc": "TWK970100204",
+      "artist": {
+        "name": "Jay Chou"
+      },
+      "album": {
+        "title": "Fantasy"
+      }
+    },
+    {
+      "id": 2101529117,
+      "title": "Ninja",
+      "duration": 222,
+      "rank": 106256,
+      "isrc": "PLF241704739",
+      "artist": {
+        "name": "Rogal DDL"
+      },
+      "album": {
+        "title": "Nielegal 215"
+      }
+    }
+  ]
+}
