@@ -4,6 +4,7 @@ import (
 	"context"
 	"slices"
 	"strings"
+	"time"
 
 	"github.com/disgoorg/disgo/discord"
 	"github.com/disgoorg/snowflake/v2"
@@ -14,6 +15,10 @@ import (
 type RuleStore interface {
 	Rules(ctx context.Context, guildID snowflake.ID) ([]store.PermissionRule, error)
 }
+
+// rulesTimeout bounds the rules lookup so a wedged database can't stall the listener; on timeout
+// the command is allowed, like any unreadable rules.
+const rulesTimeout = time.Second
 
 // groups maps a command to the group its rules also come from; every command is in "all" too.
 var groups = map[string]string{"pause": "controls", "resume": "controls", "skip": "controls", "stop": "controls"}
@@ -88,7 +93,9 @@ func (p *plays) gate(ctx context.Context, guild *snowflake.ID, m *discord.Resolv
 		if p.rules == nil {
 			return true
 		}
-		rules, err := p.rules.Rules(ctx, *guild)
+		rctx, cancel := deadline(ctx, p.clock, rulesTimeout)
+		rules, err := p.rules.Rules(rctx, *guild)
+		cancel()
 		if err != nil {
 			p.log.Warn("Could not read command permissions; allowing the command.", "guild", *guild, "error", err)
 			return true

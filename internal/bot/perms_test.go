@@ -7,9 +7,11 @@ import (
 	"log/slog"
 	"strings"
 	"testing"
+	"time"
 
 	"github.com/disgoorg/disgo/discord"
 	"github.com/disgoorg/snowflake/v2"
+	"github.com/ogredforman/Orpheus/internal/clock"
 	"github.com/ogredforman/Orpheus/internal/store"
 )
 
@@ -114,7 +116,7 @@ func TestGate(t *testing.T) {
 	}
 	for _, tt := range tests {
 		t.Run(tt.name, func(t *testing.T) {
-			p := &plays{rules: tt.rules, log: slog.New(slog.NewTextHandler(io.Discard, nil))}
+			p := &plays{rules: tt.rules, clock: clock.NewFake(time.Unix(0, 0)), log: slog.New(slog.NewTextHandler(io.Discard, nil))}
 			var got []discord.MessageCreate
 			ok := p.gate(context.Background(), tt.guild, tt.m, tt.command, func(m discord.MessageCreate) error {
 				got = append(got, m)
@@ -133,5 +135,39 @@ func TestGate(t *testing.T) {
 				t.Fatalf("reply = %+v, want one ephemeral reply mentioning %q", got, tt.want)
 			}
 		})
+	}
+}
+
+// stuckRules is a wedged database: it signals the call started, then blocks until ctx ends.
+type stuckRules struct{ started chan struct{} }
+
+func (s stuckRules) Rules(ctx context.Context, _ snowflake.ID) ([]store.PermissionRule, error) {
+	close(s.started)
+	<-ctx.Done()
+	return nil, ctx.Err()
+}
+
+func TestGateRulesTimeout(t *testing.T) {
+	g := permGuild
+	clk := clock.NewFake(time.Unix(0, 0))
+	rules := stuckRules{started: make(chan struct{})}
+	p := &plays{rules: rules, clock: clk, log: slog.New(slog.NewTextHandler(io.Discard, nil))}
+	m := &discord.ResolvedMember{Member: discord.Member{User: discord.User{ID: 100}}}
+	done := make(chan bool)
+	go func() {
+		done <- p.gate(context.Background(), &g, m, "skip", func(discord.MessageCreate) error {
+			t.Error("answered while allowing")
+			return nil
+		})
+	}()
+	<-rules.started
+	clk.Advance(rulesTimeout)
+	select {
+	case ok := <-done:
+		if !ok {
+			t.Fatal("gate refused when the rules lookup timed out")
+		}
+	case <-time.After(5 * time.Second):
+		t.Fatal("gate still blocked after the deadline")
 	}
 }
