@@ -172,7 +172,7 @@ func TestWorkerHistoryEntry(t *testing.T) {
 
 func TestWorkerRetryResumes(t *testing.T) {
 	boom := errors.New("url expired")
-	s := &fakeStreamer{packets: 5, failAfter: 2, failErr: boom, failSources: 1}
+	s := &fakeStreamer{packets: 5, failAfter: 2, failErr: boom, failOpens: map[string]int{"https://yt/one": 1}}
 	h := start(t, s, &fakeVoice{})
 	h.enqueue(t, "one")
 
@@ -197,7 +197,7 @@ func TestWorkerSkipsAfterRetry(t *testing.T) {
 		s     *fakeStreamer
 		opens int
 	}{
-		{"mid-stream failure", &fakeStreamer{packets: 5, failAfter: 2, failErr: boom, failSources: 2}, 3},
+		{"mid-stream failure", &fakeStreamer{packets: 5, failAfter: 2, failErr: boom, failOpens: map[string]int{"https://yt/one": 2}}, 3},
 		{"open failure", &fakeStreamer{openErr: boom}, 4},
 	}
 	for _, tt := range tests {
@@ -275,8 +275,8 @@ func TestWorkerQueueCommands(t *testing.T) {
 	if got := h.historyTitles(t, 4); !slices.Equal(got, []string{"y", "d", "x", "b"}) {
 		t.Errorf("played = %v", got)
 	}
-	if got := s.openedURLs()[:2]; !slices.Equal(got, []string{"https://yt/a", "https://yt/y"}) {
-		t.Errorf("opened = %v, want a then its replacement y", got)
+	if got := s.openedURLs(); !slices.Contains(got, "https://yt/a") || !slices.Contains(got, "https://yt/y") {
+		t.Errorf("opened = %v, want a and its replacement y", got)
 	}
 	for _, id := range []uint64{playing, idC} {
 		if _, _, err := h.w.Entry(ctx, id); !errors.Is(err, ErrStale) {

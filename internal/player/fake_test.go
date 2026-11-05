@@ -16,16 +16,17 @@ import (
 // fakeStreamer yields packets synthetic Opus packets per track, then io.EOF (SPEC §10.4).
 // Configure it before use; Open is then safe for concurrent use, but each source belongs to one goroutine.
 type fakeStreamer struct {
-	packets     int
-	openErr     error // when set, Open fails with it
-	failAfter   int   // when > 0, NextPacket fails with failErr after this many packets
-	failErr     error
-	failSources int           // when > 0, only the first failSources opened sources fail
-	gate        chan struct{} // when set, each packet waits for a receive (or close) from it
-	panicOpen   bool          // when set, Open panics
+	packets   int
+	openErr   error // when set, Open fails with it
+	failAfter int   // when > 0, NextPacket fails with failErr after this many packets
+	failErr   error
+	failOpens map[string]int // when set, only the first failOpens[URL] opens of each URL fail
+	gate      chan struct{}  // when set, each packet waits for a receive (or close) from it
+	panicOpen bool           // when set, Open panics
 
 	mu     sync.Mutex
 	opens  int
+	closes int      // sources closed
 	urls   []string // audio URLs opened, in order
 	direct []string // their direct Stream URLs, in order
 }
@@ -44,8 +45,24 @@ func (s *fakeStreamer) Open(ctx context.Context, ref search.AudioRef) (OpusSourc
 	if s.openErr != nil {
 		return nil, s.openErr
 	}
-	fail := s.failAfter > 0 && (s.failSources == 0 || s.opens <= s.failSources)
+	fail := s.failAfter > 0 && (s.failOpens == nil || urlCount(s.urls, ref.URL) <= s.failOpens[ref.URL])
 	return &fakeSource{s: s, ctx: ctx, fail: fail}, nil
+}
+
+func urlCount(urls []string, u string) int {
+	n := 0
+	for _, x := range urls {
+		if x == u {
+			n++
+		}
+	}
+	return n
+}
+
+func (s *fakeStreamer) closeCount() int {
+	s.mu.Lock()
+	defer s.mu.Unlock()
+	return s.closes
 }
 
 func (s *fakeStreamer) openCount() int {
@@ -89,6 +106,9 @@ func (src *fakeSource) NextPacket() ([]byte, error) {
 }
 
 func (src *fakeSource) Close() error {
+	src.s.mu.Lock()
+	src.s.closes++
+	src.s.mu.Unlock()
 	src.closed = true
 	return nil
 }

@@ -37,6 +37,7 @@ type guildPlayer struct {
 	conn      VoiceConn
 	nextID    uint64
 	play      *playback     // nowPlaying's open stream; nil when none
+	pre       *prepared     // queue[0]'s stream, opened early while nowPlaying plays; nil when none
 	startedAt time.Time     // when nowPlaying started, for history
 	retried   bool          // nowPlaying has used its one retry
 	timing    *timing       // the /play that started nowPlaying, logged on its first packet

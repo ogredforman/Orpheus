@@ -282,6 +282,13 @@ type playback struct {
 	sent   int // packets written to voice, counting ones skipped on a retry
 }
 
+// prepared is the stream opened for queue entry id while the entry before it plays.
+type prepared struct {
+	id   uint64
+	ref  search.AudioRef // the entry's audio when opened; a Replace makes it stale
+	play *playback
+}
+
 // joinResult is the outcome of a voice reconnect.
 type joinResult struct {
 	conn VoiceConn
@@ -329,7 +336,7 @@ func (g *guildPlayer) run(ctx context.Context, cmds <-chan command) {
 // step runs f and then updates the timeouts. A panic is recovered: the worker leaves voice,
 // reports ErrCrashed, and starts over with a fresh state (SPEC §7.4 step 6).
 func (g *guildPlayer) step(ctx context.Context, f func()) {
-	if g.protect(func() { f(); g.updateTimers(ctx) }) {
+	if g.protect(func() { f(); g.prepare(ctx); g.updateTimers(ctx) }) {
 		g.protect(func() { g.leave(ctx, ErrCrashed) })
 		g.reset()
 	}
@@ -367,6 +374,7 @@ func (g *guildPlayer) leave(ctx context.Context, why error) {
 // It can't panic, so it is safe after a recovered one.
 func (g *guildPlayer) reset() {
 	g.stopStream()
+	g.dropPrepared()
 	if g.rejoin != nil {
 		g.rejoin.cancel()
 	}
@@ -503,15 +511,46 @@ func (g *guildPlayer) next(ctx context.Context) {
 	g.queue = slices.Delete(g.queue, 0, 1)
 	g.nowPlaying, g.startedAt, g.retried, g.paused = &e, g.d.Clock.Now(), false, false
 	g.emit(EventStarted, nil)
+	if p := g.pre; p != nil && p.id == e.ID && p.ref == e.Track.Audio {
+		g.play, g.pre = p.play, nil // already open: the switch has no gap
+		return
+	}
 	g.open(ctx, 0)
 }
 
-// open starts streaming nowPlaying in a pump goroutine, dropping its first skip packets.
+// open starts streaming nowPlaying, dropping its first skip packets.
 func (g *guildPlayer) open(ctx context.Context, skip int) {
+	g.play = g.stream(ctx, g.nowPlaying.Track.Audio, skip)
+}
+
+// stream starts a pump goroutine for ref, dropping its first skip packets.
+func (g *guildPlayer) stream(ctx context.Context, ref search.AudioRef, skip int) *playback {
 	sctx, cancel := context.WithCancel(ctx)
 	pkts := make(chan packet)
-	go pump(sctx, g.d.Streamer, g.d.Clock, g.nowPlaying.Track.Audio, skip, pkts)
-	g.play = &playback{cancel: cancel, pkts: pkts, sent: skip}
+	go pump(sctx, g.d.Streamer, g.d.Clock, ref, skip, pkts)
+	return &playback{cancel: cancel, pkts: pkts, sent: skip}
+}
+
+// prepare keeps the first queued entry's stream open while something plays, so the next song
+// starts without waiting for yt-dlp/ffmpeg (SPEC §9 Latency). A prepared stream that no longer
+// matches the queue's first entry (move, swap, replace, skip) is closed and replaced.
+func (g *guildPlayer) prepare(ctx context.Context) {
+	want := g.nowPlaying != nil && len(g.queue) > 0
+	if p := g.pre; p != nil && (!want || p.id != g.queue[0].ID || p.ref != g.queue[0].Track.Audio) {
+		g.dropPrepared()
+	}
+	if want && g.pre == nil {
+		e := g.queue[0]
+		g.pre = &prepared{id: e.ID, ref: e.Track.Audio, play: g.stream(ctx, e.Track.Audio, 0)}
+	}
+}
+
+// dropPrepared closes the prepared stream: its pump returns and closes the source.
+func (g *guildPlayer) dropPrepared() {
+	if g.pre != nil {
+		g.pre.play.cancel()
+		g.pre = nil
+	}
 }
 
 // fail handles a stream error on nowPlaying: retry once with a fresh stream, resuming where it
