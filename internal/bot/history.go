@@ -38,8 +38,9 @@ func historyValue(e store.HistoryEntry) string {
 // (Next only when more), and a menu to re-queue one of the rows (SPEC §11).
 func historyPage(rows []store.HistoryEntry, page int, more bool) discord.MessageUpdate {
 	if len(rows) == 0 {
-		text := "Nothing has been played here yet. Use /play to add a song."
-		return discord.MessageUpdate{Content: &text, Embeds: &[]discord.Embed{}, Components: &[]discord.LayoutComponent{}}
+		m := textMsg(colorDefault, "Nothing has been played here yet. Use /play to add a song.")
+		m.Components = &[]discord.LayoutComponent{}
+		return m
 	}
 	var b strings.Builder
 	var opts []discord.StringSelectMenuOption
@@ -63,7 +64,7 @@ func historyPage(rows []store.HistoryEntry, page int, more bool) discord.Message
 	}
 	return discord.MessageUpdate{
 		Content:    &empty,
-		Embeds:     &[]discord.Embed{{Title: "Recently played", Description: b.String(), Footer: &discord.EmbedFooter{Text: fmt.Sprintf("Page %d", page)}}},
+		Embeds:     &[]discord.Embed{{Color: colorDefault, Title: "Recently played", Description: b.String(), Footer: &discord.EmbedFooter{Text: fmt.Sprintf("Page %d", page)}}},
 		Components: &comps,
 	}
 }
@@ -102,7 +103,7 @@ func (p *plays) setTimeouts(ctx context.Context, guild snowflake.ID, alone, idle
 	}
 	text := fmt.Sprintf("Saved. I'll leave the voice channel after %s with nobody else there, and after %s with nothing playing. This applies the next time either one starts counting.",
 		plural(alone, "minute"), plural(idle, "minute"))
-	return reply{msg: discord.MessageUpdate{Content: &text}}
+	return reply{msg: textMsg(colorSuccess, text)}
 }
 
 func plural(n int, unit string) string {
@@ -131,7 +132,7 @@ func (p *plays) onHistory(e *events.ApplicationCommandInteractionCreate) {
 func (p *plays) onHistoryPage(e *events.ComponentInteractionCreate) {
 	page, err := strconv.Atoi(strings.TrimPrefix(e.Data.CustomID(), historyPrefix))
 	if err != nil || e.GuildID() == nil {
-		p.respond(e.CreateMessage(discord.MessageCreate{Content: "That button doesn't work anymore.", Flags: discord.MessageFlagEphemeral}))
+		p.respond(e.CreateMessage(ephemeral(colorError, "That button doesn't work anymore.")))
 		return
 	}
 	g := *e.GuildID()
@@ -142,7 +143,7 @@ func (p *plays) onHistoryPage(e *events.ComponentInteractionCreate) {
 	p.background(func(ctx context.Context) {
 		r := e.Client().Rest
 		if res := p.showHistory(ctx, g, page); res.ephemeral {
-			_, err := r.CreateFollowupMessage(e.ApplicationID(), e.Token(), discord.MessageCreate{Content: *res.msg.Content, Flags: discord.MessageFlagEphemeral})
+			_, err := r.CreateFollowupMessage(e.ApplicationID(), e.Token(), followup(res.msg))
 			p.respond(err)
 		} else {
 			p.respondMsg(r.UpdateInteractionResponse(e.ApplicationID(), e.Token(), res.msg))
@@ -159,7 +160,7 @@ func (p *plays) onHistoryPick(e *events.ComponentInteractionCreate) {
 		return
 	}
 	if len(data.Values) != 1 {
-		p.respond(e.CreateMessage(discord.MessageCreate{Content: "Pick one song.", Flags: discord.MessageFlagEphemeral}))
+		p.respond(e.CreateMessage(ephemeral(colorError, "Pick one song.")))
 		return
 	}
 	if err := e.DeferCreateMessage(false); err != nil {

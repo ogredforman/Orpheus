@@ -41,8 +41,8 @@ func TestShowHistory(t *testing.T) {
 	h := newPlays(t, sharedFixtures)
 	ctx := context.Background()
 	db := h.p.workers.deps.Store
-	if res := h.p.showHistory(ctx, guild, 1); !strings.Contains(*res.msg.Content, "Nothing has been played") {
-		t.Errorf("empty history: %q", *res.msg.Content)
+	if res := h.p.showHistory(ctx, guild, 1); !strings.Contains(body(res.msg), "Nothing has been played") {
+		t.Errorf("empty history: %q", body(res.msg))
 	}
 	at := time.Date(2026, 11, 3, 12, 0, 0, 0, time.UTC)
 	for i := 1; i <= 12; i++ {
@@ -72,7 +72,7 @@ func TestShowHistory(t *testing.T) {
 	for _, tt := range tests {
 		res := h.p.showHistory(ctx, guild, tt.page)
 		if res.ephemeral {
-			t.Fatalf("page %d: %q", tt.page, *res.msg.Content)
+			t.Fatalf("page %d: %q", tt.page, body(res.msg))
 		}
 		d := (*res.msg.Embeds)[0].Description
 		for _, w := range tt.want {
@@ -128,8 +128,8 @@ func TestSetTimeouts(t *testing.T) {
 		}
 	}
 	res := h.p.setTimeouts(ctx, guild, 1, 10)
-	if res.ephemeral || !strings.Contains(*res.msg.Content, "after 1 minute with nobody") || !strings.Contains(*res.msg.Content, "after 10 minutes with nothing") {
-		t.Errorf("reply = %q", *res.msg.Content)
+	if res.ephemeral || !strings.Contains(body(res.msg), "after 1 minute with nobody") || !strings.Contains(body(res.msg), "after 10 minutes with nothing") {
+		t.Errorf("reply = %q", body(res.msg))
 	}
 	s, err := h.p.workers.deps.Store.GuildSettings(ctx, guild)
 	if err != nil || s.AloneTimeout != time.Minute || s.IdleTimeout != 10*time.Minute {

@@ -55,15 +55,14 @@ func (p *plays) control(ctx context.Context, guild snowflake.ID, name string) re
 		p.log.Warn("A playback control failed.", "guild", guild, "control", name, "error", err)
 		return note("Something went wrong. Try again in a moment.")
 	}
-	text := c.done
-	return reply{msg: discord.MessageUpdate{Content: &text}}
+	return reply{msg: textMsg(colorSuccess, c.done)}
 }
 
 // allowed answers the caller ephemerally and reports false when controlCheck refuses them.
 func (p *plays) allowed(e *events.GenericEvent, guild, user, bot snowflake.ID, answer func(discord.MessageCreate) error) bool {
 	msg := controlCheck(voiceChannel(e, guild, user), voiceChannel(e, guild, bot))
 	if msg != "" {
-		p.respond(answer(discord.MessageCreate{Content: msg, Flags: discord.MessageFlagEphemeral}))
+		p.respond(answer(ephemeral(colorError, msg)))
 	}
 	return msg == ""
 }
@@ -90,13 +89,13 @@ func (p *plays) onControl(e *events.ApplicationCommandInteractionCreate) {
 // onButton answers a now-playing button. On success the player's event updates the message.
 func (p *plays) onButton(e *events.ComponentInteractionCreate) {
 	name := strings.TrimPrefix(e.Data.CustomID(), npPrefix)
-	ephemeral := func(m discord.MessageCreate) error { return e.CreateMessage(m) }
+	private := func(m discord.MessageCreate) error { return e.CreateMessage(m) }
 	if _, ok := controls[name]; !ok || e.GuildID() == nil {
-		p.respond(ephemeral(discord.MessageCreate{Content: "That button doesn't work anymore.", Flags: discord.MessageFlagEphemeral}))
+		p.respond(private(ephemeral(colorError, "That button doesn't work anymore.")))
 		return
 	}
 	g := *e.GuildID()
-	if !p.allowed(e.GenericEvent, g, e.User().ID, e.ApplicationID(), ephemeral) {
+	if !p.allowed(e.GenericEvent, g, e.User().ID, e.ApplicationID(), private) {
 		return
 	}
 	if err := e.DeferUpdateMessage(); err != nil {
@@ -105,7 +104,7 @@ func (p *plays) onButton(e *events.ComponentInteractionCreate) {
 	}
 	p.background(func(ctx context.Context) {
 		if res := p.control(ctx, g, name); res.ephemeral {
-			_, err := e.Client().Rest.CreateFollowupMessage(e.ApplicationID(), e.Token(), discord.MessageCreate{Content: *res.msg.Content, Flags: discord.MessageFlagEphemeral})
+			_, err := e.Client().Rest.CreateFollowupMessage(e.ApplicationID(), e.Token(), followup(res.msg))
 			p.respond(err)
 		}
 	})
@@ -116,7 +115,7 @@ func (p *plays) onButton(e *events.ComponentInteractionCreate) {
 func (p *plays) answer(r rest.Rest, appID snowflake.ID, token string, res reply) {
 	if res.ephemeral {
 		p.respond(r.DeleteInteractionResponse(appID, token))
-		_, err := r.CreateFollowupMessage(appID, token, discord.MessageCreate{Content: *res.msg.Content, Flags: discord.MessageFlagEphemeral})
+		_, err := r.CreateFollowupMessage(appID, token, followup(res.msg))
 		p.respond(err)
 		return
 	}

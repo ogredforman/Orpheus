@@ -2,6 +2,7 @@ package bot
 
 import (
 	"context"
+	"errors"
 	"fmt"
 	"log/slog"
 	"runtime/debug"
@@ -75,7 +76,7 @@ func (n *nowPlaying) onEvent(e player.Event) {
 		text := fmt.Sprintf("Skipped %q: I couldn't play its audio.", or(e.Entry.Track.Title, "Unknown song"))
 		n.run(func() {
 			if ch != 0 {
-				_, err := n.post(ch, discord.MessageCreate{Content: text})
+				_, err := n.post(ch, discord.MessageCreate{Embeds: []discord.Embed{{Description: text, Color: colorError}}})
 				n.warn("post a skipped notice", err)
 			}
 		})
@@ -163,9 +164,13 @@ func (n *nowPlaying) warn(what string, err error) {
 func npMessage(e player.Event) discord.MessageCreate {
 	switch e.Kind {
 	case player.EventFinished:
-		return discord.MessageCreate{Content: "The queue is empty. Use /play to add a song.", Embeds: []discord.Embed{}, Components: []discord.LayoutComponent{}}
+		return npText(colorDefault, "The queue is empty. Use /play to add a song.")
 	case player.EventLeft:
-		return discord.MessageCreate{Content: sentence(e.Err.Error()), Embeds: []discord.Embed{}, Components: []discord.LayoutComponent{}}
+		color := colorDefault
+		if errors.Is(e.Err, player.ErrVoiceLost) || errors.Is(e.Err, player.ErrCrashed) {
+			color = colorError
+		}
+		return npText(color, sentence(e.Err.Error()))
 	}
 	t := e.Entry.Track
 	paused := e.Kind == player.EventPaused
@@ -191,6 +196,7 @@ func npMessage(e player.Event) discord.MessageCreate {
 	}
 	return discord.MessageCreate{
 		Embeds: []discord.Embed{{
+			Color:  colorDefault,
 			Author: &discord.EmbedAuthor{Name: state},
 			Title:  or(t.Title, "Unknown song"), URL: t.Audio.URL, Fields: fields,
 		}},
@@ -200,6 +206,11 @@ func npMessage(e player.Event) discord.MessageCreate {
 			discord.NewDangerButton("Stop", npPrefix+"stop"),
 		)},
 	}
+}
+
+// npText is a one-line now-playing message with the buttons cleared.
+func npText(color int, text string) discord.MessageCreate {
+	return discord.MessageCreate{Embeds: []discord.Embed{{Description: text, Color: color}}, Components: []discord.LayoutComponent{}}
 }
 
 // sentence capitalizes s and ends it with a period.

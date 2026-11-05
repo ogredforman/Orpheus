@@ -49,7 +49,7 @@ type reply struct {
 }
 
 func note(text string) reply {
-	return reply{msg: discord.MessageUpdate{Content: &text}, ephemeral: true}
+	return reply{msg: textMsg(colorError, text), ephemeral: true}
 }
 
 // request is who asked, and where, for /play or a pick.
@@ -203,8 +203,9 @@ func (p *plays) expire(id string, c *choice) {
 	if !open {
 		return
 	}
-	text := "This choice expired. Use /play again to search."
-	if err := p.edit(c.token, discord.MessageUpdate{Content: &text, Components: &[]discord.LayoutComponent{}}); err != nil {
+	m := textMsg(colorDefault, "This choice expired. Use /play again to search.")
+	m.Components = &[]discord.LayoutComponent{}
+	if err := p.edit(c.token, m); err != nil {
 		p.log.Warn("Could not close an expired choice menu.", "error", err)
 	}
 }
@@ -284,7 +285,7 @@ func (p *plays) alternatives(ctx context.Context, e player.QueueEntry) ([]search
 // notThis is the ephemeral alternatives menu for entry id, shown when "Not this one?" is clicked
 // on play reply msgID (SPEC §7.3 step 1).
 func (p *plays) notThis(ctx context.Context, r request, id uint64, msgID snowflake.ID) discord.MessageUpdate {
-	text := func(s string) discord.MessageUpdate { return discord.MessageUpdate{Content: &s} }
+	text := func(s string) discord.MessageUpdate { return textMsg(colorError, s) }
 	e, _, err := p.workers.get(r.guild).Entry(ctx, id)
 	if errors.Is(err, player.ErrStale) {
 		return text(staleText)
@@ -306,11 +307,12 @@ func (p *plays) notThis(ctx context.Context, r request, id uint64, msgID snowfla
 // swap replaces entry id with the alternative whose optionValue is value; a playing entry
 // restarts with it (SPEC §7.3 step 2). It returns the caller's answer and, on success, the
 // updated play reply.
-func (p *plays) swap(ctx context.Context, r request, id uint64, value string) (string, *discord.MessageUpdate) {
+func (p *plays) swap(ctx context.Context, r request, id uint64, value string) (discord.MessageUpdate, *discord.MessageUpdate) {
+	fail := func(s string) (discord.MessageUpdate, *discord.MessageUpdate) { return textMsg(colorError, s), nil }
 	w := p.workers.get(r.guild)
 	e, _, err := w.Entry(ctx, id)
 	if errors.Is(err, player.ErrStale) {
-		return staleText, nil
+		return fail(staleText)
 	}
 	var alts []search.Candidate
 	if err == nil {
@@ -320,14 +322,14 @@ func (p *plays) swap(ctx context.Context, r request, id uint64, value string) (s
 	switch {
 	case err != nil && len(alts) == 0:
 		p.log.Warn("Could not swap a song.", "guild", r.guild, "error", err)
-		return "Something went wrong. Try again in a moment.", nil
+		return fail("Something went wrong. Try again in a moment.")
 	case i < 0: // the song changed since this menu opened
-		return "This list is out of date. Click Not this one? again.", nil
+		return fail("This list is out of date. Click Not this one? again.")
 	}
 	t, err := p.resolve(ctx, alts[i])
 	if err != nil {
 		p.log.Warn("No audio for an alternative.", "guild", r.guild, "error", err)
-		return userError(err) + " You can pick another one from the list.", nil
+		return fail(userError(err) + " You can pick another one from the list.")
 	}
 	// The original goes first, so the user can switch back.
 	orig := search.Candidate{Track: search.CatalogTrack{Title: e.Track.Title, Artist: e.Track.Artist, Duration: e.Track.Duration}, Audio: &e.Track.Audio}
@@ -337,12 +339,12 @@ func (p *plays) swap(ctx context.Context, r request, id uint64, value string) (s
 	t.Alternatives = append([]search.Candidate{orig}, without(alts, i)...)
 	if err := w.Replace(ctx, id, t); err != nil {
 		if errors.Is(err, player.ErrStale) {
-			return staleText, nil
+			return fail(staleText)
 		}
 		p.log.Warn("Could not swap a song.", "guild", r.guild, "error", err)
-		return "Something went wrong. Try again in a moment.", nil
+		return fail("Something went wrong. Try again in a moment.")
 	}
-	done := fmt.Sprintf("Switched to %s — %s.", t.Title, t.Artist)
+	done := textMsg(colorSuccess, fmt.Sprintf("Switched to %s — %s.", t.Title, t.Artist))
 	_, pos, err := w.Entry(ctx, id)
 	if err != nil { // it finished or was removed just now; the swap itself happened
 		return done, nil
@@ -387,7 +389,7 @@ func queued(t search.Track, pos int, user snowflake.ID, id uint64) discord.Messa
 	}
 	return discord.MessageUpdate{
 		Content:    &empty,
-		Embeds:     &[]discord.Embed{{Title: or(t.Title, "Unknown song"), URL: t.Audio.URL, Fields: fields}},
+		Embeds:     &[]discord.Embed{{Title: or(t.Title, "Unknown song"), URL: t.Audio.URL, Fields: fields, Color: colorSuccess}},
 		Components: &buttons,
 	}
 }
@@ -476,7 +478,7 @@ func (p *plays) onPlay(e *events.ApplicationCommandInteractionCreate) {
 	g := *e.GuildID()
 	userCh := voiceChannel(e.GenericEvent, g, e.User().ID)
 	if msg := voiceCheck(userCh, voiceChannel(e.GenericEvent, g, e.ApplicationID())); msg != "" {
-		p.respond(e.CreateMessage(discord.MessageCreate{Content: msg, Flags: discord.MessageFlagEphemeral}))
+		p.respond(e.CreateMessage(ephemeral(colorError, msg)))
 		return
 	}
 	if err := e.DeferCreateMessage(false); err != nil {
@@ -499,7 +501,7 @@ func (p *plays) inVoice(e *events.ComponentInteractionCreate) (request, bool) {
 	g := *e.GuildID()
 	userCh := voiceChannel(e.GenericEvent, g, e.User().ID)
 	if msg := voiceCheck(userCh, voiceChannel(e.GenericEvent, g, e.ApplicationID())); msg != "" {
-		p.respond(e.CreateMessage(discord.MessageCreate{Content: msg, Flags: discord.MessageFlagEphemeral}))
+		p.respond(e.CreateMessage(ephemeral(colorError, msg)))
 		return request{}, false
 	}
 	return request{guild: g, user: e.User().ID, channel: *userCh}, true
@@ -513,7 +515,7 @@ func (p *plays) onPick(e *events.ComponentInteractionCreate) {
 		return
 	}
 	if len(data.Values) != 1 {
-		p.respond(e.CreateMessage(discord.MessageCreate{Content: "Pick one song.", Flags: discord.MessageFlagEphemeral}))
+		p.respond(e.CreateMessage(ephemeral(colorError, "Pick one song.")))
 		return
 	}
 	if err := e.DeferUpdateMessage(); err != nil {
@@ -524,7 +526,7 @@ func (p *plays) onPick(e *events.ComponentInteractionCreate) {
 		res := p.pick(ctx, r, data.CustomID(), data.Values[0])
 		rest := e.Client().Rest
 		if res.ephemeral {
-			_, err := rest.CreateFollowupMessage(e.ApplicationID(), e.Token(), discord.MessageCreate{Content: *res.msg.Content, Flags: discord.MessageFlagEphemeral})
+			_, err := rest.CreateFollowupMessage(e.ApplicationID(), e.Token(), followup(res.msg))
 			p.respond(err)
 			return
 		}
@@ -572,8 +574,7 @@ func (p *plays) onSwap(e *events.ComponentInteractionCreate) {
 	}
 	channel := e.Channel().ID()
 	p.background(func(ctx context.Context) {
-		text, playReply := p.swap(ctx, r, id, data.Values[0])
-		answer := discord.MessageUpdate{Content: &text}
+		answer, playReply := p.swap(ctx, r, id, data.Values[0])
 		if playReply != nil {
 			answer.Components = &[]discord.LayoutComponent{}
 		}

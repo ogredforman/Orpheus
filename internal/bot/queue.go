@@ -28,8 +28,9 @@ const (
 // now playing, up to queuePerPage waiting songs, the total length, and Previous/Next buttons.
 func queuePage(now *player.QueueEntry, q []player.QueueEntry, page int) discord.MessageUpdate {
 	if now == nil && len(q) == 0 {
-		text := "Nothing is playing and the queue is empty. Use /play to add a song."
-		return discord.MessageUpdate{Content: &text, Embeds: &[]discord.Embed{}, Components: &[]discord.LayoutComponent{}}
+		m := textMsg(colorDefault, "Nothing is playing and the queue is empty. Use /play to add a song.")
+		m.Components = &[]discord.LayoutComponent{}
+		return m
 	}
 	pages := max(1, (len(q)+queuePerPage-1)/queuePerPage)
 	page = min(max(page, 1), pages)
@@ -61,6 +62,7 @@ func queuePage(now *player.QueueEntry, q []player.QueueEntry, page int) discord.
 	return discord.MessageUpdate{
 		Content: &empty,
 		Embeds: &[]discord.Embed{{
+			Color:       colorDefault,
 			Title:       "Queue",
 			Description: b.String(),
 			Footer:      &discord.EmbedFooter{Text: fmt.Sprintf("Page %d/%d · %d %s waiting · %s total", page, pages, len(q), songs, clockTime(total))},
@@ -122,10 +124,9 @@ func (p *plays) reorder(ctx context.Context, guild snowflake.ID, sub string, a, 
 		if sub == "swap" {
 			text = fmt.Sprintf("Swapped %s (now %d) and %s (now %d).", title(q[a-1]), a, title(q[b-1]), b)
 		}
-		return reply{msg: discord.MessageUpdate{Content: &text}}
+		return reply{msg: textMsg(colorSuccess, text)}
 	case err == nil:
-		text := "Done."
-		return reply{msg: discord.MessageUpdate{Content: &text}}
+		return reply{msg: textMsg(colorSuccess, "Done.")}
 	}
 	p.log.Warn("Changing the queue failed.", "guild", guild, "command", sub, "error", errors.Join(err, qerr))
 	return note("Something went wrong. Try again in a moment.")
@@ -171,7 +172,7 @@ func (p *plays) onQueue(e *events.ApplicationCommandInteractionCreate) {
 func (p *plays) onQueuePage(e *events.ComponentInteractionCreate) {
 	page, err := strconv.Atoi(strings.TrimPrefix(e.Data.CustomID(), queuePrefix))
 	if err != nil || e.GuildID() == nil {
-		p.respond(e.CreateMessage(discord.MessageCreate{Content: "That button doesn't work anymore.", Flags: discord.MessageFlagEphemeral}))
+		p.respond(e.CreateMessage(ephemeral(colorError, "That button doesn't work anymore.")))
 		return
 	}
 	g := *e.GuildID()
@@ -182,7 +183,7 @@ func (p *plays) onQueuePage(e *events.ComponentInteractionCreate) {
 	p.background(func(ctx context.Context) {
 		r := e.Client().Rest
 		if res := p.showQueue(ctx, g, page); res.ephemeral {
-			_, err := r.CreateFollowupMessage(e.ApplicationID(), e.Token(), discord.MessageCreate{Content: *res.msg.Content, Flags: discord.MessageFlagEphemeral})
+			_, err := r.CreateFollowupMessage(e.ApplicationID(), e.Token(), followup(res.msg))
 			p.respond(err)
 		} else {
 			p.respondMsg(r.UpdateInteractionResponse(e.ApplicationID(), e.Token(), res.msg))

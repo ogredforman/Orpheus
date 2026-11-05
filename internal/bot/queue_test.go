@@ -43,8 +43,8 @@ func TestQueuePage(t *testing.T) {
 	for _, tt := range tests {
 		m := queuePage(tt.now, entries(tt.n), tt.page)
 		if tt.n == 0 && tt.now == nil {
-			if !strings.Contains(*m.Content, tt.want[0]) || len(*m.Embeds) != 0 || len(*m.Components) != 0 {
-				t.Errorf("%s: got %q with %d embeds", tt.name, *m.Content, len(*m.Embeds))
+			if !strings.Contains(body(m), tt.want[0]) || len(*m.Components) != 0 {
+				t.Errorf("%s: got %q", tt.name, body(m))
 			}
 			continue
 		}
@@ -73,8 +73,8 @@ func TestQueuePage(t *testing.T) {
 func TestReorder(t *testing.T) {
 	h := newPlays(t, sharedFixtures)
 	ctx := context.Background()
-	if res := h.p.reorder(ctx, guild, "move", 1, 2); !strings.Contains(*res.msg.Content, "queue is empty") {
-		t.Errorf("empty queue: %q", *res.msg.Content)
+	if res := h.p.reorder(ctx, guild, "move", 1, 2); !strings.Contains(body(res.msg), "queue is empty") {
+		t.Errorf("empty queue: %q", body(res.msg))
 	}
 	for range 4 { // one playing, three waiting
 		h.p.play(ctx, req(alice), hbfs)
@@ -94,8 +94,8 @@ func TestReorder(t *testing.T) {
 	}
 	for _, tt := range tests {
 		res := h.p.reorder(ctx, guild, tt.sub, tt.a, tt.b)
-		if res.ephemeral != tt.ephemeral || !strings.Contains(*res.msg.Content, tt.want) {
-			t.Errorf("%s %d %d = %q (ephemeral %v), want %q", tt.sub, tt.a, tt.b, *res.msg.Content, res.ephemeral, tt.want)
+		if res.ephemeral != tt.ephemeral || !strings.Contains(body(res.msg), tt.want) {
+			t.Errorf("%s %d %d = %q (ephemeral %v), want %q", tt.sub, tt.a, tt.b, body(res.msg), res.ephemeral, tt.want)
 		}
 	}
 	if res := h.p.showQueue(ctx, guild, 1); !strings.Contains((*res.msg.Embeds)[0].Footer.Text, "3 songs waiting") {

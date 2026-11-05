@@ -148,10 +148,7 @@ func Run(ctx context.Context, token string, d Deps) error {
 
 // onCommand answers commands whose handlers don't exist yet (filled in by PLAN 2.14–2.17).
 func onCommand(e *events.ApplicationCommandInteractionCreate, log *slog.Logger) {
-	err := e.CreateMessage(discord.MessageCreate{
-		Content: "This command isn't ready yet.",
-		Flags:   discord.MessageFlagEphemeral,
-	})
+	err := e.CreateMessage(ephemeral(colorError, "This command isn't ready yet."))
 	if err != nil {
 		log.Warn("Could not reply to a command.", "command", e.Data.CommandName(), "error", err)
 	}

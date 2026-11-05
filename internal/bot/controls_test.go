@@ -53,8 +53,8 @@ func TestControls(t *testing.T) {
 			continue
 		}
 		res := h.p.control(ctx, guild, s.control)
-		if res.ephemeral != s.ephemeral || !strings.Contains(*res.msg.Content, s.want) {
-			t.Errorf("step %d %s = %q (ephemeral %v), want %q (ephemeral %v)", i, s.control, *res.msg.Content, res.ephemeral, s.want, s.ephemeral)
+		if res.ephemeral != s.ephemeral || !strings.Contains(body(res.msg), s.want) {
+			t.Errorf("step %d %s = %q (ephemeral %v), want %q (ephemeral %v)", i, s.control, body(res.msg), res.ephemeral, s.want, s.ephemeral)
 		}
 	}
 }

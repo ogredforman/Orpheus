@@ -213,13 +213,13 @@ func TestNotThisOne(t *testing.T) {
 	if want := altPickPrefix + strconv.FormatUint(id, 10) + ":555"; altMenu != want {
 		t.Errorf("menu id = %q, want %q", altMenu, want)
 	}
-	if text, m := h.p.swap(ctx, req(bob), id, "dz:77"); m != nil || !strings.Contains(text, "out of date") {
-		t.Errorf("unknown swap = %q, %v", text, m)
+	if text, m := h.p.swap(ctx, req(bob), id, "dz:77"); m != nil || !strings.Contains(body(text), "out of date") {
+		t.Errorf("unknown swap = %q, %v", body(text), m)
 	}
 
 	text, m := h.p.swap(ctx, req(bob), id, options(alts)[0].Value)
-	if text != "Switched to Song D — Artist." || m == nil {
-		t.Fatalf("swap = %q, %v", text, m)
+	if body(text) != "Switched to Song D — Artist." || m == nil {
+		t.Fatalf("swap = %q, %v", body(text), m)
 	}
 	if (*m.Embeds)[0].Title != "Song D" || field(*m, "Position") != "Playing now" || field(*m, "Requested by") != "<@100>" || entryID(t, *m) != id {
 		t.Errorf("updated reply = %+v", *m)
@@ -234,19 +234,19 @@ func TestNotThisOne(t *testing.T) {
 		t.Fatalf("alternatives after swap = %+v", back)
 	}
 	// A menu opened before that swap no longer matches: its Song D is now playing.
-	if text, _ := h.p.swap(ctx, req(alice), id, options(alts)[0].Value); !strings.Contains(text, "out of date") {
-		t.Errorf("stale menu swap = %q", text)
+	if text, _ := h.p.swap(ctx, req(alice), id, options(alts)[0].Value); !strings.Contains(body(text), "out of date") {
+		t.Errorf("stale menu swap = %q", body(text))
 	}
-	if text, _ := h.p.swap(ctx, req(alice), id, back[0].Value); text != "Switched to Song E — Artist." {
-		t.Errorf("swap back = %q", text)
+	if text, _ := h.p.swap(ctx, req(alice), id, back[0].Value); body(text) != "Switched to Song E — Artist." {
+		t.Errorf("swap back = %q", body(text))
 	}
 
 	const gone = 999 // already played or removed
-	if m := h.p.notThis(ctx, req(alice), gone, replyID); *m.Content != staleText || m.Components != nil {
+	if m := h.p.notThis(ctx, req(alice), gone, replyID); body(m) != staleText || m.Components != nil {
 		t.Errorf("stale notThis = %+v", m)
 	}
-	if text, m := h.p.swap(ctx, req(alice), gone, "dz:1"); text != staleText || m != nil {
-		t.Errorf("stale swap = %q, %v", text, m)
+	if text, m := h.p.swap(ctx, req(alice), gone, "dz:1"); body(text) != staleText || m != nil {
+		t.Errorf("stale swap = %q, %v", body(text), m)
 	}
 }
 
@@ -300,7 +300,7 @@ func TestPlayConfident(t *testing.T) {
 
 	first := h.p.play(ctx, req(alice), hbfs)
 	if first.ephemeral {
-		t.Fatalf("reply is ephemeral: %s", *first.msg.Content)
+		t.Fatalf("reply is ephemeral: %s", body(first.msg))
 	}
 	e := (*first.msg.Embeds)[0]
 	if !strings.Contains(e.Title, "Harder") || e.URL == "" {
@@ -344,14 +344,14 @@ func TestPlayChoices(t *testing.T) {
 	}
 	id := menuID(t, r.msg)
 
-	if got := h.p.pick(ctx, req(bob), id, e); !got.ephemeral || !strings.Contains(*got.msg.Content, "Only the person") {
+	if got := h.p.pick(ctx, req(bob), id, e); !got.ephemeral || !strings.Contains(body(got.msg), "Only the person") {
 		t.Errorf("pick by someone else = %+v", got)
 	}
 	if got := h.p.pick(ctx, req(alice), id, "7"); !got.ephemeral {
 		t.Errorf("out-of-range pick = %+v", got)
 	}
 	d := labels["Song D — Artist (3:20)"] // has no audio: the menu stays open for another pick
-	if got := h.p.pick(ctx, req(alice), id, d); !got.ephemeral || !strings.Contains(*got.msg.Content, "pick another") {
+	if got := h.p.pick(ctx, req(alice), id, d); !got.ephemeral || !strings.Contains(body(got.msg), "pick another") {
 		t.Errorf("pick without audio = %+v", got)
 	}
 	got := h.p.pick(ctx, req(alice), id, e)
@@ -361,7 +361,7 @@ func TestPlayChoices(t *testing.T) {
 	if !strings.HasPrefix(buttonID(t, got.msg), altPrefix) {
 		t.Error("the menu was not replaced by the Not this one? button")
 	}
-	if again := h.p.pick(ctx, req(alice), id, e); !again.ephemeral || !strings.Contains(*again.msg.Content, "expired") {
+	if again := h.p.pick(ctx, req(alice), id, e); !again.ephemeral || !strings.Contains(body(again.msg), "expired") {
 		t.Errorf("second pick = %+v", again)
 	}
 	h.clock.Advance(choiceTTL)
@@ -380,11 +380,11 @@ func TestChoiceExpires(t *testing.T) {
 		t.Fatal("menu expired early")
 	}
 	h.clock.Advance(time.Second)
-	if len(h.edits) != 1 || h.edits[0].token != "tok-100" || !strings.Contains(*h.edits[0].msg.Content, "expired") ||
+	if len(h.edits) != 1 || h.edits[0].token != "tok-100" || !strings.Contains(body(h.edits[0].msg), "expired") ||
 		len(*h.edits[0].msg.Components) != 0 {
 		t.Fatalf("edits = %+v", h.edits)
 	}
-	if got := h.p.pick(ctx, req(alice), id, "0"); !got.ephemeral || !strings.Contains(*got.msg.Content, "expired") {
+	if got := h.p.pick(ctx, req(alice), id, "0"); !got.ephemeral || !strings.Contains(body(got.msg), "expired") {
 		t.Errorf("pick after expiry = %+v", got)
 	}
 	if got := h.p.pick(ctx, req(alice), "play:999", "0"); !got.ephemeral {
@@ -408,7 +408,7 @@ func TestPlayErrors(t *testing.T) {
 	}
 	for _, tt := range tests {
 		r := h.p.play(context.Background(), req(alice), tt.query)
-		if !r.ephemeral || !strings.Contains(*r.msg.Content, tt.want) {
+		if !r.ephemeral || !strings.Contains(body(r.msg), tt.want) {
 			t.Errorf("play(%q) = %+v, want ephemeral %q", tt.query, r, tt.want)
 		}
 	}

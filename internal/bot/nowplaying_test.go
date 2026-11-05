@@ -71,8 +71,8 @@ func TestNPMessage(t *testing.T) {
 		{left, "Left the voice channel because nothing was playing."},
 	} {
 		m := npMessage(tt.e)
-		if m.Content != tt.want || len(m.Embeds) != 0 || len(m.Components) != 0 || m.Embeds == nil || m.Components == nil {
-			t.Errorf("message = %q, %d embeds, %d rows; want %q with embeds and buttons cleared", m.Content, len(m.Embeds), len(m.Components), tt.want)
+		if len(m.Embeds) != 1 || m.Embeds[0].Description != tt.want || m.Content != "" || len(m.Components) != 0 || m.Components == nil {
+			t.Errorf("message = %+v; want one embed %q with buttons cleared", m, tt.want)
 		}
 	}
 }
@@ -87,6 +87,9 @@ type npHarness struct {
 }
 
 func describe(content string, embeds []discord.Embed) string {
+	if len(embeds) > 0 && embeds[0].Author == nil {
+		return embeds[0].Description
+	}
 	if len(embeds) > 0 {
 		return embeds[0].Author.Name + " " + embeds[0].Title
 	}
@@ -177,7 +180,7 @@ func TestNowPlayingAfterSkip(t *testing.T) {
 	h.p.play(ctx, req(alice), hbfs)
 	h.p.play(ctx, req(alice), hbfs)
 	if res := h.p.control(ctx, guild, "skip"); res.ephemeral {
-		t.Fatalf("skip = %q", *res.msg.Content)
+		t.Fatalf("skip = %q", body(res.msg))
 	}
 	want := []string{
 		"post 50: Now playing Harder, Better, Faster, Stronger",

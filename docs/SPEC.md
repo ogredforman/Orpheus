@@ -337,6 +337,7 @@ type ToolInstaller interface {
 - **Queue view:** now playing + 10 entries per page, previous/next buttons, total duration.
 - **History view:** 10 entries per page with pagination and a select menu to re-queue.
 - **UX rules:**
+  - Every reply is an embed, so it carries a color: purple by default, red for errors, green for success (queued, moved, removed, settings saved, playback controls). Only a select menu's prompt stays plain text.
   - Errors that only concern the caller are ephemeral.
   - Every reply is sent or deferred within 3 s.
   - Component interactions on stale messages reply ephemerally instead of failing silently.
