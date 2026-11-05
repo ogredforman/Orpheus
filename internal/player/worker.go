@@ -60,12 +60,8 @@ func Start(ctx context.Context, guildID snowflake.ID, d Deps) *Worker {
 func (w *Worker) Enqueue(ctx context.Context, channelID snowflake.ID, t search.Track, requestedBy snowflake.ID) (id uint64, pos int, err error) {
 	tm, timed := ctx.Value(timingKey{}).(timing)
 	err = w.do(ctx, func(ctx context.Context, g *guildPlayer) error {
-		if g.conn == nil && g.rejoin == nil { // while rejoining, the entry just waits in the queue
-			conn, err := joinVoice(ctx, g.d.Voice, g.d.Clock, g.guildID, channelID)
-			if err != nil {
-				return err
-			}
-			g.conn, g.voiceChannelID = conn, channelID
+		if err := g.join(ctx, channelID); err != nil {
+			return err
 		}
 		g.nextID++
 		id = g.nextID
@@ -82,6 +78,25 @@ func (w *Worker) Enqueue(ctx context.Context, channelID snowflake.ID, t search.T
 		return nil
 	})
 	return id, pos, err
+}
+
+// Join joins channelID if the worker isn't in voice yet, so /play can join while it searches
+// (SPEC §9 Latency). With nothing queued, the idle timeout leaves again.
+func (w *Worker) Join(ctx context.Context, channelID snowflake.ID) error {
+	return w.do(ctx, func(ctx context.Context, g *guildPlayer) error { return g.join(ctx, channelID) })
+}
+
+// join joins channelID unless already in voice or rejoining (a queued entry then just waits).
+func (g *guildPlayer) join(ctx context.Context, channelID snowflake.ID) error {
+	if g.conn != nil || g.rejoin != nil {
+		return nil
+	}
+	conn, err := joinVoice(ctx, g.d.Voice, g.d.Clock, g.guildID, channelID)
+	if err != nil {
+		return err
+	}
+	g.conn, g.voiceChannelID = conn, channelID
+	return nil
 }
 
 // Replace swaps the track of entry id in place; if it's playing, playback restarts with t

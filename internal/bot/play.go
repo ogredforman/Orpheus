@@ -79,6 +79,8 @@ type plays struct {
 	mu      sync.Mutex
 	next    uint64
 	pending map[string]*choice // by menu custom ID
+
+	pre prefetches // each user's top autocomplete suggestion, searched ahead
 }
 
 // voiceCheck returns the caller's error, or "" when they may use /play (SPEC §7.2 step 1).
@@ -97,7 +99,22 @@ func (p *plays) play(ctx context.Context, r request, query string) reply {
 	if r.at.IsZero() {
 		r.at = p.clock.Now()
 	}
-	track, res, err := p.search.Search(ctx, query)
+	w := p.workers.get(r.guild)
+	go func(ctx context.Context) { // join while searching; on failure Enqueue tries again and reports it
+		if err := w.Join(ctx, r.channel); err != nil {
+			p.log.Debug("Early voice join failed.", "guild", r.guild, "error", err)
+		}
+	}(ctx)
+	var (
+		track *search.Track
+		res   search.SearchResult
+		err   error
+	)
+	if s, ok := p.take(ctx, r.user, query); ok {
+		track, res = s.track, s.res
+	} else {
+		track, res, err = p.search.Search(ctx, query)
+	}
 	ctx = player.WithTiming(ctx, r.at, p.clock.Now())
 	if err != nil {
 		p.log.Warn("Search failed.", "guild", r.guild, "error", err)
@@ -118,9 +135,10 @@ func (p *plays) play(ctx context.Context, r request, query string) reply {
 	return reply{msg: menu(id, res.Candidates, choiceCount, "I'm not sure which song you meant. Pick one:")}
 }
 
-// suggest is /play's autocomplete list: "Title — Artist (m:ss)" entries valued "dz:<id>", or
-// none when the catalog fails or takes longer than suggestTimeout.
-func (p *plays) suggest(ctx context.Context, query string) []discord.AutocompleteChoice {
+// suggest is /play's autocomplete list for user: "Title — Artist (m:ss)" entries valued
+// "dz:<id>", or none when the catalog fails or takes longer than suggestTimeout. The top entry
+// is prefetched so picking it plays at once.
+func (p *plays) suggest(ctx context.Context, user snowflake.ID, query string) []discord.AutocompleteChoice {
 	ctx, cancel := deadline(ctx, p.clock, suggestTimeout)
 	defer cancel()
 	type result struct {
@@ -146,6 +164,9 @@ func (p *plays) suggest(ctx context.Context, query string) []discord.Autocomplet
 	if res.err != nil {
 		p.log.Debug("Autocomplete returned nothing.", "error", res.err)
 		return []discord.AutocompleteChoice{}
+	}
+	if len(res.tracks) > 0 {
+		p.prefetch(user, search.CatalogPrefix+res.tracks[0].ID)
 	}
 	choices := []discord.AutocompleteChoice{}
 	for _, t := range res.tracks[:min(len(res.tracks), 25)] {
@@ -573,7 +594,7 @@ func (p *plays) onAutocomplete(e *events.AutocompleteInteractionCreate) {
 				p.log.Error("Autocomplete crashed.", "panic", v, "stack", string(debug.Stack()))
 			}
 		}()
-		p.respond(e.AutocompleteResult(p.suggest(p.workers.ctx, query)))
+		p.respond(e.AutocompleteResult(p.suggest(p.workers.ctx, e.User().ID, query)))
 	}()
 }
 

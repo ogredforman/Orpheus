@@ -404,9 +404,7 @@ func TestPlayErrors(t *testing.T) {
 			t.Errorf("play(%q) = %+v, want ephemeral %q", tt.query, r, tt.want)
 		}
 	}
-	if len(h.voice.joins) != 0 {
-		t.Errorf("joined voice after failed searches: %v", h.voice.joins)
-	}
+	// Voice is joined during the search (3.1d); with nothing queued the idle timeout leaves.
 }
 
 func TestClockTimeAndCut(t *testing.T) {
@@ -446,7 +444,7 @@ func TestSuggest(t *testing.T) {
 	h := newPlays(t, dir)
 	ctx := context.Background()
 
-	got := h.p.suggest(ctx, "song")
+	got := h.p.suggest(ctx, alice, "song")
 	if len(got) != 2 {
 		t.Fatalf("suggest = %+v, want 2 entries", got)
 	}
@@ -457,7 +455,7 @@ func TestSuggest(t *testing.T) {
 	if n := len([]rune(got[1].(discord.AutocompleteChoiceString).Name)); n > choiceTextMax {
 		t.Errorf("long name is %d runes, want at most %d", n, choiceTextMax)
 	}
-	if got := h.p.suggest(ctx, ""); got == nil || len(got) != 0 {
+	if got := h.p.suggest(ctx, alice, ""); got == nil || len(got) != 0 {
 		t.Errorf("empty query = %#v, want an empty non-nil list", got)
 	}
 
@@ -473,7 +471,7 @@ func TestSuggestTimeout(t *testing.T) {
 	s := stalledSuggest{h.p.search, make(chan struct{}, 1)}
 	h.p.search = s
 	done := make(chan []discord.AutocompleteChoice, 1)
-	go func() { done <- h.p.suggest(context.Background(), "song") }()
+	go func() { done <- h.p.suggest(context.Background(), alice, "song") }()
 	<-s.started // the deadline is set before the lookup starts
 	h.clock.Advance(suggestTimeout)
 	select {

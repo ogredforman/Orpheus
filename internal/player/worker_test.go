@@ -296,6 +296,39 @@ func TestWorkerJoinError(t *testing.T) {
 	}
 }
 
+func TestWorkerJoin(t *testing.T) {
+	ctx := context.Background()
+	t.Run("then enqueue joins once", func(t *testing.T) {
+		h := start(t, &fakeStreamer{packets: 1}, &fakeVoice{})
+		if err := h.w.Join(ctx, testChannel); err != nil {
+			t.Fatal(err)
+		}
+		if err := h.w.Join(ctx, testChannel); err != nil {
+			t.Fatal(err)
+		}
+		if _, pos := h.enqueue(t, "one"); pos != 0 {
+			t.Errorf("pos = %d, want 0", pos)
+		}
+		h.v.mu.Lock()
+		defer h.v.mu.Unlock()
+		if h.v.tries != 1 {
+			t.Errorf("Join calls = %d, want 1", h.v.tries)
+		}
+	})
+	t.Run("failure lets enqueue retry", func(t *testing.T) {
+		h := start(t, &fakeStreamer{packets: 1}, &fakeVoice{failNext: 1})
+		if err := h.w.Join(ctx, testChannel); err == nil {
+			t.Fatal("Join err = nil, want the injected failure")
+		}
+		h.enqueue(t, "one")
+		h.v.mu.Lock()
+		defer h.v.mu.Unlock()
+		if !slices.Equal(h.v.joins, []snowflake.ID{testChannel}) {
+			t.Errorf("joins = %v, want one successful join", h.v.joins)
+		}
+	})
+}
+
 func TestWorkerStop(t *testing.T) {
 	s := &fakeStreamer{packets: 1, gate: make(chan struct{})}
 	h := start(t, s, &fakeVoice{})
