@@ -11,7 +11,8 @@ type CatalogTrack struct {
 	Album    string
 	Duration time.Duration
 	ISRC     string
-	Rank     int64 // catalog popularity rank; higher is more popular
+	Rank     int64  // catalog popularity rank; higher is more popular
+	Cover    string // album cover image URL; empty when unknown
 }
 
 // Candidate is a CatalogTrack scored against a query.

@@ -30,7 +30,8 @@ type trackJSON struct {
 		Name string `json:"name"`
 	} `json:"artist"`
 	Album struct {
-		Title string `json:"title"`
+		Title       string `json:"title"`
+		CoverMedium string `json:"cover_medium"` // 250 px; a Discord thumbnail shows ~80 px
 	} `json:"album"`
 }
 
@@ -60,6 +61,7 @@ func (t trackJSON) catalogTrack() search.CatalogTrack {
 		Duration: time.Duration(t.Duration) * time.Second,
 		ISRC:     t.ISRC,
 		Rank:     t.Rank,
+		Cover:    t.Album.CoverMedium,
 	}
 }
 

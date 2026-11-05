@@ -37,7 +37,7 @@ func TestFakeSearch(t *testing.T) {
 		t.Fatalf("got %d tracks, want 2", len(got))
 	}
 	studio := got[0]
-	if studio.ID != "3135556" || studio.Artist != "Daft Punk" || studio.Album != "Discovery" ||
+	if studio.ID != "3135556" || studio.Artist != "Daft Punk" || studio.Album != "Discovery" || studio.Cover != "https://cdn/discovery.jpg" ||
 		studio.Duration != 224*time.Second || studio.Rank != 912345 {
 		t.Errorf("first track = %+v", studio)
 	}

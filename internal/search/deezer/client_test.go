@@ -12,12 +12,12 @@ import (
 
 // searchBody is inline so recording golden fixtures with -record never changes this test.
 const searchBody = `{"data":[
-{"id":3135556,"title":"Harder, Better, Faster, Stronger","duration":224,"rank":912345,"artist":{"name":"Daft Punk"},"album":{"title":"Discovery"}},
+{"id":3135556,"title":"Harder, Better, Faster, Stronger","duration":224,"rank":912345,"artist":{"name":"Daft Punk"},"album":{"title":"Discovery","cover_medium":"https://cdn/discovery.jpg"}},
 {"id":3135990,"title":"Harder, Better, Faster, Stronger (Live)","duration":341,"rank":401234,"artist":{"name":"Daft Punk"},"album":{"title":"Alive 2007"}}
 ],"total":2}`
 
 const trackBody = `{"id":3135556,"title":"Harder, Better, Faster, Stronger","duration":224,"rank":912345,
-"isrc":"GBDUW0000059","artist":{"name":"Daft Punk"},"album":{"title":"Discovery"}}`
+"isrc":"GBDUW0000059","artist":{"name":"Daft Punk"},"album":{"title":"Discovery","cover_medium":"https://cdn/discovery.jpg"}}`
 
 // newServer serves searchBody, track 3135556, and canned failures.
 func newServer(t *testing.T) (*Client, *[]string) {
@@ -59,7 +59,7 @@ func TestClientSearch(t *testing.T) {
 	if err != nil {
 		t.Fatal(err)
 	}
-	if len(got) != 2 || got[0].ID != "3135556" || got[0].Album != "Discovery" || got[0].Duration != 224*time.Second {
+	if len(got) != 2 || got[0].ID != "3135556" || got[0].Album != "Discovery" || got[0].Cover != "https://cdn/discovery.jpg" || got[0].Duration != 224*time.Second {
 		t.Fatalf("Search = %+v", got)
 	}
 	if want := "/search?limit=25&q=daft+punk+hbfs"; (*paths)[0] != want {

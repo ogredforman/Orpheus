@@ -1,6 +1,10 @@
 package bot
 
-import "github.com/disgoorg/disgo/discord"
+import (
+	"github.com/disgoorg/disgo/discord"
+
+	"github.com/ogredforman/Orpheus/internal/search"
+)
 
 // Embed colors (SPEC §11): purple by default, red for errors, green for success.
 const (
@@ -38,4 +42,13 @@ func followup(m discord.MessageUpdate) discord.MessageCreate {
 		f.Embeds = *m.Embeds
 	}
 	return f
+}
+
+// cover is the track's album art as an embed thumbnail, nil without a catalog match (direct URLs)
+// or when the catalog has no cover.
+func cover(t search.Track) *discord.EmbedResource {
+	if t.Catalog == nil || t.Catalog.Cover == "" {
+		return nil
+	}
+	return &discord.EmbedResource{URL: t.Catalog.Cover}
 }

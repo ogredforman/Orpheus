@@ -56,7 +56,7 @@ The design must not preclude:
 
 | Entity | Purpose | Key fields |
 |---|---|---|
-| CatalogTrack | A recording as known by a music catalog | catalog id, title, artist, album, duration, ISRC, catalog rank |
+| CatalogTrack | A recording as known by a music catalog | catalog id, title, artist, album, album cover URL, duration, ISRC, catalog rank |
 | Candidate | A CatalogTrack scored against a query | track, text score, popularity score, listeners, variant penalty, total score, AudioRef (only for catalog-miss choices, which are YouTube videos) |
 | SearchResult | Outcome of resolving a query | ranked candidates, chosen candidate (or none if low confidence), confident flag |
 | AudioRef | A playable source for a track | source URL (YouTube/YouTube Music/other), title, uploader, duration, direct stream URL (optional; expires after hours, never logged) |
@@ -333,7 +333,7 @@ type ToolInstaller interface {
 **Discord**
 - **Play reply:** embed with title, artist, duration, queue position, and the requester, plus a "Not this one?" button.
 - **Choice menu:** select menu of up to 5 candidates ("Title — Artist (m:ss)"), expiring after 60 s.
-- **Now-playing message:** embed with title, artist, progress, requester, and Pause/Resume, Skip, Stop buttons. One per guild, edited on track change instead of re-posted.
+- **Now-playing message:** embed with title, artist, progress, requester, the album cover as thumbnail (when the catalog has one; none for direct URLs), and Pause/Resume, Skip, Stop buttons. The "queued" reply shows the same cover. One per guild, edited on track change instead of re-posted.
 - **Queue view:** now playing + 10 entries per page, previous/next buttons, total duration.
 - **History view:** 10 entries per page with pagination and a select menu to re-queue.
 - **UX rules:**

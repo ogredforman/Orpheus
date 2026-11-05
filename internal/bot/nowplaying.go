@@ -199,6 +199,7 @@ func npMessage(e player.Event) discord.MessageCreate {
 			Color:  colorDefault,
 			Author: &discord.EmbedAuthor{Name: state},
 			Title:  or(t.Title, "Unknown song"), URL: t.Audio.URL, Fields: fields,
+			Thumbnail: cover(t),
 		}},
 		Components: []discord.LayoutComponent{discord.NewActionRow(
 			toggle,

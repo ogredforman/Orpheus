@@ -50,6 +50,14 @@ func TestNPMessage(t *testing.T) {
 	if got := buttonIDs(playing); !slices.Equal(got, []string{"np:pause", "np:skip", "np:stop"}) {
 		t.Errorf("playing buttons = %v", got)
 	}
+	if e.Thumbnail != nil {
+		t.Errorf("thumbnail without a catalog match = %+v, want none", e.Thumbnail)
+	}
+	ce := npEvent(player.EventStarted, "Song")
+	ce.Entry.Track.Catalog = &search.CatalogTrack{ID: "1", Cover: "https://cdn/c.jpg"}
+	if th := npMessage(ce).Embeds[0].Thumbnail; th == nil || th.URL != "https://cdn/c.jpg" {
+		t.Errorf("thumbnail = %+v, want the cover", th)
+	}
 
 	pe := npEvent(player.EventPaused, "Song")
 	pe.Position = 83*time.Second + 400*time.Millisecond

@@ -271,6 +271,21 @@ func TestLinkHasNoNotThisButton(t *testing.T) {
 	if m.Components == nil || len(*m.Components) != 0 {
 		t.Errorf("components = %+v, want none", m.Components)
 	}
+	if th := (*m.Embeds)[0].Thumbnail; th != nil {
+		t.Errorf("link thumbnail = %+v, want none", th)
+	}
+}
+
+func TestQueuedCover(t *testing.T) {
+	tr := search.Track{Title: "Song", Audio: search.AudioRef{URL: "https://yt/v"},
+		Catalog: &search.CatalogTrack{ID: "1", Cover: "https://cdn/c.jpg"}}
+	if th := (*queued(tr, 0, alice, 1).Embeds)[0].Thumbnail; th == nil || th.URL != "https://cdn/c.jpg" {
+		t.Errorf("thumbnail = %+v, want the cover", th)
+	}
+	tr.Catalog.Cover = ""
+	if th := (*queued(tr, 0, alice, 1).Embeds)[0].Thumbnail; th != nil {
+		t.Errorf("no cover: thumbnail = %+v, want none", th)
+	}
 }
 
 func TestVoiceCheck(t *testing.T) {

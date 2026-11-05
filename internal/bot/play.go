@@ -389,7 +389,7 @@ func queued(t search.Track, pos int, user snowflake.ID, id uint64) discord.Messa
 	}
 	return discord.MessageUpdate{
 		Content:    &empty,
-		Embeds:     &[]discord.Embed{{Title: or(t.Title, "Unknown song"), URL: t.Audio.URL, Fields: fields, Color: colorSuccess}},
+		Embeds:     &[]discord.Embed{{Title: or(t.Title, "Unknown song"), URL: t.Audio.URL, Fields: fields, Color: colorSuccess, Thumbnail: cover(t)}},
 		Components: &buttons,
 	}
 }

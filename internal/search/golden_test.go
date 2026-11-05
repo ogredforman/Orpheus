@@ -187,7 +187,8 @@ type deezerTracks struct {
 			Name string `json:"name"`
 		} `json:"artist"`
 		Album struct {
-			Title string `json:"title"`
+			Title       string `json:"title"`
+			CoverMedium string `json:"cover_medium,omitempty"`
 		} `json:"album"`
 	} `json:"data"`
 }
