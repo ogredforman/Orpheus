@@ -78,6 +78,10 @@ func TestVariantWordInSongName(t *testing.T) {
 	studio := CatalogTrack{ID: "s", Title: "Live Forever - Remastered", Artist: "Oasis", Rank: 700000}
 	live := CatalogTrack{ID: "l", Title: "Live Forever (Live at Knebworth)", Artist: "Oasis", Rank: 300000}
 	cover := CatalogTrack{ID: "c", Title: "Cover Me", Artist: "Bruce Springsteen", Rank: 600000}
+	clubMix := CatalogTrack{ID: "m", Title: "Cupid's Chokehold (Club Mix)", Artist: "Gym Class Heroes"}
+	radioMix := CatalogTrack{ID: "r", Title: "Cupid's Chokehold / Breakfast in America (Radio Mix)", Artist: "Gym Class Heroes"}
+	mixTape := CatalogTrack{ID: "t", Title: "Mix Tape", Artist: "Brand New"}
+	wings := CatalogTrack{ID: "w", Title: "Wings", Artist: "Little Mix"}
 	tests := []struct {
 		query       string
 		track       CatalogTrack
@@ -88,6 +92,12 @@ func TestVariantWordInSongName(t *testing.T) {
 		{"forever oasis", studio, false},
 		{"cover me springsteen", cover, false},
 		{"cover me", cover, false},
+		{"cupids chokehold", clubMix, true},
+		{"cupids chokehold club mix", clubMix, false},
+		{"cupids chokehold", radioMix, false},
+		{"mix tape", mixTape, false},
+		{"little mix wings", wings, false},
+		{"wings", wings, false},
 	}
 	for _, tt := range tests {
 		t.Run(tt.query+"/"+tt.track.Title, func(t *testing.T) {
@@ -142,5 +152,21 @@ func TestDecide(t *testing.T) {
 				t.Errorf("chosen = %+v", res.Chosen.Track)
 			}
 		})
+	}
+}
+
+func TestSplitTitle(t *testing.T) {
+	tests := []struct{ title, base, qual string }{
+		{"Bohemian Rhapsody (Live Aid)", "Bohemian Rhapsody ", "(Live Aid)"},
+		{"Live Forever - Remastered", "Live Forever", " - Remastered"},
+		{"Cupid's Chokehold / Breakfast in America", "Cupid's Chokehold", " / Breakfast in America"},
+		{"Love/Hate", "Love/Hate", ""},
+		{"(I Can't Get No) Satisfaction (Mono)", "(I Can't Get No) Satisfaction ", "(Mono)"},
+		{"Jay-Z", "Jay-Z", ""},
+	}
+	for _, tt := range tests {
+		if base, qual := splitTitle(tt.title); base != tt.base || qual != tt.qual {
+			t.Errorf("splitTitle(%q) = %q, %q; want %q, %q", tt.title, base, qual, tt.base, tt.qual)
+		}
 	}
 }

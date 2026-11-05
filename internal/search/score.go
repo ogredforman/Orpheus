@@ -180,16 +180,16 @@ func songKey(t CatalogTrack) string {
 	return strings.Join(Normalize(t.Artist).Tokens, " ") + "\x00" + strings.Join(Normalize(base).Tokens, " ")
 }
 
-// splitTitle splits a title at its first " - ", "(", or "[" into the song name and the
-// version qualifier ("Bohemian Rhapsody", "(Live Aid)"). A hyphen inside a word doesn't split,
-// and a leading bracket is part of the name ("(I Can't Get No) Satisfaction (Mono)").
+// splitTitle splits a title at its first " - ", " / " (Deezer's "A / B" pairing), "(", or "[" into
+// the song name and the version qualifier ("Bohemian Rhapsody", "(Live Aid)"). A hyphen inside a
+// word doesn't split, and a leading bracket is part of the name ("(I Can't Get No) Satisfaction (Mono)").
 func splitTitle(title string) (base, qualifier string) {
 	from := 1
 	if strings.HasPrefix(title, "(") || strings.HasPrefix(title, "[") {
 		from = max(1, strings.IndexAny(title, ")]")+1)
 	}
 	cut := len(title)
-	for _, sep := range []string{" - ", "(", "["} {
+	for _, sep := range []string{" - ", " / ", "(", "["} {
 		if i := strings.Index(title[from:], sep); i >= 0 && from+i < cut {
 			cut = from + i
 		}

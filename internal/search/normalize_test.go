@@ -69,6 +69,17 @@ func TestNormalizeVariants(t *testing.T) {
 		{"sped", nil},
 		{"up sped", nil},
 		{"remixes", nil},
+		{"song (Club Mix)", []string{"mix"}},
+		{"song [Extended Mix]", []string{"mix"}},
+		{"song - Nicky Romero Mix", []string{"mix"}},
+		{"song mix", []string{"mix"}},
+		{"Mix Tape", []string{"mix"}},
+		{"song (2019 Mix)", nil},
+		{"song (Mono Mix)", nil},
+		{"song (Original Mix)", nil},
+		{"song (Radio Mix)", nil},
+		{"song (Remastered 2009 / Stereo Mix)", nil},
+		{"mixed mixtape", nil},
 		{"", nil},
 	}
 	for _, tt := range tests {

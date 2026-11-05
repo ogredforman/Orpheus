@@ -41,7 +41,7 @@ The design must not preclude:
 
 ## 5. Product principles
 
-- **Studio recording by default.** Search returns the original studio recording unless the query contains a variant word (live, remix, cover, acoustic, karaoke, sped up, slowed, nightcore, instrumental, demo, unplugged, etc.). A variant the query didn't ask for is a search bug.
+- **Studio recording by default.** Search returns the original studio recording unless the query contains a variant word (live, remix, cover, acoustic, karaoke, sped up, slowed, nightcore, instrumental, demo, unplugged, mix, etc.). A variant the query didn't ask for is a search bug.
 - **Wrong picks are one click from fixed.** Every auto-picked track offers a "Not this one?" control listing the next candidates. Low-confidence searches show choices instead of guessing.
 - **Token is the only required setting.** Every other setting has a working default. Missing helper tools are downloaded automatically, and missing optional keys degrade gracefully.
 - **Failures stay contained.** A failing track is skipped with a message. A failing guild worker is restarted without affecting other guilds. Nothing a user can type crashes the process.
@@ -84,7 +84,7 @@ Guild 1─0..1 GuildSettings
 1. If the input is a URL, skip to step 9 with that URL.
 2. Normalize the query: lowercase, Unicode fold, strip punctuation and apostrophes ("don't" = "dont", "believin'" ≈ "believing"), then tokenize. Detect variant words.
 3. Search Deezer with the raw query (top 25). If Deezer fails or returns nothing, go to step 10. Deezer's search leaves out some originals of major hits (The Killers' studio "Mr. Brightside", Adele's "Rolling in the Deep") that its artist top tracks have, so also fetch the top 50 tracks of up to 3 likely artists and add those whose song name is in the query. Likely artists, in order: the query words left over after the song name ("rolling in the deep adele" → Adele), the artist of Last.fm's best `track.search` match, and artists with several versions of the song in the results. Artist names match ignoring case, accents, and a leading "the"; among same-named Deezer artists the one with the most fans wins. These lookups share a short timeout and are skipped on error. Tracks of the song by a likely artist are "likely tracks".
-4. Compute a text score per candidate: fuzzy token overlap between the query and title + artist, and between the candidate's song name (title without its qualifier, e.g. "(2013 Remaster)") and the query, so leaving out the artist or a qualifier costs nothing. Tolerate small typos and trailing-letter differences.
+4. Compute a text score per candidate: fuzzy token overlap between the query and title + artist, and between the candidate's song name (title without its qualifier, e.g. "(2013 Remaster)"; a " / " pairing like "A / B" reads as song "A") and the query, so leaving out the artist or a qualifier costs nothing. Tolerate small typos and trailing-letter differences.
 5. Fetch Last.fm listener counts for every likely track plus the top 10 other candidates by text score, concurrently, with a short timeout and a cache. Look up the song name, not the full title. Look up the exact artist name first, and use Last.fm autocorrect only if that finds nothing. Skip on error, and count an answer for a different artist (Last.fm autocorrect) as 0.
 6. Compute the total score: weighted text score + linear Deezer rank + Last.fm listeners relative to this search's most-listened candidate − variant penalty (variant in candidate but not in query, or asked for in the query but missing from the candidate). An original has 10–100× a cover's listeners, which a fixed log scale flattened. Weights live in one place and are tuned against the golden set.
 7. If the best total is below the confidence threshold, or within a small margin of the runner-up with a different song, return a non-confident SearchResult (the caller shows choices).
@@ -377,7 +377,7 @@ rules in `.claude/rules/`. If a rule there contradicts this spec, the spec wins 
 - **Guild worker:** the single goroutine that owns one guild's playback state.
 - **Catalog:** a music metadata service (Deezer) used to identify the canonical recording.
 - **Candidate:** a catalog track scored against a query.
-- **Variant:** a non-studio version of a song (live, remix, cover, acoustic, karaoke, sped up, slowed, nightcore, instrumental, demo; "unplugged" counts as live). A remaster, a new or mono mix ("(2019 Mix)"), or a radio edit is the studio recording, not a variant.
+- **Variant:** a non-studio version of a song (live, remix, cover, acoustic, karaoke, sped up, slowed, nightcore, instrumental, demo, a club/extended/DJ mix ("(Club Mix)"); "unplugged" counts as live). A remaster, a new or mono mix ("(2019 Mix)"; also stereo, original, radio, single, album mixes), or a radio edit is the studio recording, not a variant.
 - **Confident / non-confident:** whether the best candidate cleared the threshold and margin. Confident results auto-play; non-confident results show choices.
 - **Golden set:** the curated list of queries with expected results, used to measure search accuracy.
 - **DAVE:** Discord's end-to-end encryption protocol for voice, mandatory since March 2026.

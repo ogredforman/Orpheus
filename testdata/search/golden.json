@@ -2,6 +2,7 @@
   "baseline": 0.95,
   "queries": [
     {"query": "daft punk harder better faster stronger", "artist": "Daft Punk", "title": "Harder, Better, Faster, Stronger", "kind": "hit"},
+    {"query": "cupids chokehold", "artist": "Gym Class Heroes", "title": "Cupid's Chokehold / Breakfast in America", "kind": "hit"},
     {"query": "bohemian rhapsody", "artist": "Queen", "title": "Bohemian Rhapsody", "kind": "hit"},
     {"query": "blinding lights", "artist": "The Weeknd", "title": "Blinding Lights", "kind": "hit"},
     {"query": "smells like teen spirit nirvana", "artist": "Nirvana", "title": "Smells Like Teen Spirit", "kind": "hit"},

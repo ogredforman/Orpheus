@@ -20,8 +20,12 @@ type Query struct {
 // Multi-word entries match as consecutive tokens. Add new variant words here only.
 var variantWords = []string{
 	"live", "remix", "cover", "acoustic", "karaoke", "sped up", "slowed", "nightcore", "instrumental",
-	"demo", "unplugged",
+	"demo", "unplugged", "mix",
 }
+
+// studioMixWords before "mix" name a studio mix, not a variant: "(Mono Mix)", "(Original Mix)".
+// A year before it ("(2019 Mix)") does too (SPEC §13 "Variant").
+var studioMixWords = []string{"mono", "stereo", "original", "radio", "single", "album"}
 
 // variantAliases map a variant word to the one it implies: an unplugged session is live.
 var variantAliases = map[string]string{"unplugged": "live"}
@@ -77,17 +81,34 @@ func stripPunct(s string) string {
 func DetectVariants(tokens []string) []string {
 	var found []string
 	for _, v := range variantWords {
-		if containsPhrase(tokens, strings.Fields(v)) {
-			if a, ok := variantAliases[v]; ok {
-				v = a
-			}
-			if slices.Contains(found, v) {
-				continue
-			}
+		if v == "mix" && !variantMix(tokens) || v != "mix" && !containsPhrase(tokens, strings.Fields(v)) {
+			continue
+		}
+		if a, ok := variantAliases[v]; ok {
+			v = a
+		}
+		if !slices.Contains(found, v) {
 			found = append(found, v)
 		}
 	}
 	return found
+}
+
+// variantMix reports whether tokens hold a "mix" not preceded by a studio-mix word or a year.
+func variantMix(tokens []string) bool {
+	for i, t := range tokens {
+		if t != "mix" {
+			continue
+		}
+		if i == 0 || !slices.Contains(studioMixWords, tokens[i-1]) && !isYear(tokens[i-1]) {
+			return true
+		}
+	}
+	return false
+}
+
+func isYear(s string) bool {
+	return len(s) == 4 && strings.Trim(s, "0123456789") == ""
 }
 
 func containsPhrase(tokens, phrase []string) bool {
