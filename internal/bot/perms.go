@@ -126,6 +126,9 @@ func mention(r store.PermissionRule) string {
 // editRules runs /settings permissions allow, deny, or clear for guild. target is a role id, or a
 // user id when isUser; 0 with clear removes all of command's rules.
 func (p *plays) editRules(ctx context.Context, guild snowflake.ID, sub, command string, target snowflake.ID, isUser bool) reply {
+	if p.rules == nil {
+		return noRules()
+	}
 	if !slices.Contains(ruleTargets, command) {
 		return note("Pick a command from the list.")
 	}
@@ -136,10 +139,8 @@ func (p *plays) editRules(ctx context.Context, guild snowflake.ID, sub, command 
 	var text string
 	var err error
 	switch sub {
-	case "allow":
-		if isUser {
-			return note("Allow takes a role, not a person.")
-		}
+	case "allow": // Discord's Role option only ever sends a role
+		r.Kind = store.AllowRole
 		err = p.rules.AddRule(ctx, r)
 		text = fmt.Sprintf("Saved. Only members with %s (or another allowed role) can use %s now. Admins always can.", mention(r), command)
 	case "deny":
@@ -170,8 +171,14 @@ func (p *plays) editRules(ctx context.Context, guild snowflake.ID, sub, command 
 	return reply{msg: textMsg(colorSuccess, text)}
 }
 
+// noRules answers a permissions command when no RuleStore is wired (tests, or a bot without a database).
+func noRules() reply { return note("Command permissions aren't available right now.") }
+
 // showRules lists guild's rules, one line per command or group that has any.
 func (p *plays) showRules(ctx context.Context, guild snowflake.ID) reply {
+	if p.rules == nil {
+		return noRules()
+	}
 	rules, err := p.rules.Rules(ctx, guild)
 	if err != nil {
 		p.log.Warn("Reading the permission rules failed.", "guild", guild, "error", err)
@@ -180,7 +187,11 @@ func (p *plays) showRules(ctx context.Context, guild snowflake.ID) reply {
 	if len(rules) == 0 {
 		return reply{msg: textMsg(colorDefault, "No rules: everyone can use every command.")}
 	}
+	const footer = "\nAdmins (Administrator or Manage Server) can always use every command."
+	// Discord rejects an embed description over 4096 characters; bytes overcount, so this is safe.
+	budget := 4096 - len(footer) - len("…and 9999 more rules.\n")
 	var b strings.Builder
+	hidden := 0
 	for _, c := range ruleTargets {
 		var allow, deny []string
 		for _, r := range rules {
@@ -196,16 +207,23 @@ func (p *plays) showRules(ctx context.Context, guild snowflake.ID) reply {
 		if allow == nil && deny == nil {
 			continue
 		}
-		fmt.Fprintf(&b, "**%s**", c)
+		line := "**" + c + "**"
 		if allow != nil {
-			fmt.Fprintf(&b, " · only: %s", strings.Join(allow, ", "))
+			line += " · only: " + strings.Join(allow, ", ")
 		}
 		if deny != nil {
-			fmt.Fprintf(&b, " · not: %s", strings.Join(deny, ", "))
+			line += " · not: " + strings.Join(deny, ", ")
 		}
-		b.WriteString("\n")
+		if hidden > 0 || b.Len()+len(line)+1 > budget {
+			hidden += len(allow) + len(deny)
+			continue
+		}
+		b.WriteString(line + "\n")
 	}
-	b.WriteString("\nAdmins (Administrator or Manage Server) can always use every command.")
+	if hidden > 0 {
+		fmt.Fprintf(&b, "…and %d more rules.\n", hidden)
+	}
+	b.WriteString(footer)
 	m := textMsg(colorDefault, b.String())
 	(*m.Embeds)[0].Title = "Command permissions"
 	return reply{msg: m}

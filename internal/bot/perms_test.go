@@ -9,6 +9,7 @@ import (
 	"strings"
 	"testing"
 	"time"
+	"unicode/utf8"
 
 	"github.com/disgoorg/disgo/discord"
 	"github.com/disgoorg/snowflake/v2"
@@ -129,7 +130,6 @@ func TestEditRules(t *testing.T) {
 			[]store.PermissionRule{rule("controls", store.DenyRole, muted)}},
 		{"deny a user", []step{{"deny", "all", bob, true, "<@42> can't use all", true}},
 			[]store.PermissionRule{rule("all", store.DenyUser, bob)}},
-		{"allow refuses a user", []step{{"allow", "play", bob, true, "takes a role", false}}, nil},
 		{"unknown command", []step{{"deny", "settings", dj, false, "Pick a command", false}}, nil},
 		{"clear one target", []step{
 			{"allow", "skip", dj, false, "", true},
@@ -206,6 +206,29 @@ func TestShowRules(t *testing.T) {
 	}
 	if strings.Index(got, "**skip**") > strings.Index(got, "**all**") {
 		t.Errorf("show = %q, want commands before groups", got)
+	}
+}
+
+func TestShowRulesTruncates(t *testing.T) {
+	p := rulesPlays(t, nil)
+	ctx := context.Background()
+	for i := range 300 {
+		if err := p.rules.AddRule(ctx, rule(ruleTargets[i%len(ruleTargets)], store.DenyUser, snowflake.ID(1e17+i))); err != nil {
+			t.Fatal(err)
+		}
+	}
+	got := body(p.showRules(ctx, permGuild).msg)
+	if utf8.RuneCountInString(got) > 4096 || !strings.Contains(got, "more rules.") || !strings.Contains(got, "Admins") {
+		t.Errorf("show = %d chars, want ≤4096 with a \"more rules\" line and the admin note:\n%s", utf8.RuneCountInString(got), got)
+	}
+}
+
+func TestRulesNilStore(t *testing.T) {
+	p := &plays{}
+	for _, r := range []reply{p.showRules(context.Background(), permGuild), p.editRules(context.Background(), permGuild, "deny", "play", dj, false)} {
+		if !r.ephemeral || !strings.Contains(body(r.msg), "aren't available") {
+			t.Errorf("reply %q, want a private \"not available\" note", body(r.msg))
+		}
 	}
 }
 
