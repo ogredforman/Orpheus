@@ -167,9 +167,6 @@ func (p *plays) onQueue(e *events.ApplicationCommandInteractionCreate) {
 	if data.SubCommandName != nil {
 		sub = *data.SubCommandName
 	}
-	if sub != "show" && !p.allowed(e.GenericEvent, g, e.User().ID, e.ApplicationID(), func(m discord.MessageCreate) error { return e.CreateMessage(m) }) {
-		return
-	}
 	if err := e.DeferCreateMessage(false); err != nil {
 		p.respond(err)
 		return

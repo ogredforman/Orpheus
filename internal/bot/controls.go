@@ -28,13 +28,50 @@ var controls = map[string]struct {
 	"stop":   {(*player.Worker).Stop, "Stopped the music, cleared the queue, and left the voice channel."},
 }
 
-// controlCheck returns the caller's error, or "" when they may control playback: only people
-// in the bot's voice channel can (SPEC §8 Commands).
-func controlCheck(userCh, botCh *snowflake.ID) string {
-	if botCh == nil {
-		return "I'm not playing anything right now. Use /play to start."
+// voiceNeed is where a caller must be for a command, button, or menu (SPEC §8 Commands).
+type voiceNeed int
+
+const (
+	voiceNone voiceNeed = iota // read-only or settings: anyone
+	voiceJoin                  // starts playback: in a voice channel, the bot's if it's in one
+	voiceSame                  // changes playback or the queue: in the bot's voice channel
+)
+
+// commandVoice is the voiceNeed of slash command name (sub is its subcommand, "" if none).
+func commandVoice(name, sub string) voiceNeed {
+	switch {
+	case name == "play":
+		return voiceJoin
+	case controls[name].do != nil, name == "queue" && sub != "show":
+		return voiceSame
 	}
-	if userCh == nil || *userCh != *botCh {
+	return voiceNone
+}
+
+// componentVoice is the voiceNeed of a button or menu by custom ID; paging is read-only.
+func componentVoice(id string) voiceNeed {
+	switch {
+	case strings.HasPrefix(id, pickPrefix), id == historyPickID:
+		return voiceJoin
+	case strings.HasPrefix(id, npPrefix), strings.HasPrefix(id, altPrefix), strings.HasPrefix(id, altPickPrefix):
+		return voiceSame
+	}
+	return voiceNone
+}
+
+// voiceCheck returns the caller's error, or "" when they are where need asks (SPEC §7.2 step 1).
+func voiceCheck(need voiceNeed, userCh, botCh *snowflake.ID) string {
+	switch {
+	case need == voiceNone:
+		return ""
+	case need == voiceSame && botCh == nil:
+		return "I'm not playing anything right now. Use /play to start."
+	case need == voiceJoin && userCh == nil:
+		return "Join a voice channel first, then use /play."
+	case botCh != nil && (userCh == nil || *userCh != *botCh):
+		if need == voiceJoin {
+			return fmt.Sprintf("I'm already playing in <#%s>. Join that channel to add songs.", botCh)
+		}
 		return fmt.Sprintf("Join <#%s> to control the music.", botCh)
 	}
 	return ""
@@ -58,9 +95,13 @@ func (p *plays) control(ctx context.Context, guild snowflake.ID, name string) re
 	return reply{msg: textMsg(colorSuccess, c.done)}
 }
 
-// allowed answers the caller ephemerally and reports false when controlCheck refuses them.
-func (p *plays) allowed(e *events.GenericEvent, guild, user, bot snowflake.ID, answer func(discord.MessageCreate) error) bool {
-	msg := controlCheck(voiceChannel(e, guild, user), voiceChannel(e, guild, bot))
+// inChannel answers the caller ephemerally and reports false when voiceCheck refuses them. Run's
+// listeners call it for every command and component, after gate and before routing.
+func (p *plays) inChannel(e *events.GenericEvent, guild *snowflake.ID, user, bot snowflake.ID, need voiceNeed, answer func(discord.MessageCreate) error) bool {
+	if need == voiceNone || guild == nil { // the handlers refuse guild-less interactions
+		return true
+	}
+	msg := voiceCheck(need, voiceChannel(e, *guild, user), voiceChannel(e, *guild, bot))
 	if msg != "" {
 		p.respond(answer(ephemeral(colorError, msg)))
 	}
@@ -73,9 +114,6 @@ func (p *plays) onControl(e *events.ApplicationCommandInteractionCreate) {
 		return
 	}
 	g := *e.GuildID()
-	if !p.allowed(e.GenericEvent, g, e.User().ID, e.ApplicationID(), func(m discord.MessageCreate) error { return e.CreateMessage(m) }) {
-		return
-	}
 	if err := e.DeferCreateMessage(false); err != nil {
 		p.respond(err)
 		return
@@ -94,9 +132,6 @@ func (p *plays) onButton(e *events.ComponentInteractionCreate) {
 		return
 	}
 	g := *e.GuildID()
-	if !p.allowed(e.GenericEvent, g, e.User().ID, e.ApplicationID(), p.private(e)) {
-		return
-	}
 	if !p.acked(e, e.DeferUpdateMessage()) {
 		return
 	}

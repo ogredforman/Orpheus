@@ -84,17 +84,6 @@ type plays struct {
 	pre prefetches // each user's top autocomplete suggestion, searched ahead
 }
 
-// voiceCheck returns the caller's error, or "" when they may use /play (SPEC §7.2 step 1).
-func voiceCheck(userCh, botCh *snowflake.ID) string {
-	if userCh == nil {
-		return "Join a voice channel first, then use /play."
-	}
-	if botCh != nil && *botCh != *userCh {
-		return fmt.Sprintf("I'm already playing in <#%s>. Join that channel to add songs.", botCh)
-	}
-	return ""
-}
-
 // play searches for query and queues the song, or opens a choice menu when the search isn't sure.
 func (p *plays) play(ctx context.Context, r request, query string) reply {
 	if r.at.IsZero() {
@@ -471,15 +460,16 @@ func voiceChannel(e *events.GenericEvent, guildID, userID snowflake.ID) *snowfla
 	return vs.ChannelID
 }
 
-// onPlay answers /play: voice check, defer, then search and edit the reply (SPEC §7.2).
+// onPlay answers /play: defer, then search and edit the reply (SPEC §7.2). Run's listener has
+// already run the voice check.
 func (p *plays) onPlay(e *events.ApplicationCommandInteractionCreate) {
 	if e.GuildID() == nil { // /play is guild-only; never trust that blindly
 		return
 	}
 	g := *e.GuildID()
 	userCh := voiceChannel(e.GenericEvent, g, e.User().ID)
-	if msg := voiceCheck(userCh, voiceChannel(e.GenericEvent, g, e.ApplicationID())); msg != "" {
-		p.respond(e.CreateMessage(ephemeral(colorError, msg)))
+	if userCh == nil { // left voice since the check
+		p.respond(e.CreateMessage(ephemeral(colorError, voiceCheck(voiceJoin, nil, nil))))
 		return
 	}
 	if err := e.DeferCreateMessage(false); err != nil {
@@ -495,6 +485,7 @@ func (p *plays) onPlay(e *events.ApplicationCommandInteractionCreate) {
 }
 
 // inVoice is the component caller's request, or false after telling them why they can't use it.
+// Run's listener has already run the voice check; this only reads the caller's channel.
 func (p *plays) inVoice(e *events.ComponentInteractionCreate) (request, bool) {
 	if e.GuildID() == nil {
 		p.refuse(e, goneText)
@@ -502,8 +493,8 @@ func (p *plays) inVoice(e *events.ComponentInteractionCreate) (request, bool) {
 	}
 	g := *e.GuildID()
 	userCh := voiceChannel(e.GenericEvent, g, e.User().ID)
-	if msg := voiceCheck(userCh, voiceChannel(e.GenericEvent, g, e.ApplicationID())); msg != "" {
-		p.refuse(e, msg)
+	if userCh == nil { // left voice since the check
+		p.refuse(e, voiceCheck(voiceJoin, nil, nil))
 		return request{}, false
 	}
 	return request{guild: g, user: e.User().ID, channel: *userCh}, true

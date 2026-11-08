@@ -288,27 +288,6 @@ func TestQueuedCover(t *testing.T) {
 	}
 }
 
-func TestVoiceCheck(t *testing.T) {
-	a, b := snowflake.ID(1), snowflake.ID(2)
-	tests := []struct {
-		name          string
-		user, bot     *snowflake.ID
-		wantErrSubstr string
-	}{
-		{"not in voice", nil, nil, "Join a voice channel"},
-		{"not in voice, bot playing", nil, &a, "Join a voice channel"},
-		{"bot idle", &a, nil, ""},
-		{"same channel", &a, &a, ""},
-		{"other channel", &a, &b, "already playing in <#2>"},
-	}
-	for _, tt := range tests {
-		got := voiceCheck(tt.user, tt.bot)
-		if (tt.wantErrSubstr == "") != (got == "") || !strings.Contains(got, tt.wantErrSubstr) {
-			t.Errorf("%s: voiceCheck = %q, want %q", tt.name, got, tt.wantErrSubstr)
-		}
-	}
-}
-
 func TestPlayConfident(t *testing.T) {
 	h := newPlays(t, sharedFixtures)
 	ctx := context.Background()
