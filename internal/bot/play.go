@@ -497,7 +497,7 @@ func (p *plays) onPlay(e *events.ApplicationCommandInteractionCreate) {
 // inVoice is the component caller's request, or false after telling them why they can't use it.
 func (p *plays) inVoice(e *events.ComponentInteractionCreate) (request, bool) {
 	if e.GuildID() == nil {
-		p.logClick(e, goneText)
+		p.refuse(e, goneText)
 		return request{}, false
 	}
 	g := *e.GuildID()
@@ -540,7 +540,7 @@ func (p *plays) onPick(e *events.ComponentInteractionCreate) {
 func (p *plays) onNotThis(e *events.ComponentInteractionCreate) {
 	id, err := strconv.ParseUint(strings.TrimPrefix(e.Data.CustomID(), altPrefix), 10, 64)
 	if err != nil {
-		p.logClick(e, goneText)
+		p.refuse(e, goneText)
 		return
 	}
 	r, ok := p.inVoice(e)
@@ -566,7 +566,7 @@ func (p *plays) onSwap(e *events.ComponentInteractionCreate) {
 	id, err := strconv.ParseUint(idText, 10, 64)
 	msgID, err2 := snowflake.Parse(msgText)
 	if err != nil || err2 != nil || len(data.Values) != 1 {
-		p.logClick(e, goneText)
+		p.refuse(e, goneText)
 		return
 	}
 	r, ok := p.inVoice(e)

@@ -137,7 +137,7 @@ func Run(ctx context.Context, token string, d Deps) error {
 			case id == historyPickID:
 				p.onHistoryPick(e)
 			default:
-				p.logClick(e, goneText)
+				p.refuse(e, goneText)
 			}
 		}),
 	)
