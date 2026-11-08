@@ -57,9 +57,9 @@ func TestWorkerLogsAudioGaps(t *testing.T) {
 			if n != 1 {
 				t.Fatalf("%d gap lines, want 1:\n%s", n, got)
 			}
-			for _, w := range append(tc.want, "level=WARN") {
-				if !strings.Contains(got, w) {
-					t.Errorf("gap line lacks %q:\n%s", w, got)
+			for _, sub := range append(tc.want, "level=WARN") {
+				if !strings.Contains(got, sub) {
+					t.Errorf("gap line lacks %q:\n%s", sub, got)
 				}
 			}
 		})
