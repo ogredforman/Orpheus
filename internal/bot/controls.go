@@ -97,8 +97,7 @@ func (p *plays) onButton(e *events.ComponentInteractionCreate) {
 	if !p.allowed(e.GenericEvent, g, e.User().ID, e.ApplicationID(), p.private(e)) {
 		return
 	}
-	if err := e.DeferUpdateMessage(); err != nil {
-		p.respond(err)
+	if !p.acked(e, e.DeferUpdateMessage()) {
 		return
 	}
 	p.background(func(ctx context.Context) {

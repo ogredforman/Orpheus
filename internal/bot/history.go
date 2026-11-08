@@ -136,8 +136,7 @@ func (p *plays) onHistoryPage(e *events.ComponentInteractionCreate) {
 		return
 	}
 	g := *e.GuildID()
-	if err := e.DeferUpdateMessage(); err != nil {
-		p.respond(err)
+	if !p.acked(e, e.DeferUpdateMessage()) {
 		return
 	}
 	p.background(func(ctx context.Context) {
@@ -165,8 +164,7 @@ func (p *plays) onHistoryPick(e *events.ComponentInteractionCreate) {
 		p.refuse(e, "Pick one song.")
 		return
 	}
-	if err := e.DeferCreateMessage(false); err != nil {
-		p.respond(err)
+	if !p.acked(e, e.DeferCreateMessage(false)) {
 		return
 	}
 	r.token = e.Token()

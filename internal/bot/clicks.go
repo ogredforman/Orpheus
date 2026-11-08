@@ -9,6 +9,7 @@ import (
 const (
 	goneText    = "That button doesn't work anymore."
 	expiredText = "This choice has expired. Use /play again to search."
+	failedText  = "Discord didn't accept the reply."
 )
 
 // clickOutcome classifies a button or menu press by the refusal it got ("" when it worked).
@@ -18,6 +19,8 @@ func clickOutcome(why string) string {
 		return "done"
 	case goneText, expiredText, staleText:
 		return "stale"
+	case failedText:
+		return "failed"
 	}
 	return "refused"
 }
@@ -46,6 +49,16 @@ func (p *plays) logClick(e *events.ComponentInteractionCreate, why string) {
 	}
 	p.log.Info("Button or menu used.", "guild", guild, "user", e.User().ID, "custom_id", e.Data.CustomID(),
 		"outcome", clickOutcome(why), "why", why)
+}
+
+// acked reports whether Discord accepted a press's acknowledgement, logging the press when it didn't.
+func (p *plays) acked(e *events.ComponentInteractionCreate, err error) bool {
+	if err == nil {
+		return true
+	}
+	p.logClick(e, failedText)
+	p.respond(err)
+	return false
 }
 
 // refuse answers a press privately with text and logs it.

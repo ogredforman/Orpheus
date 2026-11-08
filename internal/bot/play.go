@@ -520,8 +520,7 @@ func (p *plays) onPick(e *events.ComponentInteractionCreate) {
 		p.refuse(e, "Pick one song.")
 		return
 	}
-	if err := e.DeferUpdateMessage(); err != nil {
-		p.respond(err)
+	if !p.acked(e, e.DeferUpdateMessage()) {
 		return
 	}
 	p.background(func(ctx context.Context) {
@@ -548,8 +547,7 @@ func (p *plays) onNotThis(e *events.ComponentInteractionCreate) {
 	if !ok {
 		return
 	}
-	if err := e.DeferCreateMessage(true); err != nil {
-		p.respond(err)
+	if !p.acked(e, e.DeferCreateMessage(true)) {
 		return
 	}
 	msgID := e.Message.ID
@@ -575,8 +573,7 @@ func (p *plays) onSwap(e *events.ComponentInteractionCreate) {
 	if !ok {
 		return
 	}
-	if err := e.DeferUpdateMessage(); err != nil {
-		p.respond(err)
+	if !p.acked(e, e.DeferUpdateMessage()) {
 		return
 	}
 	channel := e.Channel().ID()

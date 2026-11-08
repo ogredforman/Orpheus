@@ -16,6 +16,7 @@ func TestClickOutcome(t *testing.T) {
 		{textMsg(colorError, goneText), "stale"},
 		{textMsg(colorError, expiredText), "stale"},
 		{textMsg(colorError, staleText), "stale"},
+		{textMsg(colorError, failedText), "failed"},
 		{textMsg(colorError, "Nothing is playing right now."), "refused"},
 		{note("Join a voice channel first.").msg, "refused"},
 	}

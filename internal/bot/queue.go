@@ -200,8 +200,7 @@ func (p *plays) onQueuePage(e *events.ComponentInteractionCreate) {
 		return
 	}
 	g := *e.GuildID()
-	if err := e.DeferUpdateMessage(); err != nil {
-		p.respond(err)
+	if !p.acked(e, e.DeferUpdateMessage()) {
 		return
 	}
 	p.background(func(ctx context.Context) {

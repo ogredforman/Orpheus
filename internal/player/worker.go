@@ -382,7 +382,11 @@ func (g *guildPlayer) leave(ctx context.Context, why error) {
 		g.conn = nil
 	}
 	if why != nil || connected {
-		g.d.Log.Info("Left voice.", "reason", leaveReason(why), "detail", why)
+		args := []any{"reason", leaveReason(why)}
+		if why != nil {
+			args = append(args, "detail", why)
+		}
+		g.d.Log.Info("Left voice.", args...)
 	}
 	if why != nil {
 		g.emit(EventLeft, why)
