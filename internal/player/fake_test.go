@@ -7,9 +7,11 @@ import (
 	"slices"
 	"sync"
 	"testing"
+	"time"
 
 	"github.com/disgoorg/snowflake/v2"
 
+	"github.com/ogredforman/Orpheus/internal/clock"
 	"github.com/ogredforman/Orpheus/internal/search"
 )
 
@@ -115,7 +117,9 @@ func (src *fakeSource) Close() error {
 
 // fakeVoice records joins and hands out fakeConns (SPEC §10.4). Safe for concurrent use.
 type fakeVoice struct {
-	joinErr error // when set, Join fails with it
+	joinErr    error       // when set, Join fails with it
+	clock      *clock.Fake // with writeDelay: advanced by writeDelay[n] during write n (1-based) of each conn
+	writeDelay map[int]time.Duration
 
 	mu       sync.Mutex
 	failNext int            // when > 0, the next failNext joins fail
@@ -137,7 +141,7 @@ func (v *fakeVoice) Join(_ context.Context, _, channelID snowflake.ID) (VoiceCon
 		v.failNext--
 		return nil, errors.New("fake join failed")
 	}
-	c := &fakeConn{disc: make(chan error, 1)}
+	c := &fakeConn{disc: make(chan error, 1), clock: v.clock, delay: v.writeDelay}
 	v.joins = append(v.joins, channelID)
 	v.conns = append(v.conns, c)
 	return c, nil
@@ -145,7 +149,9 @@ func (v *fakeVoice) Join(_ context.Context, _, channelID snowflake.ID) (VoiceCon
 
 // fakeConn records written packets and Close calls, and can simulate a disconnect.
 type fakeConn struct {
-	disc chan error
+	disc  chan error
+	clock *clock.Fake
+	delay map[int]time.Duration
 
 	mu      sync.Mutex
 	packets [][]byte
@@ -161,6 +167,9 @@ func (c *fakeConn) WriteOpus(p []byte) error {
 		return errors.New("fake conn closed")
 	}
 	c.packets = append(c.packets, slices.Clone(p))
+	if d := c.delay[len(c.packets)]; d > 0 {
+		c.clock.Advance(d)
+	}
 	return nil
 }
 

@@ -30,6 +30,9 @@ const (
 	defaultIdleTimeout  = 5 * time.Minute
 
 	frame = 20 * time.Millisecond // one Opus packet
+	// gapMin is the longest wait for a packet (source) or for voice to take one before it
+	// counts as an audible gap: voice buffers about 60 ms, so a logged gap is ~60 ms more than the silence.
+	gapMin = 100 * time.Millisecond
 )
 
 // errStalled is the skip reason shown when a stream stops responding.
@@ -195,6 +198,9 @@ func (w *Worker) Resume(ctx context.Context) error {
 		}
 		if g.paused {
 			g.paused, g.retried = false, false
+			if g.play != nil {
+				g.play.last = time.Time{} // the pause isn't a gap
+			}
 			g.emit(EventResumed, nil)
 		}
 		return nil
@@ -289,7 +295,8 @@ type packet struct {
 type playback struct {
 	cancel context.CancelFunc
 	pkts   <-chan packet
-	sent   int // packets written to voice, counting ones skipped on a retry
+	sent   int       // packets written to voice, counting ones skipped on a retry
+	last   time.Time // when the last write returned; zero before the first and after a resume
 }
 
 // prepared is the stream opened for queue entry id while the entry before it plays.
@@ -483,7 +490,13 @@ func (g *guildPlayer) onPacket(ctx context.Context, p packet) {
 	switch {
 	case p.err == nil:
 		// A write error means voice dropped; Disconnected reports it and run reconnects.
+		arrived := g.d.Clock.Now()
+		if !g.play.last.IsZero() {
+			g.gap("source", arrived.Sub(g.play.last))
+		}
 		_ = g.conn.WriteOpus(p.data)
+		g.play.last = g.d.Clock.Now()
+		g.gap("voice", g.play.last.Sub(arrived))
 		g.play.sent++
 		if t := g.timing; t != nil {
 			g.timing = nil
@@ -502,6 +515,16 @@ func (g *guildPlayer) onPacket(ctx context.Context, p packet) {
 		g.fail(ctx, p.err)
 	}
 	g.advance(ctx)
+}
+
+// gap logs a mid-track silence of d when it's long enough to hear; side is what ran dry:
+// "source" (no packet from the stream in time) or "voice" (packets waiting but not taken).
+func (g *guildPlayer) gap(side string, d time.Duration) {
+	if d <= gapMin {
+		return
+	}
+	g.d.Log.Warn("audio gap", "side", side, "gap", d.Round(time.Millisecond),
+		"at", time.Duration(g.play.sent)*frame, "track", g.nowPlaying.Track.Title)
 }
 
 // advance starts the next entry, or reports EventFinished when the queue has run out.
