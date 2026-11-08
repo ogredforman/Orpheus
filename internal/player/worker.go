@@ -374,17 +374,39 @@ func (g *guildPlayer) protect(f func()) (panicked bool) {
 // leave stops playback, leaves voice, and clears the queue, reporting why unless why is nil.
 func (g *guildPlayer) leave(ctx context.Context, why error) {
 	g.stopStream()
-	if g.conn != nil {
+	connected := g.conn != nil
+	if connected {
 		if err := g.conn.Close(context.WithoutCancel(ctx)); err != nil {
 			g.d.Log.Warn("leaving voice", "err", err)
 		}
 		g.conn = nil
 	}
+	if why != nil || connected {
+		g.d.Log.Info("Left voice.", "reason", leaveReason(why), "detail", why)
+	}
 	if why != nil {
-		g.d.Log.Info("left voice", "reason", why)
 		g.emit(EventLeft, why)
 	}
 	g.reset()
+}
+
+// leaveReason is a short log label for why the worker left voice; nil means it was shut down.
+func leaveReason(why error) string {
+	switch why {
+	case nil:
+		return "shutdown"
+	case ErrUserStopped:
+		return "stop"
+	case ErrIdle:
+		return "idle"
+	case ErrAlone:
+		return "alone"
+	case ErrDisconnected:
+		return "disconnected"
+	case ErrVoiceLost:
+		return "voice_lost"
+	}
+	return "error"
 }
 
 // reset drops all playback state except entry ids, which keep counting so old ids never match.

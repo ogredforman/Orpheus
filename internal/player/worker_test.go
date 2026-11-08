@@ -490,3 +490,23 @@ func TestWorkerStopCommand(t *testing.T) {
 		t.Errorf("position after stop = %d, want 0", pos)
 	}
 }
+
+func TestLeaveReason(t *testing.T) {
+	tests := []struct {
+		why  error
+		want string
+	}{
+		{nil, "shutdown"},
+		{ErrUserStopped, "stop"},
+		{ErrIdle, "idle"},
+		{ErrAlone, "alone"},
+		{ErrDisconnected, "disconnected"},
+		{ErrVoiceLost, "voice_lost"},
+		{ErrCrashed, "error"},
+	}
+	for _, tt := range tests {
+		if got := leaveReason(tt.why); got != tt.want {
+			t.Errorf("leaveReason(%v) = %q, want %q", tt.why, got, tt.want)
+		}
+	}
+}

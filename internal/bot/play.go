@@ -218,7 +218,7 @@ func (p *plays) pick(ctx context.Context, r request, id, value string) reply {
 	switch {
 	case c == nil:
 		p.mu.Unlock()
-		return note("This choice has expired. Use /play again to search.")
+		return note(expiredText)
 	case c.user != r.user:
 		p.mu.Unlock()
 		return note("Only the person who searched can pick from this list. Use /play to search yourself.")
@@ -497,12 +497,13 @@ func (p *plays) onPlay(e *events.ApplicationCommandInteractionCreate) {
 // inVoice is the component caller's request, or false after telling them why they can't use it.
 func (p *plays) inVoice(e *events.ComponentInteractionCreate) (request, bool) {
 	if e.GuildID() == nil {
+		p.logClick(e, goneText)
 		return request{}, false
 	}
 	g := *e.GuildID()
 	userCh := voiceChannel(e.GenericEvent, g, e.User().ID)
 	if msg := voiceCheck(userCh, voiceChannel(e.GenericEvent, g, e.ApplicationID())); msg != "" {
-		p.respond(e.CreateMessage(ephemeral(colorError, msg)))
+		p.refuse(e, msg)
 		return request{}, false
 	}
 	return request{guild: g, user: e.User().ID, channel: *userCh}, true
@@ -516,7 +517,7 @@ func (p *plays) onPick(e *events.ComponentInteractionCreate) {
 		return
 	}
 	if len(data.Values) != 1 {
-		p.respond(e.CreateMessage(ephemeral(colorError, "Pick one song.")))
+		p.refuse(e, "Pick one song.")
 		return
 	}
 	if err := e.DeferUpdateMessage(); err != nil {
@@ -525,6 +526,7 @@ func (p *plays) onPick(e *events.ComponentInteractionCreate) {
 	}
 	p.background(func(ctx context.Context) {
 		res := p.pick(ctx, r, data.CustomID(), data.Values[0])
+		p.logClick(e, updateRefusal(res.msg))
 		rest := e.Client().Rest
 		if res.ephemeral {
 			_, err := rest.CreateFollowupMessage(e.ApplicationID(), e.Token(), followup(res.msg))
@@ -539,6 +541,7 @@ func (p *plays) onPick(e *events.ComponentInteractionCreate) {
 func (p *plays) onNotThis(e *events.ComponentInteractionCreate) {
 	id, err := strconv.ParseUint(strings.TrimPrefix(e.Data.CustomID(), altPrefix), 10, 64)
 	if err != nil {
+		p.logClick(e, goneText)
 		return
 	}
 	r, ok := p.inVoice(e)
@@ -551,7 +554,9 @@ func (p *plays) onNotThis(e *events.ComponentInteractionCreate) {
 	}
 	msgID := e.Message.ID
 	p.background(func(ctx context.Context) {
-		p.respondMsg(e.Client().Rest.UpdateInteractionResponse(e.ApplicationID(), e.Token(), p.notThis(ctx, r, id, msgID)))
+		m := p.notThis(ctx, r, id, msgID)
+		p.logClick(e, updateRefusal(m))
+		p.respondMsg(e.Client().Rest.UpdateInteractionResponse(e.ApplicationID(), e.Token(), m))
 	})
 }
 
@@ -563,6 +568,7 @@ func (p *plays) onSwap(e *events.ComponentInteractionCreate) {
 	id, err := strconv.ParseUint(idText, 10, 64)
 	msgID, err2 := snowflake.Parse(msgText)
 	if err != nil || err2 != nil || len(data.Values) != 1 {
+		p.logClick(e, goneText)
 		return
 	}
 	r, ok := p.inVoice(e)
@@ -576,6 +582,7 @@ func (p *plays) onSwap(e *events.ComponentInteractionCreate) {
 	channel := e.Channel().ID()
 	p.background(func(ctx context.Context) {
 		answer, playReply := p.swap(ctx, r, id, data.Values[0])
+		p.logClick(e, updateRefusal(answer))
 		if playReply != nil {
 			answer.Components = &[]discord.LayoutComponent{}
 		}

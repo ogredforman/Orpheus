@@ -132,7 +132,7 @@ func (p *plays) onHistory(e *events.ApplicationCommandInteractionCreate) {
 func (p *plays) onHistoryPage(e *events.ComponentInteractionCreate) {
 	page, err := strconv.Atoi(strings.TrimPrefix(e.Data.CustomID(), historyPrefix))
 	if err != nil || e.GuildID() == nil {
-		p.respond(e.CreateMessage(ephemeral(colorError, "That button doesn't work anymore.")))
+		p.refuse(e, goneText)
 		return
 	}
 	g := *e.GuildID()
@@ -142,7 +142,9 @@ func (p *plays) onHistoryPage(e *events.ComponentInteractionCreate) {
 	}
 	p.background(func(ctx context.Context) {
 		r := e.Client().Rest
-		if res := p.showHistory(ctx, g, page); res.ephemeral {
+		res := p.showHistory(ctx, g, page)
+		p.logClick(e, updateRefusal(res.msg))
+		if res.ephemeral {
 			_, err := r.CreateFollowupMessage(e.ApplicationID(), e.Token(), followup(res.msg))
 			p.respond(err)
 		} else {
@@ -160,7 +162,7 @@ func (p *plays) onHistoryPick(e *events.ComponentInteractionCreate) {
 		return
 	}
 	if len(data.Values) != 1 {
-		p.respond(e.CreateMessage(ephemeral(colorError, "Pick one song.")))
+		p.refuse(e, "Pick one song.")
 		return
 	}
 	if err := e.DeferCreateMessage(false); err != nil {
@@ -170,7 +172,9 @@ func (p *plays) onHistoryPick(e *events.ComponentInteractionCreate) {
 	r.token = e.Token()
 	p.np.setChannel(r.guild, e.Channel().ID())
 	p.background(func(ctx context.Context) {
-		p.answer(e.Client().Rest, e.ApplicationID(), e.Token(), p.play(ctx, r, data.Values[0]))
+		res := p.play(ctx, r, data.Values[0])
+		p.logClick(e, updateRefusal(res.msg))
+		p.answer(e.Client().Rest, e.ApplicationID(), e.Token(), res)
 	})
 }
 

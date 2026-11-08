@@ -118,7 +118,7 @@ func Run(ctx context.Context, token string, d Deps) error {
 		}),
 		bot.NewListenerFunc(func(e *events.ComponentInteractionCreate) {
 			id := e.Data.CustomID()
-			if !p.gate(workerCtx, e.GuildID(), e.Member(), componentCommand(id), func(m discord.MessageCreate) error { return e.CreateMessage(m) }) {
+			if !p.gate(workerCtx, e.GuildID(), e.Member(), componentCommand(id), p.private(e)) {
 				return
 			}
 			switch {

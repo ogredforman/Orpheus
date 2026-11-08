@@ -196,7 +196,7 @@ func (p *plays) onQueue(e *events.ApplicationCommandInteractionCreate) {
 func (p *plays) onQueuePage(e *events.ComponentInteractionCreate) {
 	page, err := strconv.Atoi(strings.TrimPrefix(e.Data.CustomID(), queuePrefix))
 	if err != nil || e.GuildID() == nil {
-		p.respond(e.CreateMessage(ephemeral(colorError, "That button doesn't work anymore.")))
+		p.refuse(e, goneText)
 		return
 	}
 	g := *e.GuildID()
@@ -206,7 +206,9 @@ func (p *plays) onQueuePage(e *events.ComponentInteractionCreate) {
 	}
 	p.background(func(ctx context.Context) {
 		r := e.Client().Rest
-		if res := p.showQueue(ctx, g, page); res.ephemeral {
+		res := p.showQueue(ctx, g, page)
+		p.logClick(e, updateRefusal(res.msg))
+		if res.ephemeral {
 			_, err := r.CreateFollowupMessage(e.ApplicationID(), e.Token(), followup(res.msg))
 			p.respond(err)
 		} else {

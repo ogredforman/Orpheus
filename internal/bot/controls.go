@@ -89,13 +89,12 @@ func (p *plays) onControl(e *events.ApplicationCommandInteractionCreate) {
 // onButton answers a now-playing button. On success the player's event updates the message.
 func (p *plays) onButton(e *events.ComponentInteractionCreate) {
 	name := strings.TrimPrefix(e.Data.CustomID(), npPrefix)
-	private := func(m discord.MessageCreate) error { return e.CreateMessage(m) }
 	if _, ok := controls[name]; !ok || e.GuildID() == nil {
-		p.respond(private(ephemeral(colorError, "That button doesn't work anymore.")))
+		p.refuse(e, goneText)
 		return
 	}
 	g := *e.GuildID()
-	if !p.allowed(e.GenericEvent, g, e.User().ID, e.ApplicationID(), private) {
+	if !p.allowed(e.GenericEvent, g, e.User().ID, e.ApplicationID(), p.private(e)) {
 		return
 	}
 	if err := e.DeferUpdateMessage(); err != nil {
@@ -103,7 +102,9 @@ func (p *plays) onButton(e *events.ComponentInteractionCreate) {
 		return
 	}
 	p.background(func(ctx context.Context) {
-		if res := p.control(ctx, g, name); res.ephemeral {
+		res := p.control(ctx, g, name)
+		p.logClick(e, updateRefusal(res.msg))
+		if res.ephemeral {
 			_, err := e.Client().Rest.CreateFollowupMessage(e.ApplicationID(), e.Token(), followup(res.msg))
 			p.respond(err)
 		}
