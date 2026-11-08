@@ -278,11 +278,12 @@ func TestGatewayClose(t *testing.T) {
 		name    string
 		err     error
 		removed bool
+		code    string // in the reported error (a kick reports plain ErrDisconnected)
 	}{
-		{"kicked", realCloseErr(t, 4014), true},
-		{"session invalid", realCloseErr(t, 4006), false},
-		{"wrapped session invalid", fmt.Errorf("open: %w", realCloseErr(t, 4006)), false},
-		{"reconnect gave up", errors.New("dial tcp: i/o timeout"), false},
+		{"kicked", realCloseErr(t, 4014), true, ""},
+		{"session invalid", realCloseErr(t, 4006), false, "(code 4006)"},
+		{"wrapped session invalid", fmt.Errorf("open: %w", realCloseErr(t, 4006)), false, "(code 4006)"},
+		{"reconnect gave up", errors.New("dial tcp: i/o timeout"), false, "(code 0)"},
 	}
 	for _, tt := range tests {
 		t.Run(tt.name, func(t *testing.T) {
@@ -301,6 +302,9 @@ func TestGatewayClose(t *testing.T) {
 			err := <-c.Disconnected()
 			if got := errors.Is(err, player.ErrDisconnected); got != tt.removed {
 				t.Errorf("Disconnected = %v, want ErrDisconnected=%v", err, tt.removed)
+			}
+			if !strings.Contains(err.Error(), tt.code) {
+				t.Errorf("Disconnected = %v, want it to name %s", err, tt.code)
 			}
 			if !tt.removed && !errors.Is(err, tt.err) {
 				t.Errorf("Disconnected = %v, want it to wrap %v", err, tt.err)

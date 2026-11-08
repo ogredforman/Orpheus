@@ -4,6 +4,7 @@ import (
 	"bufio"
 	"context"
 	"fmt"
+	"io"
 	"log/slog"
 	"os"
 	"os/signal"
@@ -72,7 +73,21 @@ func main() {
 		}
 		ctx, stop = signal.NotifyContext(context.Background(), os.Interrupt, syscall.SIGTERM)
 	}
-	logger := slog.New(slog.NewTextHandler(os.Stdout, &slog.HandlerOptions{Level: cfg.LogLevel}))
+	// Logs also go to a file in the data dir, so an exe user still has them after the console
+	// closes (ADR 0003). If it can't be opened, stdout alone still works.
+	var out io.Writer = os.Stdout
+	var logErr error
+	if logErr = os.MkdirAll(cfg.DataDir, 0o700); logErr == nil {
+		var f *cappedFile
+		if f, logErr = openLog(cfg.DataDir); logErr == nil {
+			defer f.Close()
+			out = io.MultiWriter(os.Stdout, f)
+		}
+	}
+	logger := slog.New(slog.NewTextHandler(out, &slog.HandlerOptions{Level: cfg.LogLevel, ReplaceAttr: config.Redact(cfg.Token)}))
+	if logErr != nil {
+		logger.Warn("Logging to the console only; the log file couldn't be opened.", "err", logErr)
+	}
 
 	// A signal during startup cancels ctx mid-step; that's a normal exit, not a failure.
 	if err := run(ctx, cfg, logger); err != nil && ctx.Err() == nil {

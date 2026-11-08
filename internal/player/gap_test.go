@@ -2,6 +2,7 @@ package player
 
 import (
 	"context"
+	"errors"
 	"log/slog"
 	"strings"
 	"testing"
@@ -125,5 +126,50 @@ func TestWorkerPauseIsNotAGap(t *testing.T) {
 	}, 2)
 	if strings.Contains(got, "audio gap") {
 		t.Fatalf("pause logged as a gap:\n%s", got)
+	}
+}
+
+// A voice drop logs one Warn line with what was playing, where, and how long since joining and
+// since the last packet, whether or not the worker rejoins.
+func TestWorkerLogsVoiceDrop(t *testing.T) {
+	tests := []struct {
+		name string
+		err  error
+		want string
+	}{
+		{"server failure", errors.New("voice gateway closed (code 4006): bye"), "rejoin=true"},
+		{"removed", ErrDisconnected, "rejoin=false"},
+	}
+	for _, tc := range tests {
+		t.Run(tc.name, func(t *testing.T) {
+			clk := clock.NewFake(t0)
+			s := &fakeStreamer{packets: 5, gate: make(chan struct{})}
+			v := &fakeVoice{}
+			w, _, buf := gapHarness(t, s, v, clk)
+			if _, _, err := w.Enqueue(context.Background(), testChannel, track("one"), testUser); err != nil {
+				t.Fatal(err)
+			}
+			for range 2 {
+				s.gate <- struct{}{}
+			}
+			eventually(t, "packets written", func() bool {
+				v.mu.Lock()
+				defer v.mu.Unlock()
+				return len(v.conns) == 1 && len(v.conns[0].written()) == 2
+			})
+			clk.Advance(3 * time.Second)
+			v.conn(0).disconnect(tc.err)
+			eventually(t, "drop logged", func() bool { return strings.Contains(buf.String(), `msg="Voice dropped."`) })
+
+			got := buf.String()
+			if n := strings.Count(got, `msg="Voice dropped."`); n != 1 {
+				t.Fatalf("%d drop lines, want 1:\n%s", n, got)
+			}
+			for _, sub := range []string{"level=WARN", tc.want, "track=one", "at=40ms", "since_join=3s", "since_packet=3s", "guild=", "channel=", "err="} {
+				if !strings.Contains(got, sub) {
+					t.Errorf("drop line lacks %q:\n%s", sub, got)
+				}
+			}
+		})
 	}
 }

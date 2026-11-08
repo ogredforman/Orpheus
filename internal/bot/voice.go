@@ -78,6 +78,7 @@ func (v *Voice) Join(ctx context.Context, guildID, channelID snowflake.ID) (play
 	// Only after Open: the provider starts disgo's sender, which can't write before the
 	// connection is set up.
 	c.dc.SetOpusFrameProvider(provider{c})
+	v.Log.Debug("Joined voice.", "guild", guildID, "channel", channelID)
 	return c, nil
 }
 
@@ -137,9 +138,9 @@ func (v *Voice) onGatewayClose(next voice.CloseHandlerFunc) voice.CloseHandlerFu
 			return
 		}
 		if kicked {
-			c.drop(player.ErrDisconnected)
-		} else {
-			c.drop(fmt.Errorf("voice gateway closed: %w", err))
+			c.drop(player.ErrDisconnected) // OnVoiceStateUpdate usually got there first; the Warn above has the code
+		} else { // the code goes into the error so the worker's "Voice dropped." line carries it
+			c.drop(fmt.Errorf("voice gateway closed (code %d): %w", code, err))
 		}
 	}
 }

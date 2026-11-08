@@ -99,6 +99,7 @@ func (g *guildPlayer) join(ctx context.Context, channelID snowflake.ID) error {
 		return err
 	}
 	g.conn, g.voiceChannelID = conn, channelID
+	g.joinedAt = g.d.Clock.Now()
 	return nil
 }
 
@@ -428,10 +429,11 @@ func (g *guildPlayer) reset() {
 // pausing nowPlaying at the packet it reached.
 func (g *guildPlayer) onDisconnect(ctx context.Context, err error) {
 	if errors.Is(err, ErrDisconnected) {
+		g.dropped(err, false)
 		g.leave(ctx, ErrDisconnected) // someone removed the bot on purpose: don't come back
 		return
 	}
-	g.d.Log.Warn("voice disconnected, reconnecting", "err", err)
+	g.dropped(err, true)
 	g.resume = 0
 	if g.play != nil {
 		g.resume = g.play.sent
@@ -444,6 +446,28 @@ func (g *guildPlayer) onDisconnect(ctx context.Context, err error) {
 	g.conn = nil
 }
 
+// dropped logs one Warn line with what's needed to work out a voice drop afterwards: the error
+// chain (with the gateway close code when there was one), what was playing and where, and how
+// long since joining and since the last packet went out.
+func (g *guildPlayer) dropped(err error, rejoin bool) {
+	now := g.d.Clock.Now()
+	since := func(t time.Time) time.Duration {
+		if t.IsZero() {
+			return 0
+		}
+		return now.Sub(t).Round(time.Millisecond)
+	}
+	track, at := "", time.Duration(0)
+	if g.nowPlaying != nil {
+		track = g.nowPlaying.Track.Title
+		if g.play != nil {
+			at = time.Duration(g.play.sent) * frame
+		}
+	}
+	g.d.Log.Warn("Voice dropped.", "guild", g.guildID, "channel", g.voiceChannelID, "err", err, "rejoin", rejoin,
+		"track", track, "at", at, "since_join", since(g.joinedAt), "since_packet", since(g.sentAt))
+}
+
 // onRejoin resumes playback on the new connection, or gives up after the last failed try.
 func (g *guildPlayer) onRejoin(ctx context.Context, r joinResult) {
 	g.rejoin.cancel()
@@ -454,6 +478,8 @@ func (g *guildPlayer) onRejoin(ctx context.Context, r joinResult) {
 		return
 	}
 	g.conn = r.conn
+	g.joinedAt = g.d.Clock.Now()
+	g.d.Log.Debug("Rejoined voice.", "guild", g.guildID, "channel", g.voiceChannelID)
 	if g.nowPlaying != nil {
 		g.open(ctx, g.resume)
 		return
@@ -522,6 +548,7 @@ func (g *guildPlayer) onPacket(ctx context.Context, p packet) {
 		}
 		_ = g.conn.WriteOpus(p.data)
 		g.play.last = g.d.Clock.Now()
+		g.sentAt = g.play.last
 		g.gap("voice", g.play.last.Sub(arrived))
 		g.play.sent++
 		if t := g.timing; t != nil {

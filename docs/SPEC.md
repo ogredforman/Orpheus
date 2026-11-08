@@ -195,7 +195,8 @@ Guild 1─* PermissionRule
 - **Footprint:** the bot process (excluding ffmpeg/yt-dlp child processes) stays under 100 MB RSS while playing in one guild.
 - **Resilience:** an injected failure in one guild (stream error, panic) leaves another guild's playback uninterrupted (covered by a test). The process never exits on user input. A broken IPv6 route to YouTube never slows yt-dlp: Orpheus dials YouTube over IPv6 and IPv4 at startup and every 10 min, and adds `--force-ipv4` only while IPv6 fails and IPv4 works, so IPv6-only hosts are unaffected.
 - **Shutdown:** SIGINT/SIGTERM exits cleanly within 10 s.
-- **Secrets:** the token is never logged. `orpheus.env` is written with owner-only permissions where the OS supports it.
+- **Secrets:** the token is never logged, at any log level, and neither are the voice gateway's session token and encryption key (disgo's Debug payload dumps pass `config.Redact`). `orpheus.env` is written with owner-only permissions where the OS supports it.
+- **Logs:** stdout and `<data dir>/orpheus.log` (owner-only, moved to `orpheus.log.1` at 5 MB, one old file kept; ADR 0003). A voice drop or reconnect logs one Warn line with guild, channel, the error (with the gateway close code), track, position, and time since joining and since the last packet.
 - **Supply chain:** downloaded tool binaries are checksum-verified before use.
 - **Data portability:** all state is in one SQLite file in the data dir.
 

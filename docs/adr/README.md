@@ -10,3 +10,4 @@ old one's status is changed to `Superseded by NNNN`.
 
 | # | Title | Status |
 |---|---|---|
+| 0003 | [Write logs to a capped file in the data dir](0003-log-file.md) | Accepted |

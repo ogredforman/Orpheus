@@ -1,0 +1,43 @@
+package config
+
+import (
+	"bytes"
+	"errors"
+	"log/slog"
+	"strings"
+	"testing"
+)
+
+func TestRedact(t *testing.T) {
+	const token = "MTIz.abc.xyz"
+	tests := []struct {
+		name  string
+		value any
+		want  string // in the output
+		gone  []string
+	}{
+		{"identify", `{"op":2,"d":{"token":"` + token + `","intents":641}}`, `"token":"[redacted]"`, []string{token}},
+		{"voice identify", `{"op":0,"d":{"server_id":"1","token":"f00dbabe","session_id":"s"}}`, `"session_id":"s"`, []string{"f00dbabe"}},
+		{"session description", `{"op":4,"d":{"mode":"aead","secret_key":[12,34,56]}}`, `"secret_key":"[redacted]"`, []string{"12,34,56"}},
+		{"plain text", "Bot " + token, "Bot [redacted]", []string{token}},
+		{"error", errors.New("auth " + token + " rejected"), "auth [redacted] rejected", []string{token}},
+		{"untouched", `{"op":3,"d":1700}`, `{"op":3,"d":1700}`, nil},
+		{"untouched error", errors.New("dial tcp: timeout"), "dial tcp: timeout", nil},
+	}
+	for _, tt := range tests {
+		t.Run(tt.name, func(t *testing.T) {
+			var buf bytes.Buffer
+			log := slog.New(slog.NewJSONHandler(&buf, &slog.HandlerOptions{ReplaceAttr: Redact(token)}))
+			log.Info("m", "data", tt.value)
+			got := strings.ReplaceAll(buf.String(), `\"`, `"`)
+			if !strings.Contains(got, tt.want) {
+				t.Errorf("got %s, want it to contain %s", got, tt.want)
+			}
+			for _, g := range tt.gone {
+				if strings.Contains(got, g) {
+					t.Errorf("got %s, still holds %s", got, g)
+				}
+			}
+		})
+	}
+}

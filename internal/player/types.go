@@ -44,6 +44,8 @@ type guildPlayer struct {
 	wake      chan struct{} // a timeout timer fired; buffered 1
 	rejoin    *rejoin       // a voice reconnect in progress; nil when none
 	resume    int           // packets of nowPlaying already sent when voice dropped
+	joinedAt  time.Time     // when voice was last joined or rejoined, for the drop log
+	sentAt    time.Time     // when the last packet was written to voice, for the drop log
 }
 
 // Deps are a worker's dependencies.
