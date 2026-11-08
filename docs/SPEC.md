@@ -193,7 +193,7 @@ Guild 1─* PermissionRule
 - **Build time:** a full cross-platform build on the developer's machine finishes in under 2 minutes.
 - **Latency:** `/play` to first audio in under 1 s for a confident search on a typical home connection (ADR 0001). Autocomplete responds within 2.5 s or returns empty.
 - **Footprint:** the bot process (excluding ffmpeg/yt-dlp child processes) stays under 100 MB RSS while playing in one guild.
-- **Resilience:** an injected failure in one guild (stream error, panic) leaves another guild's playback uninterrupted (covered by a test). The process never exits on user input.
+- **Resilience:** an injected failure in one guild (stream error, panic) leaves another guild's playback uninterrupted (covered by a test). The process never exits on user input. A broken IPv6 route to YouTube never slows yt-dlp: Orpheus dials YouTube over IPv6 and IPv4 at startup and every 10 min, and adds `--force-ipv4` only while IPv6 fails and IPv4 works, so IPv6-only hosts are unaffected.
 - **Shutdown:** SIGINT/SIGTERM exits cleanly within 10 s.
 - **Secrets:** the token is never logged. `orpheus.env` is written with owner-only permissions where the OS supports it.
 - **Supply chain:** downloaded tool binaries are checksum-verified before use.

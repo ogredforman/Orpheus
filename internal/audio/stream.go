@@ -45,6 +45,7 @@ type Streamer struct {
 	Log    *slog.Logger // nil = slog.Default()
 	HTTP   *http.Client // fetches direct Stream URLs; nil = http.DefaultClient
 	Clock  clock.Clock  // stall timer and retry backoff of a direct fetch; nil = clock.Real()
+	Route  *Route       // adds --force-ipv4 to yt-dlp when IPv6 is broken; nil adds nothing
 }
 
 var _ player.Streamer = (*Streamer)(nil)
@@ -81,7 +82,7 @@ func (s *Streamer) start(ctx context.Context, link, direct string) (player.OpusS
 	}
 	p.ff.Stdin = pr
 	if direct == "" {
-		p.yt = exec.CommandContext(pctx, cmp.Or(s.YtDlp, "yt-dlp"), streamArgs(s.Deno, link)...)
+		p.yt = exec.CommandContext(pctx, cmp.Or(s.YtDlp, "yt-dlp"), streamArgs(s.Deno, link, s.Route.args()...)...)
 		p.yt.Stderr, p.yt.WaitDelay, p.yt.Stdout = &p.ytErr, waitDelay, pw
 	}
 	out, err := p.ff.StdoutPipe()
@@ -130,12 +131,14 @@ func (s *Streamer) start(ctx context.Context, link, direct string) (player.OpusS
 	return src, nil
 }
 
-// streamArgs are yt-dlp's arguments to write the best audio format of url to stdout.
-func streamArgs(deno, url string) []string {
+// streamArgs are yt-dlp's arguments to write the best audio format of url to stdout, with extra
+// flags before the output options.
+func streamArgs(deno, url string, extra ...string) []string {
 	args := []string{"--ignore-config", "--no-warnings", "-q", "--no-playlist", "-f", "bestaudio/best"}
 	if deno != "" {
 		args = append(args, "--js-runtimes", "deno:"+deno)
 	}
+	args = append(args, extra...)
 	return append(args, "-o", "-", "--", url)
 }
 

@@ -25,8 +25,9 @@ const defaultLimit = 10
 // YtDlp is the real search.AudioSearch, running the yt-dlp executable (SPEC §7.1 steps 8–9).
 // The zero value runs yt-dlp from PATH. It is safe for concurrent use.
 type YtDlp struct {
-	Path string // yt-dlp executable; "" means "yt-dlp" from PATH
-	Deno string // Deno executable for YouTube's JS challenges; "" lets yt-dlp find it on PATH
+	Path  string // yt-dlp executable; "" means "yt-dlp" from PATH
+	Deno  string // Deno executable for YouTube's JS challenges; "" lets yt-dlp find it on PATH
+	Route *Route // adds --force-ipv4 when IPv6 is broken; nil adds nothing
 }
 
 var _ search.AudioSearch = (*YtDlp)(nil)
@@ -98,6 +99,7 @@ func (y *YtDlp) run(ctx context.Context, args []string) ([]byte, error) {
 	if y.Deno != "" {
 		full = append(full, "--js-runtimes", "deno:"+y.Deno)
 	}
+	full = append(full, y.Route.args()...)
 	full = append(full, args...)
 
 	cmd := exec.CommandContext(ctx, cmp.Or(y.Path, "yt-dlp"), full...)

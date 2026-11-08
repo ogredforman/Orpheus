@@ -40,6 +40,9 @@ func TestStreamArgs(t *testing.T) {
 	if !slices.Contains(got, "deno:/bin/deno") {
 		t.Errorf("streamArgs = %q, missing the Deno runtime", got)
 	}
+	if got := streamArgs("", "u", "--force-ipv4"); !slices.Equal(got[len(got)-5:], []string{"--force-ipv4", "-o", "-", "--", "u"}) {
+		t.Errorf("streamArgs with extra = %q, want the flag before the output options", got)
+	}
 }
 
 func TestOggSourceFixture(t *testing.T) {

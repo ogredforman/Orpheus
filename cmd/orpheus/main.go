@@ -102,14 +102,17 @@ func run(ctx context.Context, cfg config.Config, logger *slog.Logger) error {
 	defer db.Close() // after Run: workers have stopped (or the 10 s deadline passed and Store calls just fail)
 
 	clk := clock.Real()
+	route := &audio.Route{Clock: clk, Log: logger}
+	route.Check(ctx) // before connecting, so the first /play already uses the right route
+	go route.Loop(ctx)
 	return bot.Run(ctx, cfg.Token.Reveal(), bot.Deps{
-		Streamer: &audio.Streamer{YtDlp: tools.YtDlp, Deno: tools.Deno, FFmpeg: tools.FFmpeg, Log: logger, Clock: clk},
+		Streamer: &audio.Streamer{YtDlp: tools.YtDlp, Deno: tools.Deno, FFmpeg: tools.FFmpeg, Log: logger, Clock: clk, Route: route},
 		Store:    db,
 		Rules:    db,
 		Searcher: &search.Searcher{
 			Catalog:    &search.CachedCatalog{Catalog: &deezer.Client{}, Clock: clk},
 			Popularity: &search.CachedPopularity{Popularity: &lastfm.Client{Key: cfg.LastFMKey.Reveal()}, Clock: clk},
-			Audio:      &search.FallbackAudio{Primary: &youtube.Client{}, Fallback: &audio.YtDlp{Path: tools.YtDlp, Deno: tools.Deno}, Clock: clk, Log: logger},
+			Audio:      &search.FallbackAudio{Primary: &youtube.Client{}, Fallback: &audio.YtDlp{Path: tools.YtDlp, Deno: tools.Deno, Route: route}, Clock: clk, Log: logger},
 			Clock:      clk,
 			Log:        logger,
 		},

@@ -69,10 +69,12 @@ func realSearcher(ctx context.Context) (*search.Searcher, error) {
 		return nil, fmt.Errorf("tools: %w", err)
 	}
 	clk := clock.Real()
+	route := &audio.Route{Clock: clk}
+	route.Check(ctx)
 	return &search.Searcher{
 		Catalog:    &deezer.Client{},
 		Popularity: &lastfm.Client{Key: cfg.LastFMKey.Reveal()},
-		Audio:      &search.FallbackAudio{Primary: &youtube.Client{}, Fallback: &audio.YtDlp{Path: tools.YtDlp, Deno: tools.Deno}, Clock: clk},
+		Audio:      &search.FallbackAudio{Primary: &youtube.Client{}, Fallback: &audio.YtDlp{Path: tools.YtDlp, Deno: tools.Deno, Route: route}, Clock: clk},
 		Clock:      clk,
 	}, nil
 }
