@@ -2,6 +2,7 @@ package main
 
 import (
 	"bytes"
+	"errors"
 	"os"
 	"path/filepath"
 	"runtime"
@@ -51,4 +52,39 @@ func TestCappedFileRotates(t *testing.T) {
 		t.Errorf("reopened size = %d, want 40", c.size)
 	}
 	_ = c.Close()
+}
+
+func TestCappedFileReopensAfterFailure(t *testing.T) {
+	dir := filepath.Join(t.TempDir(), "gone")
+	if err := os.Mkdir(dir, 0o700); err != nil {
+		t.Fatal(err)
+	}
+	c, err := openLog(dir)
+	if err != nil {
+		t.Fatal(err)
+	}
+	c.max = 10
+	line := []byte("0123456789\n")
+	if _, err := c.Write(line); err != nil {
+		t.Fatal(err)
+	}
+	_ = c.f.Close() // let Windows remove the dir
+	if err := os.RemoveAll(dir); err != nil {
+		t.Fatal(err)
+	}
+	if _, err := c.Write(line); err == nil { // rotation's reopen fails: no dir
+		t.Fatal("write with the dir gone: want an error")
+	}
+	if err := os.Mkdir(dir, 0o700); err != nil {
+		t.Fatal(err)
+	}
+	if _, err := c.Write(line); err != nil {
+		t.Fatalf("write after the dir came back: %v", err)
+	}
+	if err := c.Close(); err != nil {
+		t.Fatal(err)
+	}
+	if _, err := c.Write(line); !errors.Is(err, os.ErrClosed) {
+		t.Errorf("write after Close = %v, want os.ErrClosed", err)
+	}
 }

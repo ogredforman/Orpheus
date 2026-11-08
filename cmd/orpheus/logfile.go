@@ -13,11 +13,12 @@ const logMax = 5 << 20
 
 // cappedFile is the log file in the data dir (ADR 0003): owner-only, rotated at max bytes.
 type cappedFile struct {
-	mu   sync.Mutex
-	path string
-	max  int64
-	f    *os.File
-	size int64
+	mu     sync.Mutex
+	path   string
+	max    int64
+	f      *os.File
+	size   int64
+	closed bool
 }
 
 // openLog opens <dir>/orpheus.log for appending.
@@ -47,8 +48,13 @@ func (c *cappedFile) open() error {
 func (c *cappedFile) Write(p []byte) (int, error) {
 	c.mu.Lock()
 	defer c.mu.Unlock()
-	if c.f == nil {
+	if c.closed {
 		return 0, os.ErrClosed
+	}
+	if c.f == nil { // an earlier reopen failed: try again so file logging comes back
+		if err := c.open(); err != nil {
+			return 0, err
+		}
 	}
 	if c.size > 0 && c.size+int64(len(p)) > c.max {
 		_ = c.f.Close()
@@ -68,6 +74,7 @@ func (c *cappedFile) Write(p []byte) (int, error) {
 func (c *cappedFile) Close() error {
 	c.mu.Lock()
 	defer c.mu.Unlock()
+	c.closed = true
 	if c.f == nil {
 		return nil
 	}

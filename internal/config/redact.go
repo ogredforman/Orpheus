@@ -21,13 +21,8 @@ func Redact(token Secret) func(groups []string, a slog.Attr) slog.Attr {
 		switch a.Value.Kind() {
 		case slog.KindString:
 			s = a.Value.String()
-		case slog.KindAny: // errors and Stringers: only rewritten when they hold the token
-			if t == "" {
-				return a
-			}
-			if s = fmt.Sprint(a.Value.Any()); !strings.Contains(s, t) {
-				return a
-			}
+		case slog.KindAny: // errors and Stringers: only rewritten when they hold a secret
+			s = fmt.Sprint(a.Value.Any())
 		default:
 			return a
 		}
@@ -35,7 +30,7 @@ func Redact(token Secret) func(groups []string, a slog.Attr) slog.Attr {
 		if t != "" {
 			r = strings.ReplaceAll(r, t, redacted)
 		}
-		if r != s || a.Value.Kind() == slog.KindAny {
+		if r != s {
 			a.Value = slog.StringValue(r)
 		}
 		return a

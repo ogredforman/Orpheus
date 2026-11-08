@@ -21,6 +21,7 @@ func TestRedact(t *testing.T) {
 		{"session description", `{"op":4,"d":{"mode":"aead","secret_key":[12,34,56]}}`, `"secret_key":"[redacted]"`, []string{"12,34,56"}},
 		{"plain text", "Bot " + token, "Bot [redacted]", []string{token}},
 		{"error", errors.New("auth " + token + " rejected"), "auth [redacted] rejected", []string{token}},
+		{"error with gateway token", errors.New(`bad payload {"token":"f00dbabe"}`), `"token":"[redacted]"`, []string{"f00dbabe"}},
 		{"untouched", `{"op":3,"d":1700}`, `{"op":3,"d":1700}`, nil},
 		{"untouched error", errors.New("dial tcp: timeout"), "dial tcp: timeout", nil},
 	}
