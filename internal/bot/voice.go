@@ -5,6 +5,7 @@ import (
 	"context"
 	"errors"
 	"fmt"
+	"log/slog"
 	"sync"
 	"sync/atomic"
 	"time"
@@ -12,7 +13,9 @@ import (
 	"github.com/disgoorg/disgo/bot"
 	"github.com/disgoorg/disgo/events"
 	"github.com/disgoorg/disgo/voice"
+	"github.com/disgoorg/godave"
 	"github.com/disgoorg/snowflake/v2"
+	"github.com/gorilla/websocket"
 	"github.com/thomas-vilte/dave-go/session"
 
 	"github.com/ogredforman/Orpheus/internal/clock"
@@ -44,6 +47,7 @@ type Voice struct {
 	Manager voice.Manager
 	Clock   clock.Clock
 	UserID  snowflake.ID // the bot's own user ID
+	Log     *slog.Logger // slog.Default() when nil
 
 	mu    sync.Mutex
 	conns map[snowflake.ID]*conn
@@ -78,7 +82,7 @@ func (v *Voice) Join(ctx context.Context, guildID, channelID snowflake.ID) (play
 }
 
 // OnVoiceStateUpdate reports a dropped connection when Discord takes the bot out of a voice
-// channel (kicked, channel deleted, or the voice connection failed and disgo left).
+// channel (kicked or channel deleted).
 func (v *Voice) OnVoiceStateUpdate(e *events.GuildVoiceStateUpdate) {
 	s := e.VoiceState
 	if s.UserID != v.UserID {
@@ -91,14 +95,68 @@ func (v *Voice) OnVoiceStateUpdate(e *events.GuildVoiceStateUpdate) {
 	case c == nil:
 	case s.ChannelID != nil:
 		c.joined.Store(true)
-	case c.joined.Load():
+	case c.joined.Load() && !c.failed.Load():
 		// Gateway events arrive in order, so a leave seen before this conn's own join is the
-		// late echo of the previous connection's Close, not this one dropping.
-		// shortcut: disgo leaving after a fatal voice-server error (e.g. 4006) looks the same, so
-		// the bot leaves instead of retrying; tell them apart via a GatewayCreateFunc close hook
-		// if users report it leaving on its own.
+		// late echo of the previous connection's Close, not this one dropping. A leave after a
+		// voice-server failure is disgo's own Close; onGatewayClose reports that one.
 		c.drop(player.ErrDisconnected)
 	}
+}
+
+// codeDisconnected is the voice gateway close code for being kicked or the channel being deleted.
+const codeDisconnected = 4014
+
+// GatewayOption hooks v into disgo's voice gateway closes; pass it to disgo.New.
+func (v *Voice) GatewayOption() bot.ConfigOpt {
+	create := func(s godave.Session, h voice.EventHandlerFunc, closed voice.CloseHandlerFunc, opts ...voice.GatewayConfigOpt) voice.Gateway {
+		return voice.NewGateway(s, h, v.onGatewayClose(closed), opts...)
+	}
+	return bot.WithVoiceManagerConfigOpts(voice.WithConnConfigOpts(voice.WithConnGatewayCreateFunc(create)))
+}
+
+// onGatewayClose wraps disgo's handler for a voice gateway that closed for good (a fatal close
+// code, or reconnect tries ran out). Only 4014 means someone removed the bot; anything else is
+// reported as a voice failure so the worker rejoins.
+func (v *Voice) onGatewayClose(next voice.CloseHandlerFunc) voice.CloseHandlerFunc {
+	return func(g voice.Gateway, err error, reconnect bool) {
+		code := 0
+		if ce := (*websocket.CloseError)(nil); errors.As(err, &ce) {
+			code = ce.Code
+		}
+		c := v.connFor(g)
+		kicked := code == codeDisconnected
+		if c != nil {
+			log := v.Log
+			if log == nil {
+				log = slog.Default()
+			}
+			log.Warn("Voice gateway closed.", "guild", c.guild, "code", code, "err", err, "rejoin", !kicked)
+			if !kicked {
+				c.failed.Store(true) // before next: its Close sends the leave OnVoiceStateUpdate would see
+			}
+		}
+		next(g, err, reconnect)
+		if c == nil {
+			return
+		}
+		if kicked {
+			c.drop(player.ErrDisconnected)
+		} else {
+			c.drop(fmt.Errorf("voice gateway closed: %w", err))
+		}
+	}
+}
+
+// connFor finds the connection using gateway g, or nil.
+func (v *Voice) connFor(g voice.Gateway) *conn {
+	v.mu.Lock()
+	defer v.mu.Unlock()
+	for _, c := range v.conns {
+		if c.dc.Gateway() == g {
+			return c
+		}
+	}
+	return nil
 }
 
 // conn is a player.VoiceConn; disgo pulls its packets through provider every 20 ms.
@@ -112,6 +170,7 @@ type conn struct {
 
 	once   sync.Once
 	joined atomic.Bool // Discord has reported the bot in a channel on this connection
+	failed atomic.Bool // the voice gateway closed with a non-4014 code
 }
 
 var _ player.VoiceConn = (*conn)(nil)

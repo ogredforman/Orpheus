@@ -3,6 +3,7 @@ package bot
 import (
 	"context"
 	"errors"
+	"fmt"
 	"sync"
 	"testing"
 	"time"
@@ -11,6 +12,7 @@ import (
 	"github.com/disgoorg/disgo/events"
 	"github.com/disgoorg/disgo/voice"
 	"github.com/disgoorg/snowflake/v2"
+	"github.com/gorilla/websocket"
 
 	"github.com/ogredforman/Orpheus/internal/clock"
 	"github.com/ogredforman/Orpheus/internal/player"
@@ -26,6 +28,7 @@ const (
 type fakeDisgoConn struct {
 	voice.Conn
 	openErr error
+	gw      voice.Gateway
 
 	mu       sync.Mutex
 	provider voice.OpusFrameProvider
@@ -48,6 +51,8 @@ func (c *fakeDisgoConn) Open(_ context.Context, ch snowflake.ID, _ bool, deaf bo
 	c.opened, c.deaf = ch, deaf
 	return c.openErr
 }
+
+func (c *fakeDisgoConn) Gateway() voice.Gateway { return c.gw }
 
 func (c *fakeDisgoConn) Close(context.Context) {
 	c.mu.Lock()
@@ -256,5 +261,56 @@ func TestClose(t *testing.T) {
 	case err := <-c.Disconnected():
 		t.Errorf("Disconnected after Close = %v", err)
 	default:
+	}
+}
+
+type fakeGateway struct{ voice.Gateway }
+
+// A voice gateway closing for good is a disconnect only on 4014; other closes are voice failures
+// the worker rejoins after, even though disgo's own Close then sends a leave.
+func TestGatewayClose(t *testing.T) {
+	ch := chanID
+	tests := []struct {
+		name    string
+		err     error
+		removed bool
+	}{
+		{"kicked", &websocket.CloseError{Code: 4014}, true},
+		{"session invalid", fmt.Errorf("open: %w", &websocket.CloseError{Code: 4006}), false},
+		{"reconnect gave up", errors.New("dial tcp: i/o timeout"), false},
+	}
+	for _, tt := range tests {
+		t.Run(tt.name, func(t *testing.T) {
+			gw := &fakeGateway{}
+			v := newVoiceNoClock(&fakeDisgoConn{gw: gw})
+			c := join(t, v)
+			stateUpdate(v, botID, &ch)
+			var nextRan bool
+			v.onGatewayClose(func(g voice.Gateway, err error, _ bool) {
+				nextRan = g == gw && err == tt.err
+				stateUpdate(v, botID, nil) // disgo's Close leaves the channel
+			})(gw, tt.err, false)
+			if !nextRan {
+				t.Error("disgo's close handler not called with the gateway and error")
+			}
+			err := <-c.Disconnected()
+			if got := errors.Is(err, player.ErrDisconnected); got != tt.removed {
+				t.Errorf("Disconnected = %v, want ErrDisconnected=%v", err, tt.removed)
+			}
+			if !tt.removed && !errors.Is(err, tt.err) {
+				t.Errorf("Disconnected = %v, want it to wrap %v", err, tt.err)
+			}
+		})
+	}
+}
+
+// A close for a gateway no connection uses still runs disgo's handler.
+func TestGatewayCloseUnknown(t *testing.T) {
+	v := newVoiceNoClock(&fakeDisgoConn{gw: &fakeGateway{}})
+	join(t, v)
+	var ran bool
+	v.onGatewayClose(func(voice.Gateway, error, bool) { ran = true })(&fakeGateway{}, errors.New("x"), false)
+	if !ran {
+		t.Error("next not called")
 	}
 }

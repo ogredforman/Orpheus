@@ -46,17 +46,19 @@ func Run(ctx context.Context, token string, d Deps) error {
 	d.Clock = cmp.Or(d.Clock, clock.Real())
 	d.Log = cmp.Or(d.Log, slog.Default())
 
+	v := &Voice{} // filled in once the client exists; no voice events arrive before OpenGateway
 	client, err := disgo.New(token,
 		bot.WithLogger(d.Log),
 		bot.WithGatewayConfigOpts(gateway.WithIntents(gateway.IntentGuilds, gateway.IntentGuildVoiceStates, gateway.IntentGuildMessages)),
 		bot.WithCacheConfigOpts(cache.WithCaches(cache.FlagGuilds, cache.FlagChannels, cache.FlagVoiceStates, cache.FlagMembers)),
 		DaveOption(),
+		v.GatewayOption(),
 	)
 	if err != nil {
 		return fmt.Errorf("discord client: %w", err)
 	}
 	// client.ID() is 0 until Ready; a bot user's ID is its application ID, known from the token.
-	v := &Voice{Manager: client.VoiceManager, Clock: d.Clock, UserID: client.ApplicationID}
+	v.Manager, v.Clock, v.UserID, v.Log = client.VoiceManager, d.Clock, client.ApplicationID, d.Log
 
 	workerCtx, stopWorkers := context.WithCancel(context.Background())
 	defer stopWorkers()
