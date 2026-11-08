@@ -33,22 +33,14 @@ func TestMain(m *testing.M) {
 			os.Stdout.Write(f)
 		}
 		time.Sleep(time.Hour)
-	case "directfail": // as ffmpeg on a direct URL: refused before any output; on a pipe: like "stream"
-		if directInput() {
-			fmt.Fprintln(os.Stderr, "[https @ 0x1] "+leakyURL+": Server returned 403 Forbidden (access denied)")
-			os.Exit(1)
-		}
+	case "echo": // as ffmpeg: stdin to stdout, a pass-through "encoder"; as yt-dlp: the fixture
 		if os.Args[len(os.Args)-1] == "pipe:1" {
+			io.Copy(os.Stdout, os.Stdin)
+		} else {
 			f, _ := os.ReadFile(toneFixture)
 			os.Stdout.Write(f)
 		}
-		time.Sleep(time.Hour)
-	case "directdrop": // as ffmpeg on a direct URL: the fixture, then the connection fails
-		f, _ := os.ReadFile(toneFixture)
-		os.Stdout.Write(f)
-		// Only the last stderr line reaches the error, so it names both an https and a tcp URL.
-		fmt.Fprintln(os.Stderr, "[https @ 0x1] "+leakyURL+" via tcp://203.0.113.7:443: Connection reset by peer")
-		os.Exit(1)
+		os.Exit(0)
 	case "streamfail": // yt-dlp fails; ffmpeg, like the real one, fails once its input ends
 		if os.Args[len(os.Args)-1] == "pipe:1" {
 			io.Copy(io.Discard, os.Stdin)
@@ -57,19 +49,6 @@ func TestMain(m *testing.M) {
 		}
 		os.Exit(1)
 	}
-}
-
-// leakyURL is what a stub ffmpeg names in its errors: a direct URL holding an IP.
-const leakyURL = "https://x.test/videoplayback?ip=203.0.113.7"
-
-// directInput reports whether the stub was started as ffmpeg on a direct URL (-i not pipe:0).
-func directInput() bool {
-	for i, a := range os.Args[:len(os.Args)-1] {
-		if a == "-i" {
-			return os.Args[i+1] != "pipe:0"
-		}
-	}
-	return false
 }
 
 func TestRunStub(t *testing.T) {

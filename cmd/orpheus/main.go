@@ -103,7 +103,7 @@ func run(ctx context.Context, cfg config.Config, logger *slog.Logger) error {
 
 	clk := clock.Real()
 	return bot.Run(ctx, cfg.Token.Reveal(), bot.Deps{
-		Streamer: &audio.Streamer{YtDlp: tools.YtDlp, Deno: tools.Deno, FFmpeg: tools.FFmpeg, Log: logger},
+		Streamer: &audio.Streamer{YtDlp: tools.YtDlp, Deno: tools.Deno, FFmpeg: tools.FFmpeg, Log: logger, Clock: clk},
 		Store:    db,
 		Rules:    db,
 		Searcher: &search.Searcher{

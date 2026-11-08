@@ -18,11 +18,7 @@ import (
 const toneFixture = "../../testdata/audio/tone.ogg"
 
 func TestFFmpegArgs(t *testing.T) {
-	direct := strings.Join(ffmpegArgs("https://x/v"), " ")
-	if !strings.Contains(direct, "-reconnect 1") || !strings.Contains(direct, "-i https://x/v -vn") {
-		t.Errorf("ffmpegArgs(direct) = %q, want reconnect options and the URL as input", direct)
-	}
-	got := strings.Join(ffmpegArgs(""), " ")
+	got := strings.Join(ffmpegArgs(), " ")
 	for _, want := range []string{
 		"-i pipe:0", "-af " + loudnorm, "-c:a libopus", "-ar 48000", "-ac 2",
 		"-frame_duration 20", "-page_duration 20000", "-f ogg pipe:1",
@@ -169,52 +165,6 @@ func TestStreamerStub(t *testing.T) {
 		_, err := s.Open(context.Background(), ref)
 		if err == nil || !strings.Contains(err.Error(), "Video unavailable") {
 			t.Errorf("Open err = %v, want yt-dlp's ERROR line", err)
-		}
-	})
-	t.Run("a direct stream runs no yt-dlp", func(t *testing.T) {
-		t.Setenv(stubEnv, "stream")
-		direct := &Streamer{YtDlp: "orpheus-no-such-ytdlp", FFmpeg: os.Args[0]}
-		src, err := direct.Open(context.Background(), search.AudioRef{URL: ref.URL, Stream: "https://x.test/v"})
-		if err != nil {
-			t.Fatal(err)
-		}
-		t.Cleanup(func() { closeQuickly(t, src) })
-		if _, err := src.NextPacket(); err != nil {
-			t.Errorf("packet: %v", err)
-		}
-	})
-	t.Run("a refused direct stream falls back to yt-dlp", func(t *testing.T) {
-		t.Setenv(stubEnv, "directfail")
-		src, err := s.Open(context.Background(), search.AudioRef{URL: ref.URL, Stream: leakyURL})
-		if err != nil {
-			t.Fatal(err)
-		}
-		t.Cleanup(func() { closeQuickly(t, src) })
-		if _, err := src.NextPacket(); err != nil {
-			t.Errorf("packet: %v", err)
-		}
-	})
-	t.Run("a cancelled open does not fall back", func(t *testing.T) {
-		t.Setenv(stubEnv, "directfail")
-		ctx, cancel := context.WithCancel(context.Background())
-		cancel()
-		noYtDlp := &Streamer{YtDlp: "orpheus-no-such-ytdlp", FFmpeg: os.Args[0]}
-		if _, err := noYtDlp.Open(ctx, search.AudioRef{URL: ref.URL, Stream: leakyURL}); !errors.Is(err, context.Canceled) {
-			t.Errorf("Open err = %v, want context.Canceled", err)
-		}
-	})
-	t.Run("a direct stream's errors hide its URL", func(t *testing.T) {
-		t.Setenv(stubEnv, "directdrop")
-		src, err := s.Open(context.Background(), search.AudioRef{URL: ref.URL, Stream: leakyURL})
-		if err != nil {
-			t.Fatal(err)
-		}
-		t.Cleanup(func() { closeQuickly(t, src) })
-		for err == nil {
-			_, err = src.NextPacket()
-		}
-		if !strings.Contains(err.Error(), "Connection reset") || strings.Contains(err.Error(), "203.0.113.7") {
-			t.Errorf("err = %v, want ffmpeg's error without the URL", err)
 		}
 	})
 	t.Run("missing ffmpeg", func(t *testing.T) {

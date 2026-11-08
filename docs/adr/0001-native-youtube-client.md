@@ -65,3 +65,14 @@ SPEC §9 Latency becomes under 1 s.
 - Stream URLs expire (the `expire` parameter, ~6 h): a mid-stream retry must re-resolve (PLAN 3.1c).
 - If YouTube stops giving plain URLs to every client (reports of SABR-only responses exist), reconsider
   option 4 before option 3.
+
+## Note 2026-11-08 (PLAN 3.12): Orpheus fetches the URL, not ffmpeg
+
+Real use on a PC with IPv6 addresses but no working IPv6 route: playback went from instant to a
+10–20 s start with 2–10 s dropouts. ffmpeg (4.0.2 from PATH) fetched 60 s of audio in 7.5 s where Go
+took 0.2 s, and a plain GET of a direct URL is throttled to ~32 KB/s (~2x real time) while any
+`Range` header, even `bytes=0-`, gets 5–15 MB/s. So `internal/audio` now fetches the direct URL
+with net/http and `Range` requests and pipes the bytes into ffmpeg's stdin (in memory, never to
+disk). A dropped or stalled connection resumes at the byte offset reached, with bounded retries on
+the Clock. ffmpeg no longer touches the network, so its version and network stack stop mattering
+for this path.
