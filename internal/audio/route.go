@@ -32,13 +32,9 @@ type Route struct {
 // Check dials YouTube over tcp6 and tcp4 at once, for at most routeTimeout, and forces IPv4 when
 // only tcp4 connects. When both fail (the network is down) the current mode is kept.
 func (r *Route) Check(ctx context.Context) {
-	clk := r.Clock
-	if clk == nil {
-		clk = clock.Real()
-	}
 	ctx, cancel := context.WithCancel(ctx)
 	defer cancel()
-	t := clk.AfterFunc(routeTimeout, cancel)
+	t := r.clock().AfterFunc(routeTimeout, cancel)
 	defer t.Stop()
 
 	v6, v4 := make(chan bool, 1), make(chan bool, 1)
@@ -54,7 +50,7 @@ func (r *Route) Check(ctx context.Context) {
 	}
 	log := cmp.Or(r.Log, slog.Default())
 	if force {
-		log.Info("IPv6 isn't reaching YouTube on this machine; using IPv4.")
+		log.Info("IPv6 can't reach YouTube from this machine (broken or not set up); using IPv4.")
 	} else {
 		log.Info("IPv6 reaches YouTube again; no longer forcing IPv4.")
 	}
@@ -62,13 +58,16 @@ func (r *Route) Check(ctx context.Context) {
 
 // Loop rechecks every routeInterval until ctx is done. The caller runs the first Check.
 func (r *Route) Loop(ctx context.Context) {
-	clk := r.Clock
-	if clk == nil {
-		clk = clock.Real()
-	}
-	for sleep(ctx, clk, routeInterval) == nil {
+	for sleep(ctx, r.clock(), routeInterval) == nil {
 		r.Check(ctx)
 	}
+}
+
+func (r *Route) clock() clock.Clock {
+	if r.Clock == nil {
+		return clock.Real()
+	}
+	return r.Clock
 }
 
 func (r *Route) reach(ctx context.Context, network string) bool {
