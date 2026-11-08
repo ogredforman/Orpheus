@@ -42,3 +42,11 @@ func TestRedact(t *testing.T) {
 		})
 	}
 }
+
+func TestRedactKeepsUntouchedAny(t *testing.T) {
+	err := errors.New("dial tcp: timeout")
+	a := Redact("MTIz.abc.xyz")(nil, slog.Any("data", err))
+	if a.Value.Kind() != slog.KindAny || a.Value.Any() != err {
+		t.Errorf("got %v (%v), want the original error kept", a.Value, a.Value.Kind())
+	}
+}
