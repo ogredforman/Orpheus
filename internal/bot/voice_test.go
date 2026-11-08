@@ -4,6 +4,10 @@ import (
 	"context"
 	"errors"
 	"fmt"
+	"log/slog"
+	"net/http"
+	"net/http/httptest"
+	"strings"
 	"sync"
 	"testing"
 	"time"
@@ -69,7 +73,7 @@ func (m *fakeManager) CreateConn(snowflake.ID) voice.Conn { return m.conn }
 
 func newVoice(dc *fakeDisgoConn) (*Voice, *clock.Fake) {
 	clk := clock.NewFake(time.Unix(0, 0))
-	return &Voice{Manager: &fakeManager{conn: dc}, Clock: clk, UserID: botID}, clk
+	return &Voice{Manager: &fakeManager{conn: dc}, Clock: clk, UserID: botID, Log: slog.New(slog.DiscardHandler)}, clk
 }
 
 func newVoiceNoClock(dc *fakeDisgoConn) *Voice {
@@ -275,8 +279,9 @@ func TestGatewayClose(t *testing.T) {
 		err     error
 		removed bool
 	}{
-		{"kicked", &websocket.CloseError{Code: 4014}, true},
-		{"session invalid", fmt.Errorf("open: %w", &websocket.CloseError{Code: 4006}), false},
+		{"kicked", realCloseErr(t, 4014), true},
+		{"session invalid", realCloseErr(t, 4006), false},
+		{"wrapped session invalid", fmt.Errorf("open: %w", realCloseErr(t, 4006)), false},
 		{"reconnect gave up", errors.New("dial tcp: i/o timeout"), false},
 	}
 	for _, tt := range tests {
@@ -302,6 +307,29 @@ func TestGatewayClose(t *testing.T) {
 			}
 		})
 	}
+}
+
+// realCloseErr returns the error gorilla's NextReader gives when the server closes with code,
+// which is what disgo's voice gateway hands its close handler.
+func realCloseErr(t *testing.T, code int) error {
+	t.Helper()
+	srv := httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+		c, err := (&websocket.Upgrader{}).Upgrade(w, r, nil)
+		if err != nil {
+			return
+		}
+		defer c.Close()
+		_ = c.WriteMessage(websocket.CloseMessage, websocket.FormatCloseMessage(code, "bye"))
+		_, _, _ = c.NextReader() // wait for the client's close reply
+	}))
+	defer srv.Close()
+	c, _, err := websocket.DefaultDialer.Dial("ws"+strings.TrimPrefix(srv.URL, "http"), nil)
+	if err != nil {
+		t.Fatal(err)
+	}
+	defer c.Close()
+	_, _, err = c.NextReader()
+	return err
 }
 
 // A close for a gateway no connection uses still runs disgo's handler.

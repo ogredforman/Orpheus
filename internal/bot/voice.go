@@ -47,7 +47,7 @@ type Voice struct {
 	Manager voice.Manager
 	Clock   clock.Clock
 	UserID  snowflake.ID // the bot's own user ID
-	Log     *slog.Logger // slog.Default() when nil
+	Log     *slog.Logger
 
 	mu    sync.Mutex
 	conns map[snowflake.ID]*conn
@@ -120,17 +120,14 @@ func (v *Voice) GatewayOption() bot.ConfigOpt {
 func (v *Voice) onGatewayClose(next voice.CloseHandlerFunc) voice.CloseHandlerFunc {
 	return func(g voice.Gateway, err error, reconnect bool) {
 		code := 0
-		if ce := (*websocket.CloseError)(nil); errors.As(err, &ce) {
+		var ce *websocket.CloseError
+		if errors.As(err, &ce) {
 			code = ce.Code
 		}
 		c := v.connFor(g)
 		kicked := code == codeDisconnected
 		if c != nil {
-			log := v.Log
-			if log == nil {
-				log = slog.Default()
-			}
-			log.Warn("Voice gateway closed.", "guild", c.guild, "code", code, "err", err, "rejoin", !kicked)
+			v.Log.Warn("Voice gateway closed.", "guild", c.guild, "code", code, "err", err, "rejoin", !kicked)
 			if !kicked {
 				c.failed.Store(true) // before next: its Close sends the leave OnVoiceStateUpdate would see
 			}
