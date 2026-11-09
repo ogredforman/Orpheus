@@ -35,7 +35,7 @@ Docker has no terminal for the wizard, so you create the bot yourself first
 (see [Setup](#setup), about five minutes).
 
 ```sh
-git clone https://github.com/<owner>/orpheus orpheus && cd orpheus
+git clone https://github.com/ogredforman/Orpheus orpheus && cd orpheus
 echo "DISCORD_TOKEN=<your token>" > orpheus.env
 docker compose up -d
 ```
@@ -99,7 +99,7 @@ it from. Environment variables win. `orpheus.env.example` lists them all with co
 | Setting | Required | What it is | Default |
 |---|---|---|---|
 | `DISCORD_TOKEN` | Yes | Your bot's token from the Developer Portal. | none |
-| `ORPHEUS_LASTFM_KEY` | No | Your own Last.fm API key (see below). | built-in key |
+| `ORPHEUS_LASTFM_KEY` | No | Your Last.fm API key (see below). Recommended. | none |
 | `ORPHEUS_DATA_DIR` | No | Where Orpheus keeps its database. | `data` (Docker: `/data`) |
 | `ORPHEUS_TOOLS_DIR` | No | Where downloaded helper tools go. | `<data dir>/tools` (Docker: `/opt/orpheus/tools`) |
 | `ORPHEUS_LOG_LEVEL` | No | How much to log: `debug`, `info`, `warn`, or `error`. | `info` |
@@ -108,8 +108,10 @@ In `orpheus.env`, write one `KEY=value` per line. Lines starting with `#` are ig
 
 ### Your own Last.fm key
 
-Orpheus ships with a built-in Last.fm key, so you don't need one. If the shared key is busy, or
-you'd rather use your own:
+Orpheus doesn't come with a Last.fm key, so you need your own. Last.fm's listener counts are how
+Orpheus tells the hit you meant from an obscure song with the same name. Without a key the bot
+still works, but it ranks songs on Deezer alone and picks the wrong one more often. A key is
+free and takes a minute:
 
 1. Sign in (or sign up) at <https://www.last.fm>.
 2. Go to <https://www.last.fm/api/account/create>, fill in an application name (for example
@@ -117,7 +119,7 @@ you'd rather use your own:
 3. Copy the **API key** (not the shared secret) into `orpheus.env` as `ORPHEUS_LASTFM_KEY=<key>`,
    or paste it when the wizard asks.
 
-If Last.fm is unreachable, searches still work; they just rank by Deezer alone.
+If the key is missing or Last.fm is unreachable, searches still work; they just rank by Deezer alone.
 
 ## Building from source
 
