@@ -56,6 +56,7 @@ func componentVoice(id string) voiceNeed {
 	case strings.HasPrefix(id, npPrefix), strings.HasPrefix(id, altPrefix), strings.HasPrefix(id, altPickPrefix):
 		return voiceSame
 	}
+	// A new button or menu prefix lands here silently: add it above and to TestVoiceCheck's comps.
 	return voiceNone
 }
 

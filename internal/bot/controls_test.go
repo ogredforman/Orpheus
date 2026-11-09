@@ -26,7 +26,7 @@ func TestVoiceCheck(t *testing.T) {
 		{"queue", "remove", voiceSame},
 		{"history", "", voiceNone},
 		{"settings", "timeouts", voiceNone},
-		{"settings", "allow", voiceNone},
+		{"settings", "permissions", voiceNone},
 	}
 	listed := map[string]bool{}
 	for _, c := range cmds {
