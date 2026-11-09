@@ -66,7 +66,8 @@ func (w *Wizard) Run(ctx context.Context) (token, lastFMKey string, err error) {
 	w.say(fmt.Sprintf("That token works: your bot is called %s.", botName))
 
 	lastFMKey, err = w.ask("\nOptional: paste a Last.fm API key, or just press Enter to skip.\n" +
-		"Orpheus already has a built-in key; your own only helps if the built-in one is busy.")
+		"Last.fm tells Orpheus which songs are popular, so it finds the one you meant more often.\n" +
+		"Without a key it still works. A free key takes a minute: https://www.last.fm/api/account/create")
 	if err != nil {
 		return "", "", err
 	}

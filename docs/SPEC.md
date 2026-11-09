@@ -136,7 +136,7 @@ Guild 1─* PermissionRule
 1. Explain what the wizard does. Offer to open the Discord Developer Portal in the browser, and print the URL either way.
 2. Walk through the steps one at a time, waiting for Enter between them: create the application, open Bot, reset/copy the token, and enable the Message Content intent (explained as optional, needed only for prefix commands).
 3. Prompt for the token with masked input, then validate it against the Discord API. On failure, explain the likely cause and re-prompt.
-4. Optionally prompt for a Last.fm key (Enter skips and keeps the built-in key).
+4. Optionally prompt for a Last.fm key, explaining that search ranks on Deezer alone without one (Enter skips).
 5. Write `orpheus.env` with restrictive permissions. Print and offer to open the invite URL, pre-built with the bot's application id, the `bot` and `applications.commands` scopes, and the required permissions (View Channel, Send Messages, Embed Links, Connect, Speak).
 6. Continue into normal startup.
 
@@ -177,7 +177,7 @@ Guild 1─* PermissionRule
 - [M] Config from env vars and `orpheus.env` (7.5 step 1).
 - [M] Setup wizard (7.6).
 - [M] Automatic download and checksum verification of yt-dlp, ffmpeg, and Deno, preferring PATH; yt-dlp auto-update.
-- [M] Built-in maintainer Last.fm key, overridable with `ORPHEUS_LASTFM_KEY`.
+- [M] Last.fm key supplied by the user via `ORPHEUS_LASTFM_KEY` (no built-in key ships); without one, search ranks on Deezer alone.
 - [M] Dockerfile and docker-compose example with ffmpeg, yt-dlp, and Deno bundled, and a `/data` volume.
 - [M] Build script producing Windows, Linux, and macOS binaries for amd64 and arm64 locally.
 - [M] README: quick start (exe and Docker), Developer Portal walkthrough with screenshots for Docker users, and getting your own Last.fm key.
@@ -363,7 +363,7 @@ type ToolInstaller interface {
 
 - Resolved 2026-11-01: dave-go (v0.5.1) works with disgo (v0.19.6). The voice spike (PLAN 0.2) completed the DAVE MLS handshake and played audible audio in a real channel, so no cgo fallback is needed. Still to watch: whether Discord keeps accepting it as DAVE evolves; godave behind a build tag remains the fallback.
 - What are Deezer's API terms and rate limits (reportedly around 50 requests per 5 s per IP)? Blocks relying on Deezer as the only catalog and sizing the cache. Assumption: allowed for non-commercial use, with caching keeping usage low. Cache (PLAN 2.6): Deezer searches/tracks and Last.fm counts kept 24 h, at most 10,000 entries per cache.
-- Is shipping a public Last.fm key in open-source code within Last.fm's terms? Blocks the built-in default key. Assumption: allowed. Fallback: require a user key, with search degrading to Deezer-only without one.
+- ~~Is shipping a public Last.fm key in open-source code within Last.fm's terms?~~ Resolved: no built-in key ships. Each host supplies their own, and search degrades to Deezer-only without one.
 - Resolved 2026-11-02 (PLAN 2.7): weights tuned on recorded fixtures for the 45-query golden set, 96% first-pick accuracy (baseline 0.95). Text 1.0 (80% query words matched, 20% song-name words matched), Deezer rank 0.25 (linear to 1,000,000), Last.fm listeners 0.25 (relative to the search's most-listened candidate), variant penalty 0.5, confidence threshold 0.6 of the maximum score, runner-up margin 5%. Raising the listeners weight to 0.4 or 0.6 changed nothing. The owner approved dropping five golden entries: "aint no mountain high enough" (two original recordings, Marvin Gaye expected but Diana Ross has ~10× the listeners), "bésame mucho" (dozens of well-known versions), "yoru ni kakeru yoasobi" (romaji query, Deezer title only in Japanese), "levitating remix dababy" (the expected "(feat. DaBaby)" title has no "remix" word), and "midnight city m83 remix" (the query names no particular remix). The Nirvana unplugged entry now expects Deezer's title "About A Girl (Live)" from *MTV Unplugged In New York*. If Last.fm is slower than its timeout, listeners are left out of that search entirely, since relative counts from a partial set could favor a cover. Known misses, both shown as choices: Adele's "Someone Like You" (Deezer's search and Adele's top 100 both lack the original) and Daft Punk's "Alive 2007" for a "live" query (the album pun has no "live" word).
 - Resolved 2026-11-05 (PLAN 3.4): Last.fm `track.getInfo` is asked for the exact Deezer artist name first, and with autocorrect only when that finds nothing. Autocorrect moved "Jason Derulo" to the near-empty "Jason Derülo" page (11k instead of 533k listeners), so bare titles like "trumpets" picked a less-known song. Golden set now 50 queries (five bare titles added), 48/50 on a full re-record; the same two known misses.
 - Resolved 2026-11-01 (PLAN 2.3): ffmpeg comes from BtbN FFmpeg-Builds (`ffmpeg-master-latest-*-gpl`, verified against its `checksums.sha256`) on Windows and Linux; Linux builds are `.tar.xz`, read with the pure-Go `github.com/ulikunitz/xz`. macOS has no static source with checksums, so the installer asks the user to `brew install ffmpeg`. yt-dlp and Deno come from their GitHub latest releases (`SHA2-256SUMS`, `<asset>.sha256sum`).

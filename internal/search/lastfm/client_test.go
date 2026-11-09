@@ -120,19 +120,13 @@ func TestListenersQuery(t *testing.T) {
 	}
 }
 
-func TestListenersBuiltinKey(t *testing.T) {
+func TestListenersNoKey(t *testing.T) {
 	c, queries := newServer(t)
 	c.Key = ""
 	n, err := c.Listeners(context.Background(), "Daft Punk", "Harder, Better, Faster, Stronger")
-	if builtinKey == "" {
-		// No built-in key yet: no request, 0 listeners, no error.
-		if err != nil || n != 0 || len(*queries) != 0 {
-			t.Fatalf("got %d, %v, %d requests; want 0, nil, none", n, err, len(*queries))
-		}
-		return
-	}
-	if err != nil || (*queries)[0].Get("api_key") != builtinKey {
-		t.Fatalf("err = %v, api_key = %q", err, (*queries)[0].Get("api_key"))
+	// No key: no request, 0 listeners, no error.
+	if err != nil || n != 0 || len(*queries) != 0 {
+		t.Fatalf("got %d, %v, %d requests; want 0, nil, none", n, err, len(*queries))
 	}
 }
 

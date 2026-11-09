@@ -21,16 +21,12 @@ const (
 	codeNotFound   = 6        // Last.fm "invalid parameters", returned for an unknown track
 )
 
-// builtinKey is the maintainer key used when ORPHEUS_LASTFM_KEY is unset (SPEC §8 Setup [M]).
-// shortcut: empty, so without a user key Listeners returns 0 and search runs on Deezer alone; set it once a maintainer key exists.
-const builtinKey = ""
-
 // Client is the real search.Popularity on Last.fm track.getInfo and track.search.
 // The zero value is ready to use; timeouts come from the caller's context.
 type Client struct {
 	HTTP    *http.Client // nil means http.DefaultClient
 	BaseURL string       // empty means https://ws.audioscrobbler.com/2.0/; tests point it at httptest
-	Key     string       // ORPHEUS_LASTFM_KEY; empty means the built-in key
+	Key     string       // ORPHEUS_LASTFM_KEY; empty means no Last.fm: Listeners returns 0 and search ranks on Deezer alone
 }
 
 var _ search.Popularity = (*Client)(nil)
@@ -75,9 +71,6 @@ func (c *Client) TrackArtists(ctx context.Context, query string, limit int) ([]s
 func (c *Client) call(ctx context.Context, v url.Values, out any) (ok bool, err error) {
 	method := v.Get("method")
 	key := c.Key
-	if key == "" {
-		key = builtinKey
-	}
 	if key == "" {
 		return false, nil
 	}

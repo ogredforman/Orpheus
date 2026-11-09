@@ -30,7 +30,7 @@ func (s Secret) Reveal() string { return string(s) }
 // Config holds process-wide settings (SPEC §6.1).
 type Config struct {
 	Token     Secret // DISCORD_TOKEN; the only required setting
-	LastFMKey Secret // ORPHEUS_LASTFM_KEY; empty means use the built-in key
+	LastFMKey Secret // ORPHEUS_LASTFM_KEY; empty means no Last.fm (search ranks on Deezer alone)
 	DataDir   string // ORPHEUS_DATA_DIR, default "data"
 	ToolsDir  string // ORPHEUS_TOOLS_DIR, default "<DataDir>/tools"
 	LogLevel  slog.Level
