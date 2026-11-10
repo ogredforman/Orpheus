@@ -107,6 +107,9 @@ func (v *Voice) OnVoiceStateUpdate(e *events.GuildVoiceStateUpdate) {
 // codeDisconnected is the voice gateway close code for being kicked or the channel being deleted.
 const codeDisconnected = 4014
 
+// closeTimeout bounds closing a disgo voice conn whose gateway failed.
+const closeTimeout = 5 * time.Second
+
 // GatewayOption hooks v into disgo's voice gateway closes; pass it to disgo.New.
 func (v *Voice) GatewayOption() bot.ConfigOpt {
 	create := func(s godave.Session, h voice.EventHandlerFunc, closed voice.CloseHandlerFunc, opts ...voice.GatewayConfigOpt) voice.Gateway {
@@ -117,9 +120,11 @@ func (v *Voice) GatewayOption() bot.ConfigOpt {
 
 // onGatewayClose wraps disgo's handler for a voice gateway that closed for good (a fatal close
 // code, or reconnect tries ran out). Only 4014 means someone removed the bot; anything else is
-// reported as a voice failure so the worker rejoins.
+// reported as a voice failure so the worker rejoins. For those, disgo's handler (since v0.20.0)
+// would reopen a fresh session itself, blocking up to 30 s and racing the worker's rejoin, so
+// the conn is just closed instead, as disgo did before: the worker owns rejoining.
 func (v *Voice) onGatewayClose(next voice.CloseHandlerFunc) voice.CloseHandlerFunc {
-	return func(g voice.Gateway, err error, reconnect bool) {
+	return func(g voice.Gateway, err error) {
 		code := 0
 		var ce *websocket.CloseError
 		if errors.As(err, &ce) {
@@ -133,7 +138,13 @@ func (v *Voice) onGatewayClose(next voice.CloseHandlerFunc) voice.CloseHandlerFu
 				c.failed.Store(true) // before next: its Close sends the leave OnVoiceStateUpdate would see
 			}
 		}
-		next(g, err, reconnect)
+		if c == nil || kicked {
+			next(g, err)
+		} else {
+			ctx, cancel := deadline(context.Background(), v.Clock, closeTimeout)
+			c.dc.Close(ctx)
+			cancel()
+		}
 		if c == nil {
 			return
 		}

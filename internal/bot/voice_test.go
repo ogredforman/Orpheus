@@ -288,16 +288,25 @@ func TestGatewayClose(t *testing.T) {
 	for _, tt := range tests {
 		t.Run(tt.name, func(t *testing.T) {
 			gw := &fakeGateway{}
-			v := newVoiceNoClock(&fakeDisgoConn{gw: gw})
+			dc := &fakeDisgoConn{gw: gw}
+			v := newVoiceNoClock(dc)
 			c := join(t, v)
 			stateUpdate(v, botID, &ch)
 			var nextRan bool
-			v.onGatewayClose(func(g voice.Gateway, err error, _ bool) {
+			v.onGatewayClose(func(g voice.Gateway, err error) {
 				nextRan = g == gw && err == tt.err
 				stateUpdate(v, botID, nil) // disgo's Close leaves the channel
-			})(gw, tt.err, false)
-			if !nextRan {
-				t.Error("disgo's close handler not called with the gateway and error")
+			})(gw, tt.err)
+			// Only a kick goes to disgo's handler; otherwise its fresh-session reopen would race
+			// the worker's rejoin, so the conn is closed directly.
+			if nextRan != tt.removed {
+				t.Errorf("disgo's close handler ran = %v, want %v", nextRan, tt.removed)
+			}
+			dc.mu.Lock()
+			closes := dc.closes
+			dc.mu.Unlock()
+			if !tt.removed && closes != 1 {
+				t.Errorf("disgo conn closed %d times, want 1", closes)
 			}
 			err := <-c.Disconnected()
 			if got := errors.Is(err, player.ErrDisconnected); got != tt.removed {
@@ -341,7 +350,7 @@ func TestGatewayCloseUnknown(t *testing.T) {
 	v := newVoiceNoClock(&fakeDisgoConn{gw: &fakeGateway{}})
 	join(t, v)
 	var ran bool
-	v.onGatewayClose(func(voice.Gateway, error, bool) { ran = true })(&fakeGateway{}, errors.New("x"), false)
+	v.onGatewayClose(func(voice.Gateway, error) { ran = true })(&fakeGateway{}, errors.New("x"))
 	if !ran {
 		t.Error("next not called")
 	}
