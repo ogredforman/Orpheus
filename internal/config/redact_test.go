@@ -6,6 +6,7 @@ import (
 	"log/slog"
 	"strings"
 	"testing"
+	"unicode/utf8"
 )
 
 func TestRedact(t *testing.T) {
@@ -48,5 +49,32 @@ func TestRedactKeepsUntouchedAny(t *testing.T) {
 	a := Redact("MTIz.abc.xyz")(nil, slog.Any("data", err))
 	if a.Value.Kind() != slog.KindAny || a.Value.Any() != err {
 		t.Errorf("got %v (%v), want the original error kept", a.Value, a.Value.Kind())
+	}
+}
+
+func TestRedactCapsLength(t *testing.T) {
+	const token = "MTIz.abc.xyz"
+	long := strings.Repeat("é", maxAttr) // 2 bytes a rune, so the cut lands mid-rune
+	tests := []struct {
+		name  string
+		value any
+	}{
+		{"string", long},
+		{"error", errors.New(long)},
+		{"token past the cut", strings.Repeat("a", maxAttr) + token},
+	}
+	for _, tt := range tests {
+		t.Run(tt.name, func(t *testing.T) {
+			got := Redact(token)(nil, slog.Any("data", tt.value)).Value.String()
+			if len(got) > maxAttr+40 || !strings.Contains(got, " bytes cut)") {
+				t.Errorf("not capped: %d bytes, ends %q", len(got), got[max(0, len(got)-30):])
+			}
+			if !utf8.ValidString(got) || strings.Contains(got, "MTIz") {
+				t.Errorf("bad cut or secret left: ...%q", got[max(0, len(got)-30):])
+			}
+		})
+	}
+	if got := Redact(token)(nil, slog.String("data", "short")).Value.String(); got != "short" {
+		t.Errorf("short value changed: %q", got)
 	}
 }

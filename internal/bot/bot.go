@@ -47,9 +47,14 @@ func Run(ctx context.Context, token string, d Deps) error {
 	d.Log = cmp.Or(d.Log, slog.Default())
 
 	v := &Voice{} // filled in once the client exists; no voice events arrive before OpenGateway
+	gwLog := newLastErr(d.Log.Handler())
 	client, err := disgo.New(token,
 		bot.WithLogger(d.Log),
-		bot.WithGatewayConfigOpts(gateway.WithIntents(gateway.IntentGuilds, gateway.IntentGuildVoiceStates, gateway.IntentGuildMessages)),
+		bot.WithGatewayConfigOpts(
+			gateway.WithIntents(gateway.IntentGuilds, gateway.IntentGuildVoiceStates, gateway.IntentGuildMessages),
+			gateway.WithLogger(slog.New(gwLog)),
+			gateway.WithIdentifyRateLimiter(&stormGuard{clock: d.Clock, log: d.Log, done: ctx.Done(), errs: gwLog}),
+		),
 		bot.WithCacheConfigOpts(cache.WithCaches(cache.FlagGuilds, cache.FlagChannels, cache.FlagVoiceStates, cache.FlagMembers)),
 		DaveOption(),
 		v.GatewayOption(),

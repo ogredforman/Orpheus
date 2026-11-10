@@ -5,6 +5,7 @@ import (
 	"log/slog"
 	"regexp"
 	"strings"
+	"unicode/utf8"
 )
 
 // secretField matches a JSON "token" or "secret_key" field and its value, as in the gateway
@@ -30,9 +31,27 @@ func Redact(token Secret) func(groups []string, a slog.Attr) slog.Attr {
 		if t != "" {
 			r = strings.ReplaceAll(r, t, redacted)
 		}
+		r = capLen(r)
 		if r != s {
 			a.Value = slog.StringValue(r)
 		}
 		return a
 	}
+}
+
+// maxAttr caps one logged value, so a huge payload in an error (disgo puts whole GUILD_CREATE
+// events in some) can't fill the disk (PLAN 3.19).
+const maxAttr = 2048
+
+// capLen cuts s to maxAttr bytes on a rune boundary, saying how much was cut. It runs after
+// redaction, so a cut can't leave part of a secret behind.
+func capLen(s string) string {
+	if len(s) <= maxAttr {
+		return s
+	}
+	n := maxAttr
+	for n > 0 && !utf8.RuneStart(s[n]) {
+		n--
+	}
+	return fmt.Sprintf("%s…(%d bytes cut)", s[:n], len(s)-n)
 }
