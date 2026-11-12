@@ -19,6 +19,8 @@ replaced by `-`. It does no Unicode normalization, so write accented queries in 
 
 A missing file means "no results" (Last.fm: 0 listeners), except `Resolve` and `Track`, which return a not-found error.
 
+Golden queries marked `"audio": true` also get `ytdlp/songs|videos/<key(artist + " " + title)>.jsonl` from that golden `-record` run: live InnerTube results (top 5 per search) written in the yt-dlp shape above.
+
 ## Hand-written (PLAN 1.1)
 
 These fixtures were written by hand, not recorded, and the URLs are made up. The Deezer and Last.fm Daft Punk files were replaced by recorded ones in PLAN 2.7. The yt-dlp ones stay because the pipeline tests play this made-up audio (golden recording covers the catalog only).

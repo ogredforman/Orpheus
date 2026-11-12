@@ -55,6 +55,7 @@
     {"query": "trumpets", "artist": "Jason Derulo", "title": "Trumpets", "kind": "bare"},
     {"query": "ninja", "artist": "Young Thug", "title": "Ninja", "kind": "bare"},
     {"query": "open arms", "artist": "Journey", "title": "Open Arms", "kind": "bare"},
-    {"query": "bonfire", "artist": "Childish Gambino", "title": "Bonfire", "kind": "bare"}
+    {"query": "bonfire", "artist": "Childish Gambino", "title": "Bonfire", "kind": "bare"},
+    {"query": "apologize onerepublic", "artist": "OneRepublic", "title": "Apologize", "kind": "hit", "audio": true}
   ]
 }

@@ -90,7 +90,7 @@ Guild 1─* PermissionRule
 6. Compute the total score: weighted text score + linear Deezer rank + Last.fm listeners relative to this search's most-listened candidate − variant penalty (variant in candidate but not in query, or asked for in the query but missing from the candidate). An original has 10–100× a cover's listeners, which a fixed log scale flattened. Weights live in one place and are tuned against the golden set.
 7. If the best total is below the confidence threshold, or within a small margin of the runner-up with a different song, return a non-confident SearchResult (the caller shows choices).
 8. Find audio for the chosen CatalogTrack:
-   1. Search YouTube Music "Songs" for "artist title". Only the top result is checked: each one costs about 2 s of yt-dlp extraction (§9 Latency).
+   1. Search YouTube Music "Songs" for "artist title". The top 5 results are checked (the right song can sit below a "feat." version): InnerTube returns them in one request, and only the yt-dlp fallback pays about 2 s of extraction per result (§9 Latency). The duration tolerance stays 3 s.
    2. Pick the first result with duration within ±3 s and a title/artist match.
    3. If none matches, search regular YouTube with the same query, apply the same duration and match checks, and apply the variant penalty to video titles.
    4. If still none, try the next candidate (up to 3), then fail with "couldn't find audio".

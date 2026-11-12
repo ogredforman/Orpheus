@@ -1,0 +1,95 @@
+{
+  "data": [
+    {
+      "id": 145443520,
+      "title": "Alone (Like Instrumental Mix)",
+      "duration": 163,
+      "rank": 83999,
+      "artist": {
+        "name": "Kar Play"
+      },
+      "album": {
+        "title": "Alone (Special Instrumental Versions Tribute to Alan Walker)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/718be998b146864084a71d225a0d6875/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 140708251,
+      "title": "Black Beatles (Like Instrumental Mix)",
+      "duration": 292,
+      "rank": 49939,
+      "artist": {
+        "name": "Kar Play"
+      },
+      "album": {
+        "title": "Black Beatles (Special Instrumental Versions Tribute to Rae Sremmurd Ft. Gucci Mane)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/31d65319573c144c09739c784edd8b1b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 116667134,
+      "title": "Adventure of a Lifetime (Radio Instrumental Mix)",
+      "duration": 262,
+      "rank": 38737,
+      "artist": {
+        "name": "Kar Play"
+      },
+      "album": {
+        "title": "Adventure of a Lifetime (Special Instrumental Versions: Tribute to Coldplay)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e822a26d451a0b8eb9226dbb9ad7870b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 82374836,
+      "title": "Prayer in C (Like Mix Instrumental)",
+      "duration": 189,
+      "rank": 73656,
+      "artist": {
+        "name": "Kar Play"
+      },
+      "album": {
+        "title": "Prayer In C: Tribute to Lilly Wood \u0026 The Prick and Robin Schulz (Instrumental Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/dc5703325aa64e601dc3187669b1ac54/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 89823431,
+      "title": "Titanium (Karaoke Mix) (Originally Performed By David Guetta, Sia)",
+      "duration": 236,
+      "rank": 37071,
+      "artist": {
+        "name": "Kar Play"
+      },
+      "album": {
+        "title": "Titanium: Tribute to David Guetta, Sia (Karaoke Versions)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/be34d7d43f700583048ed5d3f528d575/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 129604594,
+      "title": "Lost on You (Like Instrumental Mix)",
+      "duration": 269,
+      "rank": 35946,
+      "artist": {
+        "name": "Kar Play"
+      },
+      "album": {
+        "title": "Lost on You (Special Instrumental Versions Tribute to Lp)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4a170e2c8e5144fbf7b945fb06cf7813/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1726233257,
+      "title": "I Drink Wine (Edit Instrumental Mix)",
+      "duration": 379,
+      "rank": 17907,
+      "artist": {
+        "name": "Kar Play"
+      },
+      "album": {
+        "title": "I Drink Wine (Special Instrumental Versions)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/1492069c0ef27bbce047460141dc160e/250x250-000000-80-0-0.jpg"
+      }
+    }
+  ]
+}

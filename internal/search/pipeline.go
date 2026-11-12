@@ -30,9 +30,10 @@ const (
 	catalogLimit      = 25                      // Deezer results per search (SPEC §7.1 step 3)
 	popularityLimit   = 10                      // Last.fm lookups per search, best text scores first (step 5)
 	popularityTimeout = 1500 * time.Millisecond // Last.fm is skipped for lookups slower than this
-	// shortcut: each YouTube Music song result costs ~2 s of extraction, so only the top one is
-	// checked; stream yt-dlp output and stop at the first match if wrong-version top results show up.
-	songsLimit     = 1               // YouTube Music "Songs" results checked (step 8.1)
+	// shortcut: InnerTube returns all songs in one request, but the yt-dlp fallback extracts each
+	// (~2 s apiece, ~10 s for 5) when InnerTube fails; stream yt-dlp output and stop at the first
+	// match if that slow path matters in real use.
+	songsLimit     = 5               // YouTube Music "Songs" results checked (step 8.1); the right one can be #4 (PLAN 3.21)
 	videosLimit    = 5               // regular YouTube results checked (step 8.3)
 	audioTries     = 3               // candidates tried for audio before giving up (step 8.4)
 	fallbackLimit  = 10              // YouTube results offered on a catalog miss (step 10)
