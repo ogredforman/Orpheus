@@ -1,0 +1,160 @@
+{
+  "data": [
+    {
+      "id": 1198730822,
+      "title": "Seven Nation Army",
+      "duration": 156,
+      "rank": 431567,
+      "artist": {
+        "name": "DJ Fluke"
+      },
+      "album": {
+        "title": "Seven Nation Army",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/86cca6bd7c7a297b84aa73134283a289/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4317315522,
+      "title": "Back Up",
+      "duration": 138,
+      "rank": 26424,
+      "artist": {
+        "name": "DJ Fluke"
+      },
+      "album": {
+        "title": "Back Up",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/83f535fffc4fc67b2312e062be42d780/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2332863995,
+      "title": "Sweet Dreams",
+      "duration": 213,
+      "rank": 118032,
+      "artist": {
+        "name": "DJ Fluke"
+      },
+      "album": {
+        "title": "Sweet Dreams",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/fd18adf84318e9b7f43d7426d2f6efdd/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1261272392,
+      "title": "Give it Back",
+      "duration": 158,
+      "rank": 23188,
+      "artist": {
+        "name": "DJ Fluke"
+      },
+      "album": {
+        "title": "Give it Back",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c964f8d73cc8db64b7c2befe52564dfe/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1154191042,
+      "title": "Otherside",
+      "duration": 160,
+      "rank": 113695,
+      "artist": {
+        "name": "DJ Fluke"
+      },
+      "album": {
+        "title": "Otherside",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3985e81969cf90741496ec9a666ff596/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3488346761,
+      "title": "Mr Brightside",
+      "duration": 173,
+      "rank": 19579,
+      "artist": {
+        "name": "DJ Fluke"
+      },
+      "album": {
+        "title": "Mr Brightside",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/35f6ba995e499902f2900685cd2abe0c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2270845167,
+      "title": "Yeah 3x",
+      "duration": 234,
+      "rank": 121611,
+      "artist": {
+        "name": "DJ Fluke"
+      },
+      "album": {
+        "title": "Yeah 3x",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8ad00e0a375d0e6b2d939b02e9b6bd30/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1499900522,
+      "title": "Paint the Sky",
+      "duration": 178,
+      "rank": 54130,
+      "artist": {
+        "name": "DJ Fluke"
+      },
+      "album": {
+        "title": "Paint the Sky",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/da375a9c6afcd18707aded4462f0a436/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1365762652,
+      "title": "In the End",
+      "duration": 169,
+      "rank": 114580,
+      "artist": {
+        "name": "DJ Fluke"
+      },
+      "album": {
+        "title": "In the End",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8588c1cf95d7b8004bf5e40e53be2adb/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3558733731,
+      "title": "Tomorrow isn't Promised (Tazi Remix)",
+      "duration": 158,
+      "rank": 39909,
+      "artist": {
+        "name": "Tazi"
+      },
+      "album": {
+        "title": "Tomorrow isn't Promised (Tazi Remix)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e96faef38386ee62d4b74a78cb8d778a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3759796242,
+      "title": "Plain Jane",
+      "duration": 199,
+      "rank": 33646,
+      "artist": {
+        "name": "DJ Fluke"
+      },
+      "album": {
+        "title": "Plain Jane",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a1c9878cc72e2ef4fe10108987d9659b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2239118697,
+      "title": "Bad Things (feat. PENELOPE)",
+      "duration": 162,
+      "rank": 139361,
+      "artist": {
+        "name": "Coopex"
+      },
+      "album": {
+        "title": "Bad Things (feat. PENELOPE)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6d61d97dd459bfb02c332232b91f7ab3/250x250-000000-80-0-0.jpg"
+      }
+    }
+  ]
+}

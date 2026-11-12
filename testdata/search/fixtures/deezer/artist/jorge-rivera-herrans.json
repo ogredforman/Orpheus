@@ -1,0 +1,511 @@
+{
+  "data": [
+    {
+      "id": 2867112752,
+      "title": "Just a Man",
+      "duration": 149,
+      "rank": 621010,
+      "artist": {
+        "name": "Jorge Rivera-Herrans"
+      },
+      "album": {
+        "title": "EPIC: The Troy Saga (Official Concept Album)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f9d4f213aae207ccaacda3a9b7bb1898/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2588418322,
+      "title": "Ruthlessness",
+      "duration": 263,
+      "rank": 591558,
+      "artist": {
+        "name": "Jorge Rivera-Herrans"
+      },
+      "album": {
+        "title": "EPIC: The Ocean Saga (Official Concept Album)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f690d7916879a68118cc079fbc9b6a2d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3147748551,
+      "title": "The Challenge",
+      "duration": 201,
+      "rank": 594307,
+      "artist": {
+        "name": "Jorge Rivera-Herrans"
+      },
+      "album": {
+        "title": "EPIC: The Ithaca Saga (Official Concept Album)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ca99957ce81d4768ad0c24e6bce734c5/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3147748591,
+      "title": "Would You Fall in Love with Me Again",
+      "duration": 345,
+      "rank": 635712,
+      "artist": {
+        "name": "Jorge Rivera-Herrans"
+      },
+      "album": {
+        "title": "EPIC: The Ithaca Saga (Official Concept Album)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ca99957ce81d4768ad0c24e6bce734c5/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2751833181,
+      "title": "Monster",
+      "duration": 219,
+      "rank": 580105,
+      "artist": {
+        "name": "Jorge Rivera-Herrans"
+      },
+      "album": {
+        "title": "EPIC: The Underworld Saga (Official Concept Album)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8a72da9b477eab6b150342da870365a6/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2867112772,
+      "title": "Open Arms",
+      "duration": 199,
+      "rank": 586649,
+      "artist": {
+        "name": "Jorge Rivera-Herrans"
+      },
+      "album": {
+        "title": "EPIC: The Troy Saga (Official Concept Album)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f9d4f213aae207ccaacda3a9b7bb1898/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2867112742,
+      "title": "The Horse and the Infant",
+      "duration": 234,
+      "rank": 598892,
+      "artist": {
+        "name": "Jorge Rivera-Herrans"
+      },
+      "album": {
+        "title": "EPIC: The Troy Saga (Official Concept Album)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f9d4f213aae207ccaacda3a9b7bb1898/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2862161662,
+      "title": "Thunder Bringer",
+      "duration": 249,
+      "rank": 543945,
+      "artist": {
+        "name": "Jorge Rivera-Herrans"
+      },
+      "album": {
+        "title": "EPIC: The Thunder Saga (Official Concept Album)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f5cab4dbefa1e8f9f9aa0199cbee4891/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2867112782,
+      "title": "Warrior of the Mind",
+      "duration": 208,
+      "rank": 632462,
+      "artist": {
+        "name": "Jorge Rivera-Herrans"
+      },
+      "album": {
+        "title": "EPIC: The Troy Saga (Official Concept Album)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f9d4f213aae207ccaacda3a9b7bb1898/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2649030912,
+      "title": "There Are Other Ways",
+      "duration": 207,
+      "rank": 562887,
+      "artist": {
+        "name": "Jorge Rivera-Herrans"
+      },
+      "album": {
+        "title": "EPIC: The Circe Saga (Official Concept Album)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/395e3d1532db0ee067ed6df3646074c8/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2751833171,
+      "title": "No Longer You",
+      "duration": 168,
+      "rank": 623584,
+      "artist": {
+        "name": "Jorge Rivera-Herrans"
+      },
+      "album": {
+        "title": "EPIC: The Underworld Saga (Official Concept Album)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8a72da9b477eab6b150342da870365a6/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2649030892,
+      "title": "Wouldn't You Like",
+      "duration": 174,
+      "rank": 621915,
+      "artist": {
+        "name": "Jorge Rivera-Herrans"
+      },
+      "album": {
+        "title": "EPIC: The Circe Saga (Official Concept Album)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/395e3d1532db0ee067ed6df3646074c8/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2867112762,
+      "title": "Full Speed Ahead",
+      "duration": 179,
+      "rank": 555595,
+      "artist": {
+        "name": "Jorge Rivera-Herrans"
+      },
+      "album": {
+        "title": "EPIC: The Troy Saga (Official Concept Album)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f9d4f213aae207ccaacda3a9b7bb1898/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2588418312,
+      "title": "Keep Your Friends Close",
+      "duration": 248,
+      "rank": 562327,
+      "artist": {
+        "name": "Jorge Rivera-Herrans"
+      },
+      "album": {
+        "title": "EPIC: The Ocean Saga (Official Concept Album)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f690d7916879a68118cc079fbc9b6a2d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2956540321,
+      "title": "God Games",
+      "duration": 319,
+      "rank": 574613,
+      "artist": {
+        "name": "Jorge Rivera-Herrans"
+      },
+      "album": {
+        "title": "EPIC: The Wisdom Saga (Official Concept Album)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7874f69640928cefd38aeae8757e313f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3147748571,
+      "title": "Odysseus",
+      "duration": 332,
+      "rank": 553177,
+      "artist": {
+        "name": "Jorge Rivera-Herrans"
+      },
+      "album": {
+        "title": "EPIC: The Ithaca Saga (Official Concept Album)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ca99957ce81d4768ad0c24e6bce734c5/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2868696252,
+      "title": "Survive",
+      "duration": 194,
+      "rank": 567526,
+      "artist": {
+        "name": "Jorge Rivera-Herrans"
+      },
+      "album": {
+        "title": "EPIC: The Cyclops Saga (Official Concept Album)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f0b0b24debedede39cc3a622054bff6d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2588418302,
+      "title": "Luck Runs Out",
+      "duration": 181,
+      "rank": 565073,
+      "artist": {
+        "name": "Jorge Rivera-Herrans"
+      },
+      "album": {
+        "title": "EPIC: The Ocean Saga (Official Concept Album)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f690d7916879a68118cc079fbc9b6a2d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2588418292,
+      "title": "Storm",
+      "duration": 163,
+      "rank": 556831,
+      "artist": {
+        "name": "Jorge Rivera-Herrans"
+      },
+      "album": {
+        "title": "EPIC: The Ocean Saga (Official Concept Album)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f690d7916879a68118cc079fbc9b6a2d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2868696272,
+      "title": "My Goodbye",
+      "duration": 197,
+      "rank": 553600,
+      "artist": {
+        "name": "Jorge Rivera-Herrans"
+      },
+      "album": {
+        "title": "EPIC: The Cyclops Saga (Official Concept Album)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f0b0b24debedede39cc3a622054bff6d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2649030882,
+      "title": "Puppeteer",
+      "duration": 249,
+      "rank": 553226,
+      "artist": {
+        "name": "Jorge Rivera-Herrans"
+      },
+      "album": {
+        "title": "EPIC: The Circe Saga (Official Concept Album)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/395e3d1532db0ee067ed6df3646074c8/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2956540311,
+      "title": "Love in Paradise",
+      "duration": 250,
+      "rank": 587823,
+      "artist": {
+        "name": "Jorge Rivera-Herrans"
+      },
+      "album": {
+        "title": "EPIC: The Wisdom Saga (Official Concept Album)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7874f69640928cefd38aeae8757e313f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2862161642,
+      "title": "Scylla",
+      "duration": 174,
+      "rank": 590354,
+      "artist": {
+        "name": "Jorge Rivera-Herrans"
+      },
+      "album": {
+        "title": "EPIC: The Thunder Saga (Official Concept Album)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f5cab4dbefa1e8f9f9aa0199cbee4891/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2751833161,
+      "title": "The Underworld",
+      "duration": 257,
+      "rank": 572487,
+      "artist": {
+        "name": "Jorge Rivera-Herrans"
+      },
+      "album": {
+        "title": "EPIC: The Underworld Saga (Official Concept Album)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8a72da9b477eab6b150342da870365a6/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2649030902,
+      "title": "Done For",
+      "duration": 147,
+      "rank": 596370,
+      "artist": {
+        "name": "Jorge Rivera-Herrans"
+      },
+      "album": {
+        "title": "EPIC: The Circe Saga (Official Concept Album)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/395e3d1532db0ee067ed6df3646074c8/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3056207591,
+      "title": "Not Sorry for Loving You",
+      "duration": 184,
+      "rank": 566547,
+      "artist": {
+        "name": "Jorge Rivera-Herrans"
+      },
+      "album": {
+        "title": "EPIC: The Vengeance Saga (Official Concept Album)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c86d9391978c307edd045bb69892a9f1/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2868696242,
+      "title": "Polyphemus",
+      "duration": 216,
+      "rank": 543917,
+      "artist": {
+        "name": "Jorge Rivera-Herrans"
+      },
+      "album": {
+        "title": "EPIC: The Cyclops Saga (Official Concept Album)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f0b0b24debedede39cc3a622054bff6d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2868696262,
+      "title": "Remember Them",
+      "duration": 248,
+      "rank": 570362,
+      "artist": {
+        "name": "Jorge Rivera-Herrans"
+      },
+      "album": {
+        "title": "EPIC: The Cyclops Saga (Official Concept Album)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f0b0b24debedede39cc3a622054bff6d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2956540281,
+      "title": "Legendary",
+      "duration": 194,
+      "rank": 577077,
+      "artist": {
+        "name": "Jorge Rivera-Herrans"
+      },
+      "album": {
+        "title": "EPIC: The Wisdom Saga (Official Concept Album)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7874f69640928cefd38aeae8757e313f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3147748561,
+      "title": "Hold Them Down",
+      "duration": 183,
+      "rank": 597850,
+      "artist": {
+        "name": "Jorge Rivera-Herrans"
+      },
+      "album": {
+        "title": "EPIC: The Ithaca Saga (Official Concept Album)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ca99957ce81d4768ad0c24e6bce734c5/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3056207631,
+      "title": "Get in the Water",
+      "duration": 220,
+      "rank": 558032,
+      "artist": {
+        "name": "Jorge Rivera-Herrans"
+      },
+      "album": {
+        "title": "EPIC: The Vengeance Saga (Official Concept Album)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c86d9391978c307edd045bb69892a9f1/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2862161622,
+      "title": "Suffering",
+      "duration": 150,
+      "rank": 567710,
+      "artist": {
+        "name": "Jorge Rivera-Herrans"
+      },
+      "album": {
+        "title": "EPIC: The Thunder Saga (Official Concept Album)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f5cab4dbefa1e8f9f9aa0199cbee4891/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2956540291,
+      "title": "Little Wolf",
+      "duration": 193,
+      "rank": 571125,
+      "artist": {
+        "name": "Jorge Rivera-Herrans"
+      },
+      "album": {
+        "title": "EPIC: The Wisdom Saga (Official Concept Album)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7874f69640928cefd38aeae8757e313f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2862161652,
+      "title": "Mutiny",
+      "duration": 293,
+      "rank": 551415,
+      "artist": {
+        "name": "Jorge Rivera-Herrans"
+      },
+      "album": {
+        "title": "EPIC: The Thunder Saga (Official Concept Album)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f5cab4dbefa1e8f9f9aa0199cbee4891/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2862161632,
+      "title": "Different Beast",
+      "duration": 210,
+      "rank": 565389,
+      "artist": {
+        "name": "Jorge Rivera-Herrans"
+      },
+      "album": {
+        "title": "EPIC: The Thunder Saga (Official Concept Album)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f5cab4dbefa1e8f9f9aa0199cbee4891/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3056207621,
+      "title": "Charybdis",
+      "duration": 133,
+      "rank": 538765,
+      "artist": {
+        "name": "Jorge Rivera-Herrans"
+      },
+      "album": {
+        "title": "EPIC: The Vengeance Saga (Official Concept Album)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c86d9391978c307edd045bb69892a9f1/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3056207641,
+      "title": "Six Hundred Strike",
+      "duration": 211,
+      "rank": 522526,
+      "artist": {
+        "name": "Jorge Rivera-Herrans"
+      },
+      "album": {
+        "title": "EPIC: The Vengeance Saga (Official Concept Album)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c86d9391978c307edd045bb69892a9f1/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2956540301,
+      "title": "We'll Be Fine",
+      "duration": 125,
+      "rank": 540448,
+      "artist": {
+        "name": "Jorge Rivera-Herrans"
+      },
+      "album": {
+        "title": "EPIC: The Wisdom Saga (Official Concept Album)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7874f69640928cefd38aeae8757e313f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3147748581,
+      "title": "I Can't Help but Wonder",
+      "duration": 291,
+      "rank": 518229,
+      "artist": {
+        "name": "Jorge Rivera-Herrans"
+      },
+      "album": {
+        "title": "EPIC: The Ithaca Saga (Official Concept Album)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ca99957ce81d4768ad0c24e6bce734c5/250x250-000000-80-0-0.jpg"
+      }
+    }
+  ]
+}

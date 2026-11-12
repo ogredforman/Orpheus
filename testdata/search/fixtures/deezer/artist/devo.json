@@ -1,0 +1,654 @@
+{
+  "data": [
+    {
+      "id": 4382923,
+      "title": "Whip It",
+      "duration": 161,
+      "rank": 450575,
+      "artist": {
+        "name": "Devo"
+      },
+      "album": {
+        "title": "Freedom of Choice",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/1860d7faed698ed6c9816f88db2b328c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 14631297,
+      "title": "Girl U Want (2009 Remaster)",
+      "duration": 177,
+      "rank": 212762,
+      "artist": {
+        "name": "Devo"
+      },
+      "album": {
+        "title": "Freedom of Choice (2009 Remaster; Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ac6eb4cc57d8aa3fa911be145215200f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 14630853,
+      "title": "That's Good",
+      "duration": 204,
+      "rank": 307213,
+      "artist": {
+        "name": "Devo"
+      },
+      "album": {
+        "title": "Oh No! It's Devo",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6fffca7d564a18eb5ecb24c8914de07e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4382902,
+      "title": "Uncontrollable Urge",
+      "duration": 191,
+      "rank": 249810,
+      "artist": {
+        "name": "Devo"
+      },
+      "album": {
+        "title": "Q: Are We Not Men? A: We Are Devo!",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/567268a2ae8c02d3b025e93f2f20de31/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4382974,
+      "title": "Working in the Coal Mine",
+      "duration": 169,
+      "rank": 197424,
+      "artist": {
+        "name": "Devo"
+      },
+      "album": {
+        "title": "Greatest Hits",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ad0255166a5aae3165c9ab9a3cdfcabd/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4382794,
+      "title": "Puppet Boy",
+      "duration": 190,
+      "rank": 343276,
+      "artist": {
+        "name": "Devo"
+      },
+      "album": {
+        "title": "Shout",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e0dda34d61f080cba2d85b39420d5a49/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4382967,
+      "title": "(I Can't Get No) Satisfaction",
+      "duration": 160,
+      "rank": 166307,
+      "artist": {
+        "name": "Devo"
+      },
+      "album": {
+        "title": "Greatest Hits",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ad0255166a5aae3165c9ab9a3cdfcabd/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4382928,
+      "title": "Gates of Steel",
+      "duration": 207,
+      "rank": 126470,
+      "artist": {
+        "name": "Devo"
+      },
+      "album": {
+        "title": "Freedom of Choice",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/1860d7faed698ed6c9816f88db2b328c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4382997,
+      "title": "Beautiful World",
+      "duration": 215,
+      "rank": 125306,
+      "artist": {
+        "name": "Devo"
+      },
+      "album": {
+        "title": "New Traditionalists",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c28bc627202be8d1855754d110ce82d2/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 14631336,
+      "title": "Gut Feeling (Slap Your Mammy) (2009 Remaster)",
+      "duration": 298,
+      "rank": 72544,
+      "artist": {
+        "name": "Devo"
+      },
+      "album": {
+        "title": "Q: Are We Not Men? A: We Are Devo! (2009 Remaster; Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d171df7ef2fe804f68698d4bc37465e6/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4382988,
+      "title": "Smart Patrol / Mr. DNA",
+      "duration": 366,
+      "rank": 105912,
+      "artist": {
+        "name": "Devo"
+      },
+      "album": {
+        "title": "Duty Now for the Future",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/851869d51e992b97c6965f62713f2d5b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 6414610,
+      "title": "Please Baby Please",
+      "duration": 161,
+      "rank": 141161,
+      "artist": {
+        "name": "Devo"
+      },
+      "album": {
+        "title": "Something for Everybody (Song Study Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6931dad4699ec885a0cb1d176a2119ee/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 6414609,
+      "title": "What We Do",
+      "duration": 197,
+      "rank": 143143,
+      "artist": {
+        "name": "Devo"
+      },
+      "album": {
+        "title": "Something for Everybody (Song Study Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6931dad4699ec885a0cb1d176a2119ee/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 14630856,
+      "title": "Speed Racer",
+      "duration": 158,
+      "rank": 88088,
+      "artist": {
+        "name": "Devo"
+      },
+      "album": {
+        "title": "Oh No! It's Devo",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6fffca7d564a18eb5ecb24c8914de07e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4382910,
+      "title": "Gut Feeling / (Slap Your Mammy)",
+      "duration": 299,
+      "rank": 216700,
+      "artist": {
+        "name": "Devo"
+      },
+      "album": {
+        "title": "Q: Are We Not Men? A: We Are Devo!",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/567268a2ae8c02d3b025e93f2f20de31/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4382906,
+      "title": "Mongoloid",
+      "duration": 225,
+      "rank": 163809,
+      "artist": {
+        "name": "Devo"
+      },
+      "album": {
+        "title": "Q: Are We Not Men? A: We Are Devo!",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/567268a2ae8c02d3b025e93f2f20de31/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 6414604,
+      "title": "Fresh",
+      "duration": 179,
+      "rank": 141318,
+      "artist": {
+        "name": "Devo"
+      },
+      "album": {
+        "title": "Something for Everybody (Song Study Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6931dad4699ec885a0cb1d176a2119ee/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4382911,
+      "title": "Come Back Jonee",
+      "duration": 229,
+      "rank": 83747,
+      "artist": {
+        "name": "Devo"
+      },
+      "album": {
+        "title": "Q: Are We Not Men? A: We Are Devo!",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/567268a2ae8c02d3b025e93f2f20de31/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4382792,
+      "title": "Here to Go",
+      "duration": 198,
+      "rank": 91272,
+      "artist": {
+        "name": "Devo"
+      },
+      "album": {
+        "title": "Shout",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e0dda34d61f080cba2d85b39420d5a49/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4382912,
+      "title": "Sloppy (I Saw My Baby Gettin')",
+      "duration": 160,
+      "rank": 78261,
+      "artist": {
+        "name": "Devo"
+      },
+      "album": {
+        "title": "Q: Are We Not Men? A: We Are Devo!",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/567268a2ae8c02d3b025e93f2f20de31/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4382907,
+      "title": "Jocko Homo",
+      "duration": 217,
+      "rank": 155514,
+      "artist": {
+        "name": "Devo"
+      },
+      "album": {
+        "title": "Q: Are We Not Men? A: We Are Devo!",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/567268a2ae8c02d3b025e93f2f20de31/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4382998,
+      "title": "Enough Said",
+      "duration": 206,
+      "rank": 50185,
+      "artist": {
+        "name": "Devo"
+      },
+      "album": {
+        "title": "New Traditionalists",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c28bc627202be8d1855754d110ce82d2/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 6414606,
+      "title": "Don't Shoot (I'm a Man)",
+      "duration": 206,
+      "rank": 131997,
+      "artist": {
+        "name": "Devo"
+      },
+      "album": {
+        "title": "Something for Everybody (Song Study Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6931dad4699ec885a0cb1d176a2119ee/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 14630480,
+      "title": "Love without Anger (2010 Remaster)",
+      "duration": 157,
+      "rank": 108636,
+      "artist": {
+        "name": "Devo"
+      },
+      "album": {
+        "title": "New Traditionalists (2010 Remaster; Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5cd870a451f11e8ef483d5f4a7320442/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4382927,
+      "title": "Freedom of Choice",
+      "duration": 208,
+      "rank": 142239,
+      "artist": {
+        "name": "Devo"
+      },
+      "album": {
+        "title": "Freedom of Choice",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/1860d7faed698ed6c9816f88db2b328c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 14630479,
+      "title": "Race of Doom (2010 Remaster)",
+      "duration": 223,
+      "rank": 106992,
+      "artist": {
+        "name": "Devo"
+      },
+      "album": {
+        "title": "New Traditionalists (2010 Remaster; Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5cd870a451f11e8ef483d5f4a7320442/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4382905,
+      "title": "Space Junk",
+      "duration": 134,
+      "rank": 71951,
+      "artist": {
+        "name": "Devo"
+      },
+      "album": {
+        "title": "Q: Are We Not Men? A: We Are Devo!",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/567268a2ae8c02d3b025e93f2f20de31/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4382987,
+      "title": "Through Being Cool",
+      "duration": 194,
+      "rank": 41916,
+      "artist": {
+        "name": "Devo"
+      },
+      "album": {
+        "title": "New Traditionalists",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c28bc627202be8d1855754d110ce82d2/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 14630850,
+      "title": "Peek-A-Boo",
+      "duration": 180,
+      "rank": 173670,
+      "artist": {
+        "name": "Devo"
+      },
+      "album": {
+        "title": "Oh No! It's Devo",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6fffca7d564a18eb5ecb24c8914de07e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 14630481,
+      "title": "The Super Thing (2010 Remaster)",
+      "duration": 259,
+      "rank": 114737,
+      "artist": {
+        "name": "Devo"
+      },
+      "album": {
+        "title": "New Traditionalists (2010 Remaster; Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5cd870a451f11e8ef483d5f4a7320442/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4382904,
+      "title": "Praying Hands",
+      "duration": 168,
+      "rank": 103382,
+      "artist": {
+        "name": "Devo"
+      },
+      "album": {
+        "title": "Q: Are We Not Men? A: We Are Devo!",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/567268a2ae8c02d3b025e93f2f20de31/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4382979,
+      "title": "Wiggly World",
+      "duration": 164,
+      "rank": 102961,
+      "artist": {
+        "name": "Devo"
+      },
+      "album": {
+        "title": "Duty Now for the Future",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/851869d51e992b97c6965f62713f2d5b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 14617101,
+      "title": "Girl U Want (From the Tankgirl Soundtrack)",
+      "duration": 231,
+      "rank": 104398,
+      "artist": {
+        "name": "Devo"
+      },
+      "album": {
+        "title": "Tank Girl Soundtrack",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ebd919b3ebe2bd1779b0278227d1cea7/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 14630475,
+      "title": "Jerkin' Back 'N' Forth (2010 Remaster)",
+      "duration": 184,
+      "rank": 131104,
+      "artist": {
+        "name": "Devo"
+      },
+      "album": {
+        "title": "New Traditionalists (2010 Remaster; Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5cd870a451f11e8ef483d5f4a7320442/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 14630478,
+      "title": "Going Under (2010 Remaster)",
+      "duration": 208,
+      "rank": 128104,
+      "artist": {
+        "name": "Devo"
+      },
+      "album": {
+        "title": "New Traditionalists (2010 Remaster; Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5cd870a451f11e8ef483d5f4a7320442/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4382908,
+      "title": "Too Much Paranoias",
+      "duration": 117,
+      "rank": 62472,
+      "artist": {
+        "name": "Devo"
+      },
+      "album": {
+        "title": "Q: Are We Not Men? A: We Are Devo!",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/567268a2ae8c02d3b025e93f2f20de31/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 14630858,
+      "title": "I Desire",
+      "duration": 194,
+      "rank": 92480,
+      "artist": {
+        "name": "Devo"
+      },
+      "album": {
+        "title": "Oh No! It's Devo",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6fffca7d564a18eb5ecb24c8914de07e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4382985,
+      "title": "Pink Pussycat",
+      "duration": 192,
+      "rank": 104338,
+      "artist": {
+        "name": "Devo"
+      },
+      "album": {
+        "title": "Duty Now for the Future",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/851869d51e992b97c6965f62713f2d5b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4382930,
+      "title": "Don't You Know",
+      "duration": 135,
+      "rank": 66300,
+      "artist": {
+        "name": "Devo"
+      },
+      "album": {
+        "title": "Freedom of Choice",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/1860d7faed698ed6c9816f88db2b328c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4382982,
+      "title": "S.I.B. (Swelling Itching Brain)",
+      "duration": 269,
+      "rank": 64058,
+      "artist": {
+        "name": "Devo"
+      },
+      "album": {
+        "title": "Duty Now for the Future",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/851869d51e992b97c6965f62713f2d5b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3603167462,
+      "title": "Whip It",
+      "duration": 223,
+      "rank": 212970,
+      "artist": {
+        "name": "Wuki"
+      },
+      "album": {
+        "title": "Whip It",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e5f59efd73219631cb268d2ed2405aed/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 14630476,
+      "title": "Pity You (2010 Remaster)",
+      "duration": 167,
+      "rank": 71011,
+      "artist": {
+        "name": "Devo"
+      },
+      "album": {
+        "title": "New Traditionalists (2010 Remaster; Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5cd870a451f11e8ef483d5f4a7320442/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4382986,
+      "title": "Secret Agent Man",
+      "duration": 217,
+      "rank": 101594,
+      "artist": {
+        "name": "Devo"
+      },
+      "album": {
+        "title": "Duty Now for the Future",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/851869d51e992b97c6965f62713f2d5b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4382962,
+      "title": "Big Mess",
+      "duration": 163,
+      "rank": 111976,
+      "artist": {
+        "name": "Devo"
+      },
+      "album": {
+        "title": "Greatest Hits",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ad0255166a5aae3165c9ab9a3cdfcabd/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 6417333,
+      "title": "Step Up",
+      "duration": 180,
+      "rank": 125964,
+      "artist": {
+        "name": "Devo"
+      },
+      "album": {
+        "title": "Something for Everybody (Deluxe)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6931dad4699ec885a0cb1d176a2119ee/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 14630849,
+      "title": "Time Out for Fun",
+      "duration": 167,
+      "rank": 323419,
+      "artist": {
+        "name": "Devo"
+      },
+      "album": {
+        "title": "Oh No! It's Devo",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6fffca7d564a18eb5ecb24c8914de07e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4382977,
+      "title": "Clockout",
+      "duration": 167,
+      "rank": 64183,
+      "artist": {
+        "name": "Devo"
+      },
+      "album": {
+        "title": "Duty Now for the Future",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/851869d51e992b97c6965f62713f2d5b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4382980,
+      "title": "Blockhead",
+      "duration": 180,
+      "rank": 91401,
+      "artist": {
+        "name": "Devo"
+      },
+      "album": {
+        "title": "Duty Now for the Future",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/851869d51e992b97c6965f62713f2d5b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4382995,
+      "title": "Love without Anger",
+      "duration": 157,
+      "rank": 40530,
+      "artist": {
+        "name": "Devo"
+      },
+      "album": {
+        "title": "New Traditionalists",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c28bc627202be8d1855754d110ce82d2/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 14630851,
+      "title": "Out of Sync",
+      "duration": 213,
+      "rank": 138323,
+      "artist": {
+        "name": "Devo"
+      },
+      "album": {
+        "title": "Oh No! It's Devo",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6fffca7d564a18eb5ecb24c8914de07e/250x250-000000-80-0-0.jpg"
+      }
+    }
+  ]
+}

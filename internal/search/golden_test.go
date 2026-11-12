@@ -157,7 +157,8 @@ func top(res search.SearchResult) string {
 }
 
 // lastfmRecorder is a search.Popularity that calls live Last.fm and saves each response as the
-// fixture lastfm.Fake reads (only with -record). Each call has its own transport, so it is safe
+// fixture lastfm.Fake reads (only with -record). track.search records recordHints results, more
+// than the pipeline asks for, so changing its limit needs no re-record. Each call has its own transport, so it is safe
 // for the pipeline's concurrent lookups.
 type lastfmRecorder struct{ key string }
 
@@ -174,11 +175,11 @@ func (r *lastfmRecorder) Listeners(ctx context.Context, artist, title string) (i
 func (r *lastfmRecorder) TrackArtists(ctx context.Context, query string, limit int) ([]string, error) {
 	ct := &captureTransport{}
 	c := &lastfm.Client{HTTP: &http.Client{Transport: ct, Timeout: 10 * time.Second}, Key: r.key}
-	artists, err := c.TrackArtists(ctx, query, limit)
+	artists, err := c.TrackArtists(ctx, query, recordHints)
 	if err != nil {
 		return nil, err
 	}
-	return artists, writeFixture("lastfm/search", query, ct.last)
+	return artists[:min(limit, len(artists))], writeFixture("lastfm/search", query, ct.last)
 }
 
 // deezerRecorder serves the recorded searches and fetches artist top tracks live, saving each
@@ -291,7 +292,10 @@ func (c *captureTransport) RoundTrip(req *http.Request) (*http.Response, error) 
 // more than the pipeline asks for, so changing songsLimit or videosLimit needs no re-record.
 type audioRecorder struct{ yt youtube.Client }
 
-const recordAudio = 5
+const (
+	recordAudio = 5
+	recordHints = 5
+)
 
 func (r *audioRecorder) SearchSongs(ctx context.Context, query string, limit int) ([]search.AudioRef, error) {
 	return r.save("songs", query, limit)(r.yt.SearchSongs(ctx, query, recordAudio))

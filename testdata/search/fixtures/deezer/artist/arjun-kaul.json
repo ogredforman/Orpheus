@@ -1,0 +1,30 @@
+{
+  "data": [
+    {
+      "id": 2781429412,
+      "title": "Don't Stop Believin'",
+      "duration": 256,
+      "rank": 197545,
+      "artist": {
+        "name": "Arjun Kaul"
+      },
+      "album": {
+        "title": "Don't Stop Believin'",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d1e0d0bebb4d4f594d2ff490f8f68d34/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2781755702,
+      "title": "Right Here Waiting",
+      "duration": 261,
+      "rank": 55444,
+      "artist": {
+        "name": "Arjun Kaul"
+      },
+      "album": {
+        "title": "Right Here Waiting",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d1e0d0bebb4d4f594d2ff490f8f68d34/250x250-000000-80-0-0.jpg"
+      }
+    }
+  ]
+}

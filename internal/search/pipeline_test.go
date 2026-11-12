@@ -312,6 +312,14 @@ func TestArtistExpansion(t *testing.T) {
 			"lastfm/guns-n-roses-sweet-child-o-mine.json": `{"track":{"listeners":"2500000","artist":{"name":"Guns N' Roses"}}}`,
 			"lastfm/gregorian-sweet-child-of-mine.json":   `{"track":{"listeners":"5000","artist":{"name":"Gregorian"}}}`,
 		}, "41"},
+		{"second Last.fm hint", "apologize", map[string]string{
+			deezerFile("apologize"):             `{"data":[{"id":50,"title":"APOLOGIZE","duration":190,"rank":330000,"artist":{"name":"Baby Keem"}}]}`,
+			"lastfm/search/apologize.json":      `{"results":{"trackmatches":{"track":[{"name":"Apologize","artist":"Timbaland","listeners":"1114384"},{"name":"Apologize","artist":"OneRepublic","listeners":"1053201"}]}}}`,
+			"deezer/artist/timbaland.json":      `{"data":[{"id":51,"title":"The Way I Are","duration":179,"rank":910000,"artist":{"name":"Timbaland"}}]}`,
+			"deezer/artist/onerepublic.json":    `{"data":[{"id":52,"title":"Apologize","duration":208,"rank":800000,"artist":{"name":"OneRepublic"}}]}`,
+			"lastfm/onerepublic-apologize.json": `{"track":{"listeners":"1053201","artist":{"name":"OneRepublic"}}}`,
+			"lastfm/baby-keem-apologize.json":   `{"track":{"listeners":"214055","artist":{"name":"Baby Keem"}}}`,
+		}, "52"},
 	}
 	for _, tt := range tests {
 		t.Run(tt.name, func(t *testing.T) {

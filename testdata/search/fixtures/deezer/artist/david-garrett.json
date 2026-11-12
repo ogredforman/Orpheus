@@ -1,0 +1,654 @@
+{
+  "data": [
+    {
+      "id": 1987746607,
+      "title": "Préludes / Book 1, L. 117 : Debussy: Préludes / Book 1, L. 117: VIII. La fille aux cheveux de lin (Arr. Garrett / van der Heijden for Violin, Flute and Orches",
+      "duration": 163,
+      "rank": 429355,
+      "artist": {
+        "name": "David Garrett"
+      },
+      "album": {
+        "title": "ICONIC",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3fb1d6659b65fa4f5adbef69844e42ec/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1761378557,
+      "title": "Caprice No. 24",
+      "duration": 309,
+      "rank": 114049,
+      "artist": {
+        "name": "David Garrett"
+      },
+      "album": {
+        "title": "Garrett Vs. Paganini",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9e88740234fe3019550bd979f8179fcf/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1097255202,
+      "title": "Imagine",
+      "duration": 210,
+      "rank": 444940,
+      "artist": {
+        "name": "David Garrett"
+      },
+      "album": {
+        "title": "Alive - My Soundtrack (Deluxe)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/eaef71445e19768f6384ceffba4998a4/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 109171448,
+      "title": "Dangerous",
+      "duration": 234,
+      "rank": 320109,
+      "artist": {
+        "name": "David Garrett"
+      },
+      "album": {
+        "title": "Explosive (Deluxe)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f0795a5a9963a1c170e2971e0bd2f349/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 92814566,
+      "title": "Bach Double Harpsichord Concerto In C Major",
+      "duration": 215,
+      "rank": 141258,
+      "artist": {
+        "name": "David Garrett"
+      },
+      "album": {
+        "title": "Music",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d1b92f08d66c9c9447e854ec42949df7/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 92814568,
+      "title": "We Will Rock You",
+      "duration": 174,
+      "rank": 130528,
+      "artist": {
+        "name": "David Garrett"
+      },
+      "album": {
+        "title": "Music",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d1b92f08d66c9c9447e854ec42949df7/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4191483,
+      "title": "Smooth Criminal",
+      "duration": 188,
+      "rank": 108648,
+      "artist": {
+        "name": "David Garrett"
+      },
+      "album": {
+        "title": "Encore",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7aa804da4828d163226e37172fd9990b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 109171454,
+      "title": "Lose Yourself",
+      "duration": 186,
+      "rank": 251071,
+      "artist": {
+        "name": "David Garrett"
+      },
+      "album": {
+        "title": "Explosive (Deluxe)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f0795a5a9963a1c170e2971e0bd2f349/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 109171450,
+      "title": "Explosive",
+      "duration": 212,
+      "rank": 274859,
+      "artist": {
+        "name": "David Garrett"
+      },
+      "album": {
+        "title": "Explosive (Deluxe)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f0795a5a9963a1c170e2971e0bd2f349/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 404203222,
+      "title": "Bitter Sweet Symphony",
+      "duration": 221,
+      "rank": 426040,
+      "artist": {
+        "name": "David Garrett"
+      },
+      "album": {
+        "title": "Rock Revolution",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/13375cb9e139d4fa7818c32336b19df7/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1761472617,
+      "title": "Vivaldi vs. Vertigo",
+      "duration": 195,
+      "rank": 21098,
+      "artist": {
+        "name": "David Garrett"
+      },
+      "album": {
+        "title": "Rock Symphonies",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7d69af1831477c977cb98646d7d3e48a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1761472607,
+      "title": "Toccata",
+      "duration": 232,
+      "rank": 3037,
+      "artist": {
+        "name": "David Garrett"
+      },
+      "album": {
+        "title": "Rock Symphonies",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7d69af1831477c977cb98646d7d3e48a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3040509671,
+      "title": "Dance Monkey (David Garrett Edition)",
+      "duration": 192,
+      "rank": 270409,
+      "artist": {
+        "name": "David Garrett"
+      },
+      "album": {
+        "title": "Millennium Symphony",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/07ff9ab2522da055faa6604bc01f00ec/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4191492,
+      "title": "Thunderstruck",
+      "duration": 186,
+      "rank": 73635,
+      "artist": {
+        "name": "David Garrett"
+      },
+      "album": {
+        "title": "Encore",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7aa804da4828d163226e37172fd9990b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1761472667,
+      "title": "Kashmir",
+      "duration": 216,
+      "rank": 26157,
+      "artist": {
+        "name": "David Garrett"
+      },
+      "album": {
+        "title": "Rock Symphonies",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7d69af1831477c977cb98646d7d3e48a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 571896022,
+      "title": "Hungarian Dance No. 5",
+      "duration": 177,
+      "rank": 196785,
+      "artist": {
+        "name": "David Garrett"
+      },
+      "album": {
+        "title": "Unlimited - Greatest Hits (Deluxe Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e23de9aac89b655b260129dae1b57528/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 571895922,
+      "title": "Cry Me A River",
+      "duration": 195,
+      "rank": 163339,
+      "artist": {
+        "name": "David Garrett"
+      },
+      "album": {
+        "title": "Unlimited - Greatest Hits (Deluxe Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e23de9aac89b655b260129dae1b57528/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1761472657,
+      "title": "Asturias",
+      "duration": 177,
+      "rank": 1622,
+      "artist": {
+        "name": "David Garrett"
+      },
+      "album": {
+        "title": "Rock Symphonies",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7d69af1831477c977cb98646d7d3e48a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 571895832,
+      "title": "The 5th",
+      "duration": 213,
+      "rank": 216501,
+      "artist": {
+        "name": "David Garrett"
+      },
+      "album": {
+        "title": "Unlimited - Greatest Hits (Deluxe Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e23de9aac89b655b260129dae1b57528/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 109171464,
+      "title": "They Don't Care About Us",
+      "duration": 220,
+      "rank": 260972,
+      "artist": {
+        "name": "David Garrett"
+      },
+      "album": {
+        "title": "Explosive (Deluxe)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f0795a5a9963a1c170e2971e0bd2f349/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 404236542,
+      "title": "Eye Of The Tiger",
+      "duration": 172,
+      "rank": 215348,
+      "artist": {
+        "name": "David Garrett"
+      },
+      "album": {
+        "title": "Rock Revolution (Deluxe)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/13375cb9e139d4fa7818c32336b19df7/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1165058182,
+      "title": "Alle Tage ist kein Sonntag (Bazzazian Remix)",
+      "duration": 322,
+      "rank": 201759,
+      "artist": {
+        "name": "TILL LINDEMANN"
+      },
+      "album": {
+        "title": "Alle Tage ist kein Sonntag",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4745c0c17986950c90febd0b869787e4/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4191486,
+      "title": "He's A Pirate",
+      "duration": 181,
+      "rank": 21298,
+      "artist": {
+        "name": "David Garrett"
+      },
+      "album": {
+        "title": "Encore",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7aa804da4828d163226e37172fd9990b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1761472567,
+      "title": "Smells Like Teen Spirit",
+      "duration": 246,
+      "rank": 40118,
+      "artist": {
+        "name": "David Garrett"
+      },
+      "album": {
+        "title": "Rock Symphonies",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7d69af1831477c977cb98646d7d3e48a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 571895822,
+      "title": "Air (Acoustic Version 2018)",
+      "duration": 215,
+      "rank": 139273,
+      "artist": {
+        "name": "David Garrett"
+      },
+      "album": {
+        "title": "Unlimited - Greatest Hits (Deluxe Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e23de9aac89b655b260129dae1b57528/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1165058172,
+      "title": "Alle Tage ist kein Sonntag (Classical Version)",
+      "duration": 155,
+      "rank": 211379,
+      "artist": {
+        "name": "David Garrett"
+      },
+      "album": {
+        "title": "Alle Tage ist kein Sonntag",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4745c0c17986950c90febd0b869787e4/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1761472577,
+      "title": "November Rain",
+      "duration": 238,
+      "rank": 64756,
+      "artist": {
+        "name": "David Garrett"
+      },
+      "album": {
+        "title": "Rock Symphonies",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7d69af1831477c977cb98646d7d3e48a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1091014642,
+      "title": "Confutatis",
+      "duration": 201,
+      "rank": 63310,
+      "artist": {
+        "name": "David Garrett"
+      },
+      "album": {
+        "title": "Confutatis",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/eaef71445e19768f6384ceffba4998a4/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 673968342,
+      "title": "Por Una Cabeza",
+      "duration": 181,
+      "rank": 59987,
+      "artist": {
+        "name": "Marty Lev"
+      },
+      "album": {
+        "title": "The Accordion",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/11ee7c1760776dc9e7a8c9590da24b05/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 123190532,
+      "title": "Paganini: La Campanella, Op.7",
+      "duration": 370,
+      "rank": 85983,
+      "artist": {
+        "name": "David Garrett"
+      },
+      "album": {
+        "title": "14",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/93b85569f64b68a05b507c7aaef5081f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1097255052,
+      "title": "Paint It Black",
+      "duration": 255,
+      "rank": 192244,
+      "artist": {
+        "name": "David Garrett"
+      },
+      "album": {
+        "title": "Alive - My Soundtrack (Deluxe)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/eaef71445e19768f6384ceffba4998a4/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 109171428,
+      "title": "Midnight Waltz",
+      "duration": 188,
+      "rank": 208371,
+      "artist": {
+        "name": "David Garrett"
+      },
+      "album": {
+        "title": "Explosive",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5e3162d862a9f7dc642b7f123f947bc2/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1906344617,
+      "title": "3 Duets for 2 Violins \u0026 Piano, Op. 97d : Shostakovich: 3 Duets for 2 Violins \u0026 Piano, Op. 97d: I. Prelude (Version for 2 Violins and Orchestra)",
+      "duration": 139,
+      "rank": 391478,
+      "artist": {
+        "name": "Itzhak Perlman"
+      },
+      "album": {
+        "title": "Shostakovich: 3 Duets for 2 Violins \u0026 Piano, Op. 97d: I. Prelude (Version for 2 Violins and Orchestra)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/896303c4a9ba3f909780ceb4846094f2/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 404236602,
+      "title": "Bohemian Rhapsody",
+      "duration": 294,
+      "rank": 100202,
+      "artist": {
+        "name": "David Garrett"
+      },
+      "album": {
+        "title": "Rock Revolution (Deluxe)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/13375cb9e139d4fa7818c32336b19df7/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 92814550,
+      "title": "Beethoven Scherzo",
+      "duration": 186,
+      "rank": 78369,
+      "artist": {
+        "name": "David Garrett"
+      },
+      "album": {
+        "title": "Music",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d1b92f08d66c9c9447e854ec42949df7/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4080958521,
+      "title": "Turandot : Puccini: Turandot: Nessun Dorma (Arr. Garrett / Haywood for Violin, Piano, Guitar \u0026 Orchestra)",
+      "duration": 158,
+      "rank": 274644,
+      "artist": {
+        "name": "David Garrett"
+      },
+      "album": {
+        "title": "Immortal",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/07e6ef39830286d34ebe8a96a1247968/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3040509681,
+      "title": "Blinding Lights (David Garrett Edition)",
+      "duration": 226,
+      "rank": 237143,
+      "artist": {
+        "name": "David Garrett"
+      },
+      "album": {
+        "title": "Millennium Symphony",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/07ff9ab2522da055faa6604bc01f00ec/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 571895862,
+      "title": "Viva La Vida",
+      "duration": 256,
+      "rank": 162967,
+      "artist": {
+        "name": "David Garrett"
+      },
+      "album": {
+        "title": "Unlimited - Greatest Hits (Deluxe Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e23de9aac89b655b260129dae1b57528/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 92814554,
+      "title": "Tico Tico",
+      "duration": 147,
+      "rank": 32546,
+      "artist": {
+        "name": "David Garrett"
+      },
+      "album": {
+        "title": "Music",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d1b92f08d66c9c9447e854ec42949df7/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 404203202,
+      "title": "Stairway To Heaven",
+      "duration": 193,
+      "rank": 255689,
+      "artist": {
+        "name": "David Garrett"
+      },
+      "album": {
+        "title": "Rock Revolution",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/13375cb9e139d4fa7818c32336b19df7/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 404236632,
+      "title": "One Moment In Time",
+      "duration": 261,
+      "rank": 152009,
+      "artist": {
+        "name": "David Garrett"
+      },
+      "album": {
+        "title": "Rock Revolution (Deluxe)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/13375cb9e139d4fa7818c32336b19df7/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4229436,
+      "title": "Csardas - Gypsy Dance",
+      "duration": 206,
+      "rank": 233280,
+      "artist": {
+        "name": "David Garrett"
+      },
+      "album": {
+        "title": "Virtuoso",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6df5e3740859000785939dea69eae421/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4080958771,
+      "title": "Suite for Variety Orchestra : Shostakovich: Suite for Variety Orchestra: VII. Waltz No. 2 (Arr. Garrett / Haywood for Violin, Piano, Guitar \u0026 Orchestra)",
+      "duration": 215,
+      "rank": 335310,
+      "artist": {
+        "name": "David Garrett"
+      },
+      "album": {
+        "title": "Immortal",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/07e6ef39830286d34ebe8a96a1247968/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 109171478,
+      "title": "Wrecking Ball",
+      "duration": 225,
+      "rank": 189419,
+      "artist": {
+        "name": "David Garrett"
+      },
+      "album": {
+        "title": "Explosive (Deluxe)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f0795a5a9963a1c170e2971e0bd2f349/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4349812932,
+      "title": "John Williams: Theme from Schindler's List (Arr. Garrett / van der Heijden for Violin, Piano, Guitar \u0026 Orchestra)",
+      "duration": 230,
+      "rank": 189280,
+      "artist": {
+        "name": "David Garrett"
+      },
+      "album": {
+        "title": "\"The Art of the Score: John Williams\"",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/aa8f2d30af97b9357d80ab4a39b99e6b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 109171472,
+      "title": "Baboushka",
+      "duration": 198,
+      "rank": 183838,
+      "artist": {
+        "name": "David Garrett"
+      },
+      "album": {
+        "title": "Explosive (Deluxe)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f0795a5a9963a1c170e2971e0bd2f349/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1097255152,
+      "title": "Bella Ciao",
+      "duration": 183,
+      "rank": 229684,
+      "artist": {
+        "name": "David Garrett"
+      },
+      "album": {
+        "title": "Alive - My Soundtrack (Deluxe)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/eaef71445e19768f6384ceffba4998a4/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3040509691,
+      "title": "Despacito (David Garrett Edition)",
+      "duration": 198,
+      "rank": 289860,
+      "artist": {
+        "name": "David Garrett"
+      },
+      "album": {
+        "title": "Millennium Symphony",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/07ff9ab2522da055faa6604bc01f00ec/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1761378577,
+      "title": "La Campanella",
+      "duration": 342,
+      "rank": 25800,
+      "artist": {
+        "name": "David Garrett"
+      },
+      "album": {
+        "title": "Garrett Vs. Paganini",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9e88740234fe3019550bd979f8179fcf/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3040509641,
+      "title": "Señorita (David Garrett Edition)",
+      "duration": 194,
+      "rank": 280214,
+      "artist": {
+        "name": "David Garrett"
+      },
+      "album": {
+        "title": "Millennium Symphony",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/07ff9ab2522da055faa6604bc01f00ec/250x250-000000-80-0-0.jpg"
+      }
+    }
+  ]
+}

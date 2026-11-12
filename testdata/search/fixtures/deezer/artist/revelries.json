@@ -1,0 +1,160 @@
+{
+  "data": [
+    {
+      "id": 3130146151,
+      "title": "Blinding Lights",
+      "duration": 176,
+      "rank": 469753,
+      "artist": {
+        "name": "Revelries"
+      },
+      "album": {
+        "title": "Blinding Lights",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5c3a3fe90e8e981d906358791f1ded95/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3130149251,
+      "title": "Down On You",
+      "duration": 165,
+      "rank": 168576,
+      "artist": {
+        "name": "Revelries"
+      },
+      "album": {
+        "title": "Down On You",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5efebf23eafc1a7f19afbe48c2bbe171/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3155776811,
+      "title": "Learned My Lesson",
+      "duration": 148,
+      "rank": 362968,
+      "artist": {
+        "name": "Revelries"
+      },
+      "album": {
+        "title": "Learned My Lesson",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b2ce9e950412a00d413f9374e1d21c76/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1702988737,
+      "title": "Feel It Still",
+      "duration": 222,
+      "rank": 256119,
+      "artist": {
+        "name": "Revelries"
+      },
+      "album": {
+        "title": "Feel It Still",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f521ea14cda952075539ef4ab2aeba9c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3130146831,
+      "title": "Descanso Gardens",
+      "duration": 167,
+      "rank": 155942,
+      "artist": {
+        "name": "Revelries"
+      },
+      "album": {
+        "title": "Descanso Gardens",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/23b27ebb2d46b70e264932033c186155/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3124978601,
+      "title": "Handle",
+      "duration": 196,
+      "rank": 213520,
+      "artist": {
+        "name": "Revelries"
+      },
+      "album": {
+        "title": "Handle",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7977a917e272b2d67bfe07550a9b352a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3761205512,
+      "title": "Somewhere Far Away",
+      "duration": 146,
+      "rank": 184717,
+      "artist": {
+        "name": "Revelries"
+      },
+      "album": {
+        "title": "Somewhere Far Away",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a646a9998542b5c8ab83bab5e6cc6e80/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3124979391,
+      "title": "Pulling Me Down (Yvvan Back Remix)",
+      "duration": 158,
+      "rank": 64018,
+      "artist": {
+        "name": "Revelries"
+      },
+      "album": {
+        "title": "Pulling Me Down (Yvvan Back Remix)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c74af91e0271fbd4a18e6ca7501408af/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 646148352,
+      "title": "Force of Nature",
+      "duration": 184,
+      "rank": 230172,
+      "artist": {
+        "name": "Cookin' On 3 Burners"
+      },
+      "album": {
+        "title": "Force of Nature",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5b4675830e804aa1ca66337f2d00fe43/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3509895981,
+      "title": "End Up Like That",
+      "duration": 167,
+      "rank": 239356,
+      "artist": {
+        "name": "Revelries"
+      },
+      "album": {
+        "title": "End Up Like That",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c7bb6535cad3cf5c2709461fc83dd303/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3134543621,
+      "title": "Infinitum (feat. The Beamish Boys)",
+      "duration": 184,
+      "rank": 122355,
+      "artist": {
+        "name": "Revelries"
+      },
+      "album": {
+        "title": "Infinitum (feat. The Beamish Boys)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/09601f4c37ac7e6c8760e9b7c3ea19ac/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3130146841,
+      "title": "Give It All Up",
+      "duration": 158,
+      "rank": 171257,
+      "artist": {
+        "name": "Revelries"
+      },
+      "album": {
+        "title": "Give It All Up",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c68325a55089574aaf1e5d034386b306/250x250-000000-80-0-0.jpg"
+      }
+    }
+  ]
+}

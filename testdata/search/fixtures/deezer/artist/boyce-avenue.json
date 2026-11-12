@@ -1,0 +1,654 @@
+{
+  "data": [
+    {
+      "id": 483495202,
+      "title": "Photograph",
+      "duration": 260,
+      "rank": 522047,
+      "artist": {
+        "name": "Boyce Avenue"
+      },
+      "album": {
+        "title": "Cover Sessions, Vol. 4",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7a772e1dbc5b86f107992aba063632bf/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 479567752,
+      "title": "Fast Car",
+      "duration": 305,
+      "rank": 464246,
+      "artist": {
+        "name": "Boyce Avenue"
+      },
+      "album": {
+        "title": "Cover Sessions, Vol. 2",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/68334774e4d7a272b351f31c6a8c1c79/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1076774762,
+      "title": "My Girl",
+      "duration": 175,
+      "rank": 561410,
+      "artist": {
+        "name": "Boyce Avenue"
+      },
+      "album": {
+        "title": "My Girl",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a36707293bbd913238700de863a2de60/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 479573292,
+      "title": "We Can't Stop",
+      "duration": 222,
+      "rank": 478055,
+      "artist": {
+        "name": "Boyce Avenue"
+      },
+      "album": {
+        "title": "Cover Sessions, Vol. 3",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/dbc0055f569d36f813f37e8d55583c0a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 483495222,
+      "title": "Beautiful Soul",
+      "duration": 216,
+      "rank": 345526,
+      "artist": {
+        "name": "Boyce Avenue"
+      },
+      "album": {
+        "title": "Cover Sessions, Vol. 4",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7a772e1dbc5b86f107992aba063632bf/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1253257082,
+      "title": "Save Your Tears",
+      "duration": 216,
+      "rank": 591936,
+      "artist": {
+        "name": "Boyce Avenue"
+      },
+      "album": {
+        "title": "Save Your Tears",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/56be74427f12f37120ed7321092c8031/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1765700547,
+      "title": "As It Was",
+      "duration": 162,
+      "rank": 580436,
+      "artist": {
+        "name": "Boyce Avenue"
+      },
+      "album": {
+        "title": "As It Was",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/fba86a71ebe3d7c980142e52bf85e994/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4363493841,
+      "title": "I Want To Know What Love Is",
+      "duration": 219,
+      "rank": 486640,
+      "artist": {
+        "name": "Boyce Avenue"
+      },
+      "album": {
+        "title": "I Want To Know What Love Is",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d6e5e838e598155814772a955ea561f5/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 859301392,
+      "title": "Iris",
+      "duration": 250,
+      "rank": 314866,
+      "artist": {
+        "name": "Boyce Avenue"
+      },
+      "album": {
+        "title": "Cover Sessions, Vol. 5",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/25259e83b6271e216c9287858899565d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 483495382,
+      "title": "Rise",
+      "duration": 202,
+      "rank": 382395,
+      "artist": {
+        "name": "Boyce Avenue"
+      },
+      "album": {
+        "title": "Cover Sessions, Vol. 4",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7a772e1dbc5b86f107992aba063632bf/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 961310142,
+      "title": "White Flag",
+      "duration": 220,
+      "rank": 329256,
+      "artist": {
+        "name": "Boyce Avenue"
+      },
+      "album": {
+        "title": "Cover Sessions, Vol. 6",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f204b499176f180ba10723689066fd39/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 479573162,
+      "title": "Use Somebody",
+      "duration": 197,
+      "rank": 455151,
+      "artist": {
+        "name": "Boyce Avenue"
+      },
+      "album": {
+        "title": "Cover Sessions, Vol. 3",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/dbc0055f569d36f813f37e8d55583c0a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 524200842,
+      "title": "Perfect Ed Sheeran Beyoncé",
+      "duration": 257,
+      "rank": 489622,
+      "artist": {
+        "name": "Boyce Avenue"
+      },
+      "album": {
+        "title": "Perfect Ed Sheeran Beyoncé",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/dd51237ed67dfd473c17b7c9236b75d1/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3143585531,
+      "title": "You're Still the One",
+      "duration": 194,
+      "rank": 500301,
+      "artist": {
+        "name": "Boyce Avenue"
+      },
+      "album": {
+        "title": "You're Still the One",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/900c982babac213d9353cc7358a61926/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 483495572,
+      "title": "Despacito",
+      "duration": 194,
+      "rank": 354353,
+      "artist": {
+        "name": "Boyce Avenue"
+      },
+      "album": {
+        "title": "Cover Sessions, Vol. 4",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7a772e1dbc5b86f107992aba063632bf/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 961310112,
+      "title": "Hallelujah",
+      "duration": 267,
+      "rank": 516522,
+      "artist": {
+        "name": "Boyce Avenue"
+      },
+      "album": {
+        "title": "Cover Sessions, Vol. 6",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f204b499176f180ba10723689066fd39/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3424835721,
+      "title": "I Knew I Loved You",
+      "duration": 204,
+      "rank": 349916,
+      "artist": {
+        "name": "Boyce Avenue"
+      },
+      "album": {
+        "title": "I Knew I Loved You",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/66129aec24bf2cbf7f0a59052336c12b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 961310062,
+      "title": "Can’t Help Falling in Love",
+      "duration": 131,
+      "rank": 414864,
+      "artist": {
+        "name": "Boyce Avenue"
+      },
+      "album": {
+        "title": "Cover Sessions, Vol. 6",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f204b499176f180ba10723689066fd39/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 961310172,
+      "title": "I Don't Want to Miss a Thing",
+      "duration": 230,
+      "rank": 470970,
+      "artist": {
+        "name": "Boyce Avenue"
+      },
+      "album": {
+        "title": "Cover Sessions, Vol. 6",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f204b499176f180ba10723689066fd39/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 479573042,
+      "title": "Titanium",
+      "duration": 227,
+      "rank": 331917,
+      "artist": {
+        "name": "Boyce Avenue"
+      },
+      "album": {
+        "title": "Cover Sessions, Vol. 3",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/dbc0055f569d36f813f37e8d55583c0a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 479573252,
+      "title": "A Thousand Years",
+      "duration": 263,
+      "rank": 486327,
+      "artist": {
+        "name": "Boyce Avenue"
+      },
+      "album": {
+        "title": "Cover Sessions, Vol. 3",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/dbc0055f569d36f813f37e8d55583c0a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 479568222,
+      "title": "Heaven",
+      "duration": 251,
+      "rank": 426457,
+      "artist": {
+        "name": "Boyce Avenue"
+      },
+      "album": {
+        "title": "Cover Sessions, Vol. 2",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/68334774e4d7a272b351f31c6a8c1c79/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 479567972,
+      "title": "Here Without You",
+      "duration": 220,
+      "rank": 339341,
+      "artist": {
+        "name": "Boyce Avenue"
+      },
+      "album": {
+        "title": "Cover Sessions, Vol. 2",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/68334774e4d7a272b351f31c6a8c1c79/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 479573412,
+      "title": "Say Something",
+      "duration": 227,
+      "rank": 394577,
+      "artist": {
+        "name": "Boyce Avenue"
+      },
+      "album": {
+        "title": "Cover Sessions, Vol. 3",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/dbc0055f569d36f813f37e8d55583c0a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 483495192,
+      "title": "See You Again",
+      "duration": 239,
+      "rank": 394538,
+      "artist": {
+        "name": "Boyce Avenue"
+      },
+      "album": {
+        "title": "Cover Sessions, Vol. 4",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7a772e1dbc5b86f107992aba063632bf/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 479573222,
+      "title": "Mirrors",
+      "duration": 292,
+      "rank": 497822,
+      "artist": {
+        "name": "Boyce Avenue"
+      },
+      "album": {
+        "title": "Cover Sessions, Vol. 3",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/dbc0055f569d36f813f37e8d55583c0a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1185033682,
+      "title": "Stand by Me",
+      "duration": 199,
+      "rank": 525774,
+      "artist": {
+        "name": "Boyce Avenue"
+      },
+      "album": {
+        "title": "Stand by Me",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7ea60e89ffd90d7a418c32bf34531e08/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 483495462,
+      "title": "Say You Won’t Let Go",
+      "duration": 210,
+      "rank": 334615,
+      "artist": {
+        "name": "Boyce Avenue"
+      },
+      "album": {
+        "title": "Cover Sessions, Vol. 4",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7a772e1dbc5b86f107992aba063632bf/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1623243242,
+      "title": "Endless Love",
+      "duration": 262,
+      "rank": 476728,
+      "artist": {
+        "name": "Boyce Avenue"
+      },
+      "album": {
+        "title": "Endless Love",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3bd325a5fbc8ed9cbec4a964b9d1d371/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 479568092,
+      "title": "Someone Like You",
+      "duration": 277,
+      "rank": 340113,
+      "artist": {
+        "name": "Boyce Avenue"
+      },
+      "album": {
+        "title": "Cover Sessions, Vol. 2",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/68334774e4d7a272b351f31c6a8c1c79/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 479573432,
+      "title": "All of Me",
+      "duration": 276,
+      "rank": 379797,
+      "artist": {
+        "name": "Boyce Avenue"
+      },
+      "album": {
+        "title": "Cover Sessions, Vol. 3",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/dbc0055f569d36f813f37e8d55583c0a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 479573482,
+      "title": "Tears In Heaven",
+      "duration": 280,
+      "rank": 399467,
+      "artist": {
+        "name": "Boyce Avenue"
+      },
+      "album": {
+        "title": "Cover Sessions, Vol. 3",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/dbc0055f569d36f813f37e8d55583c0a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 483495492,
+      "title": "Time After Time",
+      "duration": 222,
+      "rank": 365169,
+      "artist": {
+        "name": "Boyce Avenue"
+      },
+      "album": {
+        "title": "Cover Sessions, Vol. 4",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7a772e1dbc5b86f107992aba063632bf/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 479567722,
+      "title": "Just the Way You Are",
+      "duration": 240,
+      "rank": 441011,
+      "artist": {
+        "name": "Boyce Avenue"
+      },
+      "album": {
+        "title": "Cover Sessions, Vol. 2",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/68334774e4d7a272b351f31c6a8c1c79/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1981751887,
+      "title": "True Colors",
+      "duration": 241,
+      "rank": 424832,
+      "artist": {
+        "name": "Boyce Avenue"
+      },
+      "album": {
+        "title": "True Colors",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/756cbe4f4c66218b345f397c875e3e95/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1005328892,
+      "title": "Right Here Waiting",
+      "duration": 248,
+      "rank": 425599,
+      "artist": {
+        "name": "Boyce Avenue"
+      },
+      "album": {
+        "title": "Right Here Waiting",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/dfb778430030e07d37ad12891e49e411/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2421903035,
+      "title": "Stuck on You",
+      "duration": 190,
+      "rank": 394482,
+      "artist": {
+        "name": "Boyce Avenue"
+      },
+      "album": {
+        "title": "Stuck on You",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b964f5cb59c2cf13c00baa12a59fd511/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3525319041,
+      "title": "The Night We Met",
+      "duration": 171,
+      "rank": 412196,
+      "artist": {
+        "name": "Boyce Avenue"
+      },
+      "album": {
+        "title": "The Night We Met",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/65101e430bc6965903e7d9b7966b471c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 483495182,
+      "title": "Losing My Religion",
+      "duration": 261,
+      "rank": 360952,
+      "artist": {
+        "name": "Boyce Avenue"
+      },
+      "album": {
+        "title": "Cover Sessions, Vol. 4",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7a772e1dbc5b86f107992aba063632bf/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 479573422,
+      "title": "The Scientist",
+      "duration": 251,
+      "rank": 380826,
+      "artist": {
+        "name": "Boyce Avenue"
+      },
+      "album": {
+        "title": "Cover Sessions, Vol. 3",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/dbc0055f569d36f813f37e8d55583c0a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4329924502,
+      "title": "You’ll Be in My Heart",
+      "duration": 187,
+      "rank": 425394,
+      "artist": {
+        "name": "Boyce Avenue"
+      },
+      "album": {
+        "title": "You’ll Be in My Heart",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8ae8351f4534ed1113a511b5af0b0437/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 682518602,
+      "title": "Can You Feel the Love Tonight",
+      "duration": 250,
+      "rank": 450798,
+      "artist": {
+        "name": "Boyce Avenue"
+      },
+      "album": {
+        "title": "Can You Feel the Love Tonight",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6e4591c1a786a6aa0ec89439a6c41074/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 483495332,
+      "title": "Cheap Thrills",
+      "duration": 183,
+      "rank": 335447,
+      "artist": {
+        "name": "Boyce Avenue"
+      },
+      "album": {
+        "title": "Cover Sessions, Vol. 4",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7a772e1dbc5b86f107992aba063632bf/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 859301452,
+      "title": "Shallow",
+      "duration": 213,
+      "rank": 375749,
+      "artist": {
+        "name": "Boyce Avenue"
+      },
+      "album": {
+        "title": "Cover Sessions, Vol. 5",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/25259e83b6271e216c9287858899565d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 961310152,
+      "title": "Hey There Delilah",
+      "duration": 230,
+      "rank": 327010,
+      "artist": {
+        "name": "Boyce Avenue"
+      },
+      "album": {
+        "title": "Cover Sessions, Vol. 6",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f204b499176f180ba10723689066fd39/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3858689601,
+      "title": "Kiss Me",
+      "duration": 168,
+      "rank": 342278,
+      "artist": {
+        "name": "Boyce Avenue"
+      },
+      "album": {
+        "title": "Kiss Me",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8bf53e73d4fe2e8d02580a3fe421393a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1184333432,
+      "title": "Let It Be",
+      "duration": 241,
+      "rank": 411503,
+      "artist": {
+        "name": "Boyce Avenue"
+      },
+      "album": {
+        "title": "Let It Be",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/33507f4da548b507590d45466035363a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 479573282,
+      "title": "Roar",
+      "duration": 212,
+      "rank": 363459,
+      "artist": {
+        "name": "Boyce Avenue"
+      },
+      "album": {
+        "title": "Cover Sessions, Vol. 3",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/dbc0055f569d36f813f37e8d55583c0a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 479573352,
+      "title": "Wake Me Up",
+      "duration": 203,
+      "rank": 401426,
+      "artist": {
+        "name": "Boyce Avenue"
+      },
+      "album": {
+        "title": "Cover Sessions, Vol. 3",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/dbc0055f569d36f813f37e8d55583c0a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 479573562,
+      "title": "Thinking out Loud",
+      "duration": 278,
+      "rank": 373785,
+      "artist": {
+        "name": "Boyce Avenue"
+      },
+      "album": {
+        "title": "Cover Sessions, Vol. 3",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/dbc0055f569d36f813f37e8d55583c0a/250x250-000000-80-0-0.jpg"
+      }
+    }
+  ]
+}

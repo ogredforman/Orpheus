@@ -1,0 +1,537 @@
+{
+  "data": [
+    {
+      "id": 3112429141,
+      "title": "seasons",
+      "duration": 256,
+      "rank": 516693,
+      "artist": {
+        "name": "wave to earth"
+      },
+      "album": {
+        "title": "summer flows 0.02",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e7b1e6fc4bc81a5c04775d9587773d31/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3014516061,
+      "title": "love.",
+      "duration": 307,
+      "rank": 577096,
+      "artist": {
+        "name": "wave to earth"
+      },
+      "album": {
+        "title": "0.1 flaws and all.",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/693859ae241aff27a8fc9eee44e7e29c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3014516071,
+      "title": "homesick",
+      "duration": 306,
+      "rank": 505950,
+      "artist": {
+        "name": "wave to earth"
+      },
+      "album": {
+        "title": "0.1 flaws and all.",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/693859ae241aff27a8fc9eee44e7e29c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3014515991,
+      "title": "bad",
+      "duration": 263,
+      "rank": 471780,
+      "artist": {
+        "name": "wave to earth"
+      },
+      "album": {
+        "title": "0.1 flaws and all.",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/693859ae241aff27a8fc9eee44e7e29c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4198943512,
+      "title": "cherry flavoured love inside your heart",
+      "duration": 268,
+      "rank": 385934,
+      "artist": {
+        "name": "wave to earth"
+      },
+      "album": {
+        "title": "bad pieces",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6ade57e6e91ca5141d08abc88893990f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4198943502,
+      "title": "courage",
+      "duration": 191,
+      "rank": 347597,
+      "artist": {
+        "name": "wave to earth"
+      },
+      "album": {
+        "title": "bad pieces",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6ade57e6e91ca5141d08abc88893990f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4198943462,
+      "title": "everything comes and goes",
+      "duration": 259,
+      "rank": 376973,
+      "artist": {
+        "name": "wave to earth"
+      },
+      "album": {
+        "title": "bad pieces",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6ade57e6e91ca5141d08abc88893990f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4198943482,
+      "title": "sing it all again",
+      "duration": 235,
+      "rank": 324717,
+      "artist": {
+        "name": "wave to earth"
+      },
+      "album": {
+        "title": "bad pieces",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6ade57e6e91ca5141d08abc88893990f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3014516011,
+      "title": "peach eyes",
+      "duration": 185,
+      "rank": 401272,
+      "artist": {
+        "name": "wave to earth"
+      },
+      "album": {
+        "title": "0.1 flaws and all.",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/693859ae241aff27a8fc9eee44e7e29c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4198943542,
+      "title": "heaven and hell",
+      "duration": 268,
+      "rank": 254567,
+      "artist": {
+        "name": "wave to earth"
+      },
+      "album": {
+        "title": "bad pieces",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6ade57e6e91ca5141d08abc88893990f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3014516001,
+      "title": "sunny days",
+      "duration": 248,
+      "rank": 393400,
+      "artist": {
+        "name": "wave to earth"
+      },
+      "album": {
+        "title": "0.1 flaws and all.",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/693859ae241aff27a8fc9eee44e7e29c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4198943472,
+      "title": "babo",
+      "duration": 171,
+      "rank": 309012,
+      "artist": {
+        "name": "wave to earth"
+      },
+      "album": {
+        "title": "bad pieces",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6ade57e6e91ca5141d08abc88893990f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3014516101,
+      "title": "akira",
+      "duration": 162,
+      "rank": 268141,
+      "artist": {
+        "name": "wave to earth"
+      },
+      "album": {
+        "title": "0.1 flaws and all.",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/693859ae241aff27a8fc9eee44e7e29c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3014516091,
+      "title": "sunburn",
+      "duration": 212,
+      "rank": 335617,
+      "artist": {
+        "name": "wave to earth"
+      },
+      "album": {
+        "title": "0.1 flaws and all.",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/693859ae241aff27a8fc9eee44e7e29c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3014516121,
+      "title": "so real",
+      "duration": 273,
+      "rank": 308477,
+      "artist": {
+        "name": "wave to earth"
+      },
+      "album": {
+        "title": "0.1 flaws and all.",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/693859ae241aff27a8fc9eee44e7e29c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4198943532,
+      "title": "you",
+      "duration": 261,
+      "rank": 322832,
+      "artist": {
+        "name": "wave to earth"
+      },
+      "album": {
+        "title": "bad pieces",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6ade57e6e91ca5141d08abc88893990f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4198943452,
+      "title": "talking 'bout u",
+      "duration": 254,
+      "rank": 349930,
+      "artist": {
+        "name": "wave to earth"
+      },
+      "album": {
+        "title": "bad pieces",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6ade57e6e91ca5141d08abc88893990f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4198943522,
+      "title": "hyang",
+      "duration": 196,
+      "rank": 327546,
+      "artist": {
+        "name": "wave to earth"
+      },
+      "album": {
+        "title": "bad pieces",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6ade57e6e91ca5141d08abc88893990f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3015399091,
+      "title": "annie.",
+      "duration": 200,
+      "rank": 335639,
+      "artist": {
+        "name": "wave to earth"
+      },
+      "album": {
+        "title": "play with earth! 0.03",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/373d376e629d5a16be90ef75799d872b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3112421961,
+      "title": "pueblo",
+      "duration": 228,
+      "rank": 282068,
+      "artist": {
+        "name": "wave to earth"
+      },
+      "album": {
+        "title": "pueblo",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c54f6d0b620d59616aae2d7d868bfeeb/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3013717211,
+      "title": "dried flower",
+      "duration": 215,
+      "rank": 295509,
+      "artist": {
+        "name": "wave to earth"
+      },
+      "album": {
+        "title": "dried flower",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3c0f7bf75112403b64189d1652b884c2/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4198943492,
+      "title": "skylark",
+      "duration": 186,
+      "rank": 317491,
+      "artist": {
+        "name": "wave to earth"
+      },
+      "album": {
+        "title": "bad pieces",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6ade57e6e91ca5141d08abc88893990f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3112429151,
+      "title": "ocean floor",
+      "duration": 241,
+      "rank": 279927,
+      "artist": {
+        "name": "wave to earth"
+      },
+      "album": {
+        "title": "summer flows 0.02",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e7b1e6fc4bc81a5c04775d9587773d31/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3626983382,
+      "title": "purple lake",
+      "duration": 268,
+      "rank": 289879,
+      "artist": {
+        "name": "wave to earth"
+      },
+      "album": {
+        "title": "wave 0.01",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8ccc7283b0f5cc2a6ee7643faa835aff/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3013657931,
+      "title": "nouvelle vague",
+      "duration": 229,
+      "rank": 297012,
+      "artist": {
+        "name": "wave to earth"
+      },
+      "album": {
+        "title": "nouvelle vague",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d9fe4eaa172ed94cc75658045372f9fa/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3015399121,
+      "title": "slow dive",
+      "duration": 273,
+      "rank": 347775,
+      "artist": {
+        "name": "wave to earth"
+      },
+      "album": {
+        "title": "play with earth! 0.03",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/373d376e629d5a16be90ef75799d872b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3014516021,
+      "title": "evening glow",
+      "duration": 216,
+      "rank": 327577,
+      "artist": {
+        "name": "wave to earth"
+      },
+      "album": {
+        "title": "0.1 flaws and all.",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/693859ae241aff27a8fc9eee44e7e29c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3014516041,
+      "title": "pink",
+      "duration": 268,
+      "rank": 337662,
+      "artist": {
+        "name": "wave to earth"
+      },
+      "album": {
+        "title": "0.1 flaws and all.",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/693859ae241aff27a8fc9eee44e7e29c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3015399071,
+      "title": "are you bored?",
+      "duration": 111,
+      "rank": 279119,
+      "artist": {
+        "name": "wave to earth"
+      },
+      "album": {
+        "title": "play with earth! 0.03",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/373d376e629d5a16be90ef75799d872b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3013727711,
+      "title": "calla",
+      "duration": 259,
+      "rank": 275004,
+      "artist": {
+        "name": "wave to earth"
+      },
+      "album": {
+        "title": "calla",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/64863c275985c160712720d069b7454d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3015399131,
+      "title": "holyland",
+      "duration": 262,
+      "rank": 295250,
+      "artist": {
+        "name": "wave to earth"
+      },
+      "album": {
+        "title": "play with earth! 0.03",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/373d376e629d5a16be90ef75799d872b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2754561621,
+      "title": "Black Mountain",
+      "duration": 370,
+      "rank": 260036,
+      "artist": {
+        "name": "wave to earth"
+      },
+      "album": {
+        "title": "Twenty Plenty",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/508009290a8e3321423ae77d25b92934/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3015399111,
+      "title": "beck.",
+      "duration": 246,
+      "rank": 246018,
+      "artist": {
+        "name": "wave to earth"
+      },
+      "album": {
+        "title": "play with earth! 0.03",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/373d376e629d5a16be90ef75799d872b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3015399081,
+      "title": "play with earth!",
+      "duration": 181,
+      "rank": 305703,
+      "artist": {
+        "name": "wave to earth"
+      },
+      "album": {
+        "title": "play with earth! 0.03",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/373d376e629d5a16be90ef75799d872b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4198943552,
+      "title": "closing.",
+      "duration": 262,
+      "rank": 325653,
+      "artist": {
+        "name": "wave to earth"
+      },
+      "album": {
+        "title": "bad pieces",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6ade57e6e91ca5141d08abc88893990f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3015399101,
+      "title": "pueblo (remastered 2024)",
+      "duration": 227,
+      "rank": 279702,
+      "artist": {
+        "name": "wave to earth"
+      },
+      "album": {
+        "title": "play with earth! 0.03",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/373d376e629d5a16be90ef75799d872b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3626983372,
+      "title": "bird",
+      "duration": 216,
+      "rank": 314561,
+      "artist": {
+        "name": "wave to earth"
+      },
+      "album": {
+        "title": "wave 0.01",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8ccc7283b0f5cc2a6ee7643faa835aff/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3626983332,
+      "title": "gold",
+      "duration": 280,
+      "rank": 280495,
+      "artist": {
+        "name": "wave to earth"
+      },
+      "album": {
+        "title": "wave 0.01",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8ccc7283b0f5cc2a6ee7643faa835aff/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3476456461,
+      "title": "Seasons (wave to earth) (Acoustic Cover)",
+      "duration": 197,
+      "rank": 145361,
+      "artist": {
+        "name": "KUNXA"
+      },
+      "album": {
+        "title": "Seasons (wave to earth) (Acoustic Cover)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b0fe068389ed8fdfb7afd98e071ee639/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3015386341,
+      "title": "To us (feat. wave to earth \u0026 WAVY)",
+      "duration": 254,
+      "rank": 249848,
+      "artist": {
+        "name": "Apro"
+      },
+      "album": {
+        "title": "To us (feat. wave to earth \u0026 WAVY)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/eaa5fa910157d4ce556196e3092357df/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3626985742,
+      "title": "surf.",
+      "duration": 225,
+      "rank": 279140,
+      "artist": {
+        "name": "wave to earth"
+      },
+      "album": {
+        "title": "surf.",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/684d3deb929347ad1bc87bb76a852440/250x250-000000-80-0-0.jpg"
+      }
+    }
+  ]
+}

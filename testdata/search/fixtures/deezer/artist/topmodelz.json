@@ -1,0 +1,355 @@
+{
+  "data": [
+    {
+      "id": 3607472652,
+      "title": "Summer Of 69",
+      "duration": 191,
+      "rank": 338873,
+      "artist": {
+        "name": "Da Tweekaz"
+      },
+      "album": {
+        "title": "Summer Of 69",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/15d42bcca5eafc7a86399802270db2c2/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 5366209,
+      "title": "Maniac (Short Mix)",
+      "duration": 180,
+      "rank": 147599,
+      "artist": {
+        "name": "Topmodelz"
+      },
+      "album": {
+        "title": "Maniac",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/43bdd99381159d90f9e89a2fbd968609/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 83093182,
+      "title": "Your Love (Single Mix)",
+      "duration": 190,
+      "rank": 325465,
+      "artist": {
+        "name": "Topmodelz"
+      },
+      "album": {
+        "title": "Best of Topmodelz (Edition 2.0)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/50297c9a96b7b07c0f8d068a8b7c6eb7/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3069549141,
+      "title": "Saturday",
+      "duration": 156,
+      "rank": 228795,
+      "artist": {
+        "name": "Pulsedriver"
+      },
+      "album": {
+        "title": "Saturday",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/acb3d94f0ed64611bd447800b1f79808/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2105574,
+      "title": "I Think We're Alone Now",
+      "duration": 205,
+      "rank": 120808,
+      "artist": {
+        "name": "Topmodelz"
+      },
+      "album": {
+        "title": "Time 2 Rock",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e1915170b09479c9f82c7ee17c6940ef/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3226566711,
+      "title": "Here I Am",
+      "duration": 150,
+      "rank": 213673,
+      "artist": {
+        "name": "Topmodelz"
+      },
+      "album": {
+        "title": "Here I Am",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/044f55a898acaa82af69f98d666f16ae/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 427285362,
+      "title": "Take Me Home Tonight (Bounce Edit)",
+      "duration": 180,
+      "rank": 132164,
+      "artist": {
+        "name": "Topmodelz"
+      },
+      "album": {
+        "title": "Take Me Home Tonight (Reloaded)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c9968048f24af416d99e7632d5cbf91e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2762669611,
+      "title": "Your Love",
+      "duration": 154,
+      "rank": 346222,
+      "artist": {
+        "name": "Topmodelz"
+      },
+      "album": {
+        "title": "Your Love",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/56a1d8de7cdd33a57d36a82e27041f56/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 83093226,
+      "title": "L' Esperanza (Reloaded) (Single Mix)",
+      "duration": 212,
+      "rank": 37749,
+      "artist": {
+        "name": "Topmodelz"
+      },
+      "album": {
+        "title": "Best of Topmodelz (Edition 2.0)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/50297c9a96b7b07c0f8d068a8b7c6eb7/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 6996463,
+      "title": "Touch Me",
+      "duration": 204,
+      "rank": 265502,
+      "artist": {
+        "name": "Topmodelz"
+      },
+      "album": {
+        "title": "Back to the 80s",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/dc525213d7d2f57e6afc19dfbce313d6/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3592051542,
+      "title": "Your Love 2015 (Cj Stone Edit)",
+      "duration": 216,
+      "rank": 299092,
+      "artist": {
+        "name": "Topmodelz"
+      },
+      "album": {
+        "title": "Your Love 2015",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/10424dbff649731916d90abf2fba2221/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 5366211,
+      "title": "Maniac (Club Mix)",
+      "duration": 398,
+      "rank": 45416,
+      "artist": {
+        "name": "Topmodelz"
+      },
+      "album": {
+        "title": "Maniac",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/43bdd99381159d90f9e89a2fbd968609/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1034305772,
+      "title": "Anytime",
+      "duration": 150,
+      "rank": 279312,
+      "artist": {
+        "name": "Chris Deelay"
+      },
+      "album": {
+        "title": "Anytime",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/915ddbf1162293f7d4decffc18c371ae/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3993912321,
+      "title": "Ordinary World",
+      "duration": 184,
+      "rank": 151420,
+      "artist": {
+        "name": "Pulsedriver"
+      },
+      "album": {
+        "title": "Ordinary World",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/92305484aafa878cb12721eb882a4f6f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 6996457,
+      "title": "Heat of the Moment",
+      "duration": 198,
+      "rank": 88581,
+      "artist": {
+        "name": "Topmodelz"
+      },
+      "album": {
+        "title": "Back to the 80s",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/dc525213d7d2f57e6afc19dfbce313d6/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1789617437,
+      "title": "Love Letter From Space (Pulsedriver Remix)",
+      "duration": 157,
+      "rank": 164224,
+      "artist": {
+        "name": "Topmodelz"
+      },
+      "album": {
+        "title": "Love Letter From Space (Pulsedriver Remix)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6ca10e8f69c78a9a3f820056362e56dc/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2040525797,
+      "title": "Maniac (Pulsedriver Remix)",
+      "duration": 154,
+      "rank": 180031,
+      "artist": {
+        "name": "Sal De Sol"
+      },
+      "album": {
+        "title": "Maniac (Pulsedriver Remix)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/409c73bec846c14a41c64570a58479b1/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 83093188,
+      "title": "Summer of 69 (Single Mix)",
+      "duration": 226,
+      "rank": 170939,
+      "artist": {
+        "name": "Topmodelz"
+      },
+      "album": {
+        "title": "Best of Topmodelz (Edition 2.0)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/50297c9a96b7b07c0f8d068a8b7c6eb7/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 9948205,
+      "title": "Your Love (Radio Mix)",
+      "duration": 187,
+      "rank": 76820,
+      "artist": {
+        "name": "Topmodelz"
+      },
+      "album": {
+        "title": "Your Love (Reloaded)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ccc36bf0ab1476df84129a687c129558/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 83093192,
+      "title": "Take on Me (Single Mix)",
+      "duration": 238,
+      "rank": 69392,
+      "artist": {
+        "name": "Topmodelz"
+      },
+      "album": {
+        "title": "Best of Topmodelz (Edition 2.0)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/50297c9a96b7b07c0f8d068a8b7c6eb7/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1246109882,
+      "title": "Your Love (Atmozfears \u0026 Sound Rush Remix)",
+      "duration": 202,
+      "rank": 256713,
+      "artist": {
+        "name": "Topmodelz"
+      },
+      "album": {
+        "title": "Your Love (Atmozfears \u0026 Sound Rush Remix)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5c7b6e1fc4c9722e3f0f321ce52111d5/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1954433507,
+      "title": "I Like Chopin (Pulsedriver Remix)",
+      "duration": 172,
+      "rank": 211053,
+      "artist": {
+        "name": "Sal De Sol"
+      },
+      "album": {
+        "title": "I Like Chopin (Pulsedriver Remix)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/94303b06076688d569bffae427bb5cdd/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 83093198,
+      "title": "Maniac 2014 (Single Mix)",
+      "duration": 200,
+      "rank": 177501,
+      "artist": {
+        "name": "Topmodelz"
+      },
+      "album": {
+        "title": "Best of Topmodelz (Edition 2.0)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/50297c9a96b7b07c0f8d068a8b7c6eb7/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1707891727,
+      "title": "Magic Melody",
+      "duration": 138,
+      "rank": 123314,
+      "artist": {
+        "name": "Topmodelz"
+      },
+      "album": {
+        "title": "Magic Melody",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/38dc741f8d8ff8262cd2fa7b980ce508/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 5307952,
+      "title": "Time to Wonder (Radio Mix)",
+      "duration": 226,
+      "rank": 151098,
+      "artist": {
+        "name": "Topmodelz"
+      },
+      "album": {
+        "title": "Time to Wonder",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6bc80244454df5fb5bd46779f3e32beb/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 6996458,
+      "title": "Take On Me (Album Version)",
+      "duration": 285,
+      "rank": 59423,
+      "artist": {
+        "name": "Topmodelz"
+      },
+      "album": {
+        "title": "Back to the 80s",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/dc525213d7d2f57e6afc19dfbce313d6/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2215907037,
+      "title": "Only You",
+      "duration": 157,
+      "rank": 149650,
+      "artist": {
+        "name": "Chris Deelay"
+      },
+      "album": {
+        "title": "Only You",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5f54df24c8b425758a2151383864b81d/250x250-000000-80-0-0.jpg"
+      }
+    }
+  ]
+}

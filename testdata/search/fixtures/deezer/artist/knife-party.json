@@ -1,0 +1,576 @@
+{
+  "data": [
+    {
+      "id": 33993921,
+      "title": "Bonfire",
+      "duration": 272,
+      "rank": 505870,
+      "artist": {
+        "name": "Knife Party"
+      },
+      "album": {
+        "title": "Rage Valley",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a62c65fe5d8e972479b74b46d66c902c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 56718321,
+      "title": "Internet Friends",
+      "duration": 301,
+      "rank": 454885,
+      "artist": {
+        "name": "Knife Party"
+      },
+      "album": {
+        "title": "100% No Modern Talking",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f860f2e2464ecd41c7bec04f70d82e73/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 56718351,
+      "title": "Fire Hive",
+      "duration": 278,
+      "rank": 289695,
+      "artist": {
+        "name": "Knife Party"
+      },
+      "album": {
+        "title": "100% No Modern Talking",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f860f2e2464ecd41c7bec04f70d82e73/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 66890889,
+      "title": "LRAD",
+      "duration": 315,
+      "rank": 329827,
+      "artist": {
+        "name": "Knife Party"
+      },
+      "album": {
+        "title": "Haunted House",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7a6a6c3d8ced53b641b788a2f89010f8/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 33993911,
+      "title": "Centipede",
+      "duration": 246,
+      "rank": 361120,
+      "artist": {
+        "name": "Knife Party"
+      },
+      "album": {
+        "title": "Rage Valley",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a62c65fe5d8e972479b74b46d66c902c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 66890888,
+      "title": "Power Glove",
+      "duration": 261,
+      "rank": 409172,
+      "artist": {
+        "name": "Knife Party"
+      },
+      "album": {
+        "title": "Haunted House",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7a6a6c3d8ced53b641b788a2f89010f8/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 66890890,
+      "title": "EDM Death Machine",
+      "duration": 263,
+      "rank": 256348,
+      "artist": {
+        "name": "Knife Party"
+      },
+      "album": {
+        "title": "Haunted House",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7a6a6c3d8ced53b641b788a2f89010f8/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 89941677,
+      "title": "404",
+      "duration": 298,
+      "rank": 139983,
+      "artist": {
+        "name": "Knife Party"
+      },
+      "album": {
+        "title": "Abandon Ship",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7f6dd5ceaa5668346f42303a7a917a4a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 33993901,
+      "title": "Rage Valley",
+      "duration": 299,
+      "rank": 293520,
+      "artist": {
+        "name": "Knife Party"
+      },
+      "album": {
+        "title": "Rage Valley",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a62c65fe5d8e972479b74b46d66c902c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 534685932,
+      "title": "Harpoon",
+      "duration": 352,
+      "rank": 163985,
+      "artist": {
+        "name": "Knife Party"
+      },
+      "album": {
+        "title": "Harpoon",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a77e807daab6c2f3f96900c2730dc489/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 15875230,
+      "title": "Antidote (Radio Edit)",
+      "duration": 178,
+      "rank": 126489,
+      "artist": {
+        "name": "Swedish House Mafia"
+      },
+      "album": {
+        "title": "Antidote",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0a0e4abc2670222b1d547a7e09a54f69/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 66890891,
+      "title": "Internet Friends",
+      "duration": 300,
+      "rank": 260101,
+      "artist": {
+        "name": "Knife Party"
+      },
+      "album": {
+        "title": "Haunted House",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7a6a6c3d8ced53b641b788a2f89010f8/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 56718331,
+      "title": "Destroy Them With Lazers",
+      "duration": 296,
+      "rank": 248044,
+      "artist": {
+        "name": "Knife Party"
+      },
+      "album": {
+        "title": "100% No Modern Talking",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f860f2e2464ecd41c7bec04f70d82e73/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 89941681,
+      "title": "Give It Up",
+      "duration": 251,
+      "rank": 141375,
+      "artist": {
+        "name": "Knife Party"
+      },
+      "album": {
+        "title": "Abandon Ship",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7f6dd5ceaa5668346f42303a7a917a4a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 89941683,
+      "title": "D.I.M.H.",
+      "duration": 346,
+      "rank": 119396,
+      "artist": {
+        "name": "Knife Party"
+      },
+      "album": {
+        "title": "Abandon Ship",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7f6dd5ceaa5668346f42303a7a917a4a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 89941679,
+      "title": "Begin Again",
+      "duration": 355,
+      "rank": 73763,
+      "artist": {
+        "name": "Knife Party"
+      },
+      "album": {
+        "title": "Abandon Ship",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7f6dd5ceaa5668346f42303a7a917a4a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 56718341,
+      "title": "Tourniquet",
+      "duration": 317,
+      "rank": 181586,
+      "artist": {
+        "name": "Knife Party"
+      },
+      "album": {
+        "title": "100% No Modern Talking",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f860f2e2464ecd41c7bec04f70d82e73/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 112281004,
+      "title": "PLUR Police",
+      "duration": 245,
+      "rank": 101187,
+      "artist": {
+        "name": "Knife Party"
+      },
+      "album": {
+        "title": "Trigger Warning",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b630c85dc3354805c9b1cc09bb730535/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 89941673,
+      "title": "Boss Mode",
+      "duration": 227,
+      "rank": 97995,
+      "artist": {
+        "name": "Knife Party"
+      },
+      "album": {
+        "title": "Abandon Ship",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7f6dd5ceaa5668346f42303a7a917a4a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 89941671,
+      "title": "Resistance",
+      "duration": 313,
+      "rank": 87195,
+      "artist": {
+        "name": "Knife Party"
+      },
+      "album": {
+        "title": "Abandon Ship",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7f6dd5ceaa5668346f42303a7a917a4a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 89941691,
+      "title": "Kaleidoscope",
+      "duration": 240,
+      "rank": 77767,
+      "artist": {
+        "name": "Knife Party"
+      },
+      "album": {
+        "title": "Abandon Ship",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7f6dd5ceaa5668346f42303a7a917a4a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 112281008,
+      "title": "Kraken",
+      "duration": 290,
+      "rank": 67986,
+      "artist": {
+        "name": "Knife Party"
+      },
+      "album": {
+        "title": "Trigger Warning",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b630c85dc3354805c9b1cc09bb730535/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 33993931,
+      "title": "Sleaze (feat. Mistajam)",
+      "duration": 273,
+      "rank": 203268,
+      "artist": {
+        "name": "Knife Party"
+      },
+      "album": {
+        "title": "Rage Valley",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a62c65fe5d8e972479b74b46d66c902c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 134007734,
+      "title": "Battle Sirens (Brillz Remix)",
+      "duration": 237,
+      "rank": 70401,
+      "artist": {
+        "name": "Knife Party"
+      },
+      "album": {
+        "title": "Battle Sirens (Brillz Remix)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7a00451bddc01181873e57e326a7c7af/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 131816310,
+      "title": "Battle Sirens",
+      "duration": 244,
+      "rank": 109491,
+      "artist": {
+        "name": "Knife Party"
+      },
+      "album": {
+        "title": "Battle Sirens",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/bbd3c93e024f6c93fdf90113186cfb36/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 112281010,
+      "title": "PLUR Police (Jauz Remix)",
+      "duration": 225,
+      "rank": 118096,
+      "artist": {
+        "name": "Knife Party"
+      },
+      "album": {
+        "title": "Trigger Warning",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b630c85dc3354805c9b1cc09bb730535/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 15875234,
+      "title": "Antidote (Tommy Trash Remix)",
+      "duration": 353,
+      "rank": 80392,
+      "artist": {
+        "name": "Swedish House Mafia"
+      },
+      "album": {
+        "title": "Antidote",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0a0e4abc2670222b1d547a7e09a54f69/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 15875233,
+      "title": "Antidote (Swedish House Mafia Dub)",
+      "duration": 374,
+      "rank": 1454,
+      "artist": {
+        "name": "Swedish House Mafia"
+      },
+      "album": {
+        "title": "Antidote",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0a0e4abc2670222b1d547a7e09a54f69/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 713018382,
+      "title": "Death \u0026 Desire (feat. Harrison)",
+      "duration": 237,
+      "rank": 189230,
+      "artist": {
+        "name": "Knife Party"
+      },
+      "album": {
+        "title": "Lost Souls EP",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/551f2db69ccf96df9b0508cbc1816df0/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 133193884,
+      "title": "Battle Sirens (Live Version)",
+      "duration": 248,
+      "rank": 9509,
+      "artist": {
+        "name": "Knife Party"
+      },
+      "album": {
+        "title": "Battle Sirens (Live Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d60bb88a0bc587725b45f3e36ecebc55/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 112281006,
+      "title": "Parliament Funk",
+      "duration": 260,
+      "rank": 89847,
+      "artist": {
+        "name": "Knife Party"
+      },
+      "album": {
+        "title": "Trigger Warning",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b630c85dc3354805c9b1cc09bb730535/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3570838311,
+      "title": "Antidote (Belgium Edit)",
+      "duration": 204,
+      "rank": 278712,
+      "artist": {
+        "name": "Swedish House Mafia"
+      },
+      "album": {
+        "title": "Antidote (Belgium Edit)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/11bfa67d99c20a5971c91d36bce29a77/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 713018362,
+      "title": "No Saint",
+      "duration": 232,
+      "rank": 126360,
+      "artist": {
+        "name": "Knife Party"
+      },
+      "album": {
+        "title": "Lost Souls EP",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/551f2db69ccf96df9b0508cbc1816df0/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 89941675,
+      "title": "EDM Trend Machine",
+      "duration": 305,
+      "rank": 51071,
+      "artist": {
+        "name": "Knife Party"
+      },
+      "album": {
+        "title": "Abandon Ship",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7f6dd5ceaa5668346f42303a7a917a4a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 134594287,
+      "title": "Battle Sirens (Ephwurd Remix)",
+      "duration": 236,
+      "rank": 19605,
+      "artist": {
+        "name": "Knife Party"
+      },
+      "album": {
+        "title": "Battle Sirens (Ephwurd Remix)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/945086ef29065123da8e7ab79fd0b756/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 790592532,
+      "title": "Death \u0026 Desire (feat. Harrison) (Laidback Luke Remix)",
+      "duration": 222,
+      "rank": 82048,
+      "artist": {
+        "name": "Knife Party"
+      },
+      "album": {
+        "title": "Death \u0026 Desire (feat. Harrison) (Laidback Luke Remix)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b9c85279e7c9a4249e5c8e9ee0eb4886/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 713018372,
+      "title": "Lost Souls",
+      "duration": 197,
+      "rank": 137985,
+      "artist": {
+        "name": "Knife Party"
+      },
+      "album": {
+        "title": "Lost Souls EP",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/551f2db69ccf96df9b0508cbc1816df0/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 89941669,
+      "title": "Reconnect",
+      "duration": 98,
+      "rank": 51190,
+      "artist": {
+        "name": "Knife Party"
+      },
+      "album": {
+        "title": "Abandon Ship",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7f6dd5ceaa5668346f42303a7a917a4a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 89941689,
+      "title": "Red Dawn",
+      "duration": 367,
+      "rank": 39552,
+      "artist": {
+        "name": "Knife Party"
+      },
+      "album": {
+        "title": "Abandon Ship",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7f6dd5ceaa5668346f42303a7a917a4a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 713018392,
+      "title": "Ghost Train",
+      "duration": 256,
+      "rank": 125574,
+      "artist": {
+        "name": "Knife Party"
+      },
+      "album": {
+        "title": "Lost Souls EP",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/551f2db69ccf96df9b0508cbc1816df0/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 89941685,
+      "title": "Micropenis",
+      "duration": 332,
+      "rank": 89006,
+      "artist": {
+        "name": "Knife Party"
+      },
+      "album": {
+        "title": "Abandon Ship",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7f6dd5ceaa5668346f42303a7a917a4a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 89941687,
+      "title": "Superstar",
+      "duration": 255,
+      "rank": 22025,
+      "artist": {
+        "name": "Knife Party"
+      },
+      "album": {
+        "title": "Abandon Ship",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7f6dd5ceaa5668346f42303a7a917a4a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 15875232,
+      "title": "Antidote (Knife Party Dub)",
+      "duration": 368,
+      "rank": 26447,
+      "artist": {
+        "name": "Swedish House Mafia"
+      },
+      "album": {
+        "title": "Antidote",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0a0e4abc2670222b1d547a7e09a54f69/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 756840102,
+      "title": "Ghost Train (Muzz Remix)",
+      "duration": 237,
+      "rank": 158719,
+      "artist": {
+        "name": "Knife Party"
+      },
+      "album": {
+        "title": "Ghost Train (Muzz Remix)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/048161b92dce4568eeb8fabac9f4afbc/250x250-000000-80-0-0.jpg"
+      }
+    }
+  ]
+}

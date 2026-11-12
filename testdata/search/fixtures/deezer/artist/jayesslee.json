@@ -1,0 +1,43 @@
+{
+  "data": [
+    {
+      "id": 89552735,
+      "title": "Eyes Nose Lips",
+      "duration": 199,
+      "rank": 102642,
+      "artist": {
+        "name": "Jayesslee"
+      },
+      "album": {
+        "title": "Eyes Nose Lips",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0ff8f46564edf36546a16c62eeefcf04/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 974916392,
+      "title": "Isn't She Lovely",
+      "duration": 147,
+      "rank": 250975,
+      "artist": {
+        "name": "Jayesslee"
+      },
+      "album": {
+        "title": "Isn't She Lovely",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b10d40a2ce9756e846ba5adb091ee23b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 417970712,
+      "title": "That's What I Like",
+      "duration": 218,
+      "rank": 106191,
+      "artist": {
+        "name": "Jayesslee"
+      },
+      "album": {
+        "title": "That's What I Like",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/849c6b29676e30fe8e2f350345897ce1/250x250-000000-80-0-0.jpg"
+      }
+    }
+  ]
+}

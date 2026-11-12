@@ -1,0 +1,654 @@
+{
+  "data": [
+    {
+      "id": 4339161202,
+      "title": "Back From The Dead",
+      "duration": 207,
+      "rank": 622170,
+      "artist": {
+        "name": "The Interrupters"
+      },
+      "album": {
+        "title": "Back From The Dead",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7672e04517365af06f7425bbfae180e1/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 517748902,
+      "title": "She's Kerosene",
+      "duration": 170,
+      "rank": 527378,
+      "artist": {
+        "name": "The Interrupters"
+      },
+      "album": {
+        "title": "Fight the Good Fight",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/50b3149003e0602538a53eedd0f8c8d9/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 761732752,
+      "title": "Bad Guy",
+      "duration": 157,
+      "rank": 577207,
+      "artist": {
+        "name": "The Interrupters"
+      },
+      "album": {
+        "title": "Bad Guy",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e29afcf2c419293ad516e6ee6013bc47/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 517748942,
+      "title": "Gave You Everything",
+      "duration": 187,
+      "rank": 472970,
+      "artist": {
+        "name": "The Interrupters"
+      },
+      "album": {
+        "title": "Fight the Good Fight",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/50b3149003e0602538a53eedd0f8c8d9/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 378381821,
+      "title": "Take Back The Power",
+      "duration": 200,
+      "rank": 476557,
+      "artist": {
+        "name": "The Interrupters"
+      },
+      "album": {
+        "title": "The Interrupters (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d40b405f038482a5bba5ab4bdb058846/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4290489722,
+      "title": "Warrior Spirit",
+      "duration": 180,
+      "rank": 465078,
+      "artist": {
+        "name": "The Interrupters"
+      },
+      "album": {
+        "title": "Warrior Spirit",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/cc13373233e47092b581b3df1534ccc5/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 378428171,
+      "title": "On A Turntable",
+      "duration": 158,
+      "rank": 371067,
+      "artist": {
+        "name": "The Interrupters"
+      },
+      "album": {
+        "title": "Say It Out Loud",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/513f37db855b63212dd87a114d33ac29/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 517748882,
+      "title": "Title Holder",
+      "duration": 161,
+      "rank": 407103,
+      "artist": {
+        "name": "The Interrupters"
+      },
+      "album": {
+        "title": "Fight the Good Fight",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/50b3149003e0602538a53eedd0f8c8d9/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 378428151,
+      "title": "She Got Arrested",
+      "duration": 205,
+      "rank": 414185,
+      "artist": {
+        "name": "The Interrupters"
+      },
+      "album": {
+        "title": "Say It Out Loud",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/513f37db855b63212dd87a114d33ac29/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 517748932,
+      "title": "Broken World",
+      "duration": 162,
+      "rank": 336015,
+      "artist": {
+        "name": "The Interrupters"
+      },
+      "album": {
+        "title": "Fight the Good Fight",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/50b3149003e0602538a53eedd0f8c8d9/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 378428141,
+      "title": "By My Side",
+      "duration": 139,
+      "rank": 414366,
+      "artist": {
+        "name": "The Interrupters"
+      },
+      "album": {
+        "title": "Say It Out Loud",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/513f37db855b63212dd87a114d33ac29/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 378381881,
+      "title": "Family",
+      "duration": 160,
+      "rank": 314475,
+      "artist": {
+        "name": "The Interrupters"
+      },
+      "album": {
+        "title": "The Interrupters (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d40b405f038482a5bba5ab4bdb058846/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3913411541,
+      "title": "Never Alone",
+      "duration": 181,
+      "rank": 251130,
+      "artist": {
+        "name": "Dead Pioneers"
+      },
+      "album": {
+        "title": "Wagon Burner",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/65afb2c2338eb2f3e78c74a6cbcf85cc/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 517748982,
+      "title": "Be Gone",
+      "duration": 152,
+      "rank": 305099,
+      "artist": {
+        "name": "The Interrupters"
+      },
+      "album": {
+        "title": "Fight the Good Fight",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/50b3149003e0602538a53eedd0f8c8d9/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 517748952,
+      "title": "Not Personal",
+      "duration": 125,
+      "rank": 309019,
+      "artist": {
+        "name": "The Interrupters"
+      },
+      "album": {
+        "title": "Fight the Good Fight",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/50b3149003e0602538a53eedd0f8c8d9/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 378381931,
+      "title": "The Metro",
+      "duration": 250,
+      "rank": 230129,
+      "artist": {
+        "name": "The Interrupters"
+      },
+      "album": {
+        "title": "The Interrupters (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d40b405f038482a5bba5ab4bdb058846/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2711101892,
+      "title": "Anything Was Better",
+      "duration": 177,
+      "rank": 389482,
+      "artist": {
+        "name": "The Interrupters"
+      },
+      "album": {
+        "title": "In The Wild (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d169f95a7c32c18c25cb799ca5e23bd1/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2711101922,
+      "title": "In The Mirror",
+      "duration": 184,
+      "rank": 451992,
+      "artist": {
+        "name": "The Interrupters"
+      },
+      "album": {
+        "title": "In The Wild (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d169f95a7c32c18c25cb799ca5e23bd1/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 517748922,
+      "title": "Got Each Other",
+      "duration": 161,
+      "rank": 391120,
+      "artist": {
+        "name": "The Interrupters"
+      },
+      "album": {
+        "title": "Fight the Good Fight",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/50b3149003e0602538a53eedd0f8c8d9/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 378428161,
+      "title": "Babylon",
+      "duration": 196,
+      "rank": 292630,
+      "artist": {
+        "name": "The Interrupters"
+      },
+      "album": {
+        "title": "Say It Out Loud",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/513f37db855b63212dd87a114d33ac29/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 378428211,
+      "title": "Media Sensation",
+      "duration": 172,
+      "rank": 246253,
+      "artist": {
+        "name": "The Interrupters"
+      },
+      "album": {
+        "title": "Say It Out Loud",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/513f37db855b63212dd87a114d33ac29/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 378428201,
+      "title": "Phantom City",
+      "duration": 234,
+      "rank": 262441,
+      "artist": {
+        "name": "The Interrupters"
+      },
+      "album": {
+        "title": "Say It Out Loud",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/513f37db855b63212dd87a114d33ac29/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 378381911,
+      "title": "Last Call",
+      "duration": 126,
+      "rank": 225358,
+      "artist": {
+        "name": "The Interrupters"
+      },
+      "album": {
+        "title": "The Interrupters (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d40b405f038482a5bba5ab4bdb058846/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 517748912,
+      "title": "Leap of Faith",
+      "duration": 196,
+      "rank": 319682,
+      "artist": {
+        "name": "The Interrupters"
+      },
+      "album": {
+        "title": "Fight the Good Fight",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/50b3149003e0602538a53eedd0f8c8d9/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2711101932,
+      "title": "Kiss The Ground",
+      "duration": 200,
+      "rank": 324457,
+      "artist": {
+        "name": "The Interrupters"
+      },
+      "album": {
+        "title": "In The Wild (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d169f95a7c32c18c25cb799ca5e23bd1/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 517748992,
+      "title": "Room With a View",
+      "duration": 154,
+      "rank": 287044,
+      "artist": {
+        "name": "The Interrupters"
+      },
+      "album": {
+        "title": "Fight the Good Fight",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/50b3149003e0602538a53eedd0f8c8d9/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 378428231,
+      "title": "Divide Us",
+      "duration": 157,
+      "rank": 242353,
+      "artist": {
+        "name": "The Interrupters"
+      },
+      "album": {
+        "title": "Say It Out Loud",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/513f37db855b63212dd87a114d33ac29/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2711101972,
+      "title": "Let 'Em Go",
+      "duration": 167,
+      "rank": 323178,
+      "artist": {
+        "name": "The Interrupters"
+      },
+      "album": {
+        "title": "In The Wild (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d169f95a7c32c18c25cb799ca5e23bd1/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2711102022,
+      "title": "Alien",
+      "duration": 192,
+      "rank": 281640,
+      "artist": {
+        "name": "The Interrupters"
+      },
+      "album": {
+        "title": "In The Wild (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d169f95a7c32c18c25cb799ca5e23bd1/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 378381901,
+      "title": "A Friend Like Me",
+      "duration": 172,
+      "rank": 263431,
+      "artist": {
+        "name": "The Interrupters"
+      },
+      "album": {
+        "title": "The Interrupters (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d40b405f038482a5bba5ab4bdb058846/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 517748892,
+      "title": "So Wrong",
+      "duration": 152,
+      "rank": 351178,
+      "artist": {
+        "name": "The Interrupters"
+      },
+      "album": {
+        "title": "Fight the Good Fight",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/50b3149003e0602538a53eedd0f8c8d9/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 378381851,
+      "title": "Liberty",
+      "duration": 114,
+      "rank": 249276,
+      "artist": {
+        "name": "The Interrupters"
+      },
+      "album": {
+        "title": "The Interrupters (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d40b405f038482a5bba5ab4bdb058846/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2711102052,
+      "title": "Raised By Wolves (Bonus Track) (Acoustic)",
+      "duration": 192,
+      "rank": 276308,
+      "artist": {
+        "name": "The Interrupters"
+      },
+      "album": {
+        "title": "In The Wild (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d169f95a7c32c18c25cb799ca5e23bd1/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 106434101,
+      "title": "The 11th Hour",
+      "duration": 150,
+      "rank": 218120,
+      "artist": {
+        "name": "The Interrupters"
+      },
+      "album": {
+        "title": "Hooligans United a Tribute to Rancid",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ccb79722b8a4bbea717adb685e842f82/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2711102012,
+      "title": "Afterthought",
+      "duration": 194,
+      "rank": 283415,
+      "artist": {
+        "name": "The Interrupters"
+      },
+      "album": {
+        "title": "In The Wild (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d169f95a7c32c18c25cb799ca5e23bd1/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2711101942,
+      "title": "Jailbird",
+      "duration": 165,
+      "rank": 376299,
+      "artist": {
+        "name": "The Interrupters"
+      },
+      "album": {
+        "title": "In The Wild (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d169f95a7c32c18c25cb799ca5e23bd1/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 517748972,
+      "title": "Rumors and Gossip",
+      "duration": 160,
+      "rank": 277618,
+      "artist": {
+        "name": "The Interrupters"
+      },
+      "album": {
+        "title": "Fight the Good Fight",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/50b3149003e0602538a53eedd0f8c8d9/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 378428241,
+      "title": "The Valley",
+      "duration": 137,
+      "rank": 272707,
+      "artist": {
+        "name": "The Interrupters"
+      },
+      "album": {
+        "title": "Say It Out Loud",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/513f37db855b63212dd87a114d33ac29/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1386480972,
+      "title": "Title Holder (Live)",
+      "duration": 205,
+      "rank": 214382,
+      "artist": {
+        "name": "The Interrupters"
+      },
+      "album": {
+        "title": "Live In Tokyo!",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4478fdc7398f052b4527980aab1ec96e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2711102042,
+      "title": "Sorrow (Bonus Track) (Live)",
+      "duration": 191,
+      "rank": 255772,
+      "artist": {
+        "name": "The Interrupters"
+      },
+      "album": {
+        "title": "In The Wild (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d169f95a7c32c18c25cb799ca5e23bd1/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 378381871,
+      "title": "This Is The New Sound",
+      "duration": 150,
+      "rank": 251367,
+      "artist": {
+        "name": "The Interrupters"
+      },
+      "album": {
+        "title": "The Interrupters (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d40b405f038482a5bba5ab4bdb058846/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2711101902,
+      "title": "As We Live",
+      "duration": 172,
+      "rank": 320916,
+      "artist": {
+        "name": "The Interrupters"
+      },
+      "album": {
+        "title": "In The Wild (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d169f95a7c32c18c25cb799ca5e23bd1/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1386481012,
+      "title": "On A Turntable (Live)",
+      "duration": 164,
+      "rank": 207720,
+      "artist": {
+        "name": "The Interrupters"
+      },
+      "album": {
+        "title": "Live In Tokyo!",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4478fdc7398f052b4527980aab1ec96e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 673480182,
+      "title": "Gave You Everything (Acoustic)",
+      "duration": 220,
+      "rank": 238658,
+      "artist": {
+        "name": "The Interrupters"
+      },
+      "album": {
+        "title": "Gave You Everything (Acoustic)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b2586a949ddeaf039675badb7755851e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2711102032,
+      "title": "Get Down Moses (Bonus Track)",
+      "duration": 263,
+      "rank": 302622,
+      "artist": {
+        "name": "The Interrupters"
+      },
+      "album": {
+        "title": "In The Wild (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d169f95a7c32c18c25cb799ca5e23bd1/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 378381921,
+      "title": "Haven't Seen The Last Of Me",
+      "duration": 135,
+      "rank": 261342,
+      "artist": {
+        "name": "The Interrupters"
+      },
+      "album": {
+        "title": "The Interrupters (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d40b405f038482a5bba5ab4bdb058846/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2711101962,
+      "title": "My Heart",
+      "duration": 207,
+      "rank": 259254,
+      "artist": {
+        "name": "The Interrupters"
+      },
+      "album": {
+        "title": "In The Wild (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d169f95a7c32c18c25cb799ca5e23bd1/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 378381831,
+      "title": "White Noise",
+      "duration": 139,
+      "rank": 238261,
+      "artist": {
+        "name": "The Interrupters"
+      },
+      "album": {
+        "title": "The Interrupters (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d40b405f038482a5bba5ab4bdb058846/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 378428191,
+      "title": "Control",
+      "duration": 161,
+      "rank": 295888,
+      "artist": {
+        "name": "The Interrupters"
+      },
+      "album": {
+        "title": "Say It Out Loud",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/513f37db855b63212dd87a114d33ac29/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1386480962,
+      "title": "Take Back The Power (Live)",
+      "duration": 258,
+      "rank": 382893,
+      "artist": {
+        "name": "The Interrupters"
+      },
+      "album": {
+        "title": "Live In Tokyo!",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4478fdc7398f052b4527980aab1ec96e/250x250-000000-80-0-0.jpg"
+      }
+    }
+  ]
+}

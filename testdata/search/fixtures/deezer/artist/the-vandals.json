@@ -1,0 +1,654 @@
+{
+  "data": [
+    {
+      "id": 78293973,
+      "title": "My Girlfriend's Dead",
+      "duration": 161,
+      "rank": 290717,
+      "artist": {
+        "name": "The Vandals"
+      },
+      "album": {
+        "title": "Hitler Bad, Vandals Good",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e7dcaa9507dacee9bf466e3dbacefc83/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 78293980,
+      "title": "Euro-Barge",
+      "duration": 114,
+      "rank": 345837,
+      "artist": {
+        "name": "The Vandals"
+      },
+      "album": {
+        "title": "Hitler Bad, Vandals Good",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e7dcaa9507dacee9bf466e3dbacefc83/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 78293977,
+      "title": "If The Gov't Could Read My Mind",
+      "duration": 142,
+      "rank": 136897,
+      "artist": {
+        "name": "The Vandals"
+      },
+      "album": {
+        "title": "Hitler Bad, Vandals Good",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e7dcaa9507dacee9bf466e3dbacefc83/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1317220,
+      "title": "Don't Stop Me Now",
+      "duration": 171,
+      "rank": 244517,
+      "artist": {
+        "name": "The Vandals"
+      },
+      "album": {
+        "title": "Hollywood Potato Chip",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0210581694da7ea0e80b9931f9b2b952/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1316527,
+      "title": "My First X-Mas (As A Woman)",
+      "duration": 161,
+      "rank": 178185,
+      "artist": {
+        "name": "The Vandals"
+      },
+      "album": {
+        "title": "Oi To The World",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4e36976c42f2b34600ae11d47dc79671/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1316516,
+      "title": "Nothing's Going To Ruin My Holiday",
+      "duration": 143,
+      "rank": 123702,
+      "artist": {
+        "name": "The Vandals"
+      },
+      "album": {
+        "title": "Oi To The World",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4e36976c42f2b34600ae11d47dc79671/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 78293974,
+      "title": "I Know, Huh?",
+      "duration": 175,
+      "rank": 128232,
+      "artist": {
+        "name": "The Vandals"
+      },
+      "album": {
+        "title": "Hitler Bad, Vandals Good",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e7dcaa9507dacee9bf466e3dbacefc83/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 78293971,
+      "title": "People That Are Going To Hell",
+      "duration": 135,
+      "rank": 162670,
+      "artist": {
+        "name": "The Vandals"
+      },
+      "album": {
+        "title": "Hitler Bad, Vandals Good",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e7dcaa9507dacee9bf466e3dbacefc83/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1316513,
+      "title": "Oi To The World!",
+      "duration": 166,
+      "rank": 236946,
+      "artist": {
+        "name": "The Vandals"
+      },
+      "album": {
+        "title": "Oi To The World",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4e36976c42f2b34600ae11d47dc79671/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 462469722,
+      "title": "Urban Struggle",
+      "duration": 228,
+      "rank": 227141,
+      "artist": {
+        "name": "The Vandals"
+      },
+      "album": {
+        "title": "Peace Thru Vandalism",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e330e82a3dc2e7d2a292e225c65d8007/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1316502,
+      "title": "A Gun For Christmas",
+      "duration": 181,
+      "rank": 96070,
+      "artist": {
+        "name": "The Vandals"
+      },
+      "album": {
+        "title": "Oi To The World",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4e36976c42f2b34600ae11d47dc79671/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1316506,
+      "title": "Grandpa's Last X-Mas",
+      "duration": 129,
+      "rank": 92968,
+      "artist": {
+        "name": "The Vandals"
+      },
+      "album": {
+        "title": "Oi To The World",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4e36976c42f2b34600ae11d47dc79671/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1316520,
+      "title": "Christmas Time For My Penis",
+      "duration": 196,
+      "rank": 78120,
+      "artist": {
+        "name": "The Vandals"
+      },
+      "album": {
+        "title": "Oi To The World",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4e36976c42f2b34600ae11d47dc79671/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1316509,
+      "title": "Thanx For Nothing",
+      "duration": 128,
+      "rank": 135695,
+      "artist": {
+        "name": "The Vandals"
+      },
+      "album": {
+        "title": "Oi To The World",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4e36976c42f2b34600ae11d47dc79671/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1316523,
+      "title": "I Don't Believe In Santa Claus",
+      "duration": 93,
+      "rank": 145223,
+      "artist": {
+        "name": "The Vandals"
+      },
+      "album": {
+        "title": "Oi To The World",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4e36976c42f2b34600ae11d47dc79671/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1317084,
+      "title": "43210-1",
+      "duration": 161,
+      "rank": 238192,
+      "artist": {
+        "name": "The Vandals"
+      },
+      "album": {
+        "title": "Internet Dating Superstuds",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f5bc0c9ee673a9d2e35f933a01f190bb/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 462469752,
+      "title": "Anarchy Burger (Hold the Government)",
+      "duration": 114,
+      "rank": 216052,
+      "artist": {
+        "name": "The Vandals"
+      },
+      "album": {
+        "title": "Peace Thru Vandalism",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e330e82a3dc2e7d2a292e225c65d8007/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 78294014,
+      "title": "Flowers Are Pretty",
+      "duration": 197,
+      "rank": 141082,
+      "artist": {
+        "name": "The Vandals"
+      },
+      "album": {
+        "title": "Look What I Almost Stepped In",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/1289b94da0531f1c2f81187b1a6b3be9/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 78293982,
+      "title": "An Idea For A Movie",
+      "duration": 159,
+      "rank": 156413,
+      "artist": {
+        "name": "The Vandals"
+      },
+      "album": {
+        "title": "Hitler Bad, Vandals Good",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e7dcaa9507dacee9bf466e3dbacefc83/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 78294013,
+      "title": "The New You",
+      "duration": 161,
+      "rank": 109943,
+      "artist": {
+        "name": "The Vandals"
+      },
+      "album": {
+        "title": "Look What I Almost Stepped In",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/1289b94da0531f1c2f81187b1a6b3be9/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 78296759,
+      "title": "Let the Bad Times Roll",
+      "duration": 109,
+      "rank": 122337,
+      "artist": {
+        "name": "The Vandals"
+      },
+      "album": {
+        "title": "Live Fast Diarrhea",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f4397a37252494c11d030038994ce72f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 78293908,
+      "title": "It's a Fact",
+      "duration": 126,
+      "rank": 120665,
+      "artist": {
+        "name": "The Vandals"
+      },
+      "album": {
+        "title": "The Quickening",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/992a71270b0ff7327341d5cfbe30dd11/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 78296762,
+      "title": "I Have a Date (Originally Performed By The Simpletones)",
+      "duration": 134,
+      "rank": 148349,
+      "artist": {
+        "name": "The Vandals"
+      },
+      "album": {
+        "title": "Live Fast Diarrhea",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f4397a37252494c11d030038994ce72f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 78293976,
+      "title": "I've Got An Ape Drape",
+      "duration": 211,
+      "rank": 161442,
+      "artist": {
+        "name": "The Vandals"
+      },
+      "album": {
+        "title": "Hitler Bad, Vandals Good",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e7dcaa9507dacee9bf466e3dbacefc83/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 462469732,
+      "title": "The Legend of Pat Brown",
+      "duration": 208,
+      "rank": 74355,
+      "artist": {
+        "name": "The Vandals"
+      },
+      "album": {
+        "title": "Peace Thru Vandalism",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e330e82a3dc2e7d2a292e225c65d8007/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1029827282,
+      "title": "I Don't Think You're a Slut",
+      "duration": 118,
+      "rank": 63147,
+      "artist": {
+        "name": "The Vandals"
+      },
+      "album": {
+        "title": "Curse of the Unripe Pumpkin",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e95c2c5ed4a868add51f0e2cd42857d6/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 754002842,
+      "title": "Curse of the Unripe Pumpkin",
+      "duration": 115,
+      "rank": 69352,
+      "artist": {
+        "name": "The Vandals"
+      },
+      "album": {
+        "title": "Punk Rock Halloween, Vol. 2: Louder, Faster \u0026 Scarier",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/232603250c2e23f8b5fba91871cf41b2/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1316532,
+      "title": "Here I Am Lord",
+      "duration": 137,
+      "rank": 73783,
+      "artist": {
+        "name": "The Vandals"
+      },
+      "album": {
+        "title": "Oi To The World",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4e36976c42f2b34600ae11d47dc79671/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1367863,
+      "title": "Anti",
+      "duration": 124,
+      "rank": 51429,
+      "artist": {
+        "name": "The Vandals"
+      },
+      "album": {
+        "title": "Fear Of A Punk Planet: Anniversary Edition",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/772aa05f7bc9706597ff1c5118d9a2d8/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1317102,
+      "title": "Little Weirdo",
+      "duration": 183,
+      "rank": 82419,
+      "artist": {
+        "name": "The Vandals"
+      },
+      "album": {
+        "title": "Internet Dating Superstuds",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f5bc0c9ee673a9d2e35f933a01f190bb/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 78296771,
+      "title": "Johnny Twobags",
+      "duration": 196,
+      "rank": 80334,
+      "artist": {
+        "name": "The Vandals"
+      },
+      "album": {
+        "title": "Live Fast Diarrhea",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f4397a37252494c11d030038994ce72f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1317087,
+      "title": "Appreciate My Honesty",
+      "duration": 152,
+      "rank": 96551,
+      "artist": {
+        "name": "The Vandals"
+      },
+      "album": {
+        "title": "Internet Dating Superstuds",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f5bc0c9ee673a9d2e35f933a01f190bb/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 462538742,
+      "title": "Master Race (In Outer Space)",
+      "duration": 103,
+      "rank": 84733,
+      "artist": {
+        "name": "The Vandals"
+      },
+      "album": {
+        "title": "When in Rome Do as the Vandals",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8c2b80fdec577e15ac21920d5081cb9b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 78294015,
+      "title": "Jackass",
+      "duration": 200,
+      "rank": 153823,
+      "artist": {
+        "name": "The Vandals"
+      },
+      "album": {
+        "title": "Look What I Almost Stepped In",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/1289b94da0531f1c2f81187b1a6b3be9/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 462469712,
+      "title": "Wanna Be Manor",
+      "duration": 123,
+      "rank": 109410,
+      "artist": {
+        "name": "The Vandals"
+      },
+      "album": {
+        "title": "Peace Thru Vandalism",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e330e82a3dc2e7d2a292e225c65d8007/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1316535,
+      "title": "C-H-R-I-S-T-M-A-S",
+      "duration": 103,
+      "rank": 76685,
+      "artist": {
+        "name": "The Vandals"
+      },
+      "album": {
+        "title": "Oi To The World",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4e36976c42f2b34600ae11d47dc79671/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 78293975,
+      "title": "Money's Not An Issue",
+      "duration": 181,
+      "rank": 98614,
+      "artist": {
+        "name": "The Vandals"
+      },
+      "album": {
+        "title": "Hitler Bad, Vandals Good",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e7dcaa9507dacee9bf466e3dbacefc83/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 78296763,
+      "title": "Supercalifragilisticexpialidocious",
+      "duration": 115,
+      "rank": 90656,
+      "artist": {
+        "name": "The Vandals"
+      },
+      "album": {
+        "title": "Live Fast Diarrhea",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f4397a37252494c11d030038994ce72f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 78293981,
+      "title": "F'ed Up Girl",
+      "duration": 157,
+      "rank": 112621,
+      "artist": {
+        "name": "The Vandals"
+      },
+      "album": {
+        "title": "Hitler Bad, Vandals Good",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e7dcaa9507dacee9bf466e3dbacefc83/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 78293984,
+      "title": "So Long, Farewell",
+      "duration": 169,
+      "rank": 120517,
+      "artist": {
+        "name": "The Vandals"
+      },
+      "album": {
+        "title": "Hitler Bad, Vandals Good",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e7dcaa9507dacee9bf466e3dbacefc83/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 78296770,
+      "title": "Get in Line",
+      "duration": 124,
+      "rank": 60853,
+      "artist": {
+        "name": "The Vandals"
+      },
+      "album": {
+        "title": "Live Fast Diarrhea",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f4397a37252494c11d030038994ce72f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1317248,
+      "title": "Don't Make Me Get My Fat, Lazy Ass Off This Couch",
+      "duration": 153,
+      "rank": 131159,
+      "artist": {
+        "name": "The Vandals"
+      },
+      "album": {
+        "title": "Hollywood Potato Chip",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0210581694da7ea0e80b9931f9b2b952/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 78293927,
+      "title": "I Believe",
+      "duration": 109,
+      "rank": 74013,
+      "artist": {
+        "name": "The Vandals"
+      },
+      "album": {
+        "title": "The Quickening",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/992a71270b0ff7327341d5cfbe30dd11/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 78293907,
+      "title": "Stop Smiling",
+      "duration": 103,
+      "rank": 121616,
+      "artist": {
+        "name": "The Vandals"
+      },
+      "album": {
+        "title": "The Quickening",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/992a71270b0ff7327341d5cfbe30dd11/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 78293922,
+      "title": "Moving Up",
+      "duration": 120,
+      "rank": 65755,
+      "artist": {
+        "name": "The Vandals"
+      },
+      "album": {
+        "title": "The Quickening",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/992a71270b0ff7327341d5cfbe30dd11/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 462538762,
+      "title": "Mohawk Town",
+      "duration": 169,
+      "rank": 76563,
+      "artist": {
+        "name": "The Vandals"
+      },
+      "album": {
+        "title": "When in Rome Do as the Vandals",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8c2b80fdec577e15ac21920d5081cb9b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 78293972,
+      "title": "Cafe 405",
+      "duration": 131,
+      "rank": 103156,
+      "artist": {
+        "name": "The Vandals"
+      },
+      "album": {
+        "title": "Hitler Bad, Vandals Good",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e7dcaa9507dacee9bf466e3dbacefc83/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 78296767,
+      "title": "Live Fast, Diarrhea",
+      "duration": 97,
+      "rank": 112681,
+      "artist": {
+        "name": "The Vandals"
+      },
+      "album": {
+        "title": "Live Fast Diarrhea",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f4397a37252494c11d030038994ce72f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 78293909,
+      "title": "Marry Me",
+      "duration": 138,
+      "rank": 92724,
+      "artist": {
+        "name": "The Vandals"
+      },
+      "album": {
+        "title": "The Quickening",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/992a71270b0ff7327341d5cfbe30dd11/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 78293912,
+      "title": "(But Then) She Spoke",
+      "duration": 116,
+      "rank": 107431,
+      "artist": {
+        "name": "The Vandals"
+      },
+      "album": {
+        "title": "The Quickening",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/992a71270b0ff7327341d5cfbe30dd11/250x250-000000-80-0-0.jpg"
+      }
+    }
+  ]
+}

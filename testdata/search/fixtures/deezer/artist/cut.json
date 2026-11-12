@@ -1,0 +1,147 @@
+{
+  "data": [
+    {
+      "id": 594784332,
+      "title": "Out Of Touch",
+      "duration": 241,
+      "rank": 558782,
+      "artist": {
+        "name": "CUT_"
+      },
+      "album": {
+        "title": "Out Of Touch",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f7038f7e1211c1a9ce3e2bfa753ef9fe/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4121697541,
+      "title": "In Your Head",
+      "duration": 202,
+      "rank": 250901,
+      "artist": {
+        "name": "Zeds Dead"
+      },
+      "album": {
+        "title": "Return to the Return (of the Spectrum of Intergalactic Happiness)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5e46b5bef7723fa9504857f27abff687/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 595454572,
+      "title": "Fever",
+      "duration": 181,
+      "rank": 270136,
+      "artist": {
+        "name": "CUT_"
+      },
+      "album": {
+        "title": "A Small Group Of Individuals",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8b7cdcc2fa8b5806043352f505558cb7/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 807060232,
+      "title": "Out Of Touch (Tinlicker Remix)",
+      "duration": 281,
+      "rank": 325933,
+      "artist": {
+        "name": "CUT_"
+      },
+      "album": {
+        "title": "Out Of Touch (Remixed)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/572a471565dd2277ec7f2089f3b85401/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3871764861,
+      "title": "Eyes Wide",
+      "duration": 146,
+      "rank": 159054,
+      "artist": {
+        "name": "CUT_"
+      },
+      "album": {
+        "title": "Eyes Wide",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/31038d0e6f569f55281a5f082c133d84/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1571404742,
+      "title": "Egolove",
+      "duration": 248,
+      "rank": 88379,
+      "artist": {
+        "name": "CUT_"
+      },
+      "album": {
+        "title": "Egolove",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/fbb8bb670ab448a34e4ca2f38c55464a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 807060262,
+      "title": "Out Of Touch (Tinlicker Extended Remix)",
+      "duration": 404,
+      "rank": 300011,
+      "artist": {
+        "name": "CUT_"
+      },
+      "album": {
+        "title": "Out Of Touch (Remixed)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/572a471565dd2277ec7f2089f3b85401/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 380097831,
+      "title": "Electrify",
+      "duration": 216,
+      "rank": 245884,
+      "artist": {
+        "name": "CUT_"
+      },
+      "album": {
+        "title": "Electrify",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/00a845234239396ba37f19722eedcbd3/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 860143572,
+      "title": "Out Of Touch (Acoustic)",
+      "duration": 227,
+      "rank": 254640,
+      "artist": {
+        "name": "CUT_"
+      },
+      "album": {
+        "title": "Out Of Touch (Acoustic)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b91553bcb3f3459958873c1de76d6a17/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 138217643,
+      "title": "Undertow",
+      "duration": 194,
+      "rank": 129057,
+      "artist": {
+        "name": "CUT_"
+      },
+      "album": {
+        "title": "Undertow",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/1b44cdd9b88959c0010fc655ce9146af/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 807060222,
+      "title": "Out Of Touch (Tim Baresko Remix)",
+      "duration": 204,
+      "rank": 166305,
+      "artist": {
+        "name": "CUT_"
+      },
+      "album": {
+        "title": "Out Of Touch (Remixed)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/572a471565dd2277ec7f2089f3b85401/250x250-000000-80-0-0.jpg"
+      }
+    }
+  ]
+}

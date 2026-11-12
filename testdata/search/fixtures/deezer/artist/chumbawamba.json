@@ -1,0 +1,654 @@
+{
+  "data": [
+    {
+      "id": 3154917,
+      "title": "Tubthumping",
+      "duration": 213,
+      "rank": 730695,
+      "artist": {
+        "name": "Chumbawamba"
+      },
+      "album": {
+        "title": "Tubthumper",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8f413bb5a92d3006c86b998a8dc8bcd3/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3081382431,
+      "title": "Nazi (Live)",
+      "duration": 92,
+      "rank": 534838,
+      "artist": {
+        "name": "Chumbawamba"
+      },
+      "album": {
+        "title": "Showbusiness! (Live)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d3e372c68a93d5e1d83b5f175e9b75e4/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3081380131,
+      "title": "Bella Ciao",
+      "duration": 94,
+      "rank": 322017,
+      "artist": {
+        "name": "Chumbawamba"
+      },
+      "album": {
+        "title": "A Singsong And A Scrap",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7a495f8b16c21bc0d1d7f4502e5d4ed6/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3081381881,
+      "title": "Give the Anarchist a Cigarette",
+      "duration": 247,
+      "rank": 286384,
+      "artist": {
+        "name": "Chumbawamba"
+      },
+      "album": {
+        "title": "Anarchy",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/69bad77841afb55a35ececd1e25d1525/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3154929,
+      "title": "Top Of The World (Olé, Olé, Olé)",
+      "duration": 229,
+      "rank": 167890,
+      "artist": {
+        "name": "Chumbawamba"
+      },
+      "album": {
+        "title": "Tubthumper",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8f413bb5a92d3006c86b998a8dc8bcd3/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3154918,
+      "title": "Amnesia",
+      "duration": 225,
+      "rank": 252893,
+      "artist": {
+        "name": "Chumbawamba"
+      },
+      "album": {
+        "title": "Tubthumper",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8f413bb5a92d3006c86b998a8dc8bcd3/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3154920,
+      "title": "The Big Issue",
+      "duration": 277,
+      "rank": 166698,
+      "artist": {
+        "name": "Chumbawamba"
+      },
+      "album": {
+        "title": "Tubthumper",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8f413bb5a92d3006c86b998a8dc8bcd3/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3154928,
+      "title": "Scapegoat",
+      "duration": 315,
+      "rank": 85129,
+      "artist": {
+        "name": "Chumbawamba"
+      },
+      "album": {
+        "title": "Tubthumper",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8f413bb5a92d3006c86b998a8dc8bcd3/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3154919,
+      "title": "Drip Drip Drip",
+      "duration": 308,
+      "rank": 210098,
+      "artist": {
+        "name": "Chumbawamba"
+      },
+      "album": {
+        "title": "Tubthumper",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8f413bb5a92d3006c86b998a8dc8bcd3/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3081382031,
+      "title": "Enough Is Enough",
+      "duration": 274,
+      "rank": 289599,
+      "artist": {
+        "name": "Chumbawamba"
+      },
+      "album": {
+        "title": "Anarchy",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/69bad77841afb55a35ececd1e25d1525/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3081380121,
+      "title": "The Land Of Do What You’re Told",
+      "duration": 269,
+      "rank": 158399,
+      "artist": {
+        "name": "Chumbawamba"
+      },
+      "album": {
+        "title": "A Singsong And A Scrap",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7a495f8b16c21bc0d1d7f4502e5d4ed6/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3154922,
+      "title": "One By One",
+      "duration": 345,
+      "rank": 158399,
+      "artist": {
+        "name": "Chumbawamba"
+      },
+      "album": {
+        "title": "Tubthumper",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8f413bb5a92d3006c86b998a8dc8bcd3/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3154925,
+      "title": "Mary Mary",
+      "duration": 298,
+      "rank": 217272,
+      "artist": {
+        "name": "Chumbawamba"
+      },
+      "album": {
+        "title": "Tubthumper",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8f413bb5a92d3006c86b998a8dc8bcd3/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3081381991,
+      "title": "Mouthful of Shit",
+      "duration": 219,
+      "rank": 208676,
+      "artist": {
+        "name": "Chumbawamba"
+      },
+      "album": {
+        "title": "Anarchy",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/69bad77841afb55a35ececd1e25d1525/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3081382071,
+      "title": "Always Tell the Voter What the Voter Wants to Hear",
+      "duration": 171,
+      "rank": 168616,
+      "artist": {
+        "name": "Chumbawamba"
+      },
+      "album": {
+        "title": "Never Mind The Ballots",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/69b2d8d6aa31ed544aa10ad88c78c913/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3154921,
+      "title": "The Good Ship Lifestyle",
+      "duration": 313,
+      "rank": 179990,
+      "artist": {
+        "name": "Chumbawamba"
+      },
+      "album": {
+        "title": "Tubthumper",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8f413bb5a92d3006c86b998a8dc8bcd3/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3081381951,
+      "title": "Georgina",
+      "duration": 146,
+      "rank": 174773,
+      "artist": {
+        "name": "Chumbawamba"
+      },
+      "album": {
+        "title": "Anarchy",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/69bad77841afb55a35ececd1e25d1525/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3081381981,
+      "title": "This Year's Thing",
+      "duration": 234,
+      "rank": 172834,
+      "artist": {
+        "name": "Chumbawamba"
+      },
+      "album": {
+        "title": "Anarchy",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/69bad77841afb55a35ececd1e25d1525/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3081381941,
+      "title": "Love Me",
+      "duration": 231,
+      "rank": 188321,
+      "artist": {
+        "name": "Chumbawamba"
+      },
+      "album": {
+        "title": "Anarchy",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/69bad77841afb55a35ececd1e25d1525/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3081381901,
+      "title": "Homophobia",
+      "duration": 151,
+      "rank": 277538,
+      "artist": {
+        "name": "Chumbawamba"
+      },
+      "album": {
+        "title": "Anarchy",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/69bad77841afb55a35ececd1e25d1525/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3081382121,
+      "title": "Mr. Heseltine Meets His Public",
+      "duration": 231,
+      "rank": 106875,
+      "artist": {
+        "name": "Chumbawamba"
+      },
+      "album": {
+        "title": "Never Mind The Ballots",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/69b2d8d6aa31ed544aa10ad88c78c913/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3081382131,
+      "title": "The Candidates Find Common Ground",
+      "duration": 269,
+      "rank": 75904,
+      "artist": {
+        "name": "Chumbawamba"
+      },
+      "album": {
+        "title": "Never Mind The Ballots",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/69b2d8d6aa31ed544aa10ad88c78c913/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3081381891,
+      "title": "Timebomb",
+      "duration": 220,
+      "rank": 238216,
+      "artist": {
+        "name": "Chumbawamba"
+      },
+      "album": {
+        "title": "Anarchy",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/69bad77841afb55a35ececd1e25d1525/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3081381691,
+      "title": "How To Get Your Band On TV",
+      "duration": 477,
+      "rank": 138108,
+      "artist": {
+        "name": "Chumbawamba"
+      },
+      "album": {
+        "title": "Pictures of Starving Children",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/38192ba18bc0002d93c7e0276e64483f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3081382091,
+      "title": "The Wasteland",
+      "duration": 263,
+      "rank": 107735,
+      "artist": {
+        "name": "Chumbawamba"
+      },
+      "album": {
+        "title": "Never Mind The Ballots",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/69b2d8d6aa31ed544aa10ad88c78c913/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3081382081,
+      "title": "Come on Baby (Let's Do the Revolution)",
+      "duration": 99,
+      "rank": 147310,
+      "artist": {
+        "name": "Chumbawamba"
+      },
+      "album": {
+        "title": "Never Mind The Ballots",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/69b2d8d6aa31ed544aa10ad88c78c913/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3081382141,
+      "title": "...HERE'S THE REST OF YOUR LIFE",
+      "duration": 802,
+      "rank": 95121,
+      "artist": {
+        "name": "Chumbawamba"
+      },
+      "album": {
+        "title": "Never Mind The Ballots",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/69b2d8d6aa31ed544aa10ad88c78c913/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 66035137,
+      "title": "When Fine Society Sits Down To Dine",
+      "duration": 332,
+      "rank": 31539,
+      "artist": {
+        "name": "Chumbawamba"
+      },
+      "album": {
+        "title": "Un",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d1e438b9fb9a5ef588c716d9e5328a8d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3081382101,
+      "title": "Today's Sermon",
+      "duration": 148,
+      "rank": 96727,
+      "artist": {
+        "name": "Chumbawamba"
+      },
+      "album": {
+        "title": "Never Mind The Ballots",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/69b2d8d6aa31ed544aa10ad88c78c913/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2242985917,
+      "title": "Revolution",
+      "duration": 285,
+      "rank": 78665,
+      "artist": {
+        "name": "Chumbawamba"
+      },
+      "album": {
+        "title": "Cease \u0026 Resist - Sonic Subversion \u0026 Anarcho Punk in the UK 1979 -1986",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/074005fecdde001c8efda968048ce35e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3081382111,
+      "title": "Ah-men",
+      "duration": 149,
+      "rank": 92450,
+      "artist": {
+        "name": "Chumbawamba"
+      },
+      "album": {
+        "title": "Never Mind The Ballots",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/69b2d8d6aa31ed544aa10ad88c78c913/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1552350432,
+      "title": "Unilever",
+      "duration": 138,
+      "rank": 65633,
+      "artist": {
+        "name": "Chumbawamba"
+      },
+      "album": {
+        "title": "This Is The A.L.F.",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7f779521ac9c0c7d5cc22de8b8a1208e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3081382041,
+      "title": "Rage",
+      "duration": 129,
+      "rank": 140889,
+      "artist": {
+        "name": "Chumbawamba"
+      },
+      "album": {
+        "title": "Anarchy",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/69bad77841afb55a35ececd1e25d1525/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3081381721,
+      "title": "Unilever",
+      "duration": 263,
+      "rank": 143233,
+      "artist": {
+        "name": "Chumbawamba"
+      },
+      "album": {
+        "title": "Pictures of Starving Children",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/38192ba18bc0002d93c7e0276e64483f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3081381421,
+      "title": "Buy Nothing Day",
+      "duration": 203,
+      "rank": 90394,
+      "artist": {
+        "name": "Chumbawamba"
+      },
+      "album": {
+        "title": "Un",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0632a36522d468264a0956364bed3847/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1761718887,
+      "title": "Smalltown",
+      "duration": 193,
+      "rank": 289262,
+      "artist": {
+        "name": "Chumbawamba"
+      },
+      "album": {
+        "title": "Tubthumper",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/fdbb7e902931c5f45e133ec0555535cc/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3081382401,
+      "title": "Dog (Live)",
+      "duration": 302,
+      "rank": 58996,
+      "artist": {
+        "name": "Chumbawamba"
+      },
+      "album": {
+        "title": "Showbusiness! (Live)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d3e372c68a93d5e1d83b5f175e9b75e4/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3081382361,
+      "title": "Heaven/Hell (Live)",
+      "duration": 178,
+      "rank": 97565,
+      "artist": {
+        "name": "Chumbawamba"
+      },
+      "album": {
+        "title": "Showbusiness! (Live)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d3e372c68a93d5e1d83b5f175e9b75e4/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3081380031,
+      "title": "Laughter In A Time Of War",
+      "duration": 166,
+      "rank": 141673,
+      "artist": {
+        "name": "Chumbawamba"
+      },
+      "album": {
+        "title": "A Singsong And A Scrap",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7a495f8b16c21bc0d1d7f4502e5d4ed6/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1761718897,
+      "title": "I Want More",
+      "duration": 242,
+      "rank": 93655,
+      "artist": {
+        "name": "Chumbawamba"
+      },
+      "album": {
+        "title": "Tubthumper",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/fdbb7e902931c5f45e133ec0555535cc/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3081381701,
+      "title": "British Colonialism \u0026 The BBC",
+      "duration": 171,
+      "rank": 139508,
+      "artist": {
+        "name": "Chumbawamba"
+      },
+      "album": {
+        "title": "Pictures of Starving Children",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/38192ba18bc0002d93c7e0276e64483f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3081381731,
+      "title": "More Whitewashing",
+      "duration": 222,
+      "rank": 115872,
+      "artist": {
+        "name": "Chumbawamba"
+      },
+      "album": {
+        "title": "Pictures of Starving Children",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/38192ba18bc0002d93c7e0276e64483f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3114900751,
+      "title": "Jacob's Ladder",
+      "duration": 200,
+      "rank": 133549,
+      "artist": {
+        "name": "Chumbawamba"
+      },
+      "album": {
+        "title": "Readymades",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/31a5e073fb46767dfc80e4256a13ae15/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3081382351,
+      "title": "Anarchist (Live)",
+      "duration": 246,
+      "rank": 136119,
+      "artist": {
+        "name": "Chumbawamba"
+      },
+      "album": {
+        "title": "Showbusiness! (Live)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d3e372c68a93d5e1d83b5f175e9b75e4/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3081382021,
+      "title": "Bad Dog",
+      "duration": 259,
+      "rank": 139963,
+      "artist": {
+        "name": "Chumbawamba"
+      },
+      "album": {
+        "title": "Anarchy",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/69bad77841afb55a35ececd1e25d1525/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3081381741,
+      "title": "An Interlude : Beginning To Take",
+      "duration": 160,
+      "rank": 69248,
+      "artist": {
+        "name": "Chumbawamba"
+      },
+      "album": {
+        "title": "Pictures of Starving Children",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/38192ba18bc0002d93c7e0276e64483f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3081381381,
+      "title": "Be With You",
+      "duration": 207,
+      "rank": 47055,
+      "artist": {
+        "name": "Chumbawamba"
+      },
+      "album": {
+        "title": "Un",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0632a36522d468264a0956364bed3847/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3081382441,
+      "title": "Timebomb (Jimmy Echo) (Live)",
+      "duration": 248,
+      "rank": 138256,
+      "artist": {
+        "name": "Chumbawamba"
+      },
+      "album": {
+        "title": "Showbusiness! (Live)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d3e372c68a93d5e1d83b5f175e9b75e4/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3081381921,
+      "title": "Heaven-Hell",
+      "duration": 146,
+      "rank": 179201,
+      "artist": {
+        "name": "Chumbawamba"
+      },
+      "album": {
+        "title": "Anarchy",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/69bad77841afb55a35ececd1e25d1525/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1761718857,
+      "title": "Outsider",
+      "duration": 308,
+      "rank": 125961,
+      "artist": {
+        "name": "Chumbawamba"
+      },
+      "album": {
+        "title": "Tubthumper",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/fdbb7e902931c5f45e133ec0555535cc/250x250-000000-80-0-0.jpg"
+      }
+    }
+  ]
+}

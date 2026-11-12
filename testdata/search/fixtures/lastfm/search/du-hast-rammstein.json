@@ -3,9 +3,29 @@
     "trackmatches": {
       "track": [
         {
+          "name": "Du Hast (Rammstein Cover)",
+          "artist": "Kanatran",
+          "listeners": "691"
+        },
+        {
           "name": "Du Hast (Rammstein)",
           "artist": "Boney neM",
           "listeners": "693"
+        },
+        {
+          "name": "Du Hast - Rammstein",
+          "artist": "К.Немоляев",
+          "listeners": "368"
+        },
+        {
+          "name": "Du Hast (Rammstein cover)",
+          "artist": "Dobranotch",
+          "listeners": "428"
+        },
+        {
+          "name": "Du Hast (Rammstein cover)",
+          "artist": "Skáld",
+          "listeners": "7"
         }
       ]
     }

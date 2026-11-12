@@ -1,0 +1,316 @@
+{
+  "data": [
+    {
+      "id": 2952163,
+      "title": "Someday",
+      "duration": 240,
+      "rank": 399777,
+      "artist": {
+        "name": "Flipsyde"
+      },
+      "album": {
+        "title": "We The People",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b04541ab0c3db6fdba8137a5bfe74882/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2952174,
+      "title": "Trumpets (Album Version)",
+      "duration": 239,
+      "rank": 237416,
+      "artist": {
+        "name": "Flipsyde"
+      },
+      "album": {
+        "title": "We The People",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b04541ab0c3db6fdba8137a5bfe74882/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2952175,
+      "title": "Happy Birthday",
+      "duration": 196,
+      "rank": 210174,
+      "artist": {
+        "name": "Flipsyde"
+      },
+      "album": {
+        "title": "We The People",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b04541ab0c3db6fdba8137a5bfe74882/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2952165,
+      "title": "U.S. History (Album Version Explicit)",
+      "duration": 314,
+      "rank": 135779,
+      "artist": {
+        "name": "Flipsyde"
+      },
+      "album": {
+        "title": "We The People",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b04541ab0c3db6fdba8137a5bfe74882/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2952172,
+      "title": "Angel (Album Version Explicit)",
+      "duration": 267,
+      "rank": 281035,
+      "artist": {
+        "name": "Flipsyde"
+      },
+      "album": {
+        "title": "We The People",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b04541ab0c3db6fdba8137a5bfe74882/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4264497392,
+      "title": "Into The Deep",
+      "duration": 213,
+      "rank": 11878,
+      "artist": {
+        "name": "Flipsyde"
+      },
+      "album": {
+        "title": "Prophecy",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/dd8a4a5f0b812493dd9d3c9050ba23f6/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2612928452,
+      "title": "Laserbeam",
+      "duration": 226,
+      "rank": 273777,
+      "artist": {
+        "name": "Flipsyde"
+      },
+      "album": {
+        "title": "The Best Of 2011",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/22813c4618bfb49de54c8ae7a2d2e194/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 634458132,
+      "title": "Someday (Acoustic Version)",
+      "duration": 259,
+      "rank": 105608,
+      "artist": {
+        "name": "Flipsyde"
+      },
+      "album": {
+        "title": "Someday",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6200149e64f1eb2a04d45ab9b8aa1b1a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4261620331,
+      "title": "Just A Little",
+      "duration": 230,
+      "rank": 27256,
+      "artist": {
+        "name": "Flipsyde"
+      },
+      "album": {
+        "title": "Just A Little",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/09edeaac9b7fdc4ad0814fadcd249ce2/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4256265431,
+      "title": "Someday (Demo 2003)",
+      "duration": 321,
+      "rank": 36767,
+      "artist": {
+        "name": "Flipsyde"
+      },
+      "album": {
+        "title": "We The People (Outtakes \u0026 Demos)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/436886ae3f1fbdbc466b1900943da657/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2952173,
+      "title": "Skippin' Stones (Album Version Explicit)",
+      "duration": 225,
+      "rank": 87989,
+      "artist": {
+        "name": "Flipsyde"
+      },
+      "album": {
+        "title": "We The People",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b04541ab0c3db6fdba8137a5bfe74882/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2952170,
+      "title": "Train (Album Version Explicit)",
+      "duration": 258,
+      "rank": 277197,
+      "artist": {
+        "name": "Flipsyde"
+      },
+      "album": {
+        "title": "We The People",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b04541ab0c3db6fdba8137a5bfe74882/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2952169,
+      "title": "No More",
+      "duration": 270,
+      "rank": 91407,
+      "artist": {
+        "name": "Flipsyde"
+      },
+      "album": {
+        "title": "We The People",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b04541ab0c3db6fdba8137a5bfe74882/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2952171,
+      "title": "Get Ready (Album Version Explicit)",
+      "duration": 203,
+      "rank": 181047,
+      "artist": {
+        "name": "Flipsyde"
+      },
+      "album": {
+        "title": "We The People",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b04541ab0c3db6fdba8137a5bfe74882/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4256265541,
+      "title": "Livin' It Up",
+      "duration": 258,
+      "rank": 101449,
+      "artist": {
+        "name": "Flipsyde"
+      },
+      "album": {
+        "title": "The Phoenix (Extended)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/103ce848b6b0b43573b999355343daca/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2952166,
+      "title": "Flipsyde",
+      "duration": 275,
+      "rank": 189880,
+      "artist": {
+        "name": "Flipsyde"
+      },
+      "album": {
+        "title": "We The People",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b04541ab0c3db6fdba8137a5bfe74882/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 366089651,
+      "title": "Sail Away",
+      "duration": 204,
+      "rank": 39100,
+      "artist": {
+        "name": "Flipsyde"
+      },
+      "album": {
+        "title": "Sail Away",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/20e8ba6adfe45680f16662ceb1d3b99b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2952164,
+      "title": "Spun (Album Version Explicit)",
+      "duration": 234,
+      "rank": 175325,
+      "artist": {
+        "name": "Flipsyde"
+      },
+      "album": {
+        "title": "We The People",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b04541ab0c3db6fdba8137a5bfe74882/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2952167,
+      "title": "Revolutionary Beat (Album Version Explicit)",
+      "duration": 302,
+      "rank": 126787,
+      "artist": {
+        "name": "Flipsyde"
+      },
+      "album": {
+        "title": "We The People",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b04541ab0c3db6fdba8137a5bfe74882/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4256265401,
+      "title": "Going Down",
+      "duration": 234,
+      "rank": 129471,
+      "artist": {
+        "name": "Flipsyde"
+      },
+      "album": {
+        "title": "We The People (Outtakes \u0026 Demos)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/436886ae3f1fbdbc466b1900943da657/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 603311862,
+      "title": "Shine On Through",
+      "duration": 202,
+      "rank": 97561,
+      "artist": {
+        "name": "Flipsyde"
+      },
+      "album": {
+        "title": "Shine On Through",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/24200dd3017751ea3a9f1e880df4858e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1468984282,
+      "title": "In The Water",
+      "duration": 218,
+      "rank": 68124,
+      "artist": {
+        "name": "Flipsyde"
+      },
+      "album": {
+        "title": "In The Water",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/75476ca87cedab419321d708e96ae017/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3444306381,
+      "title": "Higher",
+      "duration": 217,
+      "rank": 138543,
+      "artist": {
+        "name": "Flipsyde"
+      },
+      "album": {
+        "title": "Higher",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2a8aaac6a6f596b19023a15df81383c4/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 397214942,
+      "title": "Sail Away (Acoustic)",
+      "duration": 250,
+      "rank": 52425,
+      "artist": {
+        "name": "Flipsyde"
+      },
+      "album": {
+        "title": "Sail Away (Acoustic) [feat. Steve Knight]",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b5515d2ad6d5f8be9ba7f8f83969f8ad/250x250-000000-80-0-0.jpg"
+      }
+    }
+  ]
+}

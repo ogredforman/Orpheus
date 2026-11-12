@@ -56,6 +56,7 @@
     {"query": "ninja", "artist": "Young Thug", "title": "Ninja", "kind": "bare"},
     {"query": "open arms", "artist": "Journey", "title": "Open Arms", "kind": "bare"},
     {"query": "bonfire", "artist": "Childish Gambino", "title": "Bonfire", "kind": "bare"},
-    {"query": "apologize onerepublic", "artist": "OneRepublic", "title": "Apologize", "kind": "hit", "audio": true}
+    {"query": "apologize onerepublic", "artist": "OneRepublic", "title": "Apologize", "kind": "hit", "audio": true},
+    {"query": "apologize", "artist": "OneRepublic", "title": "Apologize", "kind": "hit", "audio": true}
   ]
 }

@@ -6,6 +6,26 @@
           "name": "Bohemain Rapsody",
           "artist": "Queen",
           "listeners": "104"
+        },
+        {
+          "name": "Bohemian Rhapsody",
+          "artist": "Queen",
+          "listeners": "2354237"
+        },
+        {
+          "name": "Bohemian Rhapsody - Remastered 2011",
+          "artist": "Queen",
+          "listeners": "1771390"
+        },
+        {
+          "name": "Bohemian Rapsody",
+          "artist": "Queen",
+          "listeners": "75992"
+        },
+        {
+          "name": "Bohemian Trapsody",
+          "artist": "Logic",
+          "listeners": "37469"
         }
       ]
     }

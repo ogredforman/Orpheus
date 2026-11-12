@@ -1,0 +1,511 @@
+{
+  "data": [
+    {
+      "id": 97978574,
+      "title": "Lightning Strikes",
+      "duration": 238,
+      "rank": 321194,
+      "artist": {
+        "name": "Steve Aoki"
+      },
+      "album": {
+        "title": "Neon Future II",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5643dacd8131f25ebabc8a49248a7885/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1902142247,
+      "title": "Lambada (Your Love)",
+      "duration": 266,
+      "rank": 377461,
+      "artist": {
+        "name": "Da Tweekaz"
+      },
+      "album": {
+        "title": "Lambada (Your Love)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d018b1a53e7b9b7ca749595eae3b33b3/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1880524667,
+      "title": "Rainbow In The Sky",
+      "duration": 164,
+      "rank": 258401,
+      "artist": {
+        "name": "Tony Junior"
+      },
+      "album": {
+        "title": "Rainbow In The Sky",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/daa09e1c5d5e22fa7c6f2bd15b255e17/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 460232172,
+      "title": "Cobra (Radio Edit)",
+      "duration": 187,
+      "rank": 165334,
+      "artist": {
+        "name": "Tony Junior"
+      },
+      "album": {
+        "title": "Cobra",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a4d8f58af4ded62bc6e437263476a412/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1940671527,
+      "title": "Twerk Anthem",
+      "duration": 170,
+      "rank": 255825,
+      "artist": {
+        "name": "Tony Junior"
+      },
+      "album": {
+        "title": "Twerk Anthem",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a5d9d9eee4b1b74439c358ff1e0c195d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 466685172,
+      "title": "Immortal (We Live Forever)",
+      "duration": 302,
+      "rank": 203975,
+      "artist": {
+        "name": "DVBBS"
+      },
+      "album": {
+        "title": "Immortal (We Live Forever)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8581dae437b5aafa56d4b6ede13136f6/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 452690852,
+      "title": "Get Down",
+      "duration": 211,
+      "rank": 277591,
+      "artist": {
+        "name": "Tiësto"
+      },
+      "album": {
+        "title": "Get Down",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a1312ce0431e0e33847ce347a9977290/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2498232431,
+      "title": "The Barber",
+      "duration": 150,
+      "rank": 186996,
+      "artist": {
+        "name": "Timmy Trumpet"
+      },
+      "album": {
+        "title": "Timmy Trumpet's SINPHONY No. 1",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/06f9f325e1f44b9abb4ebeff3577ffee/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2458786945,
+      "title": "Suckerpunch",
+      "duration": 262,
+      "rank": 59242,
+      "artist": {
+        "name": "Tony Junior"
+      },
+      "album": {
+        "title": "Suckerpunch",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/1ef0b295d53879b57e490281d552053c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 468827732,
+      "title": "Police (feat. RIVERO) (Radio Edit)",
+      "duration": 216,
+      "rank": 48210,
+      "artist": {
+        "name": "Tony Junior"
+      },
+      "album": {
+        "title": "Police (feat. RIVERO) (Radio Edit)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a94d7bdf57d429b1e6d08115d0ba6fb1/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1755178387,
+      "title": "Odin",
+      "duration": 231,
+      "rank": 250439,
+      "artist": {
+        "name": "Tony Junior"
+      },
+      "album": {
+        "title": "Odin",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b0eb0d597be63a61e869642f21fe2f78/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2703793952,
+      "title": "The Scientist",
+      "duration": 207,
+      "rank": 445163,
+      "artist": {
+        "name": "Dimitri Vegas \u0026 Like Mike"
+      },
+      "album": {
+        "title": "The Scientist",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f7f7f5a89b2eb904809663c430030789/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 468391042,
+      "title": "Break The House",
+      "duration": 293,
+      "rank": 235197,
+      "artist": {
+        "name": "Borgeous"
+      },
+      "album": {
+        "title": "Break The House",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/03bd52327e052fbc1dc7a6a373919b51/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3034562341,
+      "title": "909 (feat. MC Hughie Babe) (Per Pleks Remix)",
+      "duration": 325,
+      "rank": 177850,
+      "artist": {
+        "name": "Tony Junior"
+      },
+      "album": {
+        "title": "909 (feat. MC Hughie Babe) (Per Pleks Remix)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a06877973c4b0a2fccfe52c79afaba4e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1995958447,
+      "title": "Forever Young",
+      "duration": 201,
+      "rank": 395195,
+      "artist": {
+        "name": "Bassjackers"
+      },
+      "album": {
+        "title": "Forever Young",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f7e2811368676daf469c8d17097fd6b7/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2258010567,
+      "title": "Rave Machine",
+      "duration": 165,
+      "rank": 345004,
+      "artist": {
+        "name": "Tony Junior"
+      },
+      "album": {
+        "title": "Rave Machine",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/413014ce2f50c7e6719ced0c937a5f04/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 496096252,
+      "title": "Plur Warriors",
+      "duration": 284,
+      "rank": 76393,
+      "artist": {
+        "name": "Tony Junior"
+      },
+      "album": {
+        "title": "Plur Warriors",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9679c24d20506011859626a9e2bfd0d8/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2163175367,
+      "title": "Use Somebody",
+      "duration": 174,
+      "rank": 192028,
+      "artist": {
+        "name": "Tony Junior"
+      },
+      "album": {
+        "title": "Use Somebody",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/bcf2a0a35ace5a8184d178e54c42af63/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1137896862,
+      "title": "Jingle Bell Rock",
+      "duration": 165,
+      "rank": 214009,
+      "artist": {
+        "name": "Blasterjaxx"
+      },
+      "album": {
+        "title": "Home Alone (On the Night Before Christmas)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f7308671a6d53c47b08d7b098e5ec76d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1119139592,
+      "title": "In da Club",
+      "duration": 240,
+      "rank": 136370,
+      "artist": {
+        "name": "Tony Junior"
+      },
+      "album": {
+        "title": "In da Club",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f1f53395defbe418b5619dd6492a55be/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 460080992,
+      "title": "Jump Around",
+      "duration": 276,
+      "rank": 138926,
+      "artist": {
+        "name": "Tony Junior"
+      },
+      "album": {
+        "title": "Jump Around",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ad4f071f9da935988c97d80d56bbe174/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 472161002,
+      "title": "King Kong",
+      "duration": 169,
+      "rank": 124283,
+      "artist": {
+        "name": "Kura"
+      },
+      "album": {
+        "title": "King Kong",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ec56b254d125f46a04e9aaf3053f9210/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2135329507,
+      "title": "Forever Young (Bassbrain Remix)",
+      "duration": 207,
+      "rank": 156820,
+      "artist": {
+        "name": "Tony Junior"
+      },
+      "album": {
+        "title": "Forever Young (Bassbrain Remix)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ac82bee341ec7ecdd6ce8362a43da6c3/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1178132692,
+      "title": "Live Your Life",
+      "duration": 127,
+      "rank": 66475,
+      "artist": {
+        "name": "Tony Junior"
+      },
+      "album": {
+        "title": "Live Your Life",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3cc950a477247a30adc559d1b0c8e098/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 463557722,
+      "title": "Twerk Anthem",
+      "duration": 264,
+      "rank": 66037,
+      "artist": {
+        "name": "Tony Junior"
+      },
+      "album": {
+        "title": "Twerk Anthem",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3526b6f590e569ce058997612913025f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1755146817,
+      "title": "Stamina",
+      "duration": 206,
+      "rank": 59341,
+      "artist": {
+        "name": "Tony Junior"
+      },
+      "album": {
+        "title": "Stamina",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/96f88ec9c9b9542c917ceca5b3f0eabf/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2999811411,
+      "title": "Hardcore Vibes",
+      "duration": 120,
+      "rank": 245396,
+      "artist": {
+        "name": "Tony Junior"
+      },
+      "album": {
+        "title": "Hardcore Vibes",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0f31358f44a9c3903aa718d9729e5e34/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 460475862,
+      "title": "Anigav",
+      "duration": 313,
+      "rank": 34407,
+      "artist": {
+        "name": "Tony Junior"
+      },
+      "album": {
+        "title": "Anigav",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7d5f8a6d76d9aaa3b24645e3d099b6e4/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1305193422,
+      "title": "Centaur",
+      "duration": 168,
+      "rank": 169146,
+      "artist": {
+        "name": "Tony Junior"
+      },
+      "album": {
+        "title": "Centaur",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c7fba9e01979169c308d77bda38d880f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2458851905,
+      "title": "Total Destruction",
+      "duration": 240,
+      "rank": 173192,
+      "artist": {
+        "name": "Starkillers"
+      },
+      "album": {
+        "title": "Total Destruction",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5a6595ab5d1866a1d7ccc3f5e1488be6/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 468827742,
+      "title": "Rock n Roll (feat. Omaaj \u0026 Melody Noel)",
+      "duration": 185,
+      "rank": 87387,
+      "artist": {
+        "name": "Tony Junior"
+      },
+      "album": {
+        "title": "Rock n Roll (feat. Omaaj \u0026 Melody Noel)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d6d801b755c5ff579b061e4b760f467f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 460232162,
+      "title": "Cobra",
+      "duration": 243,
+      "rank": 116139,
+      "artist": {
+        "name": "Tony Junior"
+      },
+      "album": {
+        "title": "Cobra",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a4d8f58af4ded62bc6e437263476a412/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1755128937,
+      "title": "Burnin' Up",
+      "duration": 155,
+      "rank": 37480,
+      "artist": {
+        "name": "Tony Junior"
+      },
+      "album": {
+        "title": "Burnin' Up",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f950b06d42602c8eff5e202a2e05d0c0/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1497063602,
+      "title": "We Will Never Die",
+      "duration": 140,
+      "rank": 223727,
+      "artist": {
+        "name": "Tony Junior"
+      },
+      "album": {
+        "title": "We Will Never Die",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2971ef9023a6375612249755bff71b01/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2637514912,
+      "title": "HIPPIE",
+      "duration": 148,
+      "rank": 175399,
+      "artist": {
+        "name": "Tony Junior"
+      },
+      "album": {
+        "title": "HIPPIE",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6225d8a86c6ae98f15ad4b3c94d81599/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 470424992,
+      "title": "Make You Go",
+      "duration": 150,
+      "rank": 38372,
+      "artist": {
+        "name": "Tony Junior"
+      },
+      "album": {
+        "title": "Make You Go",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a440a8bf8cae9033a67a214f21cecbd1/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 562794102,
+      "title": "Better Part Of Me",
+      "duration": 180,
+      "rank": 91837,
+      "artist": {
+        "name": "Tony Junior"
+      },
+      "album": {
+        "title": "Better Part Of Me",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f6bf9ef294fe01181a7380fa676a0581/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 747974252,
+      "title": "Technoprime",
+      "duration": 167,
+      "rank": 22486,
+      "artist": {
+        "name": "Tony Junior"
+      },
+      "album": {
+        "title": "Technoprime",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0ecf5174e4d82e7df344a0bc51ecc9ee/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2303832045,
+      "title": "Moonlight \u0026 Madness",
+      "duration": 168,
+      "rank": 88540,
+      "artist": {
+        "name": "Tony Junior"
+      },
+      "album": {
+        "title": "Moonlight \u0026 Madness",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3d2a4d1f9a9c24bcd0215fc64e425cc6/250x250-000000-80-0-0.jpg"
+      }
+    }
+  ]
+}

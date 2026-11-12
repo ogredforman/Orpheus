@@ -1,0 +1,134 @@
+{
+  "data": [
+    {
+      "id": 1792478967,
+      "title": "Run Away With Me",
+      "duration": 174,
+      "rank": 186447,
+      "artist": {
+        "name": "Paradise Blossom"
+      },
+      "album": {
+        "title": "Run Away With Me",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4295ad6cb90439baaac9a64dd1626c1c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2717612282,
+      "title": "forever, with you",
+      "duration": 176,
+      "rank": 256684,
+      "artist": {
+        "name": "Paradise Blossom"
+      },
+      "album": {
+        "title": "forever, with you",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/1f445b2dc43c5469e26e962394a3357b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2717565172,
+      "title": "Sandbox Treehouse",
+      "duration": 149,
+      "rank": 154878,
+      "artist": {
+        "name": "Paradise Blossom"
+      },
+      "album": {
+        "title": "Demos From My Diary",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/01e75898456843b4731115cfc75c74ef/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3030883621,
+      "title": "I Guess I'll See You In The Movies",
+      "duration": 228,
+      "rank": 77459,
+      "artist": {
+        "name": "Sunder"
+      },
+      "album": {
+        "title": "I Guess I'll See You In The Movies",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/bb8ce87d049da3400a891c967fcc7297/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1870898677,
+      "title": "90s Prom",
+      "duration": 155,
+      "rank": 63320,
+      "artist": {
+        "name": "Paradise Blossom"
+      },
+      "album": {
+        "title": "Sunset Getaway",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/cd469f7c08a8639b95ab97eb55deee71/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1818365267,
+      "title": "Shape Of You",
+      "duration": 176,
+      "rank": 39196,
+      "artist": {
+        "name": "Paradise Blossom"
+      },
+      "album": {
+        "title": "Shape Of You",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6b1ab01829e3603e65cfa3a733c27428/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1870898627,
+      "title": "Sunset Getaway",
+      "duration": 94,
+      "rank": 112998,
+      "artist": {
+        "name": "Paradise Blossom"
+      },
+      "album": {
+        "title": "Sunset Getaway",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/cd469f7c08a8639b95ab97eb55deee71/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1870898697,
+      "title": "Cafe Besitos",
+      "duration": 188,
+      "rank": 37806,
+      "artist": {
+        "name": "Paradise Blossom"
+      },
+      "album": {
+        "title": "Sunset Getaway",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/cd469f7c08a8639b95ab97eb55deee71/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2717565152,
+      "title": "Candids",
+      "duration": 122,
+      "rank": 10039,
+      "artist": {
+        "name": "Paradise Blossom"
+      },
+      "album": {
+        "title": "Demos From My Diary",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/01e75898456843b4731115cfc75c74ef/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2717565162,
+      "title": "First Date",
+      "duration": 122,
+      "rank": 26534,
+      "artist": {
+        "name": "Paradise Blossom"
+      },
+      "album": {
+        "title": "Demos From My Diary",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/01e75898456843b4731115cfc75c74ef/250x250-000000-80-0-0.jpg"
+      }
+    }
+  ]
+}

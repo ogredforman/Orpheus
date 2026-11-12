@@ -1,0 +1,654 @@
+{
+  "data": [
+    {
+      "id": 584262412,
+      "title": "You Know My Name (From \"Casino Royale\" Soundtrack)",
+      "duration": 241,
+      "rank": 679169,
+      "artist": {
+        "name": "Chris Cornell"
+      },
+      "album": {
+        "title": "Chris Cornell (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a2aa2bd680cdd35dad731218ac46d11c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 106929934,
+      "title": "Nearly Forgot My Broken Heart",
+      "duration": 234,
+      "rank": 532886,
+      "artist": {
+        "name": "Chris Cornell"
+      },
+      "album": {
+        "title": "Higher Truth",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6d281995776e9e97aacf4d14f00c559d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 584262742,
+      "title": "Nothing Compares 2 U (Live At SiriusXM/2015)",
+      "duration": 304,
+      "rank": 539877,
+      "artist": {
+        "name": "Chris Cornell"
+      },
+      "album": {
+        "title": "Chris Cornell (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a2aa2bd680cdd35dad731218ac46d11c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1022028712,
+      "title": "Patience",
+      "duration": 253,
+      "rank": 501836,
+      "artist": {
+        "name": "Chris Cornell"
+      },
+      "album": {
+        "title": "Patience",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d0c1f08367a06a2447d1529cebfebfed/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 584262222,
+      "title": "Seasons",
+      "duration": 346,
+      "rank": 490392,
+      "artist": {
+        "name": "Chris Cornell"
+      },
+      "album": {
+        "title": "Chris Cornell (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a2aa2bd680cdd35dad731218ac46d11c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 104998868,
+      "title": "Can't Change Me",
+      "duration": 203,
+      "rank": 299293,
+      "artist": {
+        "name": "Chris Cornell"
+      },
+      "album": {
+        "title": "Euphoria Mourning",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b0081f9cd5698b167b5e7e3d070b4924/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 14383876,
+      "title": "Like A Stone (Recorded Live At Queen Elizabeth Theatre, Toronto, ON on April 20, 2011)",
+      "duration": 244,
+      "rank": 476595,
+      "artist": {
+        "name": "Chris Cornell"
+      },
+      "album": {
+        "title": "Songbook",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/72c0d84ba8ae7221ea57033302012f00/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 14383877,
+      "title": "Black Hole Sun (Recorded Live At Red Robinson Show Theatre, Vancouver, Canada on April 30, 2011)",
+      "duration": 273,
+      "rank": 457469,
+      "artist": {
+        "name": "Chris Cornell"
+      },
+      "album": {
+        "title": "Songbook",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/72c0d84ba8ae7221ea57033302012f00/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1165070772,
+      "title": "Nothing Compares 2 U",
+      "duration": 252,
+      "rank": 405294,
+      "artist": {
+        "name": "Chris Cornell"
+      },
+      "album": {
+        "title": "No One Sings Like You Anymore",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c6815bdd876d0092f09e788de7a63b8b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 584262432,
+      "title": "Billie Jean",
+      "duration": 281,
+      "rank": 481029,
+      "artist": {
+        "name": "Chris Cornell"
+      },
+      "album": {
+        "title": "Chris Cornell (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a2aa2bd680cdd35dad731218ac46d11c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 14383869,
+      "title": "I Am The Highway (Live At Queen Elizabeth Theatre, Toronto, ON/2011)",
+      "duration": 297,
+      "rank": 483173,
+      "artist": {
+        "name": "Chris Cornell"
+      },
+      "album": {
+        "title": "Songbook",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/72c0d84ba8ae7221ea57033302012f00/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2802197,
+      "title": "Scream",
+      "duration": 375,
+      "rank": 402994,
+      "artist": {
+        "name": "Chris Cornell"
+      },
+      "album": {
+        "title": "Scream",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/78a613ffaa92f3a668c9f677995f07db/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 104998874,
+      "title": "Follow My Way",
+      "duration": 313,
+      "rank": 173578,
+      "artist": {
+        "name": "Chris Cornell"
+      },
+      "album": {
+        "title": "Euphoria Mourning",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b0081f9cd5698b167b5e7e3d070b4924/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 104998888,
+      "title": "Pillow Of Your Bones",
+      "duration": 268,
+      "rank": 199299,
+      "artist": {
+        "name": "Chris Cornell"
+      },
+      "album": {
+        "title": "Euphoria Mourning",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b0081f9cd5698b167b5e7e3d070b4924/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 584262442,
+      "title": "Long Gone (Rock Version)",
+      "duration": 220,
+      "rank": 299624,
+      "artist": {
+        "name": "Chris Cornell"
+      },
+      "album": {
+        "title": "Chris Cornell (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a2aa2bd680cdd35dad731218ac46d11c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 104998870,
+      "title": "Flutter Girl",
+      "duration": 263,
+      "rank": 220814,
+      "artist": {
+        "name": "Chris Cornell"
+      },
+      "album": {
+        "title": "Euphoria Mourning",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b0081f9cd5698b167b5e7e3d070b4924/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 14383873,
+      "title": "Fell On Black Days (Recorded Live At Keswick Theatre, Glenside, PA on April 10, 2011)",
+      "duration": 305,
+      "rank": 298140,
+      "artist": {
+        "name": "Chris Cornell"
+      },
+      "album": {
+        "title": "Songbook",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/72c0d84ba8ae7221ea57033302012f00/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 584262762,
+      "title": "One (Live At Beacon Theatre/2015)",
+      "duration": 260,
+      "rank": 287634,
+      "artist": {
+        "name": "Chris Cornell"
+      },
+      "album": {
+        "title": "Chris Cornell (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a2aa2bd680cdd35dad731218ac46d11c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 14383870,
+      "title": "Thank You (Recorded Live At Esplanade Arts \u0026 Heritage Centre, Medicine Hat, Alberta, Canada on April 27, 2011)",
+      "duration": 288,
+      "rank": 341424,
+      "artist": {
+        "name": "Chris Cornell"
+      },
+      "album": {
+        "title": "Songbook",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/72c0d84ba8ae7221ea57033302012f00/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1288124822,
+      "title": "You Never Knew My Mind",
+      "duration": 297,
+      "rank": 366069,
+      "artist": {
+        "name": "Chris Cornell"
+      },
+      "album": {
+        "title": "Johnny Cash: Forever Words Expanded",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/aee7cea9b8ba3e873e59590780759311/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 104998876,
+      "title": "When I'm Down",
+      "duration": 258,
+      "rank": 291330,
+      "artist": {
+        "name": "Chris Cornell"
+      },
+      "album": {
+        "title": "Euphoria Mourning",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b0081f9cd5698b167b5e7e3d070b4924/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 104998890,
+      "title": "Steel Rain",
+      "duration": 341,
+      "rank": 179003,
+      "artist": {
+        "name": "Chris Cornell"
+      },
+      "album": {
+        "title": "Euphoria Mourning",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b0081f9cd5698b167b5e7e3d070b4924/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 14383866,
+      "title": "Call Me A Dog (Live At Queen Elizabeth Theatre, Toronto, ON/2011)",
+      "duration": 292,
+      "rank": 310017,
+      "artist": {
+        "name": "Chris Cornell"
+      },
+      "album": {
+        "title": "Songbook",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/72c0d84ba8ae7221ea57033302012f00/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 104998882,
+      "title": "Moonchild",
+      "duration": 242,
+      "rank": 182886,
+      "artist": {
+        "name": "Chris Cornell"
+      },
+      "album": {
+        "title": "Euphoria Mourning",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b0081f9cd5698b167b5e7e3d070b4924/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2802189,
+      "title": "Part Of Me",
+      "duration": 315,
+      "rank": 213461,
+      "artist": {
+        "name": "Chris Cornell"
+      },
+      "album": {
+        "title": "Scream",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/78a613ffaa92f3a668c9f677995f07db/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 106929936,
+      "title": "Dead Wishes",
+      "duration": 295,
+      "rank": 314668,
+      "artist": {
+        "name": "Chris Cornell"
+      },
+      "album": {
+        "title": "Higher Truth",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6d281995776e9e97aacf4d14f00c559d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 104998872,
+      "title": "Preaching The End Of The World",
+      "duration": 278,
+      "rank": 198689,
+      "artist": {
+        "name": "Chris Cornell"
+      },
+      "album": {
+        "title": "Euphoria Mourning",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b0081f9cd5698b167b5e7e3d070b4924/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 584262282,
+      "title": "Sunshower",
+      "duration": 356,
+      "rank": 307683,
+      "artist": {
+        "name": "Chris Cornell"
+      },
+      "album": {
+        "title": "Chris Cornell (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a2aa2bd680cdd35dad731218ac46d11c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 143398934,
+      "title": "The Promise",
+      "duration": 260,
+      "rank": 294386,
+      "artist": {
+        "name": "Chris Cornell"
+      },
+      "album": {
+        "title": "The Promise",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b2526fc80d5865bbab0e084ac4538354/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 106929938,
+      "title": "Worried Moon",
+      "duration": 272,
+      "rank": 250298,
+      "artist": {
+        "name": "Chris Cornell"
+      },
+      "album": {
+        "title": "Higher Truth",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6d281995776e9e97aacf4d14f00c559d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2802193,
+      "title": "Ground Zero",
+      "duration": 190,
+      "rank": 156679,
+      "artist": {
+        "name": "Chris Cornell"
+      },
+      "album": {
+        "title": "Scream",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/78a613ffaa92f3a668c9f677995f07db/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 584262802,
+      "title": "A Day In The Life (Live At The Royal Albert Hall/2016)",
+      "duration": 336,
+      "rank": 184336,
+      "artist": {
+        "name": "Chris Cornell"
+      },
+      "album": {
+        "title": "Chris Cornell (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a2aa2bd680cdd35dad731218ac46d11c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1165070782,
+      "title": "Watching The Wheels",
+      "duration": 194,
+      "rank": 256137,
+      "artist": {
+        "name": "Chris Cornell"
+      },
+      "album": {
+        "title": "No One Sings Like You Anymore",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c6815bdd876d0092f09e788de7a63b8b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 584262822,
+      "title": "Thank You (Live In Stockholm, Sweden/2006)",
+      "duration": 268,
+      "rank": 259409,
+      "artist": {
+        "name": "Chris Cornell"
+      },
+      "album": {
+        "title": "Chris Cornell (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a2aa2bd680cdd35dad731218ac46d11c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1762968157,
+      "title": "Arms Around Your Love",
+      "duration": 214,
+      "rank": 358924,
+      "artist": {
+        "name": "Chris Cornell"
+      },
+      "album": {
+        "title": "Carry On",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/bd0a06050440b3d5178620130947ae5f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 104998886,
+      "title": "Disappearing One",
+      "duration": 226,
+      "rank": 183243,
+      "artist": {
+        "name": "Chris Cornell"
+      },
+      "album": {
+        "title": "Euphoria Mourning",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b0081f9cd5698b167b5e7e3d070b4924/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 14383878,
+      "title": "Imagine (Live At Pabst Theatre, Milwaukee, WI/2011)",
+      "duration": 247,
+      "rank": 307811,
+      "artist": {
+        "name": "Chris Cornell"
+      },
+      "album": {
+        "title": "Songbook",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/72c0d84ba8ae7221ea57033302012f00/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 584262812,
+      "title": "Redemption Song (Live At Beacon Theatre/2015)",
+      "duration": 267,
+      "rank": 265745,
+      "artist": {
+        "name": "Chris Cornell"
+      },
+      "album": {
+        "title": "Chris Cornell (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a2aa2bd680cdd35dad731218ac46d11c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 6586814,
+      "title": "Sunshower (Great Expectations Soundtrack)",
+      "duration": 353,
+      "rank": 220758,
+      "artist": {
+        "name": "Chris Cornell"
+      },
+      "album": {
+        "title": "Great Expectations",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/12e8dfad1170470257ac4e5bc2e3ad33/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 106929940,
+      "title": "Before We Disappear",
+      "duration": 231,
+      "rank": 296702,
+      "artist": {
+        "name": "Chris Cornell"
+      },
+      "album": {
+        "title": "Higher Truth",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6d281995776e9e97aacf4d14f00c559d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 584262722,
+      "title": "Wide Awake (Live In Stockholm/Acoustic Version Extended)",
+      "duration": 288,
+      "rank": 178671,
+      "artist": {
+        "name": "Chris Cornell"
+      },
+      "album": {
+        "title": "Chris Cornell (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a2aa2bd680cdd35dad731218ac46d11c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 106929950,
+      "title": "Let Your Eyes Wander",
+      "duration": 223,
+      "rank": 188044,
+      "artist": {
+        "name": "Chris Cornell"
+      },
+      "album": {
+        "title": "Higher Truth",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6d281995776e9e97aacf4d14f00c559d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 14383874,
+      "title": "All Night Thing (Recorded Live At Sixth \u0026 I Historic Synagogue, Washington, DC on April 17, 2011)",
+      "duration": 205,
+      "rank": 213696,
+      "artist": {
+        "name": "Chris Cornell"
+      },
+      "album": {
+        "title": "Songbook",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/72c0d84ba8ae7221ea57033302012f00/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 584262542,
+      "title": "The Keeper",
+      "duration": 240,
+      "rank": 146617,
+      "artist": {
+        "name": "Chris Cornell"
+      },
+      "album": {
+        "title": "Chris Cornell (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a2aa2bd680cdd35dad731218ac46d11c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 106929948,
+      "title": "Higher Truth",
+      "duration": 306,
+      "rank": 249223,
+      "artist": {
+        "name": "Chris Cornell"
+      },
+      "album": {
+        "title": "Higher Truth",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6d281995776e9e97aacf4d14f00c559d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 584262292,
+      "title": "Sweet Euphoria",
+      "duration": 187,
+      "rank": 205890,
+      "artist": {
+        "name": "Chris Cornell"
+      },
+      "album": {
+        "title": "Chris Cornell (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a2aa2bd680cdd35dad731218ac46d11c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 14383875,
+      "title": "Doesn't Remind Me (Recorded Live At Fitzgerald Theatre, St. Paul, MN on April 24, 2011)",
+      "duration": 248,
+      "rank": 267351,
+      "artist": {
+        "name": "Chris Cornell"
+      },
+      "album": {
+        "title": "Songbook",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/72c0d84ba8ae7221ea57033302012f00/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 104998880,
+      "title": "Wave Goodbye",
+      "duration": 225,
+      "rank": 193512,
+      "artist": {
+        "name": "Chris Cornell"
+      },
+      "album": {
+        "title": "Euphoria Mourning",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b0081f9cd5698b167b5e7e3d070b4924/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 106929942,
+      "title": "Through The Window",
+      "duration": 281,
+      "rank": 256376,
+      "artist": {
+        "name": "Chris Cornell"
+      },
+      "album": {
+        "title": "Higher Truth",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6d281995776e9e97aacf4d14f00c559d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 104998878,
+      "title": "Mission",
+      "duration": 246,
+      "rank": 163979,
+      "artist": {
+        "name": "Chris Cornell"
+      },
+      "album": {
+        "title": "Euphoria Mourning",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b0081f9cd5698b167b5e7e3d070b4924/250x250-000000-80-0-0.jpg"
+      }
+    }
+  ]
+}

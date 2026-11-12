@@ -1,0 +1,654 @@
+{
+  "data": [
+    {
+      "id": 357859971,
+      "title": "1-800-273-8255",
+      "duration": 250,
+      "rank": 704335,
+      "artist": {
+        "name": "Logic"
+      },
+      "album": {
+        "title": "Everybody",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ae3a9ec5d5f2b7885753b1835852ae1c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 706187912,
+      "title": "Homicide",
+      "duration": 245,
+      "rank": 542148,
+      "artist": {
+        "name": "Logic"
+      },
+      "album": {
+        "title": "Confessions of a Dangerous Mind",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/cdd8923155aaa75ef14a1f542cce72a5/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 469011782,
+      "title": "Indica Badu",
+      "duration": 260,
+      "rank": 499381,
+      "artist": {
+        "name": "Logic"
+      },
+      "album": {
+        "title": "Bobby Tarantino II",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ac3dc57b36e52435b3154e1d2407b128/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 469011852,
+      "title": "44 More",
+      "duration": 189,
+      "rank": 424359,
+      "artist": {
+        "name": "Logic"
+      },
+      "album": {
+        "title": "Bobby Tarantino II",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ac3dc57b36e52435b3154e1d2407b128/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 428991442,
+      "title": "Broken People",
+      "duration": 212,
+      "rank": 610089,
+      "artist": {
+        "name": "Logic"
+      },
+      "album": {
+        "title": "Broken People",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/fe30687fcd6c35abaf7b5fa3e415d995/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 467431402,
+      "title": "Everyday",
+      "duration": 205,
+      "rank": 548815,
+      "artist": {
+        "name": "Logic"
+      },
+      "album": {
+        "title": "Everyday",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/647e45a14366b410a9d7572b4c7d97ba/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 706187902,
+      "title": "Confessions of a Dangerous Mind",
+      "duration": 284,
+      "rank": 324900,
+      "artist": {
+        "name": "Logic"
+      },
+      "album": {
+        "title": "Confessions of a Dangerous Mind",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/cdd8923155aaa75ef14a1f542cce72a5/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 357859891,
+      "title": "Everybody",
+      "duration": 162,
+      "rank": 365656,
+      "artist": {
+        "name": "Logic"
+      },
+      "album": {
+        "title": "Everybody",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ae3a9ec5d5f2b7885753b1835852ae1c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 706188022,
+      "title": "Keanu Reeves",
+      "duration": 226,
+      "rank": 393813,
+      "artist": {
+        "name": "Logic"
+      },
+      "album": {
+        "title": "Confessions of a Dangerous Mind",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/cdd8923155aaa75ef14a1f542cce72a5/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3768838172,
+      "title": "Self Medication",
+      "duration": 315,
+      "rank": 402793,
+      "artist": {
+        "name": "Logic"
+      },
+      "album": {
+        "title": "College Park",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/94dc9cc8bd29165d7be85201f7bc0abe/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1026847062,
+      "title": "man i is",
+      "duration": 269,
+      "rank": 453345,
+      "artist": {
+        "name": "Logic"
+      },
+      "album": {
+        "title": "No Pressure",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/779659cc0ea0363c25fa7572163fa40f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 87622993,
+      "title": "Under Pressure",
+      "duration": 559,
+      "rank": 230097,
+      "artist": {
+        "name": "Logic"
+      },
+      "album": {
+        "title": "Under Pressure",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a0cc5445aa6f6c83c2cbb030d2ce33ef/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 127768531,
+      "title": "Flexicution",
+      "duration": 219,
+      "rank": 369571,
+      "artist": {
+        "name": "Logic"
+      },
+      "album": {
+        "title": "Bobby Tarantino",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/011077612a1c4938c5234d99efc0ee7e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 127768545,
+      "title": "44 Bars",
+      "duration": 182,
+      "rank": 362850,
+      "artist": {
+        "name": "Logic"
+      },
+      "album": {
+        "title": "Bobby Tarantino",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/011077612a1c4938c5234d99efc0ee7e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 88476311,
+      "title": "Alright",
+      "duration": 218,
+      "rank": 239647,
+      "artist": {
+        "name": "Logic"
+      },
+      "album": {
+        "title": "Under Pressure (Deluxe)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f1e3f0800d9c289f9c36f6b5a6a1e22b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 509762112,
+      "title": "Ballin",
+      "duration": 166,
+      "rank": 489564,
+      "artist": {
+        "name": "Logic"
+      },
+      "album": {
+        "title": "Uncle Drew (Original Motion Picture Soundtrack)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d008d9c885faa961a51184e61ec2336e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 558557722,
+      "title": "Wu Tang Forever",
+      "duration": 488,
+      "rank": 422624,
+      "artist": {
+        "name": "Logic"
+      },
+      "album": {
+        "title": "YSIV",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/650ca4030d6c0a4587c85ed8bc4a4757/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3364879841,
+      "title": "Catch Me If You Can",
+      "duration": 214,
+      "rank": 238799,
+      "artist": {
+        "name": "Logic"
+      },
+      "album": {
+        "title": "Catch Me If You Can",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/385ae108aacd65ffd4c16861ab18e7b8/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1408909672,
+      "title": "5 A.M.",
+      "duration": 221,
+      "rank": 367862,
+      "artist": {
+        "name": "Logic"
+      },
+      "album": {
+        "title": "YS Collection Vol. 1",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/be315fa95ca48326e2b5306e84109d13/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 127768539,
+      "title": "Wrist",
+      "duration": 206,
+      "rank": 256767,
+      "artist": {
+        "name": "Logic"
+      },
+      "album": {
+        "title": "Bobby Tarantino",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/011077612a1c4938c5234d99efc0ee7e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 112744112,
+      "title": "Innermission",
+      "duration": 240,
+      "rank": 230210,
+      "artist": {
+        "name": "Logic"
+      },
+      "album": {
+        "title": "The Incredible True Story",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/996f34172d889b87eba40f49a927d98b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 112744110,
+      "title": "Young Jesus",
+      "duration": 212,
+      "rank": 337277,
+      "artist": {
+        "name": "Logic"
+      },
+      "album": {
+        "title": "The Incredible True Story",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/996f34172d889b87eba40f49a927d98b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 469011792,
+      "title": "Midnight",
+      "duration": 241,
+      "rank": 276715,
+      "artist": {
+        "name": "Logic"
+      },
+      "album": {
+        "title": "Bobby Tarantino II",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ac3dc57b36e52435b3154e1d2407b128/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 558557732,
+      "title": "100 Miles and Running",
+      "duration": 353,
+      "rank": 411627,
+      "artist": {
+        "name": "Logic"
+      },
+      "album": {
+        "title": "YSIV",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/650ca4030d6c0a4587c85ed8bc4a4757/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 88476289,
+      "title": "Gang Related",
+      "duration": 167,
+      "rank": 286543,
+      "artist": {
+        "name": "Logic"
+      },
+      "album": {
+        "title": "Under Pressure (Deluxe)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f1e3f0800d9c289f9c36f6b5a6a1e22b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 88476305,
+      "title": "Till The End",
+      "duration": 314,
+      "rank": 270844,
+      "artist": {
+        "name": "Logic"
+      },
+      "album": {
+        "title": "Under Pressure (Deluxe)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f1e3f0800d9c289f9c36f6b5a6a1e22b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1442770372,
+      "title": "untitled",
+      "duration": 129,
+      "rank": 294535,
+      "artist": {
+        "name": "Logic"
+      },
+      "album": {
+        "title": "Bobby Tarantino III",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/554c7b97a2f5b98373f746df407f2bce/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 968154372,
+      "title": "A Letter To My Younger Self",
+      "duration": 212,
+      "rank": 201706,
+      "artist": {
+        "name": "Quinn XCII"
+      },
+      "album": {
+        "title": "A Letter To My Younger Self",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/07b821838682316d6f5e58e13ed52710/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1026847052,
+      "title": "Perfect",
+      "duration": 100,
+      "rank": 358307,
+      "artist": {
+        "name": "Logic"
+      },
+      "album": {
+        "title": "No Pressure",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/779659cc0ea0363c25fa7572163fa40f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 706187992,
+      "title": "Still Ballin",
+      "duration": 240,
+      "rank": 308302,
+      "artist": {
+        "name": "Logic"
+      },
+      "album": {
+        "title": "Confessions of a Dangerous Mind",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/cdd8923155aaa75ef14a1f542cce72a5/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 112744120,
+      "title": "City Of Stars",
+      "duration": 377,
+      "rank": 448842,
+      "artist": {
+        "name": "Logic"
+      },
+      "album": {
+        "title": "The Incredible True Story",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/996f34172d889b87eba40f49a927d98b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1786478297,
+      "title": "Therapy Music",
+      "duration": 262,
+      "rank": 309193,
+      "artist": {
+        "name": "Logic"
+      },
+      "album": {
+        "title": "Vinyl Days",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c9b24fed21412e38188e66ed3ee7ed8c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 652168772,
+      "title": "Can I Kick It",
+      "duration": 202,
+      "rank": 256384,
+      "artist": {
+        "name": "Logic"
+      },
+      "album": {
+        "title": "Supermarket (Soundtrack)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ddd90b0a2b50553cd6d59245c9073536/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 88476285,
+      "title": "Soul Food",
+      "duration": 292,
+      "rank": 275318,
+      "artist": {
+        "name": "Logic"
+      },
+      "album": {
+        "title": "Under Pressure (Deluxe)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f1e3f0800d9c289f9c36f6b5a6a1e22b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3788274222,
+      "title": "Paul Rodriguez",
+      "duration": 546,
+      "rank": 288569,
+      "artist": {
+        "name": "Logic"
+      },
+      "album": {
+        "title": "Ultra 85",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6cbd44cf417b2d911bd6f4b8ee966fbb/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1750223977,
+      "title": "Vinyl Days",
+      "duration": 282,
+      "rank": 268646,
+      "artist": {
+        "name": "Logic"
+      },
+      "album": {
+        "title": "Vinyl Days",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c9b24fed21412e38188e66ed3ee7ed8c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 469011802,
+      "title": "Warm It Up",
+      "duration": 240,
+      "rank": 356032,
+      "artist": {
+        "name": "Logic"
+      },
+      "album": {
+        "title": "Bobby Tarantino II",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ac3dc57b36e52435b3154e1d2407b128/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 558557702,
+      "title": "The Glorious Five",
+      "duration": 217,
+      "rank": 219943,
+      "artist": {
+        "name": "Logic"
+      },
+      "album": {
+        "title": "YSIV",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/650ca4030d6c0a4587c85ed8bc4a4757/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1786478247,
+      "title": "Bleed It",
+      "duration": 151,
+      "rank": 231793,
+      "artist": {
+        "name": "Logic"
+      },
+      "album": {
+        "title": "Vinyl Days",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c9b24fed21412e38188e66ed3ee7ed8c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 112744102,
+      "title": "Fade Away",
+      "duration": 287,
+      "rank": 295526,
+      "artist": {
+        "name": "Logic"
+      },
+      "album": {
+        "title": "The Incredible True Story",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/996f34172d889b87eba40f49a927d98b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1408909642,
+      "title": "We Get High",
+      "duration": 259,
+      "rank": 271287,
+      "artist": {
+        "name": "Logic"
+      },
+      "album": {
+        "title": "YS Collection Vol. 1",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/be315fa95ca48326e2b5306e84109d13/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1026847002,
+      "title": "Hit My Line",
+      "duration": 265,
+      "rank": 215705,
+      "artist": {
+        "name": "Logic"
+      },
+      "album": {
+        "title": "No Pressure",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/779659cc0ea0363c25fa7572163fa40f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 558557752,
+      "title": "YSIV",
+      "duration": 369,
+      "rank": 328133,
+      "artist": {
+        "name": "Logic"
+      },
+      "album": {
+        "title": "YSIV",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/650ca4030d6c0a4587c85ed8bc4a4757/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 782176422,
+      "title": "OCD",
+      "duration": 292,
+      "rank": 304996,
+      "artist": {
+        "name": "Logic"
+      },
+      "album": {
+        "title": "OCD",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/228d63c36904643489bf60d94dca8dd8/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 112744108,
+      "title": "Like Woah",
+      "duration": 232,
+      "rank": 257524,
+      "artist": {
+        "name": "Logic"
+      },
+      "album": {
+        "title": "The Incredible True Story",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/996f34172d889b87eba40f49a927d98b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 357859991,
+      "title": "Black SpiderMan",
+      "duration": 331,
+      "rank": 348378,
+      "artist": {
+        "name": "Logic"
+      },
+      "album": {
+        "title": "Everybody",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ae3a9ec5d5f2b7885753b1835852ae1c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1026847042,
+      "title": "Soul Food II",
+      "duration": 334,
+      "rank": 266889,
+      "artist": {
+        "name": "Logic"
+      },
+      "album": {
+        "title": "No Pressure",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/779659cc0ea0363c25fa7572163fa40f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1408909682,
+      "title": "Ballin",
+      "duration": 229,
+      "rank": 367723,
+      "artist": {
+        "name": "Logic"
+      },
+      "album": {
+        "title": "YS Collection Vol. 1",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/be315fa95ca48326e2b5306e84109d13/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1026847012,
+      "title": "GP4",
+      "duration": 274,
+      "rank": 263778,
+      "artist": {
+        "name": "Logic"
+      },
+      "album": {
+        "title": "No Pressure",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/779659cc0ea0363c25fa7572163fa40f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 112744118,
+      "title": "Lord Willin'",
+      "duration": 209,
+      "rank": 283474,
+      "artist": {
+        "name": "Logic"
+      },
+      "album": {
+        "title": "The Incredible True Story",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/996f34172d889b87eba40f49a927d98b/250x250-000000-80-0-0.jpg"
+      }
+    }
+  ]
+}

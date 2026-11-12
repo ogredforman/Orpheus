@@ -1,0 +1,654 @@
+{
+  "data": [
+    {
+      "id": 3617650162,
+      "title": "Without Me",
+      "duration": 229,
+      "rank": 422722,
+      "artist": {
+        "name": "Fame on Fire"
+      },
+      "album": {
+        "title": "Without Me",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ae3966575d0a2d664e5dd3fb7e49721b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1679750177,
+      "title": "Welcome to the Chaos (feat. Spencer Charnas of Ice Nine Kills)",
+      "duration": 209,
+      "rank": 400514,
+      "artist": {
+        "name": "Fame on Fire"
+      },
+      "album": {
+        "title": "Welcome to the Chaos",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d802ce702c4ce269b282a026eb1198d3/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2782783122,
+      "title": "Chains (The Tower)",
+      "duration": 194,
+      "rank": 309335,
+      "artist": {
+        "name": "Fame on Fire"
+      },
+      "album": {
+        "title": "The Death Card",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/97cb59748588aa7a31060ed3dbf05add/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1579426412,
+      "title": "Plastic Heart",
+      "duration": 183,
+      "rank": 328673,
+      "artist": {
+        "name": "Fame on Fire"
+      },
+      "album": {
+        "title": "Plastic Heart",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/737d60444829745c2b6e2719e878a5fd/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3617648172,
+      "title": "Heavy (feat. Rain Paris)",
+      "duration": 177,
+      "rank": 197420,
+      "artist": {
+        "name": "Fame on Fire"
+      },
+      "album": {
+        "title": "Heavy (feat. Rain Paris)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/27e96e4dcefaa8187eeca0a954529a16/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2642015242,
+      "title": "Nightmare (The Devil)",
+      "duration": 201,
+      "rank": 352596,
+      "artist": {
+        "name": "Fame on Fire"
+      },
+      "album": {
+        "title": "Nightmare (The Devil)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/61def7425b092f7a1cec5d84611d5f24/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3617648272,
+      "title": "Shape of You",
+      "duration": 236,
+      "rank": 371666,
+      "artist": {
+        "name": "Fame on Fire"
+      },
+      "album": {
+        "title": "Shape of You",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/97705fdb68bacaaa8abe836448149db7/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 976284742,
+      "title": "I'm Fine",
+      "duration": 218,
+      "rank": 145808,
+      "artist": {
+        "name": "Fame on Fire"
+      },
+      "album": {
+        "title": "LEVELS",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c03444b4238adbd8c08760dcf8b82509/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 819139412,
+      "title": "Her Eyes",
+      "duration": 195,
+      "rank": 222592,
+      "artist": {
+        "name": "Fame on Fire"
+      },
+      "album": {
+        "title": "Her Eyes",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a1f38ce85d033a40129915cef8686308/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2693961312,
+      "title": "Paper Crown",
+      "duration": 173,
+      "rank": 308151,
+      "artist": {
+        "name": "Dark Divine"
+      },
+      "album": {
+        "title": "Deadly Fun",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/232357b412df6a47c69607292ee72037/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1249455962,
+      "title": "It's Okay",
+      "duration": 108,
+      "rank": 88968,
+      "artist": {
+        "name": "Fame on Fire"
+      },
+      "album": {
+        "title": "LEVELS - Deluxe",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ff39f286d1f934b3ba25dcfcad5d2f1f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2782783092,
+      "title": "Suicide (The Lovers)",
+      "duration": 217,
+      "rank": 270484,
+      "artist": {
+        "name": "Fame on Fire"
+      },
+      "album": {
+        "title": "The Death Card",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/97cb59748588aa7a31060ed3dbf05add/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2782783062,
+      "title": "Nightmare (The Devil)",
+      "duration": 200,
+      "rank": 288095,
+      "artist": {
+        "name": "Fame on Fire"
+      },
+      "album": {
+        "title": "The Death Card",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/97cb59748588aa7a31060ed3dbf05add/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3580435621,
+      "title": "Creepin’",
+      "duration": 179,
+      "rank": 317635,
+      "artist": {
+        "name": "Fame on Fire"
+      },
+      "album": {
+        "title": "2023 Covers",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f3b4253386fe81f1f2f6ce0ce3dacdd8/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3617648482,
+      "title": "Rise",
+      "duration": 193,
+      "rank": 295418,
+      "artist": {
+        "name": "Fame on Fire"
+      },
+      "album": {
+        "title": "Rise",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2406084f0a6725c674c94dc0c080f7a3/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 90001593,
+      "title": "Black Widow (feat. Twiggy)",
+      "duration": 211,
+      "rank": 395899,
+      "artist": {
+        "name": "Fame on Fire"
+      },
+      "album": {
+        "title": "Black Widow (feat. Twiggy)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/380931b7a675bf473a21ff3de7083593/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2782783052,
+      "title": "Nothing Left (The Fool)",
+      "duration": 224,
+      "rank": 225516,
+      "artist": {
+        "name": "Fame on Fire"
+      },
+      "album": {
+        "title": "The Death Card",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/97cb59748588aa7a31060ed3dbf05add/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1679750187,
+      "title": "Ketamine",
+      "duration": 172,
+      "rank": 152615,
+      "artist": {
+        "name": "Fame on Fire"
+      },
+      "album": {
+        "title": "Welcome to the Chaos",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d802ce702c4ce269b282a026eb1198d3/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3580435831,
+      "title": "Fireflies",
+      "duration": 219,
+      "rank": 161457,
+      "artist": {
+        "name": "Fame on Fire"
+      },
+      "album": {
+        "title": "2023 Covers",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f3b4253386fe81f1f2f6ce0ce3dacdd8/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 976284842,
+      "title": "Down",
+      "duration": 198,
+      "rank": 49045,
+      "artist": {
+        "name": "Fame on Fire"
+      },
+      "album": {
+        "title": "Down",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c03444b4238adbd8c08760dcf8b82509/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 943478242,
+      "title": "HEADSPACE FT. POORSTACY",
+      "duration": 191,
+      "rank": 209551,
+      "artist": {
+        "name": "Fame on Fire"
+      },
+      "album": {
+        "title": "HEADSPACE FT. POORSTACY",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b358a82664d9e096b832d435312b86ab/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3617650052,
+      "title": "Lucid Dreams",
+      "duration": 234,
+      "rank": 121878,
+      "artist": {
+        "name": "Fame on Fire"
+      },
+      "album": {
+        "title": "Lucid Dreams",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/38ebaf447bd65fdc3e92bd682e3ac4f1/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3617648462,
+      "title": "Hello",
+      "duration": 300,
+      "rank": 222626,
+      "artist": {
+        "name": "Fame on Fire"
+      },
+      "album": {
+        "title": "Hello",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b5cf663a6bfe07a2c404f4858641a3a8/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3617648472,
+      "title": "I Write Sins Not Tragedies",
+      "duration": 181,
+      "rank": 175760,
+      "artist": {
+        "name": "Fame on Fire"
+      },
+      "album": {
+        "title": "I Write Sins Not Tragedies",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a938f6fc5960ea48bdd5f26697870ae2/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2782783042,
+      "title": "No Tomorrow (The Death Card)",
+      "duration": 208,
+      "rank": 223256,
+      "artist": {
+        "name": "Fame on Fire"
+      },
+      "album": {
+        "title": "The Death Card",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/97cb59748588aa7a31060ed3dbf05add/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2907496351,
+      "title": "Dear Maria, Count Me In",
+      "duration": 187,
+      "rank": 165331,
+      "artist": {
+        "name": "Fame on Fire"
+      },
+      "album": {
+        "title": "Dear Maria, Count Me In",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/80ca52de72a07f013cfa2f463d64f241/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3617648322,
+      "title": "Can't Stop the Feeling",
+      "duration": 235,
+      "rank": 107272,
+      "artist": {
+        "name": "Fame on Fire"
+      },
+      "album": {
+        "title": "Can't Stop the Feeling",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0dd10980ae1ca5c722a7d671f6dfab79/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1679750207,
+      "title": "Emo Shit (feat. Kody Lavigne)",
+      "duration": 195,
+      "rank": 104986,
+      "artist": {
+        "name": "Fame on Fire"
+      },
+      "album": {
+        "title": "Welcome to the Chaos",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d802ce702c4ce269b282a026eb1198d3/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3617649862,
+      "title": "Back to You",
+      "duration": 218,
+      "rank": 116046,
+      "artist": {
+        "name": "Fame on Fire"
+      },
+      "album": {
+        "title": "Back to You",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/dc061f44f1e3d4babe50b28a8e7d7ca9/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2782783142,
+      "title": "Closure (The World)",
+      "duration": 243,
+      "rank": 102123,
+      "artist": {
+        "name": "Fame on Fire"
+      },
+      "album": {
+        "title": "The Death Card",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/97cb59748588aa7a31060ed3dbf05add/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3580435811,
+      "title": "Everybody (Backstreet's Back)",
+      "duration": 189,
+      "rank": 172765,
+      "artist": {
+        "name": "Fame on Fire"
+      },
+      "album": {
+        "title": "2023 Covers",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f3b4253386fe81f1f2f6ce0ce3dacdd8/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3617648632,
+      "title": "...Ready for It?",
+      "duration": 208,
+      "rank": 150864,
+      "artist": {
+        "name": "Fame on Fire"
+      },
+      "album": {
+        "title": "...Ready for It?",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/584ac136dd8bfa23d1391cebb64d42cc/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3617650142,
+      "title": "I Love It",
+      "duration": 127,
+      "rank": 68431,
+      "artist": {
+        "name": "Fame on Fire"
+      },
+      "album": {
+        "title": "I Love It",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b1d050eb709b12ecfd336e1a9d5e5714/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3617649352,
+      "title": "XO TOUR Llif3",
+      "duration": 190,
+      "rank": 137821,
+      "artist": {
+        "name": "Fame on Fire"
+      },
+      "album": {
+        "title": "XO TOUR Llif3",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/23f7234079447e7062dc8a1756620584/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3617648342,
+      "title": "Want to Want Me",
+      "duration": 205,
+      "rank": 116024,
+      "artist": {
+        "name": "Fame on Fire"
+      },
+      "album": {
+        "title": "Want to Want Me",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b5cf663a6bfe07a2c404f4858641a3a8/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3580435701,
+      "title": "Chemical",
+      "duration": 181,
+      "rank": 107079,
+      "artist": {
+        "name": "Fame on Fire"
+      },
+      "album": {
+        "title": "2023 Covers",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f3b4253386fe81f1f2f6ce0ce3dacdd8/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3580435641,
+      "title": "Mr. Brightside",
+      "duration": 221,
+      "rank": 139145,
+      "artist": {
+        "name": "Fame on Fire"
+      },
+      "album": {
+        "title": "2023 Covers",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f3b4253386fe81f1f2f6ce0ce3dacdd8/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1016253022,
+      "title": "Not Dead Yet",
+      "duration": 202,
+      "rank": 26050,
+      "artist": {
+        "name": "Fame on Fire"
+      },
+      "album": {
+        "title": "Not Dead Yet",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c03444b4238adbd8c08760dcf8b82509/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1679750197,
+      "title": "Cut Throat",
+      "duration": 188,
+      "rank": 89753,
+      "artist": {
+        "name": "Fame on Fire"
+      },
+      "album": {
+        "title": "Welcome to the Chaos",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d802ce702c4ce269b282a026eb1198d3/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2782783132,
+      "title": "Unalive (10 of Swords)",
+      "duration": 194,
+      "rank": 173568,
+      "artist": {
+        "name": "Fame on Fire"
+      },
+      "album": {
+        "title": "The Death Card",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/97cb59748588aa7a31060ed3dbf05add/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3617650172,
+      "title": "Happier",
+      "duration": 211,
+      "rank": 117536,
+      "artist": {
+        "name": "Fame on Fire"
+      },
+      "album": {
+        "title": "Happier",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/dd914f2d9b1c2a52f647e54788fafec0/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3580435771,
+      "title": "Kryptonite",
+      "duration": 219,
+      "rank": 149838,
+      "artist": {
+        "name": "Fame on Fire"
+      },
+      "album": {
+        "title": "2023 Covers",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f3b4253386fe81f1f2f6ce0ce3dacdd8/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3617648512,
+      "title": "Black Beatles",
+      "duration": 122,
+      "rank": 149462,
+      "artist": {
+        "name": "Fame on Fire"
+      },
+      "album": {
+        "title": "Black Beatles",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/15a586b5c9608e293390adc09f27d854/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1249456062,
+      "title": "Roxanne (Live)",
+      "duration": 159,
+      "rank": 90862,
+      "artist": {
+        "name": "Fame on Fire"
+      },
+      "album": {
+        "title": "LEVELS - Deluxe",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ff39f286d1f934b3ba25dcfcad5d2f1f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1679750257,
+      "title": "Rotting Away",
+      "duration": 171,
+      "rank": 121123,
+      "artist": {
+        "name": "Fame on Fire"
+      },
+      "album": {
+        "title": "Welcome to the Chaos",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d802ce702c4ce269b282a026eb1198d3/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3580435781,
+      "title": "Paint The Town Red",
+      "duration": 232,
+      "rank": 133131,
+      "artist": {
+        "name": "Fame on Fire"
+      },
+      "album": {
+        "title": "2023 Covers",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f3b4253386fe81f1f2f6ce0ce3dacdd8/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3580436061,
+      "title": "Lovin On Me",
+      "duration": 139,
+      "rank": 178961,
+      "artist": {
+        "name": "Fame on Fire"
+      },
+      "album": {
+        "title": "2024 Covers",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b1ca675ef4fe89e2f6647eea40a8d11e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 104695444,
+      "title": "Unconditionally",
+      "duration": 233,
+      "rank": 147862,
+      "artist": {
+        "name": "Fame on Fire"
+      },
+      "album": {
+        "title": "Unconditionally",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/053ee2b2cb74afd426e214b7204f2165/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3617648982,
+      "title": "Don't Let Me Down",
+      "duration": 207,
+      "rank": 207816,
+      "artist": {
+        "name": "Fame on Fire"
+      },
+      "album": {
+        "title": "Don't Let Me Down",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9907e0be3e6eb1eb06d68b88bfe70d61/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3617648282,
+      "title": "24k Magic (feat. StayKeen)",
+      "duration": 226,
+      "rank": 63317,
+      "artist": {
+        "name": "Fame on Fire"
+      },
+      "album": {
+        "title": "24k Magic (feat. StayKeen)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4599aba4a0a62ea1d4e198f3843260af/250x250-000000-80-0-0.jpg"
+      }
+    }
+  ]
+}

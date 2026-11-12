@@ -1,0 +1,654 @@
+{
+  "data": [
+    {
+      "id": 13159683,
+      "title": "Sell Out",
+      "duration": 226,
+      "rank": 413741,
+      "artist": {
+        "name": "Reel Big Fish"
+      },
+      "album": {
+        "title": "Turn The Radio Off",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/69f3e8b818c001fc09f32f63d2a9e758/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 13160751,
+      "title": "Beer",
+      "duration": 210,
+      "rank": 363718,
+      "artist": {
+        "name": "Reel Big Fish"
+      },
+      "album": {
+        "title": "Greatest Hit And More",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9e24d102428016b238dd81e510c4c8c1/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2971047511,
+      "title": "Take On Me",
+      "duration": 199,
+      "rank": 482684,
+      "artist": {
+        "name": "Reel Big Fish"
+      },
+      "album": {
+        "title": "The Best Of Us For The Rest Of Us",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e8718afe983f64a6833412bc378016c4/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2971033211,
+      "title": "I Know You Too Well To Like You Anymore",
+      "duration": 265,
+      "rank": 185160,
+      "artist": {
+        "name": "Reel Big Fish"
+      },
+      "album": {
+        "title": "Candy Coated Fury",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a13ffdfb420ce89af20b9b2cbf605400/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3399422911,
+      "title": "Walking On Sunshine (From The “American Psycho” Comic Series Soundtrack)",
+      "duration": 192,
+      "rank": 361009,
+      "artist": {
+        "name": "Ice Nine Kills"
+      },
+      "album": {
+        "title": "Walking On Sunshine (From The “American Psycho” Comic Series Soundtrack)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3e1bca55158a95b668523cf35aa8fe13/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3759481592,
+      "title": "Secret Elephant",
+      "duration": 210,
+      "rank": 303742,
+      "artist": {
+        "name": "Nekrogoblikon"
+      },
+      "album": {
+        "title": "The Boiling Sea",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c567c3b7d529f71f03894f6ef0291976/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 13159688,
+      "title": "Everything Sucks",
+      "duration": 163,
+      "rank": 110656,
+      "artist": {
+        "name": "Reel Big Fish"
+      },
+      "album": {
+        "title": "Turn The Radio Off",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/69f3e8b818c001fc09f32f63d2a9e758/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2971033171,
+      "title": "Everyone Else Is An Asshole",
+      "duration": 251,
+      "rank": 267581,
+      "artist": {
+        "name": "Reel Big Fish"
+      },
+      "album": {
+        "title": "Candy Coated Fury",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a13ffdfb420ce89af20b9b2cbf605400/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 82533624,
+      "title": "Brand New Hero",
+      "duration": 219,
+      "rank": 53406,
+      "artist": {
+        "name": "Reel Big Fish"
+      },
+      "album": {
+        "title": "Cheer Up!",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2836dadf653e1f8062f1e2164da8570a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 82533626,
+      "title": "Drunk Again",
+      "duration": 290,
+      "rank": 142370,
+      "artist": {
+        "name": "Reel Big Fish"
+      },
+      "album": {
+        "title": "Cheer Up!",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2836dadf653e1f8062f1e2164da8570a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4097681281,
+      "title": "Evil Is Contagious",
+      "duration": 195,
+      "rank": 253467,
+      "artist": {
+        "name": "TX2"
+      },
+      "album": {
+        "title": "Evil Is Contagious",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f176a9a19ddbce09bfaab583450e178e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2972328671,
+      "title": "Brown Eyed Girl (Skacoustic)",
+      "duration": 182,
+      "rank": 243675,
+      "artist": {
+        "name": "Reel Big Fish"
+      },
+      "album": {
+        "title": "A Best Of Us For The Rest Of Us (Bigger Better Deluxe Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8eda343669fec169965aa56b73a44299/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 13159686,
+      "title": "She Has a Girlfriend Now",
+      "duration": 187,
+      "rank": 206048,
+      "artist": {
+        "name": "Reel Big Fish"
+      },
+      "album": {
+        "title": "Turn The Radio Off",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/69f3e8b818c001fc09f32f63d2a9e758/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2971047181,
+      "title": "Hate You",
+      "duration": 179,
+      "rank": 139418,
+      "artist": {
+        "name": "Reel Big Fish"
+      },
+      "album": {
+        "title": "Monkeys For Nothin' And The Chimps For Free",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b52082513d373a58b4028170e1c2c325/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 82533606,
+      "title": "Suckers",
+      "duration": 236,
+      "rank": 40987,
+      "artist": {
+        "name": "Reel Big Fish"
+      },
+      "album": {
+        "title": "Cheer Up!",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2836dadf653e1f8062f1e2164da8570a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2971047721,
+      "title": "Where Have You Been",
+      "duration": 239,
+      "rank": 121609,
+      "artist": {
+        "name": "Reel Big Fish"
+      },
+      "album": {
+        "title": "The Best Of Us For The Rest Of Us",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e8718afe983f64a6833412bc378016c4/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 82533608,
+      "title": "What Are Friends For",
+      "duration": 215,
+      "rank": 54299,
+      "artist": {
+        "name": "Reel Big Fish"
+      },
+      "album": {
+        "title": "Cheer Up!",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2836dadf653e1f8062f1e2164da8570a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2972328641,
+      "title": "Talk Dirty To Me (with Tatiana DeMaria)",
+      "duration": 222,
+      "rank": 109071,
+      "artist": {
+        "name": "Reel Big Fish"
+      },
+      "album": {
+        "title": "A Best Of Us For The Rest Of Us (Bigger Better Deluxe Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8eda343669fec169965aa56b73a44299/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 82533604,
+      "title": "Where Have You Been?",
+      "duration": 241,
+      "rank": 97898,
+      "artist": {
+        "name": "Reel Big Fish"
+      },
+      "album": {
+        "title": "Cheer Up!",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2836dadf653e1f8062f1e2164da8570a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 82533600,
+      "title": "Ban the Tube Top",
+      "duration": 190,
+      "rank": 116254,
+      "artist": {
+        "name": "Reel Big Fish"
+      },
+      "album": {
+        "title": "Cheer Up!",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2836dadf653e1f8062f1e2164da8570a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2971025901,
+      "title": "Auld Lang Syne",
+      "duration": 189,
+      "rank": 119100,
+      "artist": {
+        "name": "Reel Big Fish"
+      },
+      "album": {
+        "title": "Happy Skalidays",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2d3501f09b881d49ac5ed4cb2957bb04/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2971047541,
+      "title": "Beer",
+      "duration": 231,
+      "rank": 123042,
+      "artist": {
+        "name": "Reel Big Fish"
+      },
+      "album": {
+        "title": "The Best Of Us For The Rest Of Us",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e8718afe983f64a6833412bc378016c4/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2971033251,
+      "title": "Don't Stop Skankin'",
+      "duration": 239,
+      "rank": 153932,
+      "artist": {
+        "name": "Reel Big Fish"
+      },
+      "album": {
+        "title": "Candy Coated Fury",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a13ffdfb420ce89af20b9b2cbf605400/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 15397026,
+      "title": "She's Famous Now",
+      "duration": 186,
+      "rank": 94926,
+      "artist": {
+        "name": "Reel Big Fish"
+      },
+      "album": {
+        "title": "Why Do They Rock So Hard",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/714854d93e89eef841ab43b3bfd829e5/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2971034091,
+      "title": "Pissed Off",
+      "duration": 178,
+      "rank": 176583,
+      "artist": {
+        "name": "Reel Big Fish"
+      },
+      "album": {
+        "title": "Life Sucks... Let's Dance!",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/579b20c8e19a968317bb7a798d39b76a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2971034081,
+      "title": "Life Sucks... Let's Dance!",
+      "duration": 166,
+      "rank": 205677,
+      "artist": {
+        "name": "Reel Big Fish"
+      },
+      "album": {
+        "title": "Life Sucks... Let's Dance!",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/579b20c8e19a968317bb7a798d39b76a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 13159830,
+      "title": "All I Want Is More",
+      "duration": 186,
+      "rank": 115597,
+      "artist": {
+        "name": "Reel Big Fish"
+      },
+      "album": {
+        "title": "Turn The Radio Off",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/69f3e8b818c001fc09f32f63d2a9e758/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 15397025,
+      "title": "Brand New Song",
+      "duration": 184,
+      "rank": 103757,
+      "artist": {
+        "name": "Reel Big Fish"
+      },
+      "album": {
+        "title": "Why Do They Rock So Hard",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/714854d93e89eef841ab43b3bfd829e5/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2971033231,
+      "title": "I Dare You To Break My Heart",
+      "duration": 315,
+      "rank": 125930,
+      "artist": {
+        "name": "Reel Big Fish"
+      },
+      "album": {
+        "title": "Candy Coated Fury",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a13ffdfb420ce89af20b9b2cbf605400/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2971034181,
+      "title": "G.D. Beautiful Day",
+      "duration": 203,
+      "rank": 142885,
+      "artist": {
+        "name": "Reel Big Fish"
+      },
+      "album": {
+        "title": "Life Sucks... Let's Dance!",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/579b20c8e19a968317bb7a798d39b76a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 82533596,
+      "title": "Good Thing",
+      "duration": 218,
+      "rank": 89616,
+      "artist": {
+        "name": "Reel Big Fish"
+      },
+      "album": {
+        "title": "Cheer Up!",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2836dadf653e1f8062f1e2164da8570a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2972328121,
+      "title": "I Want Your Girlfriend To Be My Girlfriend Too (Best Of)",
+      "duration": 168,
+      "rank": 148990,
+      "artist": {
+        "name": "Reel Big Fish"
+      },
+      "album": {
+        "title": "A Best Of Us For The Rest Of Us (Bigger Better Deluxe Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8eda343669fec169965aa56b73a44299/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2983004211,
+      "title": "Monkey Man",
+      "duration": 149,
+      "rank": 138806,
+      "artist": {
+        "name": "Reel Big Fish"
+      },
+      "album": {
+        "title": "Fame, Fortune, And Fornication",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5b5021a685b97a8781d5aaca45dc2060/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2983004191,
+      "title": "Won't Back Down",
+      "duration": 189,
+      "rank": 47938,
+      "artist": {
+        "name": "Reel Big Fish"
+      },
+      "album": {
+        "title": "Fame, Fortune, And Fornication",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5b5021a685b97a8781d5aaca45dc2060/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 13160746,
+      "title": "Take On Me (Clean Main Version)",
+      "duration": 182,
+      "rank": 204969,
+      "artist": {
+        "name": "Reel Big Fish"
+      },
+      "album": {
+        "title": "Greatest Hit And More",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9e24d102428016b238dd81e510c4c8c1/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 13183424,
+      "title": "Talkin' Bout Revolution",
+      "duration": 204,
+      "rank": 127480,
+      "artist": {
+        "name": "Reel Big Fish"
+      },
+      "album": {
+        "title": "We're Not Happy 'til You're Not Happy",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/45764c22093eb5eca30e7459bbdb3c2b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 13159684,
+      "title": "Trendy",
+      "duration": 143,
+      "rank": 91589,
+      "artist": {
+        "name": "Reel Big Fish"
+      },
+      "album": {
+        "title": "Turn The Radio Off",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/69f3e8b818c001fc09f32f63d2a9e758/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2971034101,
+      "title": "You Can't Have All of Me",
+      "duration": 164,
+      "rank": 156249,
+      "artist": {
+        "name": "Reel Big Fish"
+      },
+      "album": {
+        "title": "Life Sucks... Let's Dance!",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/579b20c8e19a968317bb7a798d39b76a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2971047141,
+      "title": "Another Day In Paradise",
+      "duration": 161,
+      "rank": 230743,
+      "artist": {
+        "name": "Reel Big Fish"
+      },
+      "album": {
+        "title": "Monkeys For Nothin' And The Chimps For Free",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b52082513d373a58b4028170e1c2c325/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2972328681,
+      "title": "Hungry Like The Wolf (Best Of)",
+      "duration": 172,
+      "rank": 163172,
+      "artist": {
+        "name": "Reel Big Fish"
+      },
+      "album": {
+        "title": "A Best Of Us For The Rest Of Us (Bigger Better Deluxe Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8eda343669fec169965aa56b73a44299/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2971033181,
+      "title": "Punisher",
+      "duration": 240,
+      "rank": 84911,
+      "artist": {
+        "name": "Reel Big Fish"
+      },
+      "album": {
+        "title": "Candy Coated Fury",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a13ffdfb420ce89af20b9b2cbf605400/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2981787341,
+      "title": "Nothing But A Good Time",
+      "duration": 182,
+      "rank": 70529,
+      "artist": {
+        "name": "Reel Big Fish"
+      },
+      "album": {
+        "title": "Fame, Fortune, And Fornication",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5b5021a685b97a8781d5aaca45dc2060/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 13159687,
+      "title": "Snoop Dog, Baby",
+      "duration": 206,
+      "rank": 104923,
+      "artist": {
+        "name": "Reel Big Fish"
+      },
+      "album": {
+        "title": "Turn The Radio Off",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/69f3e8b818c001fc09f32f63d2a9e758/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2971053761,
+      "title": "Talkin' Bout A Revolution (Live)",
+      "duration": 175,
+      "rank": 90394,
+      "artist": {
+        "name": "Reel Big Fish"
+      },
+      "album": {
+        "title": "Our Live Album Is Better Than Your Live Album",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ae6d20689c856fbcefde9d2978eb6c9d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2971025851,
+      "title": "Skank For Christmas",
+      "duration": 228,
+      "rank": 175915,
+      "artist": {
+        "name": "Reel Big Fish"
+      },
+      "album": {
+        "title": "Happy Skalidays",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2d3501f09b881d49ac5ed4cb2957bb04/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 15435123,
+      "title": "Cheer Up",
+      "duration": 163,
+      "rank": 41691,
+      "artist": {
+        "name": "Reel Big Fish"
+      },
+      "album": {
+        "title": "Greatest Hit And More",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/75ff123d78e98c6aba8e8ecfdaf7cd5d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2971047741,
+      "title": "Good Thing",
+      "duration": 203,
+      "rank": 119737,
+      "artist": {
+        "name": "Reel Big Fish"
+      },
+      "album": {
+        "title": "The Best Of Us For The Rest Of Us",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e8718afe983f64a6833412bc378016c4/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 13183421,
+      "title": "A-W-E-S-O-M-E",
+      "duration": 212,
+      "rank": 98984,
+      "artist": {
+        "name": "Reel Big Fish"
+      },
+      "album": {
+        "title": "We're Not Happy 'til You're Not Happy",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/45764c22093eb5eca30e7459bbdb3c2b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2972328551,
+      "title": "Boys Don't Cry (Best Of)",
+      "duration": 136,
+      "rank": 255937,
+      "artist": {
+        "name": "Reel Big Fish"
+      },
+      "album": {
+        "title": "A Best Of Us For The Rest Of Us (Bigger Better Deluxe Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8eda343669fec169965aa56b73a44299/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2971054031,
+      "title": "Take On Me (Skacoustic)",
+      "duration": 194,
+      "rank": 114577,
+      "artist": {
+        "name": "Reel Big Fish"
+      },
+      "album": {
+        "title": "Skacoustic",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c698f937e97899bc77d6c89c5cefd67c/250x250-000000-80-0-0.jpg"
+      }
+    }
+  ]
+}

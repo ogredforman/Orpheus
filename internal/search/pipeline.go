@@ -38,6 +38,7 @@ const (
 	audioTries     = 3               // candidates tried for audio before giving up (step 8.4)
 	fallbackLimit  = 10              // YouTube results offered on a catalog miss (step 10)
 	expandArtists  = 3               // artists whose top tracks join the candidates (step 3)
+	artistHints    = 3               // Last.fm track.search artists tried as likely; #1 can be a feat. credit (PLAN 3.23)
 	artistTopLimit = 50              // top tracks fetched per artist
 	expandTimeout  = 2 * time.Second // artist lookups slower than this are skipped
 	suggestBudget  = 2 * time.Second // autocomplete ranking cut-off, under the bot's 2.5 s (SPEC §9 Latency)
@@ -279,7 +280,7 @@ func (s *Searcher) candidates(ctx context.Context, q Query, input string) (track
 		func() {
 			defer func() { recover() }() // optional service (SPEC §5)
 			start := s.Clock.Now()
-			hints, _ = s.Popularity.TrackArtists(ctx, input, 1)
+			hints, _ = s.Popularity.TrackArtists(ctx, input, artistHints)
 			s.took("lastfm artist hints", start, "results", len(hints))
 		}()
 	}
@@ -328,8 +329,8 @@ wait:
 }
 
 // likelyArtists picks up to expandArtists artist names, most likely first: the query words
-// left over after the song name ("rolling in the deep adele" → "adele"), Last.fm's best
-// track.search match, then artists with several versions of the song among the results.
+// left over after the song name ("rolling in the deep adele" → "adele"), the artists of
+// Last.fm's best artistHints track.search matches, then artists with several versions of the song among the results.
 func likelyArtists(q Query, tracks []CatalogTrack, hints []string) []string {
 	var out []string
 	add := func(name string) {

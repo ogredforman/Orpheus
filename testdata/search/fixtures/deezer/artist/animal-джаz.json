@@ -1,0 +1,381 @@
+{
+  "data": [
+    {
+      "id": 72079869,
+      "title": "Шаг вдох",
+      "duration": 252,
+      "rank": 157872,
+      "artist": {
+        "name": "Animal ДжаZ"
+      },
+      "album": {
+        "title": "Шаг вдох",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/db23e4d21798d4175d4b71fa766b5316/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1816284547,
+      "title": "Не твоя смерть",
+      "duration": 174,
+      "rank": 27061,
+      "artist": {
+        "name": "Animal ДжаZ"
+      },
+      "album": {
+        "title": "Russian Rock Legends, Vol. 5",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c4245fe9d0294b1f5c8719f7a03abd08/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 72079875,
+      "title": "Давид",
+      "duration": 278,
+      "rank": 33221,
+      "artist": {
+        "name": "Animal ДжаZ"
+      },
+      "album": {
+        "title": "Шаг вдох",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/db23e4d21798d4175d4b71fa766b5316/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 72079871,
+      "title": "Три полоски",
+      "duration": 263,
+      "rank": 255218,
+      "artist": {
+        "name": "Animal ДжаZ"
+      },
+      "album": {
+        "title": "Шаг вдох",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/db23e4d21798d4175d4b71fa766b5316/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 72079862,
+      "title": "Время выбирать",
+      "duration": 163,
+      "rank": 40371,
+      "artist": {
+        "name": "Animal ДжаZ"
+      },
+      "album": {
+        "title": "Шаг вдох",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/db23e4d21798d4175d4b71fa766b5316/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 114750850,
+      "title": "Ангел (Remastered)",
+      "duration": 220,
+      "rank": 57101,
+      "artist": {
+        "name": "Animal ДжаZ"
+      },
+      "album": {
+        "title": "AZXV (Remastered)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c72fd97e653ed57a05800ee986c88d3c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 473355692,
+      "title": "Километры",
+      "duration": 209,
+      "rank": 21838,
+      "artist": {
+        "name": "Animal ДжаZ"
+      },
+      "album": {
+        "title": "Счастье",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/60ae9428b52c9e6c78e1211b156af2d2/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1578279702,
+      "title": "Три полоски",
+      "duration": 231,
+      "rank": 138469,
+      "artist": {
+        "name": "Animal ДжаZ"
+      },
+      "album": {
+        "title": "Три полоски",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2d882db9f25dc1c5dbdb5dd91ddf11c4/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 648109872,
+      "title": "Чувства",
+      "duration": 220,
+      "rank": 264717,
+      "artist": {
+        "name": "Animal ДжаZ"
+      },
+      "album": {
+        "title": "Чувства",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3c489de781157ee7ed23d04511b6ead0/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 71981952,
+      "title": "Кроме дождя",
+      "duration": 216,
+      "rank": 30924,
+      "artist": {
+        "name": "Animal ДжаZ"
+      },
+      "album": {
+        "title": "1:0 в пользу осени",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b852d16c0d0e09ab80baa6dc8001eb05/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 95471770,
+      "title": "Здесь и сейчас",
+      "duration": 249,
+      "rank": 53512,
+      "artist": {
+        "name": "Animal ДжаZ"
+      },
+      "album": {
+        "title": "Хранитель весны",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/dbdf765f1c1e1d61e76304a568ab39e8/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 770516452,
+      "title": "Чувства (Bonus track)",
+      "duration": 161,
+      "rank": 198599,
+      "artist": {
+        "name": "Animal ДжаZ"
+      },
+      "album": {
+        "title": "Время любить",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e7448646050a33f98266780cb4cbacc2/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 473355682,
+      "title": "Звук и тишина",
+      "duration": 268,
+      "rank": 70554,
+      "artist": {
+        "name": "Animal ДжаZ"
+      },
+      "album": {
+        "title": "Счастье",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/60ae9428b52c9e6c78e1211b156af2d2/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 770516362,
+      "title": "Апрель",
+      "duration": 286,
+      "rank": 92096,
+      "artist": {
+        "name": "Animal ДжаZ"
+      },
+      "album": {
+        "title": "Время любить",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e7448646050a33f98266780cb4cbacc2/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2678281532,
+      "title": "Больше, чем боль",
+      "duration": 217,
+      "rank": 27095,
+      "artist": {
+        "name": "Animal ДжаZ"
+      },
+      "album": {
+        "title": "Ян",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f857933cf70f91aac4a5fad9c356a08f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3716985702,
+      "title": "Победа",
+      "duration": 323,
+      "rank": 25993,
+      "artist": {
+        "name": "Animal ДжаZ"
+      },
+      "album": {
+        "title": "Победа",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0ce711ec2d303cb6a80b3d866a9557fe/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 72079864,
+      "title": "Двое",
+      "duration": 255,
+      "rank": 37429,
+      "artist": {
+        "name": "Animal ДжаZ"
+      },
+      "album": {
+        "title": "Шаг вдох",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/db23e4d21798d4175d4b71fa766b5316/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 72079867,
+      "title": "Можешь лететь",
+      "duration": 271,
+      "rank": 61125,
+      "artist": {
+        "name": "Animal ДжаZ"
+      },
+      "album": {
+        "title": "Шаг вдох",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/db23e4d21798d4175d4b71fa766b5316/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 80371968,
+      "title": "Суббота, 6 утра",
+      "duration": 300,
+      "rank": 66015,
+      "artist": {
+        "name": "Animal ДжаZ"
+      },
+      "album": {
+        "title": "Animal ДжаZ",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/711611f45b3d4f2e61658ab0a6ecd300/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 72079870,
+      "title": "Двойной ценой",
+      "duration": 184,
+      "rank": 26050,
+      "artist": {
+        "name": "Animal ДжаZ"
+      },
+      "album": {
+        "title": "Шаг вдох",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/db23e4d21798d4175d4b71fa766b5316/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 72079877,
+      "title": "Каблуки (Второй бесплатно)",
+      "duration": 231,
+      "rank": 21655,
+      "artist": {
+        "name": "Animal ДжаZ"
+      },
+      "album": {
+        "title": "Шаг вдох",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/db23e4d21798d4175d4b71fa766b5316/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 72079872,
+      "title": "Как дым",
+      "duration": 275,
+      "rank": 32733,
+      "artist": {
+        "name": "Animal ДжаZ"
+      },
+      "album": {
+        "title": "Шаг вдох",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/db23e4d21798d4175d4b71fa766b5316/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 72079873,
+      "title": "Думать дважды",
+      "duration": 419,
+      "rank": 68438,
+      "artist": {
+        "name": "Animal ДжаZ"
+      },
+      "album": {
+        "title": "Шаг вдох",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/db23e4d21798d4175d4b71fa766b5316/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 72079878,
+      "title": "Ответ нет",
+      "duration": 329,
+      "rank": 92064,
+      "artist": {
+        "name": "Animal ДжаZ"
+      },
+      "album": {
+        "title": "Шаг вдох",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/db23e4d21798d4175d4b71fa766b5316/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 72079874,
+      "title": "Граффити в зимнем парке",
+      "duration": 128,
+      "rank": 28705,
+      "artist": {
+        "name": "Animal ДжаZ"
+      },
+      "album": {
+        "title": "Шаг вдох",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/db23e4d21798d4175d4b71fa766b5316/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 770516412,
+      "title": "Воздуха!",
+      "duration": 210,
+      "rank": 82246,
+      "artist": {
+        "name": "Animal ДжаZ"
+      },
+      "album": {
+        "title": "Время любить",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e7448646050a33f98266780cb4cbacc2/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 770516392,
+      "title": "Твоя любовь",
+      "duration": 240,
+      "rank": 21915,
+      "artist": {
+        "name": "Animal ДжаZ"
+      },
+      "album": {
+        "title": "Время любить",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e7448646050a33f98266780cb4cbacc2/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 95471772,
+      "title": "Дыши",
+      "duration": 290,
+      "rank": 119080,
+      "artist": {
+        "name": "Animal ДжаZ"
+      },
+      "album": {
+        "title": "Хранитель весны",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/dbdf765f1c1e1d61e76304a568ab39e8/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 71950177,
+      "title": "Любовь",
+      "duration": 223,
+      "rank": 89432,
+      "artist": {
+        "name": "Animal ДжаZ"
+      },
+      "album": {
+        "title": "Фаза быстрого сна",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/daa5a3d43bf270daa8ad2e3008cce37e/250x250-000000-80-0-0.jpg"
+      }
+    }
+  ]
+}

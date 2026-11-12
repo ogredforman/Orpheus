@@ -1,0 +1,576 @@
+{
+  "data": [
+    {
+      "id": 8631763,
+      "title": "In the End (linkin park)",
+      "duration": 236,
+      "rank": 312486,
+      "artist": {
+        "name": "Scott D. Davis"
+      },
+      "album": {
+        "title": "Rockfluence - solo piano",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d17af86c6459094353729fdc44e2db49/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 8631758,
+      "title": "Hotel California (eagles)",
+      "duration": 470,
+      "rank": 180025,
+      "artist": {
+        "name": "Scott D. Davis"
+      },
+      "album": {
+        "title": "Rockfluence - solo piano",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d17af86c6459094353729fdc44e2db49/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 8631760,
+      "title": "Nothing Else Matters (metallica)",
+      "duration": 374,
+      "rank": 290392,
+      "artist": {
+        "name": "Scott D. Davis"
+      },
+      "album": {
+        "title": "Rockfluence - solo piano",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d17af86c6459094353729fdc44e2db49/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 84837619,
+      "title": "The Final Countdown (Piano Tribute to Europe)",
+      "duration": 329,
+      "rank": 121985,
+      "artist": {
+        "name": "Scott D. Davis"
+      },
+      "album": {
+        "title": "Rockfluence: A Solo Piano Rock Tribute",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6056cda248f17991ec0504c8adf2c8eb/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 8631761,
+      "title": "Smells Like Teen Spirit (nirvana)",
+      "duration": 333,
+      "rank": 137431,
+      "artist": {
+        "name": "Scott D. Davis"
+      },
+      "album": {
+        "title": "Rockfluence - solo piano",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d17af86c6459094353729fdc44e2db49/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 84837605,
+      "title": "My Immortal (Piano Tribute to Evanescence)",
+      "duration": 282,
+      "rank": 160143,
+      "artist": {
+        "name": "Scott D. Davis"
+      },
+      "album": {
+        "title": "Rockfluence: A Solo Piano Rock Tribute",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6056cda248f17991ec0504c8adf2c8eb/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 8631750,
+      "title": "Snowprints",
+      "duration": 190,
+      "rank": 30062,
+      "artist": {
+        "name": "Scott D. Davis"
+      },
+      "album": {
+        "title": "Winter Journey",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6b75cdddfc4bb96cd4e57479221604ff/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 8631748,
+      "title": "Greensleeves",
+      "duration": 337,
+      "rank": 52652,
+      "artist": {
+        "name": "Scott D. Davis"
+      },
+      "album": {
+        "title": "Winter Journey",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6b75cdddfc4bb96cd4e57479221604ff/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 8631745,
+      "title": "Winter Journey",
+      "duration": 311,
+      "rank": 78992,
+      "artist": {
+        "name": "Scott D. Davis"
+      },
+      "album": {
+        "title": "Winter Journey",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6b75cdddfc4bb96cd4e57479221604ff/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 8631774,
+      "title": "Nothing Else Matters",
+      "duration": 362,
+      "rank": 230736,
+      "artist": {
+        "name": "Scott D. Davis"
+      },
+      "album": {
+        "title": "Pianotarium - Piano Tribute to Metallica",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6357462edffd352d30f51bd3af799f15/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 8631772,
+      "title": "The Unforgiven",
+      "duration": 366,
+      "rank": 150954,
+      "artist": {
+        "name": "Scott D. Davis"
+      },
+      "album": {
+        "title": "Pianotarium - Piano Tribute to Metallica",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6357462edffd352d30f51bd3af799f15/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 84837611,
+      "title": "Stairway to Heaven (Piano Tribute to Led Zeppelin)",
+      "duration": 399,
+      "rank": 51207,
+      "artist": {
+        "name": "Scott D. Davis"
+      },
+      "album": {
+        "title": "Rockfluence: A Solo Piano Rock Tribute",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6056cda248f17991ec0504c8adf2c8eb/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 68621097,
+      "title": "Prelude",
+      "duration": 158,
+      "rank": 31939,
+      "artist": {
+        "name": "Scott D. Davis"
+      },
+      "album": {
+        "title": "Tahoma: Reimagined",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/962f8bd69bf2f40048c0ba083ea3e7c7/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 8631755,
+      "title": "Embrace the Journey",
+      "duration": 335,
+      "rank": 5274,
+      "artist": {
+        "name": "Scott D. Davis"
+      },
+      "album": {
+        "title": "Winter Journey",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6b75cdddfc4bb96cd4e57479221604ff/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 8631777,
+      "title": "The Renewal: i-Lament",
+      "duration": 148,
+      "rank": 35503,
+      "artist": {
+        "name": "Scott D. Davis"
+      },
+      "album": {
+        "title": "Pianotarium - Piano Tribute to Metallica",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6357462edffd352d30f51bd3af799f15/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 68621098,
+      "title": "January",
+      "duration": 283,
+      "rank": 6932,
+      "artist": {
+        "name": "Scott D. Davis"
+      },
+      "album": {
+        "title": "Tahoma: Reimagined",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/962f8bd69bf2f40048c0ba083ea3e7c7/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 68621095,
+      "title": "Positive Altitude",
+      "duration": 264,
+      "rank": 13175,
+      "artist": {
+        "name": "Scott D. Davis"
+      },
+      "album": {
+        "title": "Tahoma: Reimagined",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/962f8bd69bf2f40048c0ba083ea3e7c7/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 8631779,
+      "title": "The Renewal: iii-Return to Sanity",
+      "duration": 233,
+      "rank": 30999,
+      "artist": {
+        "name": "Scott D. Davis"
+      },
+      "album": {
+        "title": "Pianotarium - Piano Tribute to Metallica",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6357462edffd352d30f51bd3af799f15/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 84837617,
+      "title": "Open Arms (Piano Tribute to Journey)",
+      "duration": 198,
+      "rank": 105612,
+      "artist": {
+        "name": "Scott D. Davis"
+      },
+      "album": {
+        "title": "Rockfluence: A Solo Piano Rock Tribute",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6056cda248f17991ec0504c8adf2c8eb/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 8631776,
+      "title": "Fade to Black",
+      "duration": 409,
+      "rank": 67810,
+      "artist": {
+        "name": "Scott D. Davis"
+      },
+      "album": {
+        "title": "Pianotarium - Piano Tribute to Metallica",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6357462edffd352d30f51bd3af799f15/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 68621104,
+      "title": "Interlude",
+      "duration": 261,
+      "rank": 52011,
+      "artist": {
+        "name": "Scott D. Davis"
+      },
+      "album": {
+        "title": "Tahoma: Reimagined",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/962f8bd69bf2f40048c0ba083ea3e7c7/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 68621099,
+      "title": "Dance in My Heart",
+      "duration": 202,
+      "rank": 40568,
+      "artist": {
+        "name": "Scott D. Davis"
+      },
+      "album": {
+        "title": "Tahoma: Reimagined",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/962f8bd69bf2f40048c0ba083ea3e7c7/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 8631591,
+      "title": "January",
+      "duration": 281,
+      "rank": 4855,
+      "artist": {
+        "name": "Scott D. Davis"
+      },
+      "album": {
+        "title": "Piano \u0026 Woodwinds",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/115547de09b3f517767884becf6780e9/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 8631589,
+      "title": "Embrace the Journey",
+      "duration": 336,
+      "rank": 25459,
+      "artist": {
+        "name": "Scott D. Davis"
+      },
+      "album": {
+        "title": "Piano \u0026 Woodwinds",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/115547de09b3f517767884becf6780e9/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 68621096,
+      "title": "Swiftwater",
+      "duration": 293,
+      "rank": 119841,
+      "artist": {
+        "name": "Scott D. Davis"
+      },
+      "album": {
+        "title": "Tahoma: Reimagined",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/962f8bd69bf2f40048c0ba083ea3e7c7/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 84837623,
+      "title": "Scherzo (Scott D. Davis Original)",
+      "duration": 210,
+      "rank": 39492,
+      "artist": {
+        "name": "Scott D. Davis"
+      },
+      "album": {
+        "title": "Rockfluence: A Solo Piano Rock Tribute",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6056cda248f17991ec0504c8adf2c8eb/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 8631752,
+      "title": "O Holy Night",
+      "duration": 256,
+      "rank": 21662,
+      "artist": {
+        "name": "Scott D. Davis"
+      },
+      "album": {
+        "title": "Winter Journey",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6b75cdddfc4bb96cd4e57479221604ff/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 8631592,
+      "title": "Scherzo",
+      "duration": 213,
+      "rank": 26872,
+      "artist": {
+        "name": "Scott D. Davis"
+      },
+      "album": {
+        "title": "Piano \u0026 Woodwinds",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/115547de09b3f517767884becf6780e9/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 68621106,
+      "title": "Grove of the Patriarchs",
+      "duration": 206,
+      "rank": 26592,
+      "artist": {
+        "name": "Scott D. Davis"
+      },
+      "album": {
+        "title": "Tahoma: Reimagined",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/962f8bd69bf2f40048c0ba083ea3e7c7/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 8631746,
+      "title": "Away in a Manger",
+      "duration": 231,
+      "rank": 32366,
+      "artist": {
+        "name": "Scott D. Davis"
+      },
+      "album": {
+        "title": "Winter Journey",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6b75cdddfc4bb96cd4e57479221604ff/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 68621103,
+      "title": "Lost in the Horizon",
+      "duration": 252,
+      "rank": 108183,
+      "artist": {
+        "name": "Scott D. Davis"
+      },
+      "album": {
+        "title": "Tahoma: Reimagined",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/962f8bd69bf2f40048c0ba083ea3e7c7/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 8631586,
+      "title": "Lost in the Horizon",
+      "duration": 248,
+      "rank": 25014,
+      "artist": {
+        "name": "Scott D. Davis"
+      },
+      "album": {
+        "title": "Piano \u0026 Woodwinds",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/115547de09b3f517767884becf6780e9/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 8631775,
+      "title": "One",
+      "duration": 377,
+      "rank": 91906,
+      "artist": {
+        "name": "Scott D. Davis"
+      },
+      "album": {
+        "title": "Pianotarium - Piano Tribute to Metallica",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6357462edffd352d30f51bd3af799f15/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 68621107,
+      "title": "Tahoma",
+      "duration": 341,
+      "rank": 39924,
+      "artist": {
+        "name": "Scott D. Davis"
+      },
+      "album": {
+        "title": "Tahoma: Reimagined",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/962f8bd69bf2f40048c0ba083ea3e7c7/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 8631590,
+      "title": "Prelude",
+      "duration": 147,
+      "rank": 18769,
+      "artist": {
+        "name": "Scott D. Davis"
+      },
+      "album": {
+        "title": "Piano \u0026 Woodwinds",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/115547de09b3f517767884becf6780e9/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 68621109,
+      "title": "Stillwater (Bonus Track)",
+      "duration": 216,
+      "rank": 22066,
+      "artist": {
+        "name": "Scott D. Davis"
+      },
+      "album": {
+        "title": "Tahoma: Reimagined",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/962f8bd69bf2f40048c0ba083ea3e7c7/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 68621101,
+      "title": "L S F",
+      "duration": 318,
+      "rank": 24918,
+      "artist": {
+        "name": "Scott D. Davis"
+      },
+      "album": {
+        "title": "Tahoma: Reimagined",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/962f8bd69bf2f40048c0ba083ea3e7c7/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 8631749,
+      "title": "Carol of the Bells",
+      "duration": 231,
+      "rank": 18761,
+      "artist": {
+        "name": "Scott D. Davis"
+      },
+      "album": {
+        "title": "Winter Journey",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6b75cdddfc4bb96cd4e57479221604ff/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 8631587,
+      "title": "Tahoma",
+      "duration": 319,
+      "rank": 30210,
+      "artist": {
+        "name": "Scott D. Davis"
+      },
+      "album": {
+        "title": "Piano \u0026 Woodwinds",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/115547de09b3f517767884becf6780e9/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 8631767,
+      "title": "White Wedding (billy idol)",
+      "duration": 230,
+      "rank": 41070,
+      "artist": {
+        "name": "Scott D. Davis"
+      },
+      "album": {
+        "title": "Rockfluence - solo piano",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d17af86c6459094353729fdc44e2db49/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 8631764,
+      "title": "Wanted Dead or Alive (bon jovi)",
+      "duration": 281,
+      "rank": 154752,
+      "artist": {
+        "name": "Scott D. Davis"
+      },
+      "album": {
+        "title": "Rockfluence - solo piano",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d17af86c6459094353729fdc44e2db49/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 8631588,
+      "title": "A Simple Reflection",
+      "duration": 307,
+      "rank": 1124,
+      "artist": {
+        "name": "Scott D. Davis"
+      },
+      "album": {
+        "title": "Piano \u0026 Woodwinds",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/115547de09b3f517767884becf6780e9/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 8631754,
+      "title": "Silent Night",
+      "duration": 242,
+      "rank": 32090,
+      "artist": {
+        "name": "Scott D. Davis"
+      },
+      "album": {
+        "title": "Winter Journey",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6b75cdddfc4bb96cd4e57479221604ff/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 8631751,
+      "title": "God Rest ye Merry Gentlemen",
+      "duration": 434,
+      "rank": 32673,
+      "artist": {
+        "name": "Scott D. Davis"
+      },
+      "album": {
+        "title": "Winter Journey",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6b75cdddfc4bb96cd4e57479221604ff/250x250-000000-80-0-0.jpg"
+      }
+    }
+  ]
+}

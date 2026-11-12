@@ -1,0 +1,43 @@
+{
+  "data": [
+    {
+      "id": 1442297142,
+      "title": "World on Fire",
+      "duration": 266,
+      "rank": 190046,
+      "artist": {
+        "name": "The New Shining"
+      },
+      "album": {
+        "title": "World on Fire",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/04293b3fd1df5296544615d3b63a190c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 757846582,
+      "title": "One by One",
+      "duration": 186,
+      "rank": 139601,
+      "artist": {
+        "name": "The New Shining"
+      },
+      "album": {
+        "title": "Elephant",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6537fc191278b15ee471e9cedcca552c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 757846622,
+      "title": "Are You Ok?",
+      "duration": 233,
+      "rank": 71252,
+      "artist": {
+        "name": "The New Shining"
+      },
+      "album": {
+        "title": "Elephant",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6537fc191278b15ee471e9cedcca552c/250x250-000000-80-0-0.jpg"
+      }
+    }
+  ]
+}

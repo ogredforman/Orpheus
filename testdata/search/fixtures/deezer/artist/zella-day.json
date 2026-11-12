@@ -1,0 +1,641 @@
+{
+  "data": [
+    {
+      "id": 101765073,
+      "title": "Hypnotic",
+      "duration": 182,
+      "rank": 548081,
+      "artist": {
+        "name": "Zella Day"
+      },
+      "album": {
+        "title": "Kicker",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/22badbe06562c67fa05e37500de1084f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1191418992,
+      "title": "Man on the Moon",
+      "duration": 242,
+      "rank": 282111,
+      "artist": {
+        "name": "Zella Day"
+      },
+      "album": {
+        "title": "Man on the Moon / Hunnie Pie",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7e6f6774ed50b2a1796a3cb92c24bb7b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 101765063,
+      "title": "Jerome",
+      "duration": 213,
+      "rank": 282923,
+      "artist": {
+        "name": "Zella Day"
+      },
+      "album": {
+        "title": "Kicker",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/22badbe06562c67fa05e37500de1084f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1952721027,
+      "title": "Mushroom Punch",
+      "duration": 228,
+      "rank": 183825,
+      "artist": {
+        "name": "Zella Day"
+      },
+      "album": {
+        "title": "Sunday In Heaven",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/849ff31d05287671b2be195e761b9efb/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 101765071,
+      "title": "East of Eden",
+      "duration": 186,
+      "rank": 469958,
+      "artist": {
+        "name": "Zella Day"
+      },
+      "album": {
+        "title": "Kicker",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/22badbe06562c67fa05e37500de1084f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1225528072,
+      "title": "Holocene",
+      "duration": 266,
+      "rank": 246065,
+      "artist": {
+        "name": "Zella Day"
+      },
+      "album": {
+        "title": "Holocene",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7b3ec1d24cdf9ab497261c536b4acb2a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 43156911,
+      "title": "Seven Nation Army",
+      "duration": 172,
+      "rank": 543652,
+      "artist": {
+        "name": "Zella Day"
+      },
+      "album": {
+        "title": "Seven Nation Army",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2cf3b8bb658abf4350277d1261f0ac2d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 780611362,
+      "title": "You Sexy Thing",
+      "duration": 200,
+      "rank": 389968,
+      "artist": {
+        "name": "Zella Day"
+      },
+      "album": {
+        "title": "You Sexy Thing",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/53f272ffd68a1f965310bfefcd0d4860/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 101765083,
+      "title": "Sweet Ophelia",
+      "duration": 192,
+      "rank": 268155,
+      "artist": {
+        "name": "Zella Day"
+      },
+      "album": {
+        "title": "Kicker",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/22badbe06562c67fa05e37500de1084f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1372156082,
+      "title": "Dance For Love",
+      "duration": 262,
+      "rank": 292465,
+      "artist": {
+        "name": "Zella Day"
+      },
+      "album": {
+        "title": "Dance For Love",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d92b4a334b3f5a15e3b1db2ee2409a55/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4124568191,
+      "title": "Two Steps Closer",
+      "duration": 191,
+      "rank": 164490,
+      "artist": {
+        "name": "Chaparelle"
+      },
+      "album": {
+        "title": "Two Steps Closer",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e2a9f9ef72f9274e5e70f44c4060e7e8/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 101765075,
+      "title": "Mustang Kids",
+      "duration": 183,
+      "rank": 362818,
+      "artist": {
+        "name": "Zella Day"
+      },
+      "album": {
+        "title": "Kicker",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/22badbe06562c67fa05e37500de1084f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 101765069,
+      "title": "1965",
+      "duration": 221,
+      "rank": 215925,
+      "artist": {
+        "name": "Zella Day"
+      },
+      "album": {
+        "title": "Kicker",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/22badbe06562c67fa05e37500de1084f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4325408552,
+      "title": "Baby's Got Her Blue Jeans On",
+      "duration": 178,
+      "rank": 268240,
+      "artist": {
+        "name": "Chaparelle"
+      },
+      "album": {
+        "title": "Baby's Got Her Blue Jeans On",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/745d943805b8f2c4bc395461b1a12ef1/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 101765065,
+      "title": "High",
+      "duration": 213,
+      "rank": 330120,
+      "artist": {
+        "name": "Zella Day"
+      },
+      "album": {
+        "title": "Kicker",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/22badbe06562c67fa05e37500de1084f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 971410992,
+      "title": "My Game",
+      "duration": 209,
+      "rank": 181184,
+      "artist": {
+        "name": "Zella Day"
+      },
+      "album": {
+        "title": "My Game",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9d330674c060021245651bcaaa45e846/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4243644792,
+      "title": "Endless Texas Summer",
+      "duration": 222,
+      "rank": 222930,
+      "artist": {
+        "name": "Chaparelle"
+      },
+      "album": {
+        "title": "Endless Texas Summer",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/91d5a7fbcaabf71b6cdf662283bb6f05/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1952721037,
+      "title": "Am I Still Your Baby",
+      "duration": 228,
+      "rank": 130529,
+      "artist": {
+        "name": "Zella Day"
+      },
+      "album": {
+        "title": "Sunday In Heaven",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/849ff31d05287671b2be195e761b9efb/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1952721107,
+      "title": "Real Life",
+      "duration": 213,
+      "rank": 160181,
+      "artist": {
+        "name": "Zella Day"
+      },
+      "album": {
+        "title": "Sunday In Heaven",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/849ff31d05287671b2be195e761b9efb/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3465508761,
+      "title": "You’re Gonna Miss Me",
+      "duration": 225,
+      "rank": 203244,
+      "artist": {
+        "name": "Zella Day"
+      },
+      "album": {
+        "title": "You’re Gonna Miss Me",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2afba968170d0b56e9d1af04768886f6/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 101765085,
+      "title": "Compass",
+      "duration": 199,
+      "rank": 292339,
+      "artist": {
+        "name": "Zella Day"
+      },
+      "album": {
+        "title": "Kicker",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/22badbe06562c67fa05e37500de1084f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 101765081,
+      "title": "Shadow Preachers",
+      "duration": 158,
+      "rank": 350259,
+      "artist": {
+        "name": "Zella Day"
+      },
+      "album": {
+        "title": "Kicker",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/22badbe06562c67fa05e37500de1084f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1440148732,
+      "title": "Golden",
+      "duration": 201,
+      "rank": 326852,
+      "artist": {
+        "name": "Zella Day"
+      },
+      "album": {
+        "title": "Golden",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ceeb0174b609eae8443ef2620109a9a4/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1191419002,
+      "title": "Hunnie Pie",
+      "duration": 228,
+      "rank": 149025,
+      "artist": {
+        "name": "Zella Day"
+      },
+      "album": {
+        "title": "Man on the Moon / Hunnie Pie",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7e6f6774ed50b2a1796a3cb92c24bb7b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1012510722,
+      "title": "Purple Haze",
+      "duration": 198,
+      "rank": 119692,
+      "artist": {
+        "name": "Zella Day"
+      },
+      "album": {
+        "title": "Purple Haze",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/1139982d5079543e0944d8b43fd00569/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1952721097,
+      "title": "Bunny",
+      "duration": 220,
+      "rank": 106574,
+      "artist": {
+        "name": "Zella Day"
+      },
+      "album": {
+        "title": "Sunday In Heaven",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/849ff31d05287671b2be195e761b9efb/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1952721127,
+      "title": "Last Time",
+      "duration": 308,
+      "rank": 158138,
+      "artist": {
+        "name": "Zella Day"
+      },
+      "album": {
+        "title": "Sunday In Heaven",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/849ff31d05287671b2be195e761b9efb/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1952721117,
+      "title": "Almost Good",
+      "duration": 251,
+      "rank": 122479,
+      "artist": {
+        "name": "Zella Day"
+      },
+      "album": {
+        "title": "Sunday In Heaven",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/849ff31d05287671b2be195e761b9efb/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2358392875,
+      "title": "Hand As My Arrow",
+      "duration": 165,
+      "rank": 92497,
+      "artist": {
+        "name": "Zella Day"
+      },
+      "album": {
+        "title": "Hand As My Arrow",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4f4bb3caaffb066c9baee3d9772888b6/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1952721137,
+      "title": "Sunday In Heaven",
+      "duration": 150,
+      "rank": 121517,
+      "artist": {
+        "name": "Zella Day"
+      },
+      "album": {
+        "title": "Sunday In Heaven",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/849ff31d05287671b2be195e761b9efb/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 101765067,
+      "title": "Ace of Hearts",
+      "duration": 217,
+      "rank": 232922,
+      "artist": {
+        "name": "Zella Day"
+      },
+      "album": {
+        "title": "Kicker",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/22badbe06562c67fa05e37500de1084f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1118034042,
+      "title": "Crazy Train",
+      "duration": 252,
+      "rank": 107789,
+      "artist": {
+        "name": "Zella Day"
+      },
+      "album": {
+        "title": "Crazy Train",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4d8e7147f94003b2ee0e28b08296cb77/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 101765077,
+      "title": "The Outlaw Josey Wales",
+      "duration": 188,
+      "rank": 188915,
+      "artist": {
+        "name": "Zella Day"
+      },
+      "album": {
+        "title": "Kicker",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/22badbe06562c67fa05e37500de1084f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1033714792,
+      "title": "Only A Dream",
+      "duration": 210,
+      "rank": 72898,
+      "artist": {
+        "name": "Zella Day"
+      },
+      "album": {
+        "title": "Only A Dream",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/de37221bd1cc9969cca9b412d6afd81a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 935267792,
+      "title": "People Are Strangers",
+      "duration": 178,
+      "rank": 125867,
+      "artist": {
+        "name": "Zella Day"
+      },
+      "album": {
+        "title": "People Are Strangers",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3b547bcd412adcf951f685c2ae32f87e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1952721077,
+      "title": "I Don’t Know How To End",
+      "duration": 240,
+      "rank": 166652,
+      "artist": {
+        "name": "Zella Day"
+      },
+      "album": {
+        "title": "Sunday In Heaven",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/849ff31d05287671b2be195e761b9efb/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1952721057,
+      "title": "Girls",
+      "duration": 210,
+      "rank": 113685,
+      "artist": {
+        "name": "Zella Day"
+      },
+      "album": {
+        "title": "Sunday In Heaven",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/849ff31d05287671b2be195e761b9efb/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1952721087,
+      "title": "Radio Silence",
+      "duration": 239,
+      "rank": 118490,
+      "artist": {
+        "name": "Zella Day"
+      },
+      "album": {
+        "title": "Sunday In Heaven",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/849ff31d05287671b2be195e761b9efb/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1940884977,
+      "title": "What You Say",
+      "duration": 186,
+      "rank": 196495,
+      "artist": {
+        "name": "Cold War Kids"
+      },
+      "album": {
+        "title": "What You Say",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7e28e0d5b9b1c4675f7bc8c32a746583/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 101765079,
+      "title": "Jameson",
+      "duration": 188,
+      "rank": 104022,
+      "artist": {
+        "name": "Zella Day"
+      },
+      "album": {
+        "title": "Kicker",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/22badbe06562c67fa05e37500de1084f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 119436348,
+      "title": "East Of Eden (Digster Live Session)",
+      "duration": 232,
+      "rank": 97047,
+      "artist": {
+        "name": "Zella Day"
+      },
+      "album": {
+        "title": "Digster Live Session",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c48355cfdb3114e4e05deac85af58b63/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4180991942,
+      "title": "Feather Boa",
+      "duration": 124,
+      "rank": 221766,
+      "artist": {
+        "name": "Zella Day"
+      },
+      "album": {
+        "title": "Feather Boa",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a2673a5865b06864234c071bbba08e0c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 142751156,
+      "title": "Wonderwall",
+      "duration": 240,
+      "rank": 253263,
+      "artist": {
+        "name": "Zella Day"
+      },
+      "album": {
+        "title": "When We Rise (Original Television Soundtrack)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e108f1c1c36473c3ad14c4b4f059bbd2/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 120733010,
+      "title": "Hypnotic (Photek Remix)",
+      "duration": 243,
+      "rank": 99443,
+      "artist": {
+        "name": "Zella Day"
+      },
+      "album": {
+        "title": "How to Get Away with Murder (Original Television Series Soundtrack)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/24a4561d03440992dd88c738e2076e27/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1059246132,
+      "title": "Benny My Dear",
+      "duration": 198,
+      "rank": 93792,
+      "artist": {
+        "name": "Zella Day"
+      },
+      "album": {
+        "title": "Where Does The Devil Hide",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4c41936a192a2074db247184a38e8973/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1761782667,
+      "title": "East of Eden (Carousel Remix)",
+      "duration": 190,
+      "rank": 18495,
+      "artist": {
+        "name": "Zella Day"
+      },
+      "album": {
+        "title": "East of Eden (Carousel Remix)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2b9f6e959bb8b3fa83bb522718f4da24/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1762556117,
+      "title": "Sweet Ophelia (Gold Fields Remix)",
+      "duration": 308,
+      "rank": 63879,
+      "artist": {
+        "name": "Zella Day"
+      },
+      "album": {
+        "title": "Sweet Ophelia (Gold Fields Remix)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/92c7b30befb1ea1ec3296120e3895123/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1543600872,
+      "title": "Golden (Twin Shadow Remix)",
+      "duration": 233,
+      "rank": 64884,
+      "artist": {
+        "name": "Zella Day"
+      },
+      "album": {
+        "title": "Golden (Twin Shadow Remix)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/54a1745f0ff67578167eb6ae88a40921/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 119436352,
+      "title": "Hypnotic (Digster Live Session)",
+      "duration": 184,
+      "rank": 92045,
+      "artist": {
+        "name": "Zella Day"
+      },
+      "album": {
+        "title": "Digster Live Session",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c48355cfdb3114e4e05deac85af58b63/250x250-000000-80-0-0.jpg"
+      }
+    }
+  ]
+}

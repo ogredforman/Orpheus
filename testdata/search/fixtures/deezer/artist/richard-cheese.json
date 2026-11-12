@@ -1,0 +1,654 @@
+{
+  "data": [
+    {
+      "id": 3776852402,
+      "title": "Down with the Sickness",
+      "duration": 139,
+      "rank": 201144,
+      "artist": {
+        "name": "Richard Cheese"
+      },
+      "album": {
+        "title": "Tuxicity",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ecb366220eaaf0fc65e6197433679341/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3779289002,
+      "title": "People = Shit",
+      "duration": 123,
+      "rank": 260937,
+      "artist": {
+        "name": "Richard Cheese"
+      },
+      "album": {
+        "title": "Aperitif for Destruction",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3953217a0ffbce414163d9ea239ab935/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3068815481,
+      "title": "My Neck, My Back",
+      "duration": 150,
+      "rank": 146345,
+      "artist": {
+        "name": "Richard Cheese"
+      },
+      "album": {
+        "title": "OK Bartender",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/733449ac5f87f30b4b772d52775de40d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3779289022,
+      "title": "Brass Monkey",
+      "duration": 133,
+      "rank": 183695,
+      "artist": {
+        "name": "Richard Cheese"
+      },
+      "album": {
+        "title": "Aperitif for Destruction",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3953217a0ffbce414163d9ea239ab935/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3777590332,
+      "title": "Ice Ice Baby",
+      "duration": 155,
+      "rank": 199836,
+      "artist": {
+        "name": "Richard Cheese"
+      },
+      "album": {
+        "title": "Silent Nightclub",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/fc164cf47d7c303bef097269e4c44eda/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3184468331,
+      "title": "Fuck The World",
+      "duration": 145,
+      "rank": 106064,
+      "artist": {
+        "name": "Richard Cheese"
+      },
+      "album": {
+        "title": "Microphone Colossus: The Best Of Richard Cheese, Volume 3",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/08883d54aecc15f46bfcbf21998aa598/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3779288992,
+      "title": "Me So Horny",
+      "duration": 134,
+      "rank": 157860,
+      "artist": {
+        "name": "Richard Cheese"
+      },
+      "album": {
+        "title": "Aperitif for Destruction",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3953217a0ffbce414163d9ea239ab935/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3779289012,
+      "title": "Welcome to the Jungle",
+      "duration": 161,
+      "rank": 226701,
+      "artist": {
+        "name": "Richard Cheese"
+      },
+      "album": {
+        "title": "Aperitif for Destruction",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3953217a0ffbce414163d9ea239ab935/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3776852492,
+      "title": "Chop Suey",
+      "duration": 145,
+      "rank": 248255,
+      "artist": {
+        "name": "Richard Cheese"
+      },
+      "album": {
+        "title": "Tuxicity",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ecb366220eaaf0fc65e6197433679341/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3779289142,
+      "title": "Somebody Told Me",
+      "duration": 174,
+      "rank": 237107,
+      "artist": {
+        "name": "Richard Cheese"
+      },
+      "album": {
+        "title": "Aperitif for Destruction",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3953217a0ffbce414163d9ea239ab935/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3775715012,
+      "title": "Girls, Girls, Girls",
+      "duration": 118,
+      "rank": 115736,
+      "artist": {
+        "name": "Richard Cheese"
+      },
+      "album": {
+        "title": "The Sunny Side of the Moon: The Best of Richard Cheese",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a871c0cc7852934ab3f40fb0e5395ce0/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3777229342,
+      "title": "Material Girl",
+      "duration": 122,
+      "rank": 258774,
+      "artist": {
+        "name": "Richard Cheese"
+      },
+      "album": {
+        "title": "I'd Like a Virgin",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b7f0519628abbdfd78e0f1198df6118d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3018700601,
+      "title": "Careless Whisper",
+      "duration": 134,
+      "rank": 127900,
+      "artist": {
+        "name": "Richard Cheese"
+      },
+      "album": {
+        "title": "A Lounge Supreme",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c36dd05556103f1eabbcb706cd9d5d29/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3025703061,
+      "title": "Gangsta's Paradise",
+      "duration": 178,
+      "rank": 294746,
+      "artist": {
+        "name": "Johnny Aloha"
+      },
+      "album": {
+        "title": "Richard Cheese Presents Johnny Aloha: Lavapalooza",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a4e1645705e57a8be55b61c3c360b2dc/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3779289132,
+      "title": "Add It Up",
+      "duration": 105,
+      "rank": 140665,
+      "artist": {
+        "name": "Richard Cheese"
+      },
+      "album": {
+        "title": "Aperitif for Destruction",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3953217a0ffbce414163d9ea239ab935/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3025409411,
+      "title": "Creep (2000 Version)",
+      "duration": 176,
+      "rank": 267918,
+      "artist": {
+        "name": "Richard Cheese"
+      },
+      "album": {
+        "title": "Lounge Against The Machine",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ce011a46eb0bb541117bcc0a41a31265/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 647352072,
+      "title": "Man in the Mirror",
+      "duration": 109,
+      "rank": 154590,
+      "artist": {
+        "name": "Richard Cheese"
+      },
+      "album": {
+        "title": "The Lego Batman Movie (Original Motion Picture Soundtrack)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a5c4f66c91e847c65163265960f00b6c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3776852372,
+      "title": "She Hates Me",
+      "duration": 103,
+      "rank": 119685,
+      "artist": {
+        "name": "Richard Cheese"
+      },
+      "album": {
+        "title": "Tuxicity",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ecb366220eaaf0fc65e6197433679341/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3018676701,
+      "title": "WAP (Lounge Version)",
+      "duration": 130,
+      "rank": 101015,
+      "artist": {
+        "name": "Richard Cheese"
+      },
+      "album": {
+        "title": "WAP",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/afd97ddea6349cafc0644f55c7e0d406/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3025703081,
+      "title": "Rock Lobster",
+      "duration": 181,
+      "rank": 98179,
+      "artist": {
+        "name": "Johnny Aloha"
+      },
+      "album": {
+        "title": "Richard Cheese Presents Johnny Aloha: Lavapalooza",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a4e1645705e57a8be55b61c3c360b2dc/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3775715122,
+      "title": "Gin and Juice (2006 Big Band Version)",
+      "duration": 142,
+      "rank": 117413,
+      "artist": {
+        "name": "Richard Cheese"
+      },
+      "album": {
+        "title": "The Sunny Side of the Moon: The Best of Richard Cheese",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a871c0cc7852934ab3f40fb0e5395ce0/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3779289082,
+      "title": "Enter Sandman",
+      "duration": 110,
+      "rank": 179372,
+      "artist": {
+        "name": "Richard Cheese"
+      },
+      "album": {
+        "title": "Aperitif for Destruction",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3953217a0ffbce414163d9ea239ab935/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3779289092,
+      "title": "Sunday Bloody Sunday",
+      "duration": 96,
+      "rank": 256483,
+      "artist": {
+        "name": "Richard Cheese"
+      },
+      "album": {
+        "title": "Aperitif for Destruction",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3953217a0ffbce414163d9ea239ab935/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3777229292,
+      "title": "Hey Ya",
+      "duration": 114,
+      "rank": 142738,
+      "artist": {
+        "name": "Richard Cheese"
+      },
+      "album": {
+        "title": "I'd Like a Virgin",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b7f0519628abbdfd78e0f1198df6118d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3018700451,
+      "title": "Killing In The Name",
+      "duration": 127,
+      "rank": 161738,
+      "artist": {
+        "name": "Richard Cheese"
+      },
+      "album": {
+        "title": "A Lounge Supreme",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c36dd05556103f1eabbcb706cd9d5d29/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3775715042,
+      "title": "Down with the Sickness",
+      "duration": 128,
+      "rank": 152743,
+      "artist": {
+        "name": "Richard Cheese"
+      },
+      "album": {
+        "title": "The Sunny Side of the Moon: The Best of Richard Cheese",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a871c0cc7852934ab3f40fb0e5395ce0/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 647352082,
+      "title": "Everything Is Awesome",
+      "duration": 122,
+      "rank": 156282,
+      "artist": {
+        "name": "Richard Cheese"
+      },
+      "album": {
+        "title": "The Lego Batman Movie (Original Motion Picture Soundtrack)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a5c4f66c91e847c65163265960f00b6c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3075185851,
+      "title": "Gangnam Style",
+      "duration": 147,
+      "rank": 85090,
+      "artist": {
+        "name": "Richard Cheese"
+      },
+      "album": {
+        "title": "Supermassive Black Tux",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6b8433b08a52e39c5398921174a9acf4/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3100128751,
+      "title": "Too Drunk To Fuck (Live At The Royal Wedding)",
+      "duration": 116,
+      "rank": 57270,
+      "artist": {
+        "name": "Richard Cheese"
+      },
+      "album": {
+        "title": "Live At The Royal Wedding",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/16522e37932bb871dc1b064dfdf6ce37/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1361658142,
+      "title": "Viva Las Vegas (From \"Army of the Dead\" Soundtrack)",
+      "duration": 355,
+      "rank": 262706,
+      "artist": {
+        "name": "Richard Cheese"
+      },
+      "album": {
+        "title": "Army of the Dead (Music From the Netflix Film)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/39c79fe3d7bbe02bcf36e4488c5d9867/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3086515561,
+      "title": "Stairway To Heaven",
+      "duration": 210,
+      "rank": 113986,
+      "artist": {
+        "name": "Richard Cheese"
+      },
+      "album": {
+        "title": "Back In Black Tie",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/48c052b996493ebd4eec84027b803868/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3068815441,
+      "title": "Bohemian Rhapsody",
+      "duration": 131,
+      "rank": 165413,
+      "artist": {
+        "name": "Richard Cheese"
+      },
+      "album": {
+        "title": "OK Bartender",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/733449ac5f87f30b4b772d52775de40d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3775715022,
+      "title": "Closer (2006 Big Band Version)",
+      "duration": 138,
+      "rank": 113335,
+      "artist": {
+        "name": "Richard Cheese"
+      },
+      "album": {
+        "title": "The Sunny Side of the Moon: The Best of Richard Cheese",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a871c0cc7852934ab3f40fb0e5395ce0/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3775715082,
+      "title": "Another Brick in the Wall",
+      "duration": 131,
+      "rank": 210939,
+      "artist": {
+        "name": "Richard Cheese"
+      },
+      "album": {
+        "title": "The Sunny Side of the Moon: The Best of Richard Cheese",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a871c0cc7852934ab3f40fb0e5395ce0/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3777229302,
+      "title": "Beat It",
+      "duration": 129,
+      "rank": 240270,
+      "artist": {
+        "name": "Richard Cheese"
+      },
+      "album": {
+        "title": "I'd Like a Virgin",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b7f0519628abbdfd78e0f1198df6118d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3779289102,
+      "title": "We Are the World (2005)",
+      "duration": 105,
+      "rank": 174477,
+      "artist": {
+        "name": "Richard Cheese"
+      },
+      "album": {
+        "title": "Aperitif for Destruction",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3953217a0ffbce414163d9ea239ab935/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3075185901,
+      "title": "The Friday Song",
+      "duration": 152,
+      "rank": 54270,
+      "artist": {
+        "name": "Richard Cheese"
+      },
+      "album": {
+        "title": "Supermassive Black Tux",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6b8433b08a52e39c5398921174a9acf4/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3025409381,
+      "title": "Closer (2000 Version)",
+      "duration": 141,
+      "rank": 81506,
+      "artist": {
+        "name": "Richard Cheese"
+      },
+      "album": {
+        "title": "Lounge Against The Machine",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ce011a46eb0bb541117bcc0a41a31265/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3025703091,
+      "title": "Clint Eastwood",
+      "duration": 119,
+      "rank": 129648,
+      "artist": {
+        "name": "Johnny Aloha"
+      },
+      "album": {
+        "title": "Richard Cheese Presents Johnny Aloha: Lavapalooza",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a4e1645705e57a8be55b61c3c360b2dc/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3025409461,
+      "title": "Fight For Your Right (2000 Version)",
+      "duration": 115,
+      "rank": 107977,
+      "artist": {
+        "name": "Richard Cheese"
+      },
+      "album": {
+        "title": "Lounge Against The Machine",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ce011a46eb0bb541117bcc0a41a31265/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3775715132,
+      "title": "Come out and Play (2006 Big Band Version)",
+      "duration": 158,
+      "rank": 188300,
+      "artist": {
+        "name": "Richard Cheese"
+      },
+      "album": {
+        "title": "The Sunny Side of the Moon: The Best of Richard Cheese",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a871c0cc7852934ab3f40fb0e5395ce0/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3779289052,
+      "title": "Been Caught Stealing",
+      "duration": 115,
+      "rank": 81579,
+      "artist": {
+        "name": "Richard Cheese"
+      },
+      "album": {
+        "title": "Aperitif for Destruction",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3953217a0ffbce414163d9ea239ab935/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3025409371,
+      "title": "Come Out And Play (2000 Version)",
+      "duration": 163,
+      "rank": 145589,
+      "artist": {
+        "name": "Richard Cheese"
+      },
+      "album": {
+        "title": "Lounge Against The Machine",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ce011a46eb0bb541117bcc0a41a31265/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3018124481,
+      "title": "Paradise City",
+      "duration": 108,
+      "rank": 63388,
+      "artist": {
+        "name": "Richard Cheese"
+      },
+      "album": {
+        "title": "Licensed To Spill",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7a084293cff67b7b843f4685564b77d1/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3777229262,
+      "title": "Are You Gonna Be My Girl?",
+      "duration": 142,
+      "rank": 60460,
+      "artist": {
+        "name": "Richard Cheese"
+      },
+      "album": {
+        "title": "I'd Like a Virgin",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b7f0519628abbdfd78e0f1198df6118d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3775715102,
+      "title": "Fight for Your Right (2006 Big Band Version)",
+      "duration": 124,
+      "rank": 114673,
+      "artist": {
+        "name": "Richard Cheese"
+      },
+      "album": {
+        "title": "The Sunny Side of the Moon: The Best of Richard Cheese",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a871c0cc7852934ab3f40fb0e5395ce0/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3025703031,
+      "title": "California Gurls",
+      "duration": 131,
+      "rank": 97494,
+      "artist": {
+        "name": "Johnny Aloha"
+      },
+      "album": {
+        "title": "Richard Cheese Presents Johnny Aloha: Lavapalooza",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a4e1645705e57a8be55b61c3c360b2dc/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3779289072,
+      "title": "You Oughta Know",
+      "duration": 131,
+      "rank": 171976,
+      "artist": {
+        "name": "Richard Cheese"
+      },
+      "album": {
+        "title": "Aperitif for Destruction",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3953217a0ffbce414163d9ea239ab935/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3776852422,
+      "title": "Insane in the Brain",
+      "duration": 197,
+      "rank": 141091,
+      "artist": {
+        "name": "Richard Cheese"
+      },
+      "album": {
+        "title": "Tuxicity",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ecb366220eaaf0fc65e6197433679341/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3775715112,
+      "title": "Hot for Teacher",
+      "duration": 156,
+      "rank": 97768,
+      "artist": {
+        "name": "Richard Cheese"
+      },
+      "album": {
+        "title": "The Sunny Side of the Moon: The Best of Richard Cheese",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a871c0cc7852934ab3f40fb0e5395ce0/250x250-000000-80-0-0.jpg"
+      }
+    }
+  ]
+}

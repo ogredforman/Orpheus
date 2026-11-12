@@ -1,0 +1,654 @@
+{
+  "data": [
+    {
+      "id": 1407607702,
+      "title": "Bust Your Knee Caps (Johnny Don't Leave Me)",
+      "duration": 185,
+      "rank": 469904,
+      "artist": {
+        "name": "Pomplamoose"
+      },
+      "album": {
+        "title": "Hey It's Pomplamoose",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9f70819da298a92a1ab042a17a367923/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 136497316,
+      "title": "Bust Your Kneecaps",
+      "duration": 196,
+      "rank": 351486,
+      "artist": {
+        "name": "Pomplamoose"
+      },
+      "album": {
+        "title": "Pomplamoose Live",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/335c9d65a9ad78e8f7e91f1f0acd3fac/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 641671712,
+      "title": "Bulletproof",
+      "duration": 188,
+      "rank": 344079,
+      "artist": {
+        "name": "Pomplamoose"
+      },
+      "album": {
+        "title": "Best of 2018",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/88f1eaa7a213bbc13890388348fa5bf0/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 902193352,
+      "title": "Lovely Day / Good as Hell Mashup",
+      "duration": 213,
+      "rank": 427664,
+      "artist": {
+        "name": "Pomplamoose"
+      },
+      "album": {
+        "title": "Lovely Day / Good as Hell Mashup",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/897a7bb16df45cc326ba51689b19395d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1777907517,
+      "title": "Big Brown Eyes",
+      "duration": 238,
+      "rank": 277068,
+      "artist": {
+        "name": "Pomplamoose"
+      },
+      "album": {
+        "title": "Big Brown Eyes",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/cb82e6b49545fbc265870a7c3fca56f4/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 504746112,
+      "title": "Jamirobeegees Mashup: Stayin' Alive / Virtual Insanity",
+      "duration": 172,
+      "rank": 485197,
+      "artist": {
+        "name": "Pomplamoose"
+      },
+      "album": {
+        "title": "Jamirobeegees Mashup: Stayin' Alive / Virtual Insanity",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/dfe8ccaa847724f3bdf0cbb82cbe8720/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1038324942,
+      "title": "Instant Crush",
+      "duration": 233,
+      "rank": 332493,
+      "artist": {
+        "name": "Pomplamoose"
+      },
+      "album": {
+        "title": "Instant Crush",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/69b7dbf04ac2f1b429d2ec35a11b74ff/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 566217602,
+      "title": "Make Me Feel",
+      "duration": 180,
+      "rank": 402507,
+      "artist": {
+        "name": "Pomplamoose"
+      },
+      "album": {
+        "title": "Make Me Feel",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/490f7b1b6f33f6d2dcb6e910e91426a7/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 641671672,
+      "title": "Be Better At Listening",
+      "duration": 205,
+      "rank": 185573,
+      "artist": {
+        "name": "Pomplamoose"
+      },
+      "album": {
+        "title": "Best of 2018",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/88f1eaa7a213bbc13890388348fa5bf0/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 759014012,
+      "title": "Sweet Dreams Seven Nation Army Mashup",
+      "duration": 153,
+      "rank": 404787,
+      "artist": {
+        "name": "Pomplamoose"
+      },
+      "album": {
+        "title": "Sweet Dreams Seven Nation Army Mashup",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/99e32b66a2df7570cadf37cda02af050/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 437665972,
+      "title": "Vie En Rose",
+      "duration": 146,
+      "rank": 228620,
+      "artist": {
+        "name": "Pomplamoose"
+      },
+      "album": {
+        "title": "Tribute To Famous People",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8536509b6dd5ff9a0cc9c1e7c54639d9/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 657163742,
+      "title": "bury a friend",
+      "duration": 165,
+      "rank": 253773,
+      "artist": {
+        "name": "Pomplamoose"
+      },
+      "album": {
+        "title": "bury a friend",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d251eb942eaf08efe1c3c5ba5ebdf672/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 930578812,
+      "title": "Sympathique",
+      "duration": 179,
+      "rank": 342097,
+      "artist": {
+        "name": "Pomplamoose"
+      },
+      "album": {
+        "title": "En Français",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/16c33b5d16229ec332668d865e758812/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1432923982,
+      "title": "Douce France",
+      "duration": 215,
+      "rank": 340889,
+      "artist": {
+        "name": "Pomplamoose"
+      },
+      "album": {
+        "title": "Impossible à prononcer",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c7a086049632e26b28e93e4cb37cbfac/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 719449882,
+      "title": "Something About Us",
+      "duration": 217,
+      "rank": 410220,
+      "artist": {
+        "name": "Pomplamoose"
+      },
+      "album": {
+        "title": "Something About Us",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9e039f5600fb2da33b66fa2e1f90b68c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3380784611,
+      "title": "Nuclear Kittens",
+      "duration": 261,
+      "rank": 235724,
+      "artist": {
+        "name": "Pomplamoose"
+      },
+      "album": {
+        "title": "Photogénique",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b6e28a897bd162571d22f5707c686d54/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 889785312,
+      "title": "Monster",
+      "duration": 266,
+      "rank": 265398,
+      "artist": {
+        "name": "Pomplamoose"
+      },
+      "album": {
+        "title": "Monster",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3adf8091567a0f667b0e0665acab1937/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 465165592,
+      "title": "Time After Time",
+      "duration": 191,
+      "rank": 198099,
+      "artist": {
+        "name": "Pomplamoose"
+      },
+      "album": {
+        "title": "Time After Time",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a32944f1d4868380d867c20838ea7d5b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 935484892,
+      "title": "Harder, Better, Faster, Stronger",
+      "duration": 248,
+      "rank": 482795,
+      "artist": {
+        "name": "Pomplamoose"
+      },
+      "album": {
+        "title": "Best of 2019",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/acb719d96ee08a5d60615d42d449b5f8/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 935484912,
+      "title": "I Will Survive + This Love Mashup",
+      "duration": 183,
+      "rank": 320452,
+      "artist": {
+        "name": "Pomplamoose"
+      },
+      "album": {
+        "title": "Best of 2019",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/acb719d96ee08a5d60615d42d449b5f8/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 637917862,
+      "title": "Shotgun",
+      "duration": 175,
+      "rank": 219757,
+      "artist": {
+        "name": "Pomplamoose"
+      },
+      "album": {
+        "title": "Shotgun",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7768589ac7ae02f9a4ae78bcc901928d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 713778172,
+      "title": "Red Hot Chili Smashup",
+      "duration": 186,
+      "rank": 160209,
+      "artist": {
+        "name": "Pomplamoose"
+      },
+      "album": {
+        "title": "Red Hot Chili Smashup",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d85009490bcb8099fe2f5a8df2a1afea/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2371005215,
+      "title": "À Cabo",
+      "duration": 227,
+      "rank": 289226,
+      "artist": {
+        "name": "Pomplamoose"
+      },
+      "album": {
+        "title": "À Cabo",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2c4a222c398270c43c919c4a7fdeeda0/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 478781202,
+      "title": "Tainted Love",
+      "duration": 157,
+      "rank": 442721,
+      "artist": {
+        "name": "Pomplamoose"
+      },
+      "album": {
+        "title": "Tainted Love",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e458cf852f5a38d97e0a7280ca218cae/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1203667032,
+      "title": "99 Red Balloons + Take On Me Mashup",
+      "duration": 219,
+      "rank": 250028,
+      "artist": {
+        "name": "Pomplamoose"
+      },
+      "album": {
+        "title": "99 Red Balloons + Take On Me Mashup",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4cc6622ee25d2fe46a0fd07f1148a601/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 809869492,
+      "title": "Les yeux noirs",
+      "duration": 169,
+      "rank": 530880,
+      "artist": {
+        "name": "Pomplamoose"
+      },
+      "album": {
+        "title": "Les yeux noirs",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5aacbd0b92e204fc28252df53435cdc2/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1544883322,
+      "title": "Grace Kelly",
+      "duration": 247,
+      "rank": 538115,
+      "artist": {
+        "name": "Pomplamoose"
+      },
+      "album": {
+        "title": "Grace Kelly",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2e1dcf9e6e241bc987fe52f3930f02fb/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 641671662,
+      "title": "Welcome to My Planet",
+      "duration": 148,
+      "rank": 212550,
+      "artist": {
+        "name": "Pomplamoose"
+      },
+      "album": {
+        "title": "Best of 2018",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/88f1eaa7a213bbc13890388348fa5bf0/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 974217422,
+      "title": "Oh, Pretty Woman",
+      "duration": 188,
+      "rank": 386613,
+      "artist": {
+        "name": "Pomplamoose"
+      },
+      "album": {
+        "title": "Oh, Pretty Woman",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/fcfd9dd48fcde29ee4075b04698e9aef/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 935484822,
+      "title": "Lisztomania",
+      "duration": 220,
+      "rank": 222750,
+      "artist": {
+        "name": "Pomplamoose"
+      },
+      "album": {
+        "title": "Best of 2019",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/acb719d96ee08a5d60615d42d449b5f8/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 437666002,
+      "title": "September",
+      "duration": 176,
+      "rank": 168221,
+      "artist": {
+        "name": "Pomplamoose"
+      },
+      "album": {
+        "title": "Tribute To Famous People",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8536509b6dd5ff9a0cc9c1e7c54639d9/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 641671692,
+      "title": "A Bad Mashup: Bad Romance / Bad Blood / Bad Boys / Bad",
+      "duration": 202,
+      "rank": 212569,
+      "artist": {
+        "name": "Pomplamoose"
+      },
+      "album": {
+        "title": "Best of 2018",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/88f1eaa7a213bbc13890388348fa5bf0/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 935484872,
+      "title": "Sweet Dreams Seven Nation Army Mashup",
+      "duration": 153,
+      "rank": 449864,
+      "artist": {
+        "name": "Pomplamoose"
+      },
+      "album": {
+        "title": "Best of 2019",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/acb719d96ee08a5d60615d42d449b5f8/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 625324162,
+      "title": "Breakup Mashup",
+      "duration": 174,
+      "rank": 135707,
+      "artist": {
+        "name": "Pomplamoose"
+      },
+      "album": {
+        "title": "Breakup Mashup",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7fa78d60fbfb9cd539d3a3c383011771/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1055874862,
+      "title": "The Logical Song",
+      "duration": 223,
+      "rank": 251917,
+      "artist": {
+        "name": "Pomplamoose"
+      },
+      "album": {
+        "title": "The Logical Song",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/17d6c3324a843473ebd209f2416c148b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 850698122,
+      "title": "Don't Start Now",
+      "duration": 166,
+      "rank": 234867,
+      "artist": {
+        "name": "Pomplamoose"
+      },
+      "album": {
+        "title": "Don't Start Now",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/41a06bfa63b40df1040c1498c72f545b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 935484882,
+      "title": "Everybody Wants to Rule the World",
+      "duration": 198,
+      "rank": 294700,
+      "artist": {
+        "name": "Pomplamoose"
+      },
+      "album": {
+        "title": "Best of 2019",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/acb719d96ee08a5d60615d42d449b5f8/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1482370422,
+      "title": "Extreme Ways",
+      "duration": 187,
+      "rank": 200854,
+      "artist": {
+        "name": "Pomplamoose"
+      },
+      "album": {
+        "title": "Extreme Ways",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/def034b5586d7fc47d7f85b838c3e678/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 935484832,
+      "title": "Old Town Road Pony Mashup",
+      "duration": 195,
+      "rank": 187598,
+      "artist": {
+        "name": "Pomplamoose"
+      },
+      "album": {
+        "title": "Best of 2019",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/acb719d96ee08a5d60615d42d449b5f8/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 641671702,
+      "title": "Pumped Up Kid A Mashup: Pumped Up Kicks / Everything in Its Right Place",
+      "duration": 206,
+      "rank": 230765,
+      "artist": {
+        "name": "Pomplamoose"
+      },
+      "album": {
+        "title": "Best of 2018",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/88f1eaa7a213bbc13890388348fa5bf0/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1810775617,
+      "title": "Stuck in the Middle with You",
+      "duration": 208,
+      "rank": 260469,
+      "artist": {
+        "name": "Pomplamoose"
+      },
+      "album": {
+        "title": "Best of 2021",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/cd441956333e179b6c35a485348610d4/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1283341982,
+      "title": "Britney Mashup: Toxic + Baby One More Time",
+      "duration": 172,
+      "rank": 285404,
+      "artist": {
+        "name": "Pomplamoose"
+      },
+      "album": {
+        "title": "Britney Mashup: Toxic + Baby One More Time",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b553e1b3b1c8c9c0c42f3ddefe1c0bcd/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3380784581,
+      "title": "Angélique",
+      "duration": 191,
+      "rank": 158500,
+      "artist": {
+        "name": "Pomplamoose"
+      },
+      "album": {
+        "title": "Photogénique",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b6e28a897bd162571d22f5707c686d54/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 567091072,
+      "title": "Can't Stop Feeling Billie Jean's Face",
+      "duration": 160,
+      "rank": 204939,
+      "artist": {
+        "name": "Pomplamoose"
+      },
+      "album": {
+        "title": "Can't Stop Feeling Billie Jean's Face",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c62b57740a76a465a245aa4906d56fe2/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 580251102,
+      "title": "Eleanor Rigby",
+      "duration": 162,
+      "rank": 255293,
+      "artist": {
+        "name": "Pomplamoose"
+      },
+      "album": {
+        "title": "Eleanor Rigby",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/818cbc3f4c09301a5349152bb5088521/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1978078227,
+      "title": "Daft PTX Mashup",
+      "duration": 256,
+      "rank": 174125,
+      "artist": {
+        "name": "Pomplamoose"
+      },
+      "album": {
+        "title": "Daft PTX Mashup",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d14c2009b92f2ac9d59396efdbd781ff/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 641671682,
+      "title": "Lovefool",
+      "duration": 232,
+      "rank": 391802,
+      "artist": {
+        "name": "Pomplamoose"
+      },
+      "album": {
+        "title": "Best of 2018",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/88f1eaa7a213bbc13890388348fa5bf0/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3380784591,
+      "title": "Tu peux pas savoir",
+      "duration": 195,
+      "rank": 127947,
+      "artist": {
+        "name": "Pomplamoose"
+      },
+      "album": {
+        "title": "Photogénique",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b6e28a897bd162571d22f5707c686d54/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1065709522,
+      "title": "Kiss Me",
+      "duration": 187,
+      "rank": 272460,
+      "artist": {
+        "name": "Pomplamoose"
+      },
+      "album": {
+        "title": "Kiss Me",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b548bdb3a4e007d1e1bbb6ebdee3250f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1785996947,
+      "title": "Make Love",
+      "duration": 289,
+      "rank": 149846,
+      "artist": {
+        "name": "Pomplamoose"
+      },
+      "album": {
+        "title": "Daft Pomp",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d14c2009b92f2ac9d59396efdbd781ff/250x250-000000-80-0-0.jpg"
+      }
+    }
+  ]
+}

@@ -1,0 +1,381 @@
+{
+  "data": [
+    {
+      "id": 1425710242,
+      "title": "Préstame Un Sentimiento",
+      "duration": 157,
+      "rank": 93487,
+      "artist": {
+        "name": "Wiplash"
+      },
+      "album": {
+        "title": "Préstame Un Sentimiento",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b15226c413195ff6762186756b55a454/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1830098627,
+      "title": "I Want It That Way-InVersions 90s",
+      "duration": 127,
+      "rank": 306995,
+      "artist": {
+        "name": "Wiplash"
+      },
+      "album": {
+        "title": "I Want It That Way",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e6cbd6db5b7f06741e98a9bcff871bbb/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1713165637,
+      "title": "¿Qué Pedo Contigo?",
+      "duration": 186,
+      "rank": 134010,
+      "artist": {
+        "name": "Wiplash"
+      },
+      "album": {
+        "title": "Sobredosis RPDF",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6494322872ef9d81bd70fb6c14667976/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1503392762,
+      "title": "Yonaguni",
+      "duration": 193,
+      "rank": 131677,
+      "artist": {
+        "name": "Wiplash"
+      },
+      "album": {
+        "title": "Yonaguni",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ed686e9c125772a7737e48d4e4c0a67b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1550842122,
+      "title": "Cereal",
+      "duration": 161,
+      "rank": 141393,
+      "artist": {
+        "name": "Wiplash"
+      },
+      "album": {
+        "title": "Cereal",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0f2c46194c6aeed41bc2172e2a6bd047/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2269753947,
+      "title": "Adictos",
+      "duration": 237,
+      "rank": 118461,
+      "artist": {
+        "name": "Wiplash"
+      },
+      "album": {
+        "title": "Narvarte",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ce4eb10e2ad559f9a73b293ad2a6bd0e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1869798127,
+      "title": "Señales",
+      "duration": 185,
+      "rank": 107228,
+      "artist": {
+        "name": "Wiplash"
+      },
+      "album": {
+        "title": "Señales",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/24aee3aee2efceebfe9fe1c51758d744/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2269754047,
+      "title": "Prometimos",
+      "duration": 193,
+      "rank": 153454,
+      "artist": {
+        "name": "Wiplash"
+      },
+      "album": {
+        "title": "Narvarte",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ce4eb10e2ad559f9a73b293ad2a6bd0e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1591263582,
+      "title": "Miserable Navidad",
+      "duration": 180,
+      "rank": 17922,
+      "artist": {
+        "name": "Wiplash"
+      },
+      "album": {
+        "title": "Miserable Navidad",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/cd0a8ad2c21ab636d170564d4ef1cc54/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1574869062,
+      "title": "Clavo",
+      "duration": 172,
+      "rank": 67792,
+      "artist": {
+        "name": "Wiplash"
+      },
+      "album": {
+        "title": "RPDF",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/de0e14ae69a68e7908498de845ee74c4/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3040521881,
+      "title": "Lágrimas De Miel",
+      "duration": 170,
+      "rank": 88518,
+      "artist": {
+        "name": "Wiplash"
+      },
+      "album": {
+        "title": "WIPLASH",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0e5e99a445bce915a832e368f314187c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3040521861,
+      "title": "X",
+      "duration": 186,
+      "rank": 73818,
+      "artist": {
+        "name": "Wiplash"
+      },
+      "album": {
+        "title": "WIPLASH",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0e5e99a445bce915a832e368f314187c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1713165667,
+      "title": "Clavo",
+      "duration": 170,
+      "rank": 17473,
+      "artist": {
+        "name": "Wiplash"
+      },
+      "album": {
+        "title": "Sobredosis RPDF",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6494322872ef9d81bd70fb6c14667976/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1768205227,
+      "title": "Aprendiendo A Amar",
+      "duration": 183,
+      "rank": 71734,
+      "artist": {
+        "name": "Wiplash"
+      },
+      "album": {
+        "title": "Aprendiendo A Amar",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6ef1a9dba990a621a9e30f58733aa00c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2269753967,
+      "title": "Piezas Rotas",
+      "duration": 179,
+      "rank": 41033,
+      "artist": {
+        "name": "Wiplash"
+      },
+      "album": {
+        "title": "Narvarte",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ce4eb10e2ad559f9a73b293ad2a6bd0e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2269754007,
+      "title": "Recuerdos Desechables",
+      "duration": 210,
+      "rank": 90647,
+      "artist": {
+        "name": "Wiplash"
+      },
+      "album": {
+        "title": "Narvarte",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ce4eb10e2ad559f9a73b293ad2a6bd0e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3040521891,
+      "title": "¿Quién Te Hizo Tanto Daño?",
+      "duration": 186,
+      "rank": 144966,
+      "artist": {
+        "name": "Wiplash"
+      },
+      "album": {
+        "title": "WIPLASH",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0e5e99a445bce915a832e368f314187c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1574869032,
+      "title": "RPDF",
+      "duration": 197,
+      "rank": 77891,
+      "artist": {
+        "name": "Wiplash"
+      },
+      "album": {
+        "title": "RPDF",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/de0e14ae69a68e7908498de845ee74c4/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3543754771,
+      "title": "LEFT ON READ",
+      "duration": 174,
+      "rank": 33196,
+      "artist": {
+        "name": "Love Ghost"
+      },
+      "album": {
+        "title": "LEFT ON READ",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3d646dcc20b8f8f02b7315911dcbecd0/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3040521831,
+      "title": "Dis Mdfkrs",
+      "duration": 178,
+      "rank": 62823,
+      "artist": {
+        "name": "Wiplash"
+      },
+      "album": {
+        "title": "WIPLASH",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0e5e99a445bce915a832e368f314187c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3040521851,
+      "title": "Como Yo",
+      "duration": 172,
+      "rank": 149644,
+      "artist": {
+        "name": "Wiplash"
+      },
+      "album": {
+        "title": "WIPLASH",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0e5e99a445bce915a832e368f314187c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3040521821,
+      "title": "María",
+      "duration": 153,
+      "rank": 94507,
+      "artist": {
+        "name": "Wiplash"
+      },
+      "album": {
+        "title": "WIPLASH",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0e5e99a445bce915a832e368f314187c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2269754017,
+      "title": "A Nadie Lo Que Siento",
+      "duration": 194,
+      "rank": 144982,
+      "artist": {
+        "name": "Wiplash"
+      },
+      "album": {
+        "title": "Narvarte",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ce4eb10e2ad559f9a73b293ad2a6bd0e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2269753957,
+      "title": "Sácame De Aquí",
+      "duration": 194,
+      "rank": 21448,
+      "artist": {
+        "name": "Wiplash"
+      },
+      "album": {
+        "title": "Narvarte",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ce4eb10e2ad559f9a73b293ad2a6bd0e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3040521841,
+      "title": "Después",
+      "duration": 144,
+      "rank": 72158,
+      "artist": {
+        "name": "Wiplash"
+      },
+      "album": {
+        "title": "WIPLASH",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0e5e99a445bce915a832e368f314187c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3040521871,
+      "title": "Postre Para Uno",
+      "duration": 178,
+      "rank": 137255,
+      "artist": {
+        "name": "Wiplash"
+      },
+      "album": {
+        "title": "WIPLASH",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0e5e99a445bce915a832e368f314187c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1713165707,
+      "title": "Clavo (En Vivo Desde El Lunario, CDMX / 2022)",
+      "duration": 177,
+      "rank": 36664,
+      "artist": {
+        "name": "Wiplash"
+      },
+      "album": {
+        "title": "Sobredosis RPDF",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6494322872ef9d81bd70fb6c14667976/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1536078432,
+      "title": "Vivir Es Una Pendejada",
+      "duration": 150,
+      "rank": 107829,
+      "artist": {
+        "name": "Wiplash"
+      },
+      "album": {
+        "title": "Vivir Es Una Pendejada",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/00aad3237a201016672fe5485c539332/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3040521911,
+      "title": "Wiplash",
+      "duration": 165,
+      "rank": 23171,
+      "artist": {
+        "name": "Wiplash"
+      },
+      "album": {
+        "title": "WIPLASH",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0e5e99a445bce915a832e368f314187c/250x250-000000-80-0-0.jpg"
+      }
+    }
+  ]
+}
