@@ -27,6 +27,30 @@ var variantWords = []string{
 // A year before it ("(2019 Mix)") does too (SPEC §13 "Variant").
 var studioMixWords = []string{"mono", "stereo", "original", "radio", "single", "album"}
 
+// studioQualifierWords in a title's qualifier name a studio release ("(2011 Remaster)",
+// "(Radio Edit)"). A feature word ends the check: the rest are artist names.
+var studioQualifierWords = []string{
+	"remaster", "remastered", "version", "edit", "radio", "single", "album", "original", "mono",
+	"stereo", "explicit", "clean", "deluxe", "edition", "bonus", "track",
+}
+
+var featureWords = []string{"feat", "ft", "featuring", "with"}
+
+// studioQualifier reports whether title's qualifier (see splitTitle) holds only studio words and
+// years, so a later candidate with it may stand in for a studio track with no audio.
+func studioQualifier(title string) bool {
+	_, qual := splitTitle(title)
+	for _, tok := range Normalize(qual).Tokens {
+		if slices.Contains(featureWords, tok) {
+			return true
+		}
+		if !slices.Contains(studioQualifierWords, tok) && !isYear(tok) {
+			return false
+		}
+	}
+	return true
+}
+
 // variantAliases map a variant word to the one it implies: an unplugged session is live.
 var variantAliases = map[string]string{"unplugged": "live"}
 

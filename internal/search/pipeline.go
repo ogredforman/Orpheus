@@ -408,13 +408,14 @@ func SameArtist(a, b string) bool {
 
 // pick finds audio for the best candidate, then the next ones (SPEC §7.1 step 8.4), and points
 // res.Chosen at the one that plays. Later candidates with a variant penalty are skipped so a
-// missing studio track never plays a live one.
+// missing studio track never plays a live one, and so is a later version of the same song whose
+// qualifier isn't plainly studio ("(from One Night In Malibu)" is a live concert).
 func (s *Searcher) pick(ctx context.Context, res *SearchResult) (*Track, error) {
 	cands := res.Candidates
 	tries := 0
 	noAudio := map[int]bool{}
 	for i, c := range cands {
-		if i > 0 && c.VariantPenalty > 0 {
+		if i > 0 && (c.VariantPenalty > 0 || songKey(c.Track) == songKey(cands[0].Track) && !studioQualifier(c.Track.Title)) {
 			continue
 		}
 		if tries == audioTries {

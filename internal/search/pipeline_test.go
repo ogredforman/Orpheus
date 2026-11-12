@@ -88,6 +88,20 @@ func TestSearch(t *testing.T) {
 			{"id":2,"title":"Song C (Live)","duration":260,"rank":500000,"artist":{"name":"Artist"}}]}`,
 		songsFile("Artist Song C (Live)"): `{"title":"Song C (Live)","uploader":"Artist","duration":260,"webpage_url":"https://yt/c-live"}`,
 	}
+	// The studio "Apologize" has no audio; only a live concert recording with no variant word in
+	// its title does (PLAN 3.22), which must not play. Its feat. single still may.
+	liveAlbum := map[string]string{
+		deezerFile("apologize onerepublic"): `{"data":[
+			{"id":1,"title":"Apologize","duration":208,"rank":900000,"artist":{"name":"OneRepublic"},"album":{"title":"Dreaming Out Loud"}},
+			{"id":2,"title":"Apologize (from One Night In Malibu)","duration":192,"rank":220057,"artist":{"name":"OneRepublic"},"album":{"title":"One Night In Malibu"}}]}`,
+		songsFile("OneRepublic Apologize (from One Night In Malibu)"): `{"title":"Apologize (from One Night In Malibu)","uploader":"OneRepublic","duration":192,"webpage_url":"https://yt/ap-malibu"}`,
+	}
+	featSingle := map[string]string{
+		deezerFile("onerepublic apologize"): `{"data":[
+			{"id":1,"title":"Apologize","duration":208,"rank":900000,"artist":{"name":"OneRepublic"}},
+			{"id":3,"title":"Apologize (feat. Timbaland)","duration":184,"rank":500000,"artist":{"name":"OneRepublic"}}]}`,
+		songsFile("OneRepublic Apologize (feat. Timbaland)"): `{"title":"Apologize (feat. Timbaland)","uploader":"OneRepublic","duration":184,"webpage_url":"https://yt/ap-feat"}`,
+	}
 	// YouTube Music has only a wrong-length match; YouTube has a live video first, then the studio one.
 	videoFallback := map[string]string{
 		deezerFile("artist song a"): `{"data":[{"id":7,"title":"Song A","duration":200,"rank":900000,"artist":{"name":"Artist"}}]}`,
@@ -150,6 +164,9 @@ func TestSearch(t *testing.T) {
 		{name: "variant word in artist name", files: variantArtist, input: "live lightning crashes",
 			wantAudio: "https://yt/lc", wantCatalog: "9"},
 		{name: "never retries into a variant", files: noStudio, input: "artist song c", wantErr: search.ErrNoAudio},
+		{name: "never retries into an unnamed live recording", files: liveAlbum, input: "apologize onerepublic", wantErr: search.ErrNoAudio},
+		{name: "retries into a feat. version", files: featSingle, input: "onerepublic apologize",
+			wantAudio: "https://yt/ap-feat", wantCatalog: "3", wantAlts: 0},
 		{name: "not confident shows choices", files: ambiguous, input: "artist song",
 			wantChoices: []string{"Song D", "Song E"}},
 		{name: "catalog miss ranks videos", files: catalogMiss, input: "unknown thing",
