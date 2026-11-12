@@ -34,6 +34,8 @@ var studioQualifierWords = []string{
 	"stereo", "explicit", "clean", "deluxe", "edition", "bonus", "track",
 }
 
+// "with" credits a guest the way "feat." does ("(with Timbaland)"), so it ends the check too;
+// "(with strings)" passing as studio is an accepted miss.
 var featureWords = []string{"feat", "ft", "featuring", "with"}
 
 // studioQualifier reports whether title's qualifier (see splitTitle) holds only studio words and

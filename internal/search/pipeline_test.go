@@ -102,6 +102,13 @@ func TestSearch(t *testing.T) {
 			{"id":3,"title":"Apologize (feat. Timbaland)","duration":184,"rank":500000,"artist":{"name":"OneRepublic"}}]}`,
 		songsFile("OneRepublic Apologize (feat. Timbaland)"): `{"title":"Apologize (feat. Timbaland)","uploader":"OneRepublic","duration":184,"webpage_url":"https://yt/ap-feat"}`,
 	}
+	// The query asks for live: the first live version has no audio, so another live one plays.
+	liveRetry := map[string]string{
+		deezerFile("apologize live"): `{"data":[
+			{"id":1,"title":"Apologize (Live)","duration":210,"rank":900000,"artist":{"name":"OneRepublic"}},
+			{"id":4,"title":"Apologize (Live at Wembley)","duration":215,"rank":400000,"artist":{"name":"OneRepublic"}}]}`,
+		songsFile("OneRepublic Apologize (Live at Wembley)"): `{"title":"Apologize (Live at Wembley)","uploader":"OneRepublic","duration":215,"webpage_url":"https://yt/ap-wembley"}`,
+	}
 	// YouTube Music has only a wrong-length match; YouTube has a live video first, then the studio one.
 	videoFallback := map[string]string{
 		deezerFile("artist song a"): `{"data":[{"id":7,"title":"Song A","duration":200,"rank":900000,"artist":{"name":"Artist"}}]}`,
@@ -167,6 +174,8 @@ func TestSearch(t *testing.T) {
 		{name: "never retries into an unnamed live recording", files: liveAlbum, input: "apologize onerepublic", wantErr: search.ErrNoAudio},
 		{name: "retries into a feat. version", files: featSingle, input: "onerepublic apologize",
 			wantAudio: "https://yt/ap-feat", wantCatalog: "3", wantAlts: 0},
+		{name: "retries into another live version", files: liveRetry, input: "apologize live",
+			wantAudio: "https://yt/ap-wembley", wantCatalog: "4", wantAlts: 0},
 		{name: "not confident shows choices", files: ambiguous, input: "artist song",
 			wantChoices: []string{"Song D", "Song E"}},
 		{name: "catalog miss ranks videos", files: catalogMiss, input: "unknown thing",

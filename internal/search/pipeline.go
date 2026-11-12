@@ -406,16 +406,27 @@ func SameArtist(a, b string) bool {
 	return slices.Equal(trim(a), trim(b))
 }
 
+// skipRetry reports whether c must not stand in for first when first has no audio: a variant
+// penalty means a missing studio track never plays a live one, and when first is the studio
+// version, a later version of the same song whose qualifier isn't plainly studio is skipped too
+// ("(from One Night In Malibu)" is a live concert). A variant pick ("(Live)") may still retry
+// into another version of itself ("(Live at Wembley)").
+func skipRetry(c, first Candidate) bool {
+	if c.VariantPenalty > 0 {
+		return true
+	}
+	return studioQualifier(first.Track.Title) && songKey(c.Track) == songKey(first.Track) &&
+		!studioQualifier(c.Track.Title)
+}
+
 // pick finds audio for the best candidate, then the next ones (SPEC §7.1 step 8.4), and points
-// res.Chosen at the one that plays. Later candidates with a variant penalty are skipped so a
-// missing studio track never plays a live one, and so is a later version of the same song whose
-// qualifier isn't plainly studio ("(from One Night In Malibu)" is a live concert).
+// res.Chosen at the one that plays. Later candidates that skipRetry rejects are skipped.
 func (s *Searcher) pick(ctx context.Context, res *SearchResult) (*Track, error) {
 	cands := res.Candidates
 	tries := 0
 	noAudio := map[int]bool{}
 	for i, c := range cands {
-		if i > 0 && (c.VariantPenalty > 0 || songKey(c.Track) == songKey(cands[0].Track) && !studioQualifier(c.Track.Title)) {
+		if i > 0 && skipRetry(c, cands[0]) {
 			continue
 		}
 		if tries == audioTries {
