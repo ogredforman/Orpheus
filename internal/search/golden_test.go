@@ -158,8 +158,8 @@ func top(res search.SearchResult) string {
 
 // lastfmRecorder is a search.Popularity that calls live Last.fm and saves each response as the
 // fixture lastfm.Fake reads (only with -record). track.search records recordHints results, more
-// than the pipeline asks for, so changing its limit needs no re-record. Each call has its own transport, so it is safe
-// for the pipeline's concurrent lookups.
+// than the pipeline asks for, so changing its limit needs no re-record. Each call has its own
+// transport, so it is safe for the pipeline's concurrent lookups.
 type lastfmRecorder struct{ key string }
 
 func (r *lastfmRecorder) Listeners(ctx context.Context, artist, title string) (int64, error) {
