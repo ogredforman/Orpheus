@@ -10,10 +10,16 @@ command -v zip >/dev/null || { echo "zip is not installed (on Windows use script
 # gh tags the remote, so the built commit must already be there, and a reused tag would fail only after the build.
 head=$(git rev-parse HEAD)
 [ "$(git rev-parse -q '@{u}' 2>/dev/null)" = "$head" ] || { echo "HEAD is not pushed to its upstream branch: push it first" >&2; exit 1; }
-if git rev-parse -q --verify "refs/tags/$tag" >/dev/null || git ls-remote --exit-code --tags origin "refs/tags/$tag" >/dev/null; then
-	echo "tag $tag already exists" >&2
-	exit 1
-fi
+git rev-parse -q --verify "refs/tags/$tag" >/dev/null && { echo "tag $tag already exists" >&2; exit 1; }
+remote=$(git for-each-ref --format='%(upstream:remotename)' "$(git symbolic-ref -q HEAD)")
+# ls-remote --exit-code: 0 found, 2 not found, anything else (network, auth) is not an answer.
+rc=0
+git ls-remote --exit-code --tags "$remote" "refs/tags/$tag" >/dev/null || rc=$?
+case $rc in
+0) echo "tag $tag already exists on $remote" >&2; exit 1 ;;
+2) ;;
+*) echo "could not check tags on $remote (git ls-remote exited $rc)" >&2; exit 1 ;;
+esac
 
 VERSION=$tag scripts/build.sh
 cd dist

@@ -10,11 +10,14 @@ try {
     # gh tags the remote, so the built commit must already be there, and a reused tag would fail only after the build.
     $head = git rev-parse HEAD
     try { $upstream = git rev-parse -q '@{u}' 2>$null } catch { $upstream = $null } # no upstream: git's stderr throws under Stop
-    if ($LASTEXITCODE -ne 0 -or $upstream -ne $head) { throw 'HEAD is not pushed to its upstream branch: push it first' }
+    if ($upstream -ne $head) { throw 'HEAD is not pushed to its upstream branch: push it first' }
     git rev-parse -q --verify "refs/tags/$Tag" | Out-Null
     if ($LASTEXITCODE -eq 0) { throw "tag $Tag already exists" }
-    git ls-remote --exit-code --tags origin "refs/tags/$Tag" | Out-Null
-    if ($LASTEXITCODE -eq 0) { throw "tag $Tag already exists on origin" }
+    $remote = git for-each-ref --format='%(upstream:remotename)' (git symbolic-ref -q HEAD)
+    # ls-remote --exit-code: 0 found, 2 not found, anything else (network, auth) is not an answer.
+    git ls-remote --exit-code --tags $remote "refs/tags/$Tag" | Out-Null
+    if ($LASTEXITCODE -eq 0) { throw "tag $Tag already exists on $remote" }
+    if ($LASTEXITCODE -ne 2) { throw "could not check tags on $remote (git ls-remote exited $LASTEXITCODE)" }
 
     $env:VERSION = $Tag
     & (Join-Path $PSScriptRoot 'build.ps1')
