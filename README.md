@@ -15,8 +15,9 @@ saved to disk.
 
 ## Quick start: Windows, Linux, or macOS
 
-1. Download the program for your system from the releases page, for example
-   `orpheus-windows-amd64.exe` or `orpheus-linux-arm64`. Put it in a folder of its own.
+1. Download the archive for your system from the releases page, for example
+   `orpheus-windows-amd64.zip` or `orpheus-linux-arm64.tar.gz`, and unpack it into a folder of
+   its own. `SHA256SUMS` on the same page lets you check the download.
    (There's no published release yet. Until there is, build the programs yourself with
    `scripts/build.sh` or, on Windows, `scripts/build.ps1`; see [Building](#building-from-source).)
 2. Run it from a terminal in that folder (on Windows you can double-click it).
@@ -130,6 +131,13 @@ go build ./cmd/orpheus          # for this machine
 scripts/build.sh                # all six release binaries into dist/ (Windows: scripts/build.ps1)
 go test ./...
 ```
+
+`orpheus version` prints the version a binary was built from.
+
+To publish a release (needs the [GitHub CLI](https://cli.github.com), logged in), commit
+everything and run `scripts/release.ps1 v1.2.3` (or `scripts/release.sh v1.2.3`). It builds all six
+binaries, packs each with this README and the license, writes `SHA256SUMS`, and creates the
+GitHub release and its tag.
 
 ## License
 

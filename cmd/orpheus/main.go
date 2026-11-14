@@ -25,7 +25,15 @@ import (
 	"github.com/ogredforman/Orpheus/internal/youtube"
 )
 
+// version is set at release build time with -ldflags "-X main.version=<v>".
+var version = "dev"
+
 func main() {
+	if len(os.Args) > 1 && os.Args[1] == "version" {
+		fmt.Println("orpheus", version)
+		return
+	}
+
 	ctx, stop := signal.NotifyContext(context.Background(), os.Interrupt, syscall.SIGTERM)
 	defer func() { stop() }() // stop is replaced after the setup wizard
 
@@ -99,7 +107,7 @@ func main() {
 
 // run prepares the tools and the database, then serves Discord until ctx is cancelled (SPEC §7.5).
 func run(ctx context.Context, cfg config.Config, logger *slog.Logger) error {
-	logger.Info("Starting Orpheus.")
+	logger.Info("Starting Orpheus.", "version", version)
 	inst := &setup.Installer{Dir: cfg.ToolsDir, Log: logger}
 	tools, err := inst.Ensure(ctx)
 	if err != nil {

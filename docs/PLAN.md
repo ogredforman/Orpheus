@@ -193,9 +193,10 @@ real-server session, run from the exe before 2.21b), ordered fixes, then improve
 
 **Goal:** easy for someone who isn't the author to install and run.
 
-- [ ] **4.1** Add versioning: the version is injected by `-ldflags` and shown by `orpheus version` and at startup. Add a local release script that builds all targets, archives them, writes SHA-256 checksums, and creates a GitHub release with `gh` (SPEC §9 Portability).
+- [x] **4.1** Add versioning: the version is injected by `-ldflags` and shown by `orpheus version` and at startup. Add a local release script that builds all targets, archives them, writes SHA-256 checksums, and creates a GitHub release with `gh` (SPEC §9 Portability).
+- [ ] **4.1a** Review follow-ups for 4.1: `scripts/release.sh:26`, `scripts/release.ps1:33` refuse to release when HEAD isn't pushed (`git rev-parse HEAD` vs `@{u}`), else `gh` tags the remote's default-branch tip, not the built commit; both scripts fail fast if the tag already exists (`git rev-parse -q --verify refs/tags/<tag>`) before the six-target build; set the README clone URL from the Parked entry when the repo is published.
 - [ ] **4.2** Add Developer Portal screenshots to the README walkthrough, plus a troubleshooting section (token rejected, bot can't join or speak, YouTube errors).
-- [ ] **4.3** Build and push the Docker image locally to GHCR (multi-arch amd64/arm64 via buildx), and update the compose example to use it.
+- [ ] **4.3** Build and push the Docker image locally to GHCR (multi-arch amd64/arm64 via buildx), and update the compose example to use it. Stamp the image's binary with the release version (`-X main.version`, as `scripts/build.*` does since 4.1).
 - [ ] **4.4** Run a fresh-machine test on Windows, a headless Linux box, and macOS following only the README, and fix every snag found.
 
 **Exit criteria:** a fresh machine goes from download to music playing in a Discord server in under 10 minutes following only the README, on Windows, Linux, and via Docker.
