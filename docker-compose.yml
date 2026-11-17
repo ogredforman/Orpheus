@@ -3,7 +3,8 @@
 # If the container keeps restarting, run `docker compose logs orpheus`; usually DISCORD_TOKEN is missing or wrong.
 services:
   orpheus:
-    build: .
+    image: ghcr.io/ogredforman/orpheus:latest
+    # To build from source instead, replace the image line with `build: .`
     env_file: orpheus.env
     volumes:
       - orpheus-data:/data

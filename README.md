@@ -36,12 +36,14 @@ Docker has no terminal for the wizard, so you create the bot yourself first
 (see [Setup](#setup), about five minutes).
 
 ```sh
-git clone https://github.com/ogredforman/Orpheus orpheus && cd orpheus
+mkdir orpheus && cd orpheus
+curl -fsSLO https://raw.githubusercontent.com/ogredforman/Orpheus/main/docker-compose.yml
 echo "DISCORD_TOKEN=<your token>" > orpheus.env
 docker compose up -d
 ```
 
-The first start builds the image, which takes a few minutes. Put only the settings you need in
+The first start downloads the image (`ghcr.io/ogredforman/orpheus`, for x86-64 and ARM64). To
+update later, run `docker compose pull && docker compose up -d`. Put only the settings you need in
 `orpheus.env`: an empty line like `ORPHEUS_DATA_DIR=` overrides the image's defaults.
 
 The image already contains yt-dlp, ffmpeg, and Deno. The database lives in the `orpheus-data`
@@ -220,6 +222,11 @@ To publish a release (needs the [GitHub CLI](https://cli.github.com), logged in)
 everything and run `scripts/release.ps1 v1.2.3` (or `scripts/release.sh v1.2.3`). It builds all six
 binaries, packs each with this README and the license, writes `SHA256SUMS`, and creates the
 GitHub release and its tag.
+
+To publish the Docker image, log in once with `docker login ghcr.io` (username: your GitHub name,
+password: a token with the `write:packages` scope), then run `scripts/docker-push.ps1 v1.2.3` (or
+`scripts/docker-push.sh v1.2.3`). It builds for x86-64 and ARM64 and pushes `:v1.2.3` and `:latest`.
+After the first push, make the package public in its GitHub settings so others can pull it.
 
 ## License
 

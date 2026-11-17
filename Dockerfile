@@ -1,14 +1,15 @@
 # Orpheus Docker image: the bot plus ffmpeg, yt-dlp, and Deno (SPEC §8 Setup, §9 Portability).
-# Build: docker compose build   Run: docker compose up -d   (token in orpheus.env)
+# Published to GHCR by scripts/docker-push.{sh,ps1}. Run: docker compose up -d (token in orpheus.env).
 
 # --- Build the pure-Go binary for the target platform. ---
 FROM --platform=$BUILDPLATFORM golang:1.26-bookworm AS build
 ARG TARGETOS TARGETARCH
+ARG VERSION=dev
 WORKDIR /src
 COPY go.mod go.sum ./
 RUN go mod download
 COPY . .
-RUN CGO_ENABLED=0 GOOS=$TARGETOS GOARCH=$TARGETARCH go build -trimpath -ldflags "-s -w" -o /out/orpheus ./cmd/orpheus
+RUN CGO_ENABLED=0 GOOS=$TARGETOS GOARCH=$TARGETARCH go build -trimpath -ldflags "-s -w -X main.version=$VERSION" -o /out/orpheus ./cmd/orpheus
 
 # --- Fetch yt-dlp and verify it against the published checksums (SPEC §9 Supply chain). ---
 FROM --platform=$BUILDPLATFORM debian:bookworm-slim AS ytdlp
@@ -30,6 +31,7 @@ FROM denoland/deno:bin-2.9.8 AS deno
 
 # --- Runtime. Deno and yt-dlp's standalone build need glibc, so not Alpine. ---
 FROM debian:bookworm-slim
+LABEL org.opencontainers.image.source=https://github.com/ogredforman/Orpheus
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates ffmpeg && rm -rf /var/lib/apt/lists/* \
     && useradd --system --uid 1000 --home-dir /data orpheus \
     && mkdir -p /data /opt/orpheus/tools && chown orpheus:orpheus /data /opt/orpheus/tools
