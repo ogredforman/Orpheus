@@ -19,7 +19,23 @@ saved to disk.
    `orpheus-windows-amd64.zip` or `orpheus-linux-arm64.tar.gz`, and unpack it into a folder of
    its own. `SHA256SUMS` on the same page lets you check the download.
    The latest release is [v0.1.0](https://github.com/ogredforman/Orpheus/releases/tag/v0.1.0).
-2. Run it from a terminal in that folder (on Windows you can double-click it).
+   On a server without a browser, download and unpack it from the terminal instead (use
+   `linux-arm64` on an ARM machine such as a Raspberry Pi):
+
+   ```sh
+   mkdir orpheus && cd orpheus
+   curl -fsSLO https://github.com/ogredforman/Orpheus/releases/latest/download/orpheus-linux-amd64.tar.gz
+   tar -xzf orpheus-linux-amd64.tar.gz
+   ```
+
+   On macOS, install ffmpeg first with [Homebrew](https://brew.sh): `brew install ffmpeg`.
+   Orpheus downloads its other helper tools itself, but there's no ffmpeg download it can use on
+   macOS.
+2. Run it from a terminal in that folder (`./orpheus`, or `orpheus.exe` on Windows, where you can
+   also double-click it). Orpheus isn't signed by Apple or Microsoft, so the first run may be blocked:
+   - **Windows** says "Windows protected your PC": click **More info**, then **Run anyway**.
+   - **macOS** says Apple "could not verify" orpheus: in the same terminal, run
+     `xattr -d com.apple.quarantine orpheus`, then `./orpheus` again.
 3. The setup wizard walks you through creating your bot on Discord's Developer Portal, checks
    your token, saves it to `orpheus.env`, and gives you a link to add the bot to your server.
 4. Orpheus then starts. The first time, it downloads its helper tools (yt-dlp, ffmpeg, and
@@ -121,6 +137,15 @@ Join a voice channel and type `/play` followed by a song. Suggestions appear as 
 Orpheus writes what it's doing to the terminal it runs in (with Docker:
 `docker compose logs orpheus`). For more detail, set `ORPHEUS_LOG_LEVEL=debug` in `orpheus.env`
 and restart. The log never shows your token.
+
+### Your computer won't run Orpheus
+
+Windows or macOS may block the program the first time because it isn't signed. See
+[Quick start](#quick-start-windows-linux-or-macos) step 2. On Linux, if the terminal says
+"permission denied", run `chmod +x orpheus` and try again.
+
+If Orpheus stops at startup saying ffmpeg isn't available on macOS, run `brew install ffmpeg` and
+start it again.
 
 ### Discord rejects the token
 

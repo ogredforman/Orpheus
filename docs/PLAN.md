@@ -199,7 +199,9 @@ real-server session, run from the exe before 2.21b), ordered fixes, then improve
 - [x] **4.2** Add Developer Portal screenshots to the README walkthrough, plus a troubleshooting section (token rejected, bot can't join or speak, YouTube errors).
 - [x] **4.3** Build and push the Docker image locally to GHCR (multi-arch amd64/arm64 via buildx), and update the compose example to use it. Stamp the image's binary with the release version (`-X main.version`, as `scripts/build.*` does since 4.1).
 - [x] **4.3a** Review follow-ups for 4.3: `scripts/docker-push.sh:9`, `scripts/docker-push.ps1:9` push `:latest` from any commit and any tag string; require an existing `v*` tag that HEAD matches (as `release.*` checks), or say in the README to run it after `release.*`; `scripts/docker-push.ps1:13` any `buildx inspect` failure (e.g. daemon not running) is treated as a missing builder.
-- [ ] **4.4** Run a fresh-machine test on Windows, a headless Linux box, and macOS following only the README, and fix every snag found.
+- [x] **4.4** Run a fresh-machine test on Windows, a headless Linux box, and macOS following only the README, and fix every snag found. (Split: 4.4 fixed the snags found by checking the README against the code: macOS ffmpeg via Homebrew, Gatekeeper, SmartScreen, headless download. The real runs are 4.4b.)
+- [ ] **4.4c** Review follow-ups for 4.4 (do before 4.4b): `README.md:38` quick start step 4 says Orpheus downloads ffmpeg, contradicting step 1's macOS Homebrew note; `README.md:22` the headless curl block needs `linux-arm64` swapped in on both lines, say so or use an `ARCH` variable; `README.md:34` note that the `xattr` step is only needed for browser downloads.
+- [ ] **4.4b** Owner runs the fresh-machine test (Windows, headless Linux, macOS, Docker), following only the README with a real Discord server. For each run: time from download to `/play` playing a song (target under 10 minutes), and note every place you got stuck or had to guess. A follow-up session fixes the snags reported.
 
 **Exit criteria:** a fresh machine goes from download to music playing in a Discord server in under 10 minutes following only the README, on Windows, Linux, and via Docker.
 
@@ -230,6 +232,7 @@ real-server session, run from the exe before 2.21b), ordered fixes, then improve
 
 Ideas and tangents captured mid-work (via `/devflow:park`). Not scheduled. Review them at the start of each stage.
 
+- **Unsigned binaries trigger SmartScreen and Gatekeeper** (from 4.4): the README tells users to click through (**Run anyway**, or `xattr -d com.apple.quarantine`). If that step loses users, sign the Windows exe and sign and notarize the macOS binaries in `scripts/release.*` (this needs paid certificates).
 - **Split `/queue` permissions into view and change** (from 3.11): one rule target covers show/move/swap/remove, so an admin can't let everyone view the queue while limiting who reorders it. Add a `queue-edit` target (or per-subcommand targets) in `internal/bot/perms.go` if asked for.
 - **Open the next stream near the current track's end** (from 3.2a): `prepare` opens it as soon as a track starts, and it idles until the switch. If `stream failed, retrying` shows up on the first packets of a queued track in real use, open it only in the last ~30 s of the current one (a Clock timer in the worker).
 - **Stop YouTube Music song search at the first match** (from 2.13b, raised in 3.21): `FindAudio` checks the top 5 "Songs" results (`songsLimit = 5`). InnerTube returns them in one request, but the yt-dlp fallback fully extracts each one (~2 s apiece, ~10 s for 5). If that slow path matters in real use, change `AudioSearch` (SPEC §10.3) to stream yt-dlp's per-result output and stop at the first match.
