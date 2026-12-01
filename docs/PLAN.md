@@ -4,7 +4,7 @@
 > *scope per stage*, and *exit criteria*. Each stage ends in a runnable, usable state. Don't pull
 > later-stage work forward.
 
-**Current stage: Stage 4 — Packaging**
+**Current stage: Stage 5 — Hardening**
 
 Task IDs are `<stage>.<task>` (e.g. `1.5`). A stage inserted between two others gets a dotted ID
 (Stage `1.5`, tasks `1.5.1`, ...), and a task inserted after another gets a letter (`1.5.13b`).
@@ -207,13 +207,74 @@ real-server session, run from the exe before 2.21b), ordered fixes, then improve
 
 ---
 
+## Stage 5 — Hardening (v0.2.0)
+
+**Goal:** fix what likely breaks for users of v0.1.0 today, and shorten the README.
+
+- [ ] **5.1** Fix the golden fixture drift (from Parked, found in 3.23): a full `-record` loses "it girl" and "trumpets" because Deezer spells "Jason Derülo" and Last.fm gives that spelling 14k listeners against Jason Derulo's millions, and loses the "apologize onerepublic" audio check because YouTube Music's results moved. Fold artist names (diacritics) for Last.fm lookups, re-record every golden fixture, and re-check the audio. Report first-pick accuracy before and after; the baseline is never lowered (SPEC §5 "Studio recording by default", §7.1, §12). Plan mode (search scoring).
+- [ ] **5.2** Keep yt-dlp current when it came from PATH (from Parked, 3.13 planning): `Installer.Ensure` prefers PATH and `UpdateLoop` updates only the copy in `ToolsDir`, so a winget/pip yt-dlp stays at whatever version the user installed, and YouTube breaks old yt-dlp often. Use a managed, checksum-verified copy in `ToolsDir` for yt-dlp even when PATH has one (ffmpeg and Deno still prefer PATH), and note it in SPEC §7.5 and §9 Supply chain.
+- [ ] **5.3** Never auto-play another artist's version when the studio track has no audio (from Parked, 3.22): `pick` can fall through to a plain-titled "Apologize" by Twinkle Twinkle Little Rock Star. Retry only the same song by the same artist, and show the choice menu when none of those has audio (SPEC §5 "Studio recording by default", §7.1, §7.3). Add a pipeline test, and a golden entry if a real query shows it. Plan mode (search scoring).
+- [ ] **5.4** Log why a Deezer request failed before `Searcher.Search` falls back to YouTube (from Parked, 1.4), using the `Log` field `Searcher` gained in 3.1h, and remove the `shortcut:` in `internal/search/pipeline.go`.
+- [ ] **5.5** Fix the `TestWorkerTimeouts` alone-case flake (from Parked, 2.16; ~1–3 in 100 runs). Reproduce it with `-count`, find the race between `arm`, `clock.Fake.Advance`, and the buffered `wake` channel, fix it in the test or the worker, and show 1,000 runs passing. Plan mode if the fix touches the worker (worker concurrency).
+- [ ] **5.6** Add optional CI (SPEC §8 [L] → [M]): a GitHub Actions workflow running `gofmt -l`, `go vet ./...`, and `go test ./...` with `CGO_ENABLED=0` on pull requests and pushes to `main`. It never gates a release; the release scripts stay local (SPEC §5 "Local builds, no cgo").
+- [ ] **5.7** Restore the terminal after Ctrl+C at the wizard's masked token prompt on Linux/macOS (from Parked, 2.19): catch SIGINT around `term.ReadPassword` and call `term.Restore` before exiting.
+- [ ] **5.8** Move the self-hosting guide out of the README into `docs/SELF-HOSTING.md` (Setup, Troubleshooting, Configuration, your own Last.fm key, building from source). The README keeps what Orpheus is, the two quick starts, how to use it, and the license, and links to the guide from each place it used to explain something. Fix every link to the moved sections (SPEC §8 README item, wizard text, docs) and update CODEMAP if it lists the README sections.
+
+**Exit criteria:** the golden set passes at or above its baseline on freshly recorded fixtures; CI is green on `main`; the owner has run the build in their server; v0.2.0 is released.
+
+---
+
+## Stage 6 — Queue controls (v0.3.0)
+
+**Goal:** the queue commands people expect from a music bot. Each task moves its command to [M] in SPEC §8.
+
+- [ ] **6.1** Add `/queue clear`: empties the queue (not the playing track), throws away the prepared next stream (3.2), and replies with how many tracks were removed (SPEC §7.4, §8, §11).
+- [ ] **6.2** Add `/shuffle`: shuffles the queue once (not a mode), throws away the prepared next stream, and replies green. Randomness is injected so tests are deterministic.
+- [ ] **6.3** Add `/loop <off|track|queue>`. Decide in plan mode where the mode lives (`GuildPlayer`, per session, reset on leave), what `/skip` does under track loop, what history records for each repeat, how the prepared next stream follows the mode, and how the now-playing message shows it. Plan mode (domain types, worker concurrency).
+- [ ] **6.4** Split `/queue` permissions into view and change (from Parked, 3.11): one rule target covers show/move/swap/remove/clear today, so an admin can't let everyone view the queue while limiting who changes it. Add a change target, decide which group `/shuffle` and `/loop` join, decide what existing `queue` rules mean afterwards, and update ADR 0002 and `/settings permissions` choices. Plan mode (domain types).
+
+**Exit criteria:** the owner has used clear, shuffle, and each loop mode in their server; v0.3.0 is released.
+
+---
+
+## Stage 7 — Now playing (v0.4.0)
+
+**Goal:** the now-playing message shows where the song is and why it stopped.
+
+- [ ] **7.1** Show live progress in the now-playing message (from Parked, 2.16): edit it on a Clock timer while playing (stop on pause, leave, or track end), at an interval that stays well inside Discord's edit rate limits, alongside the re-post at the bottom (3.9). Remove the `shortcut:` in `internal/bot/nowplaying.go` (SPEC §8 now-playing message, §11).
+- [ ] **7.2** Show "Stopped" even when `/play` follows a stop quickly (from Parked, 2.16): `nowPlaying.flush` shows only the latest event, so a superseded `EventLeft` reuses the old message for the new song. Leave the stopped message as it is and post the new song as a new message. Test with the fakes.
+
+**Exit criteria:** the owner has watched progress update through a full song and seen "Stopped" after a stop and quick replay; v0.4.0 is released.
+
+---
+
+## Stage 8 — Links and playlists (v0.5.0)
+
+**Goal:** play what people paste: Spotify tracks and whole playlists.
+
+- [ ] **8.1** Get a direct stream URL for picked and pasted YouTube videos (from Parked, 3.1c): catalog-miss picks and video URLs have no `AudioRef.Stream`, so they play through yt-dlp (~4 s to first audio). Call `StreamURL` for them through `search`, falling back to yt-dlp as today. Playlists in 8.3 are all videos, so this comes first (SPEC §7.4, §9 Latency).
+- [ ] **8.2** Resolve Spotify track links (SPEC §8 [L] → [M]) to a title and artist without a Spotify account (e.g. the public oEmbed or embed page), then run them through the normal search pipeline so the canonical recording plays. A new external service, so it gets an interface in SPEC §10.3, a fake, and `-record` fixtures. If Spotify can't be read, reply in plain language and suggest typing the song. Decide in the plan whether albums and playlists work the same way without an account; if not, park them. Plan mode (SPEC §10.3 interfaces).
+- [ ] **8.3** Play YouTube and SoundCloud playlist URLs (SPEC §8 [L] → [M]): queue the entries in order up to a fixed cap, with one summary reply ("Queued 37 tracks from <playlist>"). Decide in the plan whether a watch URL with `list=` plays the video or the playlist, whether entries resolve up front or when they come up, and how `AudioSearch` (SPEC §10.3) returns a playlist. Plan mode (SPEC §10.3 interfaces, worker concurrency).
+
+**Exit criteria:** the owner has played a Spotify link and a YouTube playlist in their server; v0.5.0 is released.
+
+---
+
+## Stage 9 — Prefix commands (v1.0.0)
+
+**Goal:** optional text commands, then the 1.0 release.
+
+- [ ] **9.1** Design prefix commands (SPEC §8 [L] → [M], §5 "Prefix commands later"): default off, a configurable prefix, and the Message Content intent requested only when they're on. Write an ADR covering how the prefix is set (env var, per-guild `/settings`, or both), argument syntax, which commands map, and how ephemeral replies, autocomplete, menus, permissions (ADR 0002), and the voice-channel check (3.18) carry over to a text message. Plan mode (domain types if settings change).
+- [ ] **9.2** Implement prefix-command parsing and dispatch to the same command logic the slash commands use, with a table test that every mapped command reaches the same handler path and the same permission and voice checks.
+- [ ] **9.3** Handle the intent not being enabled in the Developer Portal: Discord closes the gateway with 4014 (disallowed intents). Log one plain line saying how to turn it on, reconnect without the intent so slash commands keep working, and make sure the storm guard (3.20) doesn't count it as a storm. Check the wizard step (SPEC §7.6 step 2) and the self-hosting guide explain it.
+- [ ] **9.4** 1.0 readiness: re-read the README and self-hosting guide against the code, check every [M] in SPEC §8 is shipped, re-record the golden set and confirm it is at or above its baseline, review Parked for anything that must land first, and release v1.0.0.
+
+**Exit criteria:** prefix commands work with the intent on and degrade cleanly with it off; v1.0.0 is released.
+
+---
+
 ## Later / future (not planned yet)
 
-- Optional prefix commands (default off, configurable prefix) mapped to the same command logic (SPEC §8 [L]).
-- Spotify track links resolved via title and artist (SPEC §8 [L]).
-- YouTube/SoundCloud playlist URLs (SPEC §8 [L]).
-- `/queue clear`, `/shuffle`, `/loop` (SPEC §8 [L]). (`/queue remove` is 3.10.)
-- Optional CI running tests on PRs, never required for releases (SPEC §8 [L]).
 - Sharding for public-scale hosting (SPEC §4).
 
 ---
@@ -221,6 +282,7 @@ real-server session, run from the exe before 2.21b), ordered fixes, then improve
 ## Working agreements
 
 - **One stage at a time.** Finish the exit criteria before starting the next stage.
+- **One stage, one release.** Finishing a stage releases the version in its heading (`scripts/release-both.*`). Fixes between stages go out as patch releases (v0.2.1, ...).
 - **One task per session, one task per commit.**
 - **Keep docs true.** If implementation changes a decision, update SPEC.md/PLAN.md or add an ADR in the same change.
 - **Definition of done:** code, tests, docs updated if needed, reviewer run, task ticked.
@@ -228,30 +290,20 @@ real-server session, run from the exe before 2.21b), ordered fixes, then improve
 ---
 
 ## Parked
-- Golden fixture drift (found in 3.23, 2026-11-12): a full `-record` now loses "it girl" and "trumpets" (Deezer spells "Jason Derülo", and Last.fm gives that name 14k listeners vs Jason Derulo's) and the "apologize onerepublic" audio check (YouTube Music results moved). 3.23 kept the older fixtures. Real use likely misses these today; fix artist-name folding for Last.fm lookups and re-check audio, then re-record.
 
 Ideas and tangents captured mid-work (via `/devflow:park`). Not scheduled. Review them at the start of each stage.
 
 - **Unsigned binaries trigger SmartScreen and Gatekeeper** (from 4.4): the README tells users to click through (**Run anyway**, or `xattr -d com.apple.quarantine`). If that step loses users, sign the Windows exe and sign and notarize the macOS binaries in `scripts/release.*` (this needs paid certificates).
-- **Split `/queue` permissions into view and change** (from 3.11): one rule target covers show/move/swap/remove, so an admin can't let everyone view the queue while limiting who reorders it. Add a `queue-edit` target (or per-subcommand targets) in `internal/bot/perms.go` if asked for.
 - **Open the next stream near the current track's end** (from 3.2a): `prepare` opens it as soon as a track starts, and it idles until the switch. If `stream failed, retrying` shows up on the first packets of a queued track in real use, open it only in the last ~30 s of the current one (a Clock timer in the worker).
 - **Stop YouTube Music song search at the first match** (from 2.13b, raised in 3.21): `FindAudio` checks the top 5 "Songs" results (`songsLimit = 5`). InnerTube returns them in one request, but the yt-dlp fallback fully extracts each one (~2 s apiece, ~10 s for 5). If that slow path matters in real use, change `AudioSearch` (SPEC §10.3) to stream yt-dlp's per-result output and stop at the first match.
-- **Deezer errors are dropped silently** (from 1.4): `Searcher.Search` falls back to YouTube without logging why (`shortcut:` in `internal/search/pipeline.go`). Search is wired into the bot since 2.13; give `Searcher` a logger and log the cause.
 - **The URL local-network guard can be bypassed** (from 2.13): `checkPublic` in `internal/search/lan.go` (`shortcut:`) checks the host's addresses once, but yt-dlp re-resolves DNS and follows redirects, so DNS rebinding or a redirect to a LAN address gets through. Accepted for a self-hosted bot; if Orpheus ever serves untrusted guilds, route yt-dlp through a filtering proxy.
 - **Live albums with plain track titles** (from 3.22): Deezer has no live flag, so a plain "Song" on an album named "Live at Wembley" or "MTV Unplugged" scores as studio. Counting variant words in the album title toward the variant penalty would catch it; it changes every search's scoring, so check golden accuracy first.
-- **Audio retry can play a different artist's version** (from 3.22): `pick` skips variant-penalised and unidentified same-song versions, but a later candidate by another artist with a plain title (a tribute "Apologize" by Twinkle Twinkle Little Rock Star) can still play when the studio track has no audio. Consider retrying only the same song by the same artist (`songKey`).
 - **Search cache drops everything when full** (from 2.6 review): `ttlCache.put` in `internal/search/cache.go` clears all entries at `cacheMax` when none have expired (no LRU). Upgrade to LRU if a busy bot hits Deezer rate limits.
 - **Some originals are missing from Deezer entirely** (from 2.7): Adele's "Someone Like You" is in neither Deezer's search nor her top 100, so "somone like you adele" shows choices. If more such misses show up in real use, also search the likely artist's albums, or use Last.fm `track.search` matches as candidates.
 - **Daft Punk's "Alive 2007" isn't seen as live** (from 2.7): the album pun has no "live" word. Leave it unless real use shows more album-name variants.
 - **Two "Not this one?" swaps at once: the later one wins silently** (from 2.15): `plays.swap` reads the entry, finds audio (seconds), then calls `Worker.Replace`, so a swap made in between is overwritten. Rare at self-hosted load. If it shows up, have `Replace` take the track the caller saw and return `ErrStale` when it changed.
 - **The play reply may keep showing the old song after a swap** (from 2.15): `onSwap` edits the reply with `rest.UpdateMessage`, which needs the bot to see the channel (slash commands work without that); a failure is only logged. Since 2.16 the now-playing message (same permission) shows the swapped song via `EventStarted`, so only the play reply can lag. Leave it unless users report it.
-- **No live progress in the now-playing message** (from 2.16): `npMessage` in `internal/bot/nowplaying.go` (`shortcut:`) shows the length, and the position only while paused, because the message is edited only on player events. If users want a progress bar, edit it on a Clock timer (mind Discord rate limits).
-- **A stop followed quickly by /play never shows "Stopped"** (from 2.16): `nowPlaying.flush` shows only the latest event, so an `EventLeft` superseded before it's shown reuses the old message for the new song. Fine for one message per guild; revisit if left reasons go missing in practice.
-- **`TestWorkerTimeouts` alone cases flake about 1–3 in 100 runs** (seen in 2.16, also before its changes): the `EventLeft` never arrives after advancing past the alone deadline. Likely a wake/timer ordering race between `arm`, `clock.Fake.Advance`, and the buffered `wake` channel. Investigate before it bites CI.
-- **Ctrl+C at the wizard's token prompt may leave the terminal not echoing on Linux/macOS** (from 2.19): `term.ReadPassword` turns echo off, and default SIGINT handling exits without restoring it (`stty sane` fixes it). If users hit it, catch SIGINT around the masked read and restore with `term.Restore`.
 - **yt-dlp single-file builds start slowly** (from 3.1 planning): the PyInstaller one-file exe takes ~1.3 s just to start on Windows. If yt-dlp stays on the hot path after 3.1b, try the folder (zip) builds from `setup.Installer`'s `assetFor`, still checksum-verified.
-- **Picked YouTube videos still pay yt-dlp extraction** (from 3.1c): catalog-miss choices (videos picked from the menu) have no `AudioRef.Stream`, so they play through yt-dlp (~4 s to first audio). Call `StreamURL` for a picked video in `plays.pick`'s path through `search` when it matters.
 - **Autocomplete makes up to ~7 Deezer calls per keystroke** (from 3.6): ranked `Suggest` runs the artist top-track expansion (up to 3 artists, 2 calls each) on every autocomplete request; Deezer allows ~50 requests per 5 s per IP. Caches soften it. Measure on real use; if bursts hit the limit, skip the expansion for short prefixes or debounce per user.
-- **yt-dlp from PATH is never updated** (from 3.13 planning): `Installer.Ensure` prefers PATH, and `UpdateLoop` only updates the copy in `ToolsDir`, so a winget/pip yt-dlp stays at whatever version the user installed (the owner's was 2026.10.26). YouTube breaks old yt-dlp often. Prefer a managed copy in `ToolsDir`, or update the PATH one when it's ours to update.
 - **Very old ffmpeg on PATH is used as-is** (from 3.12 planning): the owner's PATH ffmpeg is 4.0.2 (2018, Chocolatey). After 3.12 ffmpeg no longer touches the network, so it matters less. If it causes trouble, check the version at startup and use the downloaded BtbN build when PATH's is too old.
 - **The first frames after joining may be unplayable under DAVE** (from 3.12 planning): until dave-go's first epoch is ready, `Encrypt` sends frames unencrypted (passthrough), which E2EE clients may drop, so the start of a track right after a join could be lost. dave-go exposes `ShouldHoldFrames`/`WaitReady` via `session.WithSessionHook`. Check with debug logs (`dave_session` lines vs "play timing") in 3.14's real-use run before changing anything.
