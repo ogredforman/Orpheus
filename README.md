@@ -225,6 +225,7 @@ GitHub release and its tag.
 To publish the Docker image, log in once with `docker login ghcr.io` (username: your GitHub name,
 password: a token with the `write:packages` scope), then run `scripts/docker-push.ps1 v1.2.3` (or
 `scripts/docker-push.sh v1.2.3`). It builds for x86-64 and ARM64 and pushes `:v1.2.3` and `:latest`.
+Run it after the GitHub release: it only pushes a tag that release created, checked out at that tag.
 After the first push, make the package public in its GitHub settings so others can pull it.
 
 `scripts/release-both.ps1 v1.2.3` (or `scripts/release-both.sh v1.2.3`) runs both: the GitHub
