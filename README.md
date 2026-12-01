@@ -15,12 +15,16 @@ saved to disk.
 
 ## Quick start: Windows, Linux, or macOS
 
+Orpheus has only been tested on Ubuntu. The Windows, macOS, and Docker builds should work too,
+but nobody has tried them yet. If something doesn't work on your system, please
+[open an issue](https://github.com/ogredforman/Orpheus/issues) and say what you ran and what happened.
+
 1. Download the archive for your system from the [releases page](https://github.com/ogredforman/Orpheus/releases), for example
    `orpheus-windows-amd64.zip` or `orpheus-linux-arm64.tar.gz`, and unpack it into a folder of
    its own. `SHA256SUMS` on the same page lets you check the download.
    The latest release is [v0.1.0](https://github.com/ogredforman/Orpheus/releases/tag/v0.1.0).
-   On a server without a browser, download and unpack it from the terminal instead (use
-   `linux-arm64` on an ARM machine such as a Raspberry Pi):
+   On a server without a browser, download and unpack it from the terminal instead (on an ARM machine such as a
+   Raspberry Pi, change `amd64` to `arm64` in both lines):
 
    ```sh
    mkdir orpheus && cd orpheus
@@ -35,11 +39,12 @@ saved to disk.
    also double-click it). Orpheus isn't signed by Apple or Microsoft, so the first run may be blocked:
    - **Windows** says "Windows protected your PC": click **More info**, then **Run anyway**.
    - **macOS** says Apple "could not verify" orpheus: in the same terminal, run
-     `xattr -d com.apple.quarantine orpheus`, then `./orpheus` again.
+     `xattr -d com.apple.quarantine orpheus`, then `./orpheus` again. (This only happens if
+     you downloaded it with a browser.)
 3. The setup wizard walks you through creating your bot on Discord's Developer Portal, checks
    your token, saves it to `orpheus.env`, and gives you a link to add the bot to your server.
-4. Orpheus then starts. The first time, it downloads its helper tools (yt-dlp, ffmpeg, and
-   Deno) and checks them against their published checksums. If they're already installed on
+4. Orpheus then starts. The first time, it downloads its helper tools (yt-dlp and Deno, plus
+   ffmpeg except on macOS) and checks them against their published checksums. If they're already installed on
    your system, it uses those instead.
 
 Next time you just run the program again; it reads the token from `orpheus.env`.

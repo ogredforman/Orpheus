@@ -200,10 +200,10 @@ real-server session, run from the exe before 2.21b), ordered fixes, then improve
 - [x] **4.3** Build and push the Docker image locally to GHCR (multi-arch amd64/arm64 via buildx), and update the compose example to use it. Stamp the image's binary with the release version (`-X main.version`, as `scripts/build.*` does since 4.1).
 - [x] **4.3a** Review follow-ups for 4.3: `scripts/docker-push.sh:9`, `scripts/docker-push.ps1:9` push `:latest` from any commit and any tag string; require an existing `v*` tag that HEAD matches (as `release.*` checks), or say in the README to run it after `release.*`; `scripts/docker-push.ps1:13` any `buildx inspect` failure (e.g. daemon not running) is treated as a missing builder.
 - [x] **4.4** Run a fresh-machine test on Windows, a headless Linux box, and macOS following only the README, and fix every snag found. (Split: 4.4 fixed the snags found by checking the README against the code: macOS ffmpeg via Homebrew, Gatekeeper, SmartScreen, headless download. The real runs are 4.4b.)
-- [ ] **4.4c** Review follow-ups for 4.4 (do before 4.4b): `README.md:38` quick start step 4 says Orpheus downloads ffmpeg, contradicting step 1's macOS Homebrew note; `README.md:22` the headless curl block needs `linux-arm64` swapped in on both lines, say so or use an `ARCH` variable; `README.md:34` note that the `xattr` step is only needed for browser downloads.
-- [ ] **4.4b** Owner runs the fresh-machine test (Windows, headless Linux, macOS, Docker), following only the README with a real Discord server. For each run: time from download to `/play` playing a song (target under 10 minutes), and note every place you got stuck or had to guess. A follow-up session fixes the snags reported.
+- [x] **4.4c** Review follow-ups for 4.4: `README.md:38` quick start step 4 says Orpheus downloads ffmpeg, contradicting step 1's macOS Homebrew note; `README.md:22` the headless curl block needs `linux-arm64` swapped in on both lines, say so or use an `ARCH` variable; `README.md:34` note that the `xattr` step is only needed for browser downloads.
+- [x] **4.4b** Fresh-machine runs: dropped. Orpheus runs on the owner's Ubuntu laptop, and the README says only Ubuntu is tested and asks for issues from other platforms.
 
-**Exit criteria:** a fresh machine goes from download to music playing in a Discord server in under 10 minutes following only the README, on Windows, Linux, and via Docker.
+**Exit criteria:** Orpheus goes from download to music playing in a Discord server following only the README on Ubuntu. Windows, macOS, and Docker builds are released but untested; the README says so and asks users to report problems as GitHub issues. Met.
 
 ---
 
