@@ -15,11 +15,10 @@ saved to disk.
 
 ## Quick start: Windows, Linux, or macOS
 
-1. Download the archive for your system from the releases page, for example
+1. Download the archive for your system from the [releases page](https://github.com/ogredforman/Orpheus/releases), for example
    `orpheus-windows-amd64.zip` or `orpheus-linux-arm64.tar.gz`, and unpack it into a folder of
    its own. `SHA256SUMS` on the same page lets you check the download.
-   (There's no published release yet. Until there is, build the programs yourself with
-   `scripts/build.sh` or, on Windows, `scripts/build.ps1`; see [Building](#building-from-source).)
+   The latest release is [v0.1.0](https://github.com/ogredforman/Orpheus/releases/tag/v0.1.0).
 2. Run it from a terminal in that folder (on Windows you can double-click it).
 3. The setup wizard walks you through creating your bot on Discord's Developer Portal, checks
    your token, saves it to `orpheus.env`, and gives you a link to add the bot to your server.
