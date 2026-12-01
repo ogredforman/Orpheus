@@ -228,6 +228,9 @@ password: a token with the `write:packages` scope), then run `scripts/docker-pus
 `scripts/docker-push.sh v1.2.3`). It builds for x86-64 and ARM64 and pushes `:v1.2.3` and `:latest`.
 After the first push, make the package public in its GitHub settings so others can pull it.
 
+`scripts/release-both.ps1 v1.2.3` (or `scripts/release-both.sh v1.2.3`) runs both: the GitHub
+release first, then the Docker image.
+
 ## License
 
 AGPL-3.0. See [LICENSE](LICENSE).
