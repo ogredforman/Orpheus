@@ -22,7 +22,7 @@ but nobody has tried them yet. If something doesn't work on your system, please
 1. Download the archive for your system from the [releases page](https://github.com/ogredforman/Orpheus/releases), for example
    `orpheus-windows-amd64.zip` or `orpheus-linux-arm64.tar.gz`, and unpack it into a folder of
    its own. `SHA256SUMS` on the same page lets you check the download.
-   The latest release is [v0.1.0](https://github.com/ogredforman/Orpheus/releases/tag/v0.1.0).
+   The latest release is [v0.2.0](https://github.com/ogredforman/Orpheus/releases/tag/v0.2.0).
    On a server without a browser, download and unpack it from the terminal instead (on an ARM machine such as a
    Raspberry Pi, change `amd64` to `arm64` in both lines):
 

@@ -4,7 +4,7 @@
 > *scope per stage*, and *exit criteria*. Each stage ends in a runnable, usable state. Don't pull
 > later-stage work forward.
 
-**Current stage: Stage 5 — Hardening**
+**Current stage: Stage 6 — Queue controls**
 
 Task IDs are `<stage>.<task>` (e.g. `1.5`). A stage inserted between two others gets a dotted ID
 (Stage `1.5`, tasks `1.5.1`, ...), and a task inserted after another gets a letter (`1.5.13b`).
@@ -222,7 +222,7 @@ real-server session, run from the exe before 2.21b), ordered fixes, then improve
 - [x] **5.7** Restore the terminal after Ctrl+C at the wizard's masked token prompt on Linux/macOS (from Parked, 2.19): catch SIGINT around `term.ReadPassword` and call `term.Restore` before exiting.
 - [x] **5.8** Move the self-hosting guide out of the README into `docs/SELF-HOSTING.md` (Setup, Troubleshooting, Configuration, your own Last.fm key, building from source). The README keeps what Orpheus is, the two quick starts, how to use it, and the license, and links to the guide from each place it used to explain something. Fix every link to the moved sections (SPEC §8 README item, wizard text, docs) and update CODEMAP if it lists the README sections.
 
-**Exit criteria:** the golden set passes at or above its baseline on freshly recorded fixtures; CI is green on `main`; the owner has run the build in their server; v0.2.0 is released.
+**Exit criteria:** the golden set passes at or above its baseline on freshly recorded fixtures; CI is green on `main`; the owner has run the build in their server; v0.2.0 is released. Met.
 
 ---
 
