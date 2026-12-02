@@ -5,6 +5,7 @@ import (
 	"context"
 	"fmt"
 	"log/slog"
+	"math/rand/v2"
 	"net/url"
 	"strconv"
 	"strings"
@@ -81,7 +82,7 @@ func Run(ctx context.Context, token string, d Deps) error {
 		},
 		del: func(ch, id snowflake.ID) error { return client.Rest.DeleteMessage(ch, id) }}
 	ws := &workers{ctx: workerCtx, deps: player.Deps{Streamer: d.Streamer, Voice: v, Store: d.Store, Clock: d.Clock, Log: d.Log, OnEvent: np.onEvent}}
-	p := &plays{search: d.Searcher, workers: ws, np: np, clock: d.Clock, log: d.Log, rules: d.Rules,
+	p := &plays{search: d.Searcher, workers: ws, np: np, clock: d.Clock, log: d.Log, rules: d.Rules, randShuffle: rand.Shuffle,
 		edit: func(token string, m discord.MessageUpdate) error {
 			_, err := client.Rest.UpdateInteractionResponse(client.ApplicationID, token, m)
 			return err
@@ -112,7 +113,7 @@ func Run(ctx context.Context, token string, d Deps) error {
 			switch {
 			case name == "play":
 				p.onPlay(e)
-			case name == "queue":
+			case name == "queue", name == "shuffle":
 				p.onQueue(e)
 			case name == "history":
 				p.onHistory(e)

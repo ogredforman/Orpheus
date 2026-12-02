@@ -76,6 +76,8 @@ type plays struct {
 	log     *slog.Logger
 	edit    func(token string, m discord.MessageUpdate) error // edits an interaction's reply
 	rules   RuleStore                                         // nil allows every command
+	// randShuffle orders /shuffle (rand.Shuffle; tests inject a fixed order).
+	randShuffle func(n int, swap func(i, j int))
 
 	mu      sync.Mutex
 	next    uint64

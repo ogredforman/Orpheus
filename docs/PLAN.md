@@ -231,7 +231,7 @@ real-server session, run from the exe before 2.21b), ordered fixes, then improve
 **Goal:** the queue commands people expect from a music bot. Each task moves its command to [M] in SPEC §8.
 
 - [x] **6.1** Add `/queue clear`: empties the queue (not the playing track), throws away the prepared next stream (3.2), and replies with how many tracks were removed (SPEC §7.4, §8, §11).
-- [ ] **6.2** Add `/shuffle`: shuffles the queue once (not a mode), throws away the prepared next stream, and replies green. Randomness is injected so tests are deterministic.
+- [x] **6.2** Add `/shuffle`: shuffles the queue once (not a mode), throws away the prepared next stream, and replies green. Randomness is injected so tests are deterministic.
 - [ ] **6.3** Add `/loop <off|track|queue>`. Decide in plan mode where the mode lives (`GuildPlayer`, per session, reset on leave), what `/skip` does under track loop, what history records for each repeat, how the prepared next stream follows the mode, and how the now-playing message shows it. Plan mode (domain types, worker concurrency).
 - [ ] **6.4** Split `/queue` permissions into view and change (from Parked, 3.11): one rule target covers show/move/swap/remove/clear today, so an admin can't let everyone view the queue while limiting who changes it. Add a change target, decide which group `/shuffle` and `/loop` join, decide what existing `queue` rules mean afterwards, and update ADR 0002 and `/settings permissions` choices. Plan mode (domain types).
 

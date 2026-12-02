@@ -20,7 +20,7 @@ reply, and must never lock out the people who manage the bot.
 
 ## Decision
 
-Option 2. A rule names a command (`play`, `pause`, `resume`, `skip`, `stop`, `queue`, `history`) or a
+Option 2. A rule names a command (`play`, `pause`, `resume`, `skip`, `stop`, `queue`, `shuffle`, `history`) or a
 group (`controls` = pause/resume/skip/stop, `all`), and is one of: allow a role, deny a role, deny a
 user. For a member using a command:
 

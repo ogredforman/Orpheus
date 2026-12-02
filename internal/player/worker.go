@@ -185,6 +185,18 @@ func (w *Worker) Clear(ctx context.Context) (int, error) {
 	return n, err
 }
 
+// Shuffle reorders the queue (not the playing entry) with shuffle, which has rand.Shuffle's shape,
+// and returns the queue's length.
+func (w *Worker) Shuffle(ctx context.Context, shuffle func(n int, swap func(i, j int))) (int, error) {
+	var n int
+	err := w.do(ctx, func(_ context.Context, g *guildPlayer) error {
+		n = len(g.queue)
+		shuffle(n, func(i, j int) { g.queue[i], g.queue[j] = g.queue[j], g.queue[i] })
+		return nil
+	})
+	return n, err
+}
+
 // Pause stops sending nowPlaying's audio where it is; ErrNotPlaying if nothing is playing.
 // The stream waits; if its source times out meanwhile, the usual retry resumes it.
 func (w *Worker) Pause(ctx context.Context) error {

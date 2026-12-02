@@ -66,6 +66,7 @@ var commands = []discord.ApplicationCommandCreate{
 			discord.ApplicationCommandOptionSubCommand{Name: "clear", Description: "Empty the queue (the current song keeps playing)"},
 		},
 	},
+	discord.SlashCommandCreate{Name: "shuffle", Description: "Shuffle the songs waiting in the queue", Contexts: guildOnly},
 	discord.SlashCommandCreate{Name: "history", Description: "Show recently played songs", Contexts: guildOnly},
 	discord.SlashCommandCreate{
 		Name: "settings", Description: "Change how Orpheus behaves in this server", Contexts: guildOnly,

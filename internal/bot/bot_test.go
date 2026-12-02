@@ -90,7 +90,7 @@ func TestCommandNames(t *testing.T) {
 	for _, c := range commands {
 		names = append(names, c.CommandName())
 	}
-	want := []string{"play", "pause", "resume", "skip", "stop", "queue", "history", "settings"}
+	want := []string{"play", "pause", "resume", "skip", "stop", "queue", "shuffle", "history", "settings"}
 	if !slices.Equal(names, want) {
 		t.Fatalf("commands = %v, want %v", names, want)
 	}

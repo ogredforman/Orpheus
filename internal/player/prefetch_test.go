@@ -70,7 +70,8 @@ func TestWorkerDropsStalePrepared(t *testing.T) {
 			return h.w.Replace(ctx, q[0].ID, track("x"))
 		}, "https://yt/x"},
 		{"replace a later entry", func() error { return h.w.Replace(ctx, idC, track("z")) }, ""},
-		{"remove", func() error { _, err := h.w.Remove(ctx, 1); return err }, "https://yt/z"},
+		{"shuffle", func() error { _, err := h.w.Shuffle(ctx, reverse); return err }, "https://yt/z"},
+		{"remove", func() error { _, err := h.w.Remove(ctx, 1); return err }, "https://yt/x"},
 	}
 	opens := 2
 	for _, st := range steps {
@@ -99,5 +100,12 @@ func TestWorkerDropsStalePrepared(t *testing.T) {
 	eventually(t, "every source closed", func() bool { return s.closeCount() == s.openCount() })
 	if n := s.openCount(); n != opens {
 		t.Errorf("opens = %d, want %d", n, opens)
+	}
+}
+
+// reverse is a deterministic Shuffle order: it reverses the queue.
+func reverse(n int, swap func(i, j int)) {
+	for i := range n / 2 {
+		swap(i, n-1-i)
 	}
 }

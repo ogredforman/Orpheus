@@ -167,12 +167,13 @@ Guild 1─* PermissionRule
 - [M] `/queue show` shows now playing plus the queue (Discord allows no bare `/queue` next to subcommands), 10 per page, with previous/next buttons.
 - [M] `/queue move <from> <to>`, `/queue swap <a> <b>`, and `/queue remove <position>`, 1-based positions, validated with clear errors. The playing track isn't in the queue (use `/skip`).
 - [M] `/queue clear` empties the queue (the playing track keeps playing) and says how many songs it removed.
+- [M] `/shuffle` shuffles the queue once (the playing track keeps playing; it isn't a mode).
 - [M] `/history` shows the last 500 plays per guild, 10 per page, with a select menu to re-queue an entry.
 - [M] A now-playing message with Pause/Resume, Skip, and Stop buttons, updated on track change and kept at the bottom of its channel.
 - [M] Users not in the bot's voice channel get an ephemeral error for playback-changing commands.
 - [M] Command permissions (ADR 0002): `/settings` only for Administrator or Manage Server; admins can limit a command or group to chosen roles, or take it from chosen roles or users, with `/settings permissions`. Buttons and menus follow the command they act as.
 - [L] Optional prefix commands (default off, configurable prefix) mapping to the same command logic.
-- [L] `/shuffle`, `/loop`.
+- [L] `/loop`.
 
 **Setup and distribution**
 - [M] Config from env vars and `orpheus.env` (7.5 step 1).

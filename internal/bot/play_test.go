@@ -110,7 +110,7 @@ func newPlays(t *testing.T, dir string) *harness {
 		search: &search.Searcher{
 			Catalog: &deezer.Fake{Dir: dir}, Popularity: &lastfm.Fake{Dir: dir}, Audio: &audio.FakeSearch{Dir: dir}, Clock: h.clock,
 		},
-		workers: ws, clock: h.clock, log: log,
+		workers: ws, clock: h.clock, log: log, randShuffle: reverse,
 		edit: func(token string, m discord.MessageUpdate) error {
 			h.mu.Lock()
 			defer h.mu.Unlock()

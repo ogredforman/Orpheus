@@ -140,3 +140,35 @@ func TestClear(t *testing.T) {
 		t.Errorf("after clear: playing %v, %d waiting, err %v; want playing, 0 waiting", now != nil, len(q), err)
 	}
 }
+
+// reverse is a deterministic /shuffle order: it reverses the queue.
+func reverse(n int, swap func(i, j int)) {
+	for i := range n / 2 {
+		swap(i, n-1-i)
+	}
+}
+
+func TestShuffle(t *testing.T) {
+	h := newPlays(t, sharedFixtures)
+	ctx := context.Background()
+	if res := h.p.shuffle(ctx, guild); !res.ephemeral || !strings.Contains(body(res.msg), "queue is empty") {
+		t.Errorf("empty queue: %q", body(res.msg))
+	}
+	h.p.play(ctx, req(alice), hbfs) // playing
+	h.p.play(ctx, req(alice), hbfs)
+	if res := h.p.shuffle(ctx, guild); !res.ephemeral || !strings.Contains(body(res.msg), "only one song") {
+		t.Errorf("one song: %q", body(res.msg))
+	}
+	for range 2 {
+		h.p.play(ctx, req(alice), hbfs)
+	}
+	w := h.p.workers.get(guild)
+	_, before, _ := w.Queue(ctx)
+	if res := h.p.shuffle(ctx, guild); res.ephemeral || !strings.Contains(body(res.msg), "Shuffled 3 songs") {
+		t.Errorf("shuffle: %q (ephemeral %v)", body(res.msg), res.ephemeral)
+	}
+	_, after, err := w.Queue(ctx)
+	if err != nil || len(after) != 3 || after[0].ID != before[2].ID || after[2].ID != before[0].ID {
+		t.Errorf("after shuffle: %v, err %v; want %v reversed", after, err, before)
+	}
+}

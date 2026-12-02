@@ -42,7 +42,7 @@ func commandVoice(name, sub string) voiceNeed {
 	switch {
 	case name == "play":
 		return voiceJoin
-	case controls[name].do != nil, name == "queue" && sub != "show":
+	case controls[name].do != nil, name == "queue" && sub != "show", name == "shuffle":
 		return voiceSame
 	}
 	return voiceNone

@@ -156,6 +156,21 @@ func (p *plays) clear(ctx context.Context, guild snowflake.ID) reply {
 	return reply{msg: textMsg(colorSuccess, fmt.Sprintf("Cleared %d songs from the queue.", n))}
 }
 
+// shuffle runs /shuffle on guild's queue once.
+func (p *plays) shuffle(ctx context.Context, guild snowflake.ID) reply {
+	n, err := p.workers.get(guild).Shuffle(ctx, p.randShuffle)
+	switch {
+	case err != nil:
+		p.log.Warn("Changing the queue failed.", "guild", guild, "command", "shuffle", "error", err)
+		return note("Something went wrong. Try again in a moment.")
+	case n == 0:
+		return note("The queue is empty, so there's nothing to shuffle.")
+	case n == 1:
+		return note("There's only one song in the queue, so there's nothing to shuffle.")
+	}
+	return reply{msg: textMsg(colorSuccess, fmt.Sprintf("Shuffled %d songs in the queue.", n))}
+}
+
 // positionNote explains that spot bad isn't in queue q, for the queue command verb.
 func positionNote(q []player.QueueEntry, bad int, verb string) reply {
 	if len(q) == 0 {
@@ -170,7 +185,7 @@ func positionNote(q []player.QueueEntry, bad int, verb string) reply {
 
 func title(e player.QueueEntry) string { return or(e.Track.Title, "Unknown song") }
 
-// onQueue answers /queue show, move, swap, remove, and clear. Anyone may look; only people in the bot's voice
+// onQueue answers /queue show, move, swap, remove, and clear, and /shuffle. Anyone may look; only people in the bot's voice
 // channel may change it.
 func (p *plays) onQueue(e *events.ApplicationCommandInteractionCreate) {
 	if e.GuildID() == nil {
@@ -178,7 +193,7 @@ func (p *plays) onQueue(e *events.ApplicationCommandInteractionCreate) {
 	}
 	g := *e.GuildID()
 	data := e.SlashCommandInteractionData()
-	sub := ""
+	sub := data.CommandName() // "shuffle" has no subcommands
 	if data.SubCommandName != nil {
 		sub = *data.SubCommandName
 	}
@@ -195,6 +210,8 @@ func (p *plays) onQueue(e *events.ApplicationCommandInteractionCreate) {
 			res = p.remove(ctx, g, data.Int("position"))
 		case "clear":
 			res = p.clear(ctx, g)
+		case "shuffle":
+			res = p.shuffle(ctx, g)
 		default:
 			first, second := "from", "to"
 			if sub == "swap" {

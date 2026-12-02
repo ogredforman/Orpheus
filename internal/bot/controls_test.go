@@ -25,6 +25,7 @@ func TestVoiceCheck(t *testing.T) {
 		{"queue", "swap", voiceSame},
 		{"queue", "remove", voiceSame},
 		{"queue", "clear", voiceSame},
+		{"shuffle", "", voiceSame},
 		{"history", "", voiceNone},
 		{"settings", "timeouts", voiceNone},
 		{"settings", "permissions", voiceNone},
