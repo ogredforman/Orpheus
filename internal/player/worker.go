@@ -605,10 +605,12 @@ func (g *guildPlayer) onPacket(ctx context.Context, p packet) {
 		}
 		return
 	case errors.Is(p.err, io.EOF):
-		e := *g.nowPlaying
+		e, played := *g.nowPlaying, g.play.sent > 0 // sent counts from the song's start, across retries
 		g.stopStream()
 		g.finish(ctx)
-		g.requeue(e)
+		if played { // a stream that ends at once would otherwise loop back to back
+			g.requeue(e)
+		}
 	default:
 		g.fail(ctx, p.err)
 	}

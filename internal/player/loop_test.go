@@ -91,6 +91,15 @@ func TestLoopFailedSongNotRepeated(t *testing.T) {
 	}
 }
 
+func TestLoopEmptySongNotRepeated(t *testing.T) {
+	h := loopHarness(t, &fakeStreamer{packets: 0}, LoopTrack)
+	h.enqueue(t, "one")
+	want := []string{"one started", "finished"}
+	if got := h.eventLog(t, 2); !slices.Equal(got, want) {
+		t.Errorf("events = %v, want %v", got, want)
+	}
+}
+
 func TestLoopPreparesUpcoming(t *testing.T) {
 	s := &fakeStreamer{packets: 5, gate: make(chan struct{})}
 	h := loopHarness(t, s, LoopTrack)
