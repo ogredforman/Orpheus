@@ -181,7 +181,7 @@ Guild 1─* PermissionRule
 - [M] Dockerfile and docker-compose example with ffmpeg, yt-dlp, and Deno bundled, and a `/data` volume.
 - [M] Build script producing Windows, Linux, and macOS binaries for amd64 and arm64 locally.
 - [M] README: quick start (exe and Docker), Developer Portal walkthrough with screenshots for Docker users, and getting your own Last.fm key.
-- [L] Optional CI that runs tests on PRs (never required to release).
+- [M] Optional CI that runs gofmt, vet, and tests on PRs and pushes to main (never required to release).
 
 **Persistence**
 - [M] SQLite store for history and guild settings, with migrations applied at startup.
