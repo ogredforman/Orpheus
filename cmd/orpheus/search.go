@@ -113,7 +113,7 @@ func printResult(w io.Writer, track *search.Track, res search.SearchResult) {
 		fmt.Fprintln(w, "Confident: no")
 	}
 	if track == nil {
-		fmt.Fprintln(w, "Chosen: none (no confident pick; the user would be shown the choices)")
+		fmt.Fprintln(w, "Chosen: none (no playable audio or no confident pick; the user would be shown the choices)")
 		return
 	}
 	fmt.Fprintf(w, "Chosen: %s - %s\n", track.Artist, track.Title)

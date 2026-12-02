@@ -124,7 +124,7 @@ func (p *plays) play(ctx context.Context, r request, query string) reply {
 	p.open(id, &choice{user: r.user, token: r.token, cands: res.Candidates})
 	text := "I'm not sure which song you meant. Pick one:"
 	if res.Confident { // the song was found but had no audio (SPEC §7.1 step 8.4)
-		text = "I found that song but couldn't find audio for it. Pick another version:"
+		text = "I found that song but couldn't find audio for it. Pick one:"
 	}
 	return reply{msg: menu(id, res.Candidates, choiceCount, text)}
 }

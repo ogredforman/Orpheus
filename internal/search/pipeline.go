@@ -421,12 +421,11 @@ func SameArtist(a, b string) bool {
 	return slices.Equal(trim(a), trim(b))
 }
 
-// skipRetry reports whether c must not stand in for first when first has no audio: only the same
-// song by the same artist may (never another artist's "Apologize"), a variant
-// penalty means a missing studio track never plays a live one, and when first is the studio
-// version, a later version of the same song whose qualifier isn't plainly studio is skipped too
-// ("(from One Night In Malibu)" is a live concert). A variant pick ("(Live)") may still retry
-// into another version of itself ("(Live at Wembley)").
+// skipRetry reports whether c must not stand in for first when first has no audio. Only the same
+// song by the same artist without a variant penalty may stand in, and if first is the studio
+// version, c's qualifier must be plainly studio too ("(from One Night In Malibu)" is a live
+// concert), while a variant pick ("(Live)") may retry into another version of itself
+// ("(Live at Wembley)").
 func skipRetry(c, first Candidate) bool {
 	if c.VariantPenalty > 0 || songKey(c.Track) != songKey(first.Track) {
 		return true
