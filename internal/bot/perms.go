@@ -21,7 +21,7 @@ type RuleStore interface {
 
 // ruleTargets are the commands and groups a rule can name (ADR 0002), in the order /settings
 // permissions offers them.
-var ruleTargets = []string{"play", "pause", "resume", "skip", "stop", "queue", "shuffle", "history", "controls", "all"}
+var ruleTargets = []string{"play", "pause", "resume", "skip", "stop", "queue", "shuffle", "loop", "history", "controls", "all"}
 
 // rulesTimeout bounds the rules lookup so a wedged database can't stall the listener; on timeout
 // the command is allowed, like any unreadable rules.

@@ -42,7 +42,7 @@ func commandVoice(name, sub string) voiceNeed {
 	switch {
 	case name == "play":
 		return voiceJoin
-	case controls[name].do != nil, name == "queue" && sub != "show", name == "shuffle":
+	case controls[name].do != nil, name == "queue" && sub != "show", name == "shuffle", name == "loop":
 		return voiceSame
 	}
 	return voiceNone
@@ -94,6 +94,49 @@ func (p *plays) control(ctx context.Context, guild snowflake.ID, name string) re
 		return note("Something went wrong. Try again in a moment.")
 	}
 	return reply{msg: textMsg(colorSuccess, c.done)}
+}
+
+// loopModes are /loop's choices: the player mode and the public confirmation.
+var loopModes = map[string]struct {
+	mode player.LoopMode
+	done string
+}{
+	"off":   {player.LoopOff, "Loop is off. The queue plays once."},
+	"track": {player.LoopTrack, "Looping this song. /skip moves on to the next song and loops that one."},
+	"queue": {player.LoopQueue, "Looping the queue. Each song goes to the back when it ends."},
+}
+
+// loop runs /loop with the chosen mode on guild's player.
+func (p *plays) loop(ctx context.Context, guild snowflake.ID, choice string) reply {
+	m, ok := loopModes[choice]
+	if !ok {
+		return note("That loop mode doesn't exist.")
+	}
+	err := p.workers.get(guild).SetLoop(ctx, m.mode)
+	switch {
+	case errors.Is(err, player.ErrNotPlaying):
+		return note("Nothing is playing right now. Use /play first, then /loop.")
+	case err != nil:
+		p.log.Warn("A playback control failed.", "guild", guild, "control", "loop", "error", err)
+		return note("Something went wrong. Try again in a moment.")
+	}
+	return reply{msg: textMsg(colorSuccess, m.done)}
+}
+
+// onLoop answers /loop.
+func (p *plays) onLoop(e *events.ApplicationCommandInteractionCreate) {
+	if e.GuildID() == nil {
+		return
+	}
+	g := *e.GuildID()
+	choice := e.SlashCommandInteractionData().String("mode")
+	if err := e.DeferCreateMessage(false); err != nil {
+		p.respond(err)
+		return
+	}
+	p.background(func(ctx context.Context) {
+		p.answer(e.Client().Rest, e.ApplicationID(), e.Token(), p.loop(ctx, g, choice))
+	})
 }
 
 // inChannel answers the caller ephemerally and reports false when voiceCheck refuses them. Run's

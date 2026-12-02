@@ -67,6 +67,17 @@ var commands = []discord.ApplicationCommandCreate{
 		},
 	},
 	discord.SlashCommandCreate{Name: "shuffle", Description: "Shuffle the songs waiting in the queue", Contexts: guildOnly},
+	discord.SlashCommandCreate{
+		Name: "loop", Description: "Repeat the current song or the whole queue", Contexts: guildOnly,
+		Options: []discord.ApplicationCommandOption{discord.ApplicationCommandOptionString{
+			Name: "mode", Description: "What to repeat", Required: true,
+			Choices: []discord.ApplicationCommandOptionChoiceString{
+				{Name: "Off", Value: "off"},
+				{Name: "This song", Value: "track"},
+				{Name: "The whole queue", Value: "queue"},
+			},
+		}},
+	},
 	discord.SlashCommandCreate{Name: "history", Description: "Show recently played songs", Contexts: guildOnly},
 	discord.SlashCommandCreate{
 		Name: "settings", Description: "Change how Orpheus behaves in this server", Contexts: guildOnly,

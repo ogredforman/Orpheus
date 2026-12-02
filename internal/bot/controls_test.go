@@ -26,6 +26,7 @@ func TestVoiceCheck(t *testing.T) {
 		{"queue", "remove", voiceSame},
 		{"queue", "clear", voiceSame},
 		{"shuffle", "", voiceSame},
+		{"loop", "", voiceSame},
 		{"history", "", voiceNone},
 		{"settings", "timeouts", voiceNone},
 		{"settings", "permissions", voiceNone},
@@ -123,6 +124,33 @@ func TestControls(t *testing.T) {
 		res := h.p.control(ctx, guild, s.control)
 		if res.ephemeral != s.ephemeral || !strings.Contains(body(res.msg), s.want) {
 			t.Errorf("step %d %s = %q (ephemeral %v), want %q (ephemeral %v)", i, s.control, body(res.msg), res.ephemeral, s.want, s.ephemeral)
+		}
+	}
+}
+
+func TestLoop(t *testing.T) {
+	h := newPlays(t, sharedFixtures)
+	ctx := context.Background()
+	steps := []struct {
+		choice    string
+		want      string
+		ephemeral bool
+	}{
+		{"track", "Nothing is playing", true},
+		{"play", "", false},
+		{"track", "Looping this song.", false},
+		{"queue", "Looping the queue.", false},
+		{"off", "Loop is off.", false},
+		{"forever", "doesn't exist", true},
+	}
+	for i, s := range steps {
+		if s.choice == "play" {
+			h.p.play(ctx, req(alice), hbfs)
+			continue
+		}
+		res := h.p.loop(ctx, guild, s.choice)
+		if res.ephemeral != s.ephemeral || !strings.Contains(body(res.msg), s.want) {
+			t.Errorf("step %d %s = %q (ephemeral %v), want %q (ephemeral %v)", i, s.choice, body(res.msg), res.ephemeral, s.want, s.ephemeral)
 		}
 	}
 }

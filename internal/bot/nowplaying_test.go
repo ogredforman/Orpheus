@@ -70,6 +70,20 @@ func TestNPMessage(t *testing.T) {
 		t.Errorf("paused buttons = %v", got)
 	}
 
+	if got := field(upd, "Loop"); got != "" {
+		t.Errorf("Loop with the loop off = %q, want no field", got)
+	}
+	le := npEvent(player.EventLoop, "Song") // a loop change while paused keeps the paused view
+	le.Loop, le.Paused = player.LoopTrack, true
+	looped := npMessage(le)
+	lu := discord.MessageUpdate{Embeds: &looped.Embeds}
+	if got := field(lu, "Loop"); got != "This song" {
+		t.Errorf("Loop = %q, want This song", got)
+	}
+	if looped.Embeds[0].Author.Name != "Paused" {
+		t.Errorf("looped while paused state = %q, want Paused", looped.Embeds[0].Author.Name)
+	}
+
 	left := npEvent(player.EventLeft, "Song")
 	left.Err = player.ErrIdle
 	for _, tt := range []struct {

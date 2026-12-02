@@ -227,7 +227,7 @@ func npMessage(e player.Event) discord.MessageCreate {
 		return npText(color, sentence(e.Err.Error()))
 	}
 	t := e.Entry.Track
-	paused := e.Kind == player.EventPaused
+	paused := e.Paused || e.Kind == player.EventPaused
 	yes := true
 	fields := []discord.EmbedField{{Name: "Artist", Value: or(t.Artist, "Unknown"), Inline: &yes}}
 	// shortcut: no live progress (the message is edited only on events), so the length shows
@@ -243,6 +243,12 @@ func npMessage(e player.Event) discord.MessageCreate {
 		fields = append(fields, discord.EmbedField{Name: "Length", Value: length, Inline: &yes})
 	}
 	fields = append(fields, discord.EmbedField{Name: "Requested by", Value: "<@" + e.Entry.RequestedBy.String() + ">", Inline: &yes})
+	switch e.Loop {
+	case player.LoopTrack:
+		fields = append(fields, discord.EmbedField{Name: "Loop", Value: "This song", Inline: &yes})
+	case player.LoopQueue:
+		fields = append(fields, discord.EmbedField{Name: "Loop", Value: "The whole queue", Inline: &yes})
+	}
 
 	state, toggle := "Now playing", discord.NewSecondaryButton("Pause", npPrefix+"pause")
 	if paused {

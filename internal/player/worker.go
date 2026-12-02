@@ -230,16 +230,37 @@ func (w *Worker) Resume(ctx context.Context) error {
 	})
 }
 
-// Skip ends nowPlaying (recording it in history) and starts the next entry; ErrNotPlaying if
-// nothing is playing.
+// Skip ends nowPlaying (recording it in history; under queue loop it goes to the back of the
+// queue) and starts the next entry; ErrNotPlaying if nothing is playing.
 func (w *Worker) Skip(ctx context.Context) error {
 	return w.do(ctx, func(ctx context.Context, g *guildPlayer) error {
 		if g.nowPlaying == nil {
 			return ErrNotPlaying
 		}
+		e := *g.nowPlaying
 		g.stopStream()
 		g.finish(ctx)
+		if g.loop == LoopQueue { // a skipped song stays in the loop; under track loop it's dropped
+			g.queue = append(g.queue, e)
+		}
 		g.advance(ctx)
+		return nil
+	})
+}
+
+// SetLoop sets what plays again when a song ends, until the worker leaves voice;
+// ErrNotPlaying if not in voice.
+func (w *Worker) SetLoop(ctx context.Context, mode LoopMode) error {
+	return w.do(ctx, func(_ context.Context, g *guildPlayer) error {
+		if g.conn == nil && g.rejoin == nil {
+			return ErrNotPlaying
+		}
+		if g.loop != mode {
+			g.loop = mode
+			if g.nowPlaying != nil { // else the next EventStarted carries it
+				g.emit(EventLoop, nil)
+			}
+		}
 		return nil
 	})
 }
@@ -584,8 +605,10 @@ func (g *guildPlayer) onPacket(ctx context.Context, p packet) {
 		}
 		return
 	case errors.Is(p.err, io.EOF):
+		e := *g.nowPlaying
 		g.stopStream()
 		g.finish(ctx)
+		g.requeue(e)
 	default:
 		g.fail(ctx, p.err)
 	}
@@ -608,6 +631,29 @@ func (g *guildPlayer) advance(ctx context.Context) {
 	if g.nowPlaying == nil && len(g.queue) == 0 {
 		g.emit(EventFinished, nil)
 	}
+}
+
+// requeue puts e, which just ended, back in the queue as the loop mode says. It keeps its id,
+// so the stream prepare opened for it still matches.
+func (g *guildPlayer) requeue(e QueueEntry) {
+	switch g.loop {
+	case LoopTrack:
+		g.queue = slices.Insert(g.queue, 0, e)
+	case LoopQueue:
+		g.queue = append(g.queue, e)
+	}
+}
+
+// upcoming is the entry that plays when nowPlaying ends: nowPlaying again under track loop (or
+// under queue loop with nothing queued), else the first queued entry.
+func (g *guildPlayer) upcoming() (QueueEntry, bool) {
+	switch {
+	case g.nowPlaying != nil && (g.loop == LoopTrack || g.loop == LoopQueue && len(g.queue) == 0):
+		return *g.nowPlaying, true
+	case len(g.queue) > 0:
+		return g.queue[0], true
+	}
+	return QueueEntry{}, false
 }
 
 // next starts the first queued entry if nothing is playing and voice is connected.
@@ -639,16 +685,16 @@ func (g *guildPlayer) stream(ctx context.Context, ref search.AudioRef, skip int)
 	return &playback{cancel: cancel, pkts: pkts, sent: skip}
 }
 
-// prepare keeps the first queued entry's stream open while something plays, so the next song
+// prepare keeps the upcoming entry's stream open while something plays, so the next song
 // starts without waiting for yt-dlp/ffmpeg (SPEC §9 Latency). A prepared stream that no longer
-// matches the queue's first entry (move, swap, replace, skip) is closed and replaced.
+// matches the upcoming entry (move, swap, replace, skip, loop change) is closed and replaced.
 func (g *guildPlayer) prepare(ctx context.Context) {
-	want := g.nowPlaying != nil && len(g.queue) > 0
-	if p := g.pre; p != nil && (!want || p.id != g.queue[0].ID || p.ref != g.queue[0].Track.Audio) {
+	e, ok := g.upcoming()
+	want := g.nowPlaying != nil && ok
+	if p := g.pre; p != nil && (!want || p.id != e.ID || p.ref != e.Track.Audio) {
 		g.dropPrepared()
 	}
 	if want && g.pre == nil {
-		e := g.queue[0]
 		g.pre = &prepared{id: e.ID, ref: e.Track.Audio, play: g.stream(ctx, e.Track.Audio, 0)}
 	}
 }
@@ -710,7 +756,7 @@ func (g *guildPlayer) emit(k EventKind, err error) {
 	if g.d.OnEvent == nil {
 		return
 	}
-	e := Event{GuildID: g.guildID, Kind: k, Err: err, Position: time.Duration(g.resume) * frame}
+	e := Event{GuildID: g.guildID, Kind: k, Err: err, Position: time.Duration(g.resume) * frame, Paused: g.paused, Loop: g.loop}
 	if g.nowPlaying != nil {
 		e.Entry = *g.nowPlaying
 	}

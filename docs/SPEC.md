@@ -61,7 +61,7 @@ The design must not preclude:
 | AudioRef | A playable source for a track | source URL (YouTube/YouTube Music/other), title, uploader, duration, direct stream URL (optional; expires after hours, never logged) |
 | Track | What gets queued and played | display title, artist, duration, AudioRef, CatalogTrack (optional; absent for direct URLs), alternatives (remaining candidates) |
 | QueueEntry | A track in a guild's queue | id (stable while queued), Track, requested by (user id), added at |
-| GuildPlayer | Per-guild playback state, owned by one worker | guild id, voice channel id, now playing, queue, paused, idle timers |
+| GuildPlayer | Per-guild playback state, owned by one worker | guild id, voice channel id, now playing, queue, paused, loop mode (off, track, queue; reset on leave), idle timers |
 | HistoryEntry | A completed or skipped play | guild id, title, artist, source URL, catalog id, requested by, played at |
 | GuildSettings | Per-guild overrides | guild id, alone-timeout, idle-timeout |
 | PermissionRule | Who may use a command in a guild (ADR 0002) | guild id, command or group (`controls`, `all`), kind (allow role, deny role, deny user), role or user id |
@@ -116,7 +116,7 @@ Guild 1─* PermissionRule
 
 1. One goroutine per active guild owns the GuildPlayer and processes commands from a channel. No other code mutates its state.
 2. For each track: ffmpeg reads from a pipe: the AudioRef's direct stream URL when it has one (found by the native client during search, ADR 0001), fetched by Orpheus with HTTP `Range` requests (a plain GET is throttled to about real time) and resumed at the byte offset reached when a connection drops or stalls, else yt-dlp's download of the source URL; a direct URL that fails before the first audio falls back to yt-dlp. ffmpeg outputs Opus in Ogg with EBU R128 loudness normalization to -16 LUFS. Read Opus packets from the Ogg stream and send them to the voice connection at 20 ms per frame.
-3. On track end: write a HistoryEntry, start the next entry, update the now-playing message. The next entry's stream is opened while the previous one plays, so a skip or a track end switches without a gap; it is closed and reopened if the queue's first entry changes. The prepared stream idles until the switch; the fetcher's Range resume and yt-dlp's retries cover a connection YouTube dropped meanwhile, and direct URLs stay valid far longer than a track. If that still fails, step 4's retry runs and the gap comes back.
+3. On track end: write a HistoryEntry, put the entry back as the loop mode says (front for track loop, back for queue loop; a skipped-after-error entry never loops), start the next entry, update the now-playing message. The upcoming entry's stream (the playing one again under track loop) is opened while the previous one plays, so a skip or a track end switches without a gap; it is closed and reopened if the upcoming entry changes. The prepared stream idles until the switch; the fetcher's Range resume and yt-dlp's retries cover a connection YouTube dropped meanwhile, and direct URLs stay valid far longer than a track. If that still fails, step 4's retry runs and the gap comes back.
 4. On stream error, including expired source URLs: retry once with a freshly resolved URL (through yt-dlp). If that fails, post "Skipped <title>: <reason>" and continue.
 5. On voice disconnect: reconnect with backoff up to 3 times, then stop and clear the queue with a message.
 6. A panic inside a worker is recovered and logged. The worker leaves voice, posts an error in the last-used channel, and is recreated on the next command.
@@ -173,7 +173,7 @@ Guild 1─* PermissionRule
 - [M] Users not in the bot's voice channel get an ephemeral error for playback-changing commands.
 - [M] Command permissions (ADR 0002): `/settings` only for Administrator or Manage Server; admins can limit a command or group to chosen roles, or take it from chosen roles or users, with `/settings permissions`. Buttons and menus follow the command they act as.
 - [L] Optional prefix commands (default off, configurable prefix) mapping to the same command logic.
-- [L] `/loop`.
+- [M] `/loop <off|track|queue>` until the bot leaves voice: track repeats the playing song (`/skip` moves on and repeats the next one), queue puts each song at the back when it ends or is skipped. Each repeat is a history entry, and the now-playing message shows the mode.
 
 **Setup and distribution**
 - [M] Config from env vars and `orpheus.env` (7.5 step 1).

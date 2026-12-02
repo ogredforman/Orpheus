@@ -232,7 +232,8 @@ real-server session, run from the exe before 2.21b), ordered fixes, then improve
 
 - [x] **6.1** Add `/queue clear`: empties the queue (not the playing track), throws away the prepared next stream (3.2), and replies with how many tracks were removed (SPEC §7.4, §8, §11).
 - [x] **6.2** Add `/shuffle`: shuffles the queue once (not a mode), throws away the prepared next stream, and replies green. Randomness is injected so tests are deterministic.
-- [ ] **6.3** Add `/loop <off|track|queue>`. Decide in plan mode where the mode lives (`GuildPlayer`, per session, reset on leave), what `/skip` does under track loop, what history records for each repeat, how the prepared next stream follows the mode, and how the now-playing message shows it. Plan mode (domain types, worker concurrency).
+- [x] **6.3** Add `/loop <off|track|queue>`. Decide in plan mode where the mode lives (`GuildPlayer`, per session, reset on leave), what `/skip` does under track loop, what history records for each repeat, how the prepared next stream follows the mode, and how the now-playing message shows it. Plan mode (domain types, worker concurrency).
+- [ ] **6.3a** Review follow-ups for 6.3: `internal/player/worker.go` EOF path in `onPacket` requeues under track loop (or a one-song queue loop) even when the stream ended without sending any audio, so a source that hits EOF at once replays back to back with a history row each time; requeue only when the song played something (e.g. `g.play.sent` above where it started) and add a `fakeStreamer{packets: 0}` `LoopTrack` case to `loop_test.go`.
 - [ ] **6.4** Split `/queue` permissions into view and change (from Parked, 3.11): one rule target covers show/move/swap/remove/clear today, so an admin can't let everyone view the queue while limiting who changes it. Add a change target, decide which group `/shuffle` and `/loop` join, decide what existing `queue` rules mean afterwards, and update ADR 0002 and `/settings permissions` choices. Plan mode (domain types).
 
 **Exit criteria:** the owner has used clear, shuffle, and each loop mode in their server; v0.3.0 is released.
@@ -295,6 +296,8 @@ real-server session, run from the exe before 2.21b), ordered fixes, then improve
 
 Ideas and tangents captured mid-work (via `/devflow:park`). Not scheduled. Review them at the start of each stage.
 
+- **Show the loop mode in `/queue show`** (from 6.3): only the now-playing message shows it. Add it to the queue embed if people ask what will repeat.
+- **Loop button on the now-playing message** (from 6.3): `/loop` is the only way to change the mode. Add a button cycling off/track/queue if people use loop a lot.
 - **Unsigned binaries trigger SmartScreen and Gatekeeper** (from 4.4): the README tells users to click through (**Run anyway**, or `xattr -d com.apple.quarantine`). If that step loses users, sign the Windows exe and sign and notarize the macOS binaries in `scripts/release.*` (this needs paid certificates).
 - **Open the next stream near the current track's end** (from 3.2a): `prepare` opens it as soon as a track starts, and it idles until the switch. If `stream failed, retrying` shows up on the first packets of a queued track in real use, open it only in the last ~30 s of the current one (a Clock timer in the worker).
 - **Stop YouTube Music song search at the first match** (from 2.13b, raised in 3.21): `FindAudio` checks the top 5 "Songs" results (`songsLimit = 5`). InnerTube returns them in one request, but the yt-dlp fallback fully extracts each one (~2 s apiece, ~10 s for 5). If that slow path matters in real use, change `AudioSearch` (SPEC §10.3) to stream yt-dlp's per-result output and stop at the first match.

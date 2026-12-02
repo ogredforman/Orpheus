@@ -29,6 +29,7 @@ type guildPlayer struct {
 	nowPlaying     *QueueEntry
 	queue          []QueueEntry
 	paused         bool      // nowPlaying is paused: run stops reading its packets
+	loop           LoopMode  // what plays again when a song ends; reset on leave
 	alone          bool      // no non-bot users in the voice channel (SetAlone)
 	aloneAt        time.Time // when the alone-timeout ends; zero when not alone
 	idleAt         time.Time // when the idle-timeout ends; zero when not idle
@@ -69,6 +70,16 @@ const (
 	EventPaused                        // Entry was paused at Position
 	EventResumed                       // Entry was resumed
 	EventFinished                      // The queue ran out; nothing is playing (Entry is empty)
+	EventLoop                          // The loop mode changed to Loop while Entry plays
+)
+
+// LoopMode is what plays again when a song ends (/loop). It lasts until the worker leaves voice.
+type LoopMode int
+
+const (
+	LoopOff   LoopMode = iota // play the queue once
+	LoopTrack                 // repeat the playing song; /skip moves on and repeats the next one
+	LoopQueue                 // put each song at the back of the queue when it ends or is skipped
 )
 
 // Event reports a playback change for the bot to show (now-playing message, "Skipped" notice).
@@ -79,6 +90,8 @@ type Event struct {
 	Err     error
 	// Position is how far into Entry playback has got (whole 20 ms frames sent).
 	Position time.Duration
+	Paused   bool     // Entry is paused
+	Loop     LoopMode // the loop mode when the event happened
 }
 
 var (

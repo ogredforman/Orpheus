@@ -3,6 +3,7 @@ package player
 import (
 	"context"
 	"errors"
+	"fmt"
 	"slices"
 	"testing"
 	"time"
@@ -118,6 +119,8 @@ func (h *harness) eventLog(t *testing.T, n int) []string {
 			s = e.Entry.Track.Title + " resumed"
 		case EventFinished:
 			s = "finished"
+		case EventLoop:
+			s = fmt.Sprintf("loop %d", e.Loop)
 		}
 		out = append(out, s)
 	}

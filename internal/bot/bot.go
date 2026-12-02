@@ -115,6 +115,8 @@ func Run(ctx context.Context, token string, d Deps) error {
 				p.onPlay(e)
 			case name == "queue", name == "shuffle":
 				p.onQueue(e)
+			case name == "loop":
+				p.onLoop(e)
 			case name == "history":
 				p.onHistory(e)
 			case name == "settings":
