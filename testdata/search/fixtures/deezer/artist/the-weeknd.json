@@ -9,19 +9,21 @@
         "name": "The Weeknd"
       },
       "album": {
-        "title": "After Hours"
+        "title": "After Hours",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/fd00ebd6d30d7253f813dba3bb1c66a9/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 106506512,
       "title": "The Hills",
       "duration": 242,
-      "rank": 955992,
+      "rank": 925884,
       "artist": {
         "name": "The Weeknd"
       },
       "album": {
-        "title": "Beauty Behind The Madness"
+        "title": "Beauty Behind The Madness",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/eea9f7fc913300e40307a0ff70dc73cf/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -33,19 +35,8 @@
         "name": "The Weeknd"
       },
       "album": {
-        "title": "Starboy"
-      }
-    },
-    {
-      "id": 2338371075,
-      "title": "One Of The Girls",
-      "duration": 245,
-      "rank": 945818,
-      "artist": {
-        "name": "The Weeknd"
-      },
-      "album": {
-        "title": "The Idol Episode 4 (Music from the HBO Original Series)"
+        "title": "Starboy",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/134778e4c4f19ea71c82408300925a9a/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -57,103 +48,8 @@
         "name": "The Weeknd"
       },
       "album": {
-        "title": "Hurry Up Tomorrow"
-      }
-    },
-    {
-      "id": 908604632,
-      "title": "Save Your Tears",
-      "duration": 215,
-      "rank": 955918,
-      "artist": {
-        "name": "The Weeknd"
-      },
-      "album": {
-        "title": "After Hours"
-      }
-    },
-    {
-      "id": 136889432,
-      "title": "Die For You",
-      "duration": 260,
-      "rank": 918224,
-      "artist": {
-        "name": "The Weeknd"
-      },
-      "album": {
-        "title": "Starboy"
-      }
-    },
-    {
-      "id": 106506516,
-      "title": "Can't Feel My Face",
-      "duration": 215,
-      "rank": 848671,
-      "artist": {
-        "name": "The Weeknd"
-      },
-      "album": {
-        "title": "Beauty Behind The Madness"
-      }
-    },
-    {
-      "id": 477452252,
-      "title": "Call Out My Name",
-      "duration": 228,
-      "rank": 920362,
-      "artist": {
-        "name": "The Weeknd"
-      },
-      "album": {
-        "title": "My Dear Melancholy,"
-      }
-    },
-    {
-      "id": 644296792,
-      "title": "Lost in the Fire",
-      "duration": 202,
-      "rank": 875918,
-      "artist": {
-        "name": "Gesaffelstein"
-      },
-      "album": {
-        "title": "Hyperion"
-      }
-    },
-    {
-      "id": 1352360622,
-      "title": "Save Your Tears (Remix)",
-      "duration": 191,
-      "rank": 955578,
-      "artist": {
-        "name": "The Weeknd"
-      },
-      "album": {
-        "title": "Save Your Tears (Remix)"
-      }
-    },
-    {
-      "id": 1225758692,
-      "title": "Wicked Games",
-      "duration": 325,
-      "rank": 403891,
-      "artist": {
-        "name": "The Weeknd"
-      },
-      "album": {
-        "title": "The Highlights"
-      }
-    },
-    {
-      "id": 1278960402,
-      "title": "House Of Balloons / Glass Table Girls",
-      "duration": 407,
-      "rank": 864587,
-      "artist": {
-        "name": "The Weeknd"
-      },
-      "album": {
-        "title": "House Of Balloons (Original)"
+        "title": "Hurry Up Tomorrow",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e4b16c1afe136140bba34368357e8f05/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -165,7 +61,86 @@
         "name": "The Weeknd"
       },
       "album": {
-        "title": "Starboy"
+        "title": "Starboy",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/134778e4c4f19ea71c82408300925a9a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 477452252,
+      "title": "Call Out My Name",
+      "duration": 228,
+      "rank": 920362,
+      "artist": {
+        "name": "The Weeknd"
+      },
+      "album": {
+        "title": "My Dear Melancholy,",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/315804a0b7db8ec7dbe0f68413eb2cb5/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 92826786,
+      "title": "Earned It (Fifty Shades Of Grey) (From The \"Fifty Shades Of Grey\" Soundtrack)",
+      "duration": 252,
+      "rank": 865300,
+      "artist": {
+        "name": "The Weeknd"
+      },
+      "album": {
+        "title": "Earned It (Fifty Shades Of Grey) (From The \"Fifty Shades Of Grey\" Soundtrack)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/dbfea307a9af808bf4395b9d78820870/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 106506516,
+      "title": "Can't Feel My Face",
+      "duration": 215,
+      "rank": 848671,
+      "artist": {
+        "name": "The Weeknd"
+      },
+      "album": {
+        "title": "Beauty Behind The Madness",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/eea9f7fc913300e40307a0ff70dc73cf/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1352360622,
+      "title": "Save Your Tears (Remix)",
+      "duration": 191,
+      "rank": 955578,
+      "artist": {
+        "name": "The Weeknd"
+      },
+      "album": {
+        "title": "Save Your Tears (Remix)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4acc3760e12996fe21a77115fc67760b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 136889432,
+      "title": "Die For You",
+      "duration": 260,
+      "rank": 918224,
+      "artist": {
+        "name": "The Weeknd"
+      },
+      "album": {
+        "title": "Starboy",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/134778e4c4f19ea71c82408300925a9a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 908604632,
+      "title": "Save Your Tears",
+      "duration": 215,
+      "rank": 955918,
+      "artist": {
+        "name": "The Weeknd"
+      },
+      "album": {
+        "title": "After Hours",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/fd00ebd6d30d7253f813dba3bb1c66a9/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -177,67 +152,34 @@
         "name": "The Weeknd"
       },
       "album": {
-        "title": "Beauty Behind The Madness"
+        "title": "Beauty Behind The Madness",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/eea9f7fc913300e40307a0ff70dc73cf/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 2338371095,
-      "title": "Fill The Void",
-      "duration": 185,
-      "rank": 741839,
+      "id": 2338371075,
+      "title": "One Of The Girls",
+      "duration": 245,
+      "rank": 945818,
       "artist": {
         "name": "The Weeknd"
       },
       "album": {
-        "title": "The Idol Episode 4 (Music from the HBO Original Series)"
+        "title": "The Idol Episode 4 (Music from the HBO Original Series)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/cf979d162bdd9430a742be2ba588c7f6/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 2047662477,
       "title": "Creepin'",
       "duration": 221,
-      "rank": 898533,
+      "rank": 894775,
       "artist": {
         "name": "Metro Boomin"
       },
       "album": {
-        "title": "HEROES \u0026 VILLAINS"
-      }
-    },
-    {
-      "id": 3278625241,
-      "title": "RATHER LIE",
-      "duration": 209,
-      "rank": 720413,
-      "artist": {
-        "name": "Playboi Carti"
-      },
-      "album": {
-        "title": "MUSIC"
-      }
-    },
-    {
-      "id": 1225758672,
-      "title": "Love Me Harder",
-      "duration": 236,
-      "rank": 553526,
-      "artist": {
-        "name": "Ariana Grande"
-      },
-      "album": {
-        "title": "The Highlights"
-      }
-    },
-    {
-      "id": 908859832,
-      "title": "Heartless",
-      "duration": 200,
-      "rank": 771398,
-      "artist": {
-        "name": "The Weeknd"
-      },
-      "album": {
-        "title": "After Hours"
+        "title": "HEROES \u0026 VILLAINS",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/862ab860ff69c30deeb5979db6e46b62/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -249,151 +191,8 @@
         "name": "The Weeknd"
       },
       "album": {
-        "title": "Pray For Me"
-      }
-    },
-    {
-      "id": 3210598391,
-      "title": "Cry For Me",
-      "duration": 224,
-      "rank": 887783,
-      "artist": {
-        "name": "The Weeknd"
-      },
-      "album": {
-        "title": "Hurry Up Tomorrow"
-      }
-    },
-    {
-      "id": 3210598411,
-      "title": "São Paulo",
-      "duration": 302,
-      "rank": 916231,
-      "artist": {
-        "name": "The Weeknd"
-      },
-      "album": {
-        "title": "Hurry Up Tomorrow"
-      }
-    },
-    {
-      "id": 106506514,
-      "title": "Acquainted",
-      "duration": 348,
-      "rank": 683959,
-      "artist": {
-        "name": "The Weeknd"
-      },
-      "album": {
-        "title": "Beauty Behind The Madness"
-      }
-    },
-    {
-      "id": 136889402,
-      "title": "Party Monster",
-      "duration": 251,
-      "rank": 774694,
-      "artist": {
-        "name": "The Weeknd"
-      },
-      "album": {
-        "title": "Starboy"
-      }
-    },
-    {
-      "id": 1614226312,
-      "title": "How Do I Make You Love Me?",
-      "duration": 214,
-      "rank": 624430,
-      "artist": {
-        "name": "The Weeknd"
-      },
-      "album": {
-        "title": "Dawn FM"
-      }
-    },
-    {
-      "id": 2349941655,
-      "title": "Dollhouse",
-      "duration": 239,
-      "rank": 655521,
-      "artist": {
-        "name": "The Weeknd"
-      },
-      "album": {
-        "title": "The Idol Episode 5 Part 2 (Music from the HBO Original Series)"
-      }
-    },
-    {
-      "id": 1614226302,
-      "title": "Gasoline",
-      "duration": 212,
-      "rank": 614433,
-      "artist": {
-        "name": "The Weeknd"
-      },
-      "album": {
-        "title": "Dawn FM"
-      }
-    },
-    {
-      "id": 1614226322,
-      "title": "Take My Breath",
-      "duration": 339,
-      "rank": 699918,
-      "artist": {
-        "name": "The Weeknd"
-      },
-      "album": {
-        "title": "Dawn FM"
-      }
-    },
-    {
-      "id": 70192865,
-      "title": "Kiss Land",
-      "duration": 455,
-      "rank": 400158,
-      "artist": {
-        "name": "The Weeknd"
-      },
-      "album": {
-        "title": "Kiss Land"
-      }
-    },
-    {
-      "id": 908604652,
-      "title": "After Hours",
-      "duration": 362,
-      "rank": 876706,
-      "artist": {
-        "name": "The Weeknd"
-      },
-      "album": {
-        "title": "After Hours"
-      }
-    },
-    {
-      "id": 1685337397,
-      "title": "LA FAMA",
-      "duration": 188,
-      "rank": 934947,
-      "artist": {
-        "name": "ROSALÍA"
-      },
-      "album": {
-        "title": "MOTOMAMI"
-      }
-    },
-    {
-      "id": 1614226352,
-      "title": "Out of Time",
-      "duration": 214,
-      "rank": 630206,
-      "artist": {
-        "name": "The Weeknd"
-      },
-      "album": {
-        "title": "Dawn FM"
+        "title": "Pray For Me",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/13869a0eae29bc107b9bf5f545c14095/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -405,79 +204,125 @@
         "name": "The Weeknd"
       },
       "album": {
-        "title": "House Of Balloons (Original)"
+        "title": "House Of Balloons (Original)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/912594cc88625ecbeeb6fce8ee178a74/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1278960502,
-      "title": "Coming Down",
-      "duration": 295,
-      "rank": 612235,
+      "id": 3210598411,
+      "title": "São Paulo",
+      "duration": 302,
+      "rank": 916231,
       "artist": {
         "name": "The Weeknd"
       },
       "album": {
-        "title": "House Of Balloons (Original)"
+        "title": "Hurry Up Tomorrow",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e4b16c1afe136140bba34368357e8f05/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1614226332,
-      "title": "Sacrifice",
-      "duration": 188,
-      "rank": 656985,
+      "id": 644296792,
+      "title": "Lost in the Fire",
+      "duration": 202,
+      "rank": 905944,
+      "artist": {
+        "name": "Gesaffelstein"
+      },
+      "album": {
+        "title": "Hyperion",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e3b3de060b259eebf94bf02b71a051ae/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3210598391,
+      "title": "Cry For Me",
+      "duration": 224,
+      "rank": 887783,
       "artist": {
         "name": "The Weeknd"
       },
       "album": {
-        "title": "Dawn FM"
+        "title": "Hurry Up Tomorrow",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e4b16c1afe136140bba34368357e8f05/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1713175757,
-      "title": "Moth To A Flame",
-      "duration": 234,
-      "rank": 929769,
+      "id": 3278625241,
+      "title": "RATHER LIE",
+      "duration": 209,
+      "rank": 720413,
       "artist": {
-        "name": "Swedish House Mafia"
+        "name": "Playboi Carti"
       },
       "album": {
-        "title": "Paradise Again"
+        "title": "MUSIC",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8848c366508735e513fed3e2c6f2a6d1/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 136889406,
-      "title": "Reminder",
-      "duration": 219,
-      "rank": 793602,
-      "artist": {
-        "name": "The Weeknd"
-      },
-      "album": {
-        "title": "Starboy"
-      }
-    },
-    {
-      "id": 908604622,
-      "title": "In Your Eyes",
-      "duration": 237,
-      "rank": 889321,
+      "id": 1278960462,
+      "title": "The Morning",
+      "duration": 314,
+      "rank": 738716,
       "artist": {
         "name": "The Weeknd"
       },
       "album": {
-        "title": "After Hours"
+        "title": "House Of Balloons (Original)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/912594cc88625ecbeeb6fce8ee178a74/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 106506522,
-      "title": "In The Night",
-      "duration": 236,
-      "rank": 705841,
+      "id": 1278960402,
+      "title": "House Of Balloons / Glass Table Girls",
+      "duration": 407,
+      "rank": 864587,
       "artist": {
         "name": "The Weeknd"
       },
       "album": {
-        "title": "Beauty Behind The Madness"
+        "title": "House Of Balloons (Original)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/912594cc88625ecbeeb6fce8ee178a74/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2988053201,
+      "title": "Dancing In The Flames",
+      "duration": 220,
+      "rank": 868436,
+      "artist": {
+        "name": "The Weeknd"
+      },
+      "album": {
+        "title": "Dancing In The Flames",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/541e3cdd4aa869eed0d95b7e2e9a7f9d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1225758692,
+      "title": "Wicked Games",
+      "duration": 325,
+      "rank": 396773,
+      "artist": {
+        "name": "The Weeknd"
+      },
+      "album": {
+        "title": "The Highlights",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7c5999407b612875c906d7ded6358664/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 908604652,
+      "title": "After Hours",
+      "duration": 362,
+      "rank": 846402,
+      "artist": {
+        "name": "The Weeknd"
+      },
+      "album": {
+        "title": "After Hours",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/fd00ebd6d30d7253f813dba3bb1c66a9/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -489,55 +334,8 @@
         "name": "The Weeknd"
       },
       "album": {
-        "title": "Popular (Music from the HBO Original Series)"
-      }
-    },
-    {
-      "id": 1543742002,
-      "title": "One Right Now",
-      "duration": 192,
-      "rank": 663539,
-      "artist": {
-        "name": "Post Malone"
-      },
-      "album": {
-        "title": "One Right Now"
-      }
-    },
-    {
-      "id": 3210598561,
-      "title": "The Abyss",
-      "duration": 283,
-      "rank": 862350,
-      "artist": {
-        "name": "The Weeknd"
-      },
-      "album": {
-        "title": "Hurry Up Tomorrow"
-      }
-    },
-    {
-      "id": 106506520,
-      "title": "Earned It (Fifty Shades Of Grey)",
-      "duration": 278,
-      "rank": 307250,
-      "artist": {
-        "name": "The Weeknd"
-      },
-      "album": {
-        "title": "Beauty Behind The Madness"
-      }
-    },
-    {
-      "id": 675343172,
-      "title": "I Was Never There",
-      "duration": 240,
-      "rank": 816997,
-      "artist": {
-        "name": "The Weeknd"
-      },
-      "album": {
-        "title": "My Dear Melancholy,"
+        "title": "Popular (Music from the HBO Original Series)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9ca27a2716e52eb6f01af4b48e4f7d86/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -549,19 +347,138 @@
         "name": "The Weeknd"
       },
       "album": {
-        "title": "Take My Breath"
+        "title": "Take My Breath",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/198af52fb6801a5881180232cb649f61/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1614226382,
-      "title": "Is There Someone Else?",
-      "duration": 199,
-      "rank": 620477,
+      "id": 136889402,
+      "title": "Party Monster",
+      "duration": 251,
+      "rank": 774694,
       "artist": {
         "name": "The Weeknd"
       },
       "album": {
-        "title": "Dawn FM"
+        "title": "Starboy",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/134778e4c4f19ea71c82408300925a9a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 106506514,
+      "title": "Acquainted",
+      "duration": 348,
+      "rank": 683959,
+      "artist": {
+        "name": "The Weeknd"
+      },
+      "album": {
+        "title": "Beauty Behind The Madness",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/eea9f7fc913300e40307a0ff70dc73cf/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1225758672,
+      "title": "Love Me Harder",
+      "duration": 236,
+      "rank": 553526,
+      "artist": {
+        "name": "Ariana Grande"
+      },
+      "album": {
+        "title": "The Highlights",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7c5999407b612875c906d7ded6358664/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1278960502,
+      "title": "Coming Down",
+      "duration": 295,
+      "rank": 612235,
+      "artist": {
+        "name": "The Weeknd"
+      },
+      "album": {
+        "title": "House Of Balloons (Original)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/912594cc88625ecbeeb6fce8ee178a74/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1225758662,
+      "title": "Earned It (Fifty Shades Of Grey)",
+      "duration": 278,
+      "rank": 821398,
+      "artist": {
+        "name": "The Weeknd"
+      },
+      "album": {
+        "title": "The Highlights",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7c5999407b612875c906d7ded6358664/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1685337397,
+      "title": "LA FAMA",
+      "duration": 188,
+      "rank": 934947,
+      "artist": {
+        "name": "ROSALÍA"
+      },
+      "album": {
+        "title": "MOTOMAMI",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c9f9dbb45882f60cdcd4d66953aeaed7/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1713175757,
+      "title": "Moth To A Flame",
+      "duration": 234,
+      "rank": 929769,
+      "artist": {
+        "name": "Swedish House Mafia"
+      },
+      "album": {
+        "title": "Paradise Again",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9bd2f0768b8b53cb3338f546526796ec/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1614228242,
+      "title": "Is There Someone Else?",
+      "duration": 199,
+      "rank": 744748,
+      "artist": {
+        "name": "The Weeknd"
+      },
+      "album": {
+        "title": "Dawn FM",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/478a544d29275755b3b8f7b4a1fd7a3c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 908604622,
+      "title": "In Your Eyes",
+      "duration": 237,
+      "rank": 889321,
+      "artist": {
+        "name": "The Weeknd"
+      },
+      "album": {
+        "title": "After Hours",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/fd00ebd6d30d7253f813dba3bb1c66a9/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 908859832,
+      "title": "Heartless",
+      "duration": 200,
+      "rank": 771398,
+      "artist": {
+        "name": "The Weeknd"
+      },
+      "album": {
+        "title": "After Hours",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f520bf0be2e3cfc476824e75d20a164a/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -573,31 +490,164 @@
         "name": "The Weeknd"
       },
       "album": {
-        "title": "Starboy"
+        "title": "Starboy",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/134778e4c4f19ea71c82408300925a9a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 667570632,
+      "title": "Power is Power",
+      "duration": 211,
+      "rank": 647885,
+      "artist": {
+        "name": "The Weeknd"
+      },
+      "album": {
+        "title": "Power is Power",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0879118ae0a60e54914102bfa1651348/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 106506522,
+      "title": "In The Night",
+      "duration": 236,
+      "rank": 705841,
+      "artist": {
+        "name": "The Weeknd"
+      },
+      "album": {
+        "title": "Beauty Behind The Madness",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/eea9f7fc913300e40307a0ff70dc73cf/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3210598561,
+      "title": "The Abyss",
+      "duration": 283,
+      "rank": 830320,
+      "artist": {
+        "name": "The Weeknd"
+      },
+      "album": {
+        "title": "Hurry Up Tomorrow",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e4b16c1afe136140bba34368357e8f05/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 136889406,
+      "title": "Reminder",
+      "duration": 219,
+      "rank": 793602,
+      "artist": {
+        "name": "The Weeknd"
+      },
+      "album": {
+        "title": "Starboy",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/134778e4c4f19ea71c82408300925a9a/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 3210598431,
       "title": "Baptized In Fear",
       "duration": 232,
-      "rank": 777611,
+      "rank": 742847,
       "artist": {
         "name": "The Weeknd"
       },
       "album": {
-        "title": "Hurry Up Tomorrow"
+        "title": "Hurry Up Tomorrow",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e4b16c1afe136140bba34368357e8f05/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1278960462,
-      "title": "The Morning",
-      "duration": 314,
-      "rank": 700750,
+      "id": 675343172,
+      "title": "I Was Never There",
+      "duration": 240,
+      "rank": 816997,
       "artist": {
         "name": "The Weeknd"
       },
       "album": {
-        "title": "House Of Balloons (Original)"
+        "title": "My Dear Melancholy,",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/57792c20d4bc39849786a9e235fe60e5/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1543742002,
+      "title": "One Right Now",
+      "duration": 192,
+      "rank": 663539,
+      "artist": {
+        "name": "Post Malone"
+      },
+      "album": {
+        "title": "One Right Now",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0600e1773adca197ea17f23d96bb87a7/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 70192864,
+      "title": "Wanderlust",
+      "duration": 306,
+      "rank": 397308,
+      "artist": {
+        "name": "The Weeknd"
+      },
+      "album": {
+        "title": "Kiss Land",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/922d6979a91ce20e45e65c860b8eca45/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3210598511,
+      "title": "Niagara Falls",
+      "duration": 277,
+      "rank": 657286,
+      "artist": {
+        "name": "The Weeknd"
+      },
+      "album": {
+        "title": "Hurry Up Tomorrow",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e4b16c1afe136140bba34368357e8f05/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1614226302,
+      "title": "Gasoline",
+      "duration": 212,
+      "rank": 580622,
+      "artist": {
+        "name": "The Weeknd"
+      },
+      "album": {
+        "title": "Dawn FM",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a2bad973a4002e46109ff36b91fbcfd7/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1503357492,
+      "title": "Hurricane",
+      "duration": 238,
+      "rank": 629646,
+      "artist": {
+        "name": "Kanye West"
+      },
+      "album": {
+        "title": "Hurricane",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/330da8bf0a57b47c2078db2d3761dc5e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 477452292,
+      "title": "Hurt You",
+      "duration": 229,
+      "rank": 673096,
+      "artist": {
+        "name": "The Weeknd"
+      },
+      "album": {
+        "title": "My Dear Melancholy,",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/315804a0b7db8ec7dbe0f68413eb2cb5/250x250-000000-80-0-0.jpg"
       }
     }
   ]

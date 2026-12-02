@@ -9,19 +9,8 @@
         "name": "Stromae"
       },
       "album": {
-        "title": "Ma Meilleure Ennemie ft. Coldplay"
-      }
-    },
-    {
-      "id": 4032295241,
-      "title": "des fleurs x stromae",
-      "duration": 172,
-      "rank": 970576,
-      "artist": {
-        "name": "Tove Lo"
-      },
-      "album": {
-        "title": "des fleurs x stromae"
+        "title": "Ma Meilleure Ennemie ft. Coldplay",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7848f386b4b919bed2ea4daf49af163c/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -33,7 +22,21 @@
         "name": "Stromae"
       },
       "album": {
-        "title": "Cheese"
+        "title": "Cheese",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/43bd78a4753df33da9efc2207c4286ee/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4032295241,
+      "title": "des fleurs x stromae",
+      "duration": 172,
+      "rank": 970576,
+      "artist": {
+        "name": "Tove Lo"
+      },
+      "album": {
+        "title": "des fleurs x stromae",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d55e7973f2995db741326567b29de330/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -45,79 +48,47 @@
         "name": "Stromae"
       },
       "album": {
-        "title": "Ma Meilleure Ennemie ft. Coldplay"
+        "title": "Ma Meilleure Ennemie ft. Coldplay",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7848f386b4b919bed2ea4daf49af163c/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1616905142,
+      "id": 1910408597,
       "title": "Tous les mêmes",
       "duration": 211,
-      "rank": 196830,
+      "rank": 268580,
       "artist": {
         "name": "Stromae"
       },
       "album": {
-        "title": "Racine Carrée (Standard US Version)"
+        "title": "Biking Songs",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/39c45e0873639780e70a412efcb92fd6/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 67929419,
       "title": "Formidable",
       "duration": 215,
-      "rank": 627166,
+      "rank": 545850,
       "artist": {
         "name": "Stromae"
       },
       "album": {
-        "title": "Formidable"
-      }
-    },
-    {
-      "id": 1674114577,
-      "title": "L’enfer",
-      "duration": 189,
-      "rank": 832701,
-      "artist": {
-        "name": "Stromae"
-      },
-      "album": {
-        "title": "Multitude"
+        "title": "Formidable",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b1d00f9aaf288ee97abda56dc1ecb73f/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 3502053411,
       "title": "QUE CE SOIT CLAIR",
       "duration": 176,
-      "rank": 936194,
+      "rank": 904978,
       "artist": {
         "name": "Paul Kalkbrenner"
       },
       "album": {
-        "title": "QUE CE SOIT CLAIR"
-      }
-    },
-    {
-      "id": 1616905132,
-      "title": "ave cesaria",
-      "duration": 248,
-      "rank": 138106,
-      "artist": {
-        "name": "Stromae"
-      },
-      "album": {
-        "title": "Racine Carrée (Standard US Version)"
-      }
-    },
-    {
-      "id": 1616905102,
-      "title": "Ta fête",
-      "duration": 175,
-      "rank": 218216,
-      "artist": {
-        "name": "Stromae"
-      },
-      "album": {
-        "title": "Racine Carrée (Standard US Version)"
+        "title": "QUE CE SOIT CLAIR",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e60b7a4afe0ce1e58dfe01aff61b6b90/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -129,199 +100,60 @@
         "name": "Stromae"
       },
       "album": {
-        "title": "Santé"
+        "title": "Santé",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ea32978a486c2716ac00d3473c072ce7/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 4039470451,
+      "id": 1616905132,
+      "title": "ave cesaria",
+      "duration": 248,
+      "rank": 202334,
+      "artist": {
+        "name": "Stromae"
+      },
+      "album": {
+        "title": "Racine Carrée (Standard US Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/11ba822204e30a50868b0c40cbbfeab0/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1616905102,
+      "title": "Ta fête",
+      "duration": 175,
+      "rank": 169355,
+      "artist": {
+        "name": "Stromae"
+      },
+      "album": {
+        "title": "Racine Carrée (Standard US Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/11ba822204e30a50868b0c40cbbfeab0/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1616905172,
       "title": "carmen",
       "duration": 188,
-      "rank": 182570,
+      "rank": 160506,
       "artist": {
         "name": "Stromae"
       },
       "album": {
-        "title": "Französische Hits"
+        "title": "Racine Carrée (Standard US Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/11ba822204e30a50868b0c40cbbfeab0/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 3450512451,
-      "title": "Pardon",
-      "duration": 173,
-      "rank": 617815,
-      "artist": {
-        "name": "Burna Boy"
-      },
-      "album": {
-        "title": "No Sign of Weakness"
-      }
-    },
-    {
-      "id": 1616905212,
-      "title": "merci",
-      "duration": 229,
-      "rank": 133433,
-      "artist": {
-        "name": "Stromae"
-      },
-      "album": {
-        "title": "Racine Carrée (Standard US Version)"
-      }
-    },
-    {
-      "id": 1839225197,
-      "title": "Invaincu",
-      "duration": 125,
-      "rank": 508830,
-      "artist": {
-        "name": "Stromae"
-      },
-      "album": {
-        "title": "Multitude"
-      }
-    },
-    {
-      "id": 1839225307,
-      "title": "Bonne journée",
-      "duration": 192,
-      "rank": 442720,
-      "artist": {
-        "name": "Stromae"
-      },
-      "album": {
-        "title": "Multitude"
-      }
-    },
-    {
-      "id": 5411299,
-      "title": "Alors On Danse (Extended Mix)",
-      "duration": 257,
-      "rank": 456046,
-      "artist": {
-        "name": "Stromae"
-      },
-      "album": {
-        "title": "Alors On Danse"
-      }
-    },
-    {
-      "id": 1674114557,
+      "id": 1839225217,
       "title": "La solassitude",
       "duration": 182,
-      "rank": 675395,
+      "rank": 477488,
       "artist": {
         "name": "Stromae"
       },
       "album": {
-        "title": "Multitude"
-      }
-    },
-    {
-      "id": 7046191,
-      "title": "Alors On Danse",
-      "duration": 214,
-      "rank": 437534,
-      "artist": {
-        "name": "Stromae"
-      },
-      "album": {
-        "title": "Alors On Danse"
-      }
-    },
-    {
-      "id": 71428557,
-      "title": "papaoutai (Extended)",
-      "duration": 379,
-      "rank": 525725,
-      "artist": {
-        "name": "Stromae"
-      },
-      "album": {
-        "title": "papaoutai"
-      }
-    },
-    {
-      "id": 6297552,
-      "title": "Te Quiero",
-      "duration": 206,
-      "rank": 755553,
-      "artist": {
-        "name": "Stromae"
-      },
-      "album": {
-        "title": "Cheese"
-      }
-    },
-    {
-      "id": 1839224777,
-      "title": "Mon amour",
-      "duration": 187,
-      "rank": 589402,
-      "artist": {
-        "name": "Stromae"
-      },
-      "album": {
-        "title": "Mon amour"
-      }
-    },
-    {
-      "id": 1674114637,
-      "title": "Mauvaise journée",
-      "duration": 187,
-      "rank": 651541,
-      "artist": {
-        "name": "Stromae"
-      },
-      "album": {
-        "title": "Multitude"
-      }
-    },
-    {
-      "id": 1839225227,
-      "title": "Fils de joie",
-      "duration": 195,
-      "rank": 501929,
-      "artist": {
-        "name": "Stromae"
-      },
-      "album": {
-        "title": "Multitude"
-      }
-    },
-    {
-      "id": 1616905222,
-      "title": "avf",
-      "duration": 224,
-      "rank": 112285,
-      "artist": {
-        "name": "Stromae"
-      },
-      "album": {
-        "title": "Racine Carrée (Standard US Version)"
-      }
-    },
-    {
-      "id": 6297553,
-      "title": "Peace Or Violence",
-      "duration": 189,
-      "rank": 576837,
-      "artist": {
-        "name": "Stromae"
-      },
-      "album": {
-        "title": "Cheese"
-      }
-    },
-    {
-      "id": 1839225277,
-      "title": "Mon amour",
-      "duration": 172,
-      "rank": 471329,
-      "artist": {
-        "name": "Stromae"
-      },
-      "album": {
-        "title": "Multitude"
+        "title": "Multitude",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/07d285aac432f1d6452da1a7694f6bf3/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -333,151 +165,177 @@
         "name": "Stromae"
       },
       "album": {
-        "title": "Multitude"
+        "title": "Multitude",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/07d285aac432f1d6452da1a7694f6bf3/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1616905162,
-      "title": "moules frites",
-      "duration": 159,
-      "rank": 124214,
+      "id": 1614510332,
+      "title": "L’enfer",
+      "duration": 189,
+      "rank": 692603,
       "artist": {
         "name": "Stromae"
       },
       "album": {
-        "title": "Racine Carrée (Standard US Version)"
-      }
-    },
-    {
-      "id": 491498112,
-      "title": "Défiler (Bande originale de la capsule No. 5 Mosaert)",
-      "duration": 530,
-      "rank": 560599,
-      "artist": {
-        "name": "Stromae"
-      },
-      "album": {
-        "title": "Défiler (Bande originale de la capsule No. 5 Mosaert)"
+        "title": "L’enfer",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3cc7da55ba9ccad8c7e4d63b56fb9bfc/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 1616905192,
       "title": "quand c'est ?",
       "duration": 182,
-      "rank": 138567,
+      "rank": 107663,
       "artist": {
         "name": "Stromae"
       },
       "album": {
-        "title": "Racine Carrée (Standard US Version)"
+        "title": "Racine Carrée (Standard US Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/11ba822204e30a50868b0c40cbbfeab0/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1616905202,
-      "title": "sommeil",
-      "duration": 220,
-      "rank": 148268,
+      "id": 1839225227,
+      "title": "Fils de joie",
+      "duration": 195,
+      "rank": 501929,
       "artist": {
         "name": "Stromae"
       },
       "album": {
-        "title": "Racine Carrée (Standard US Version)"
+        "title": "Multitude",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/07d285aac432f1d6452da1a7694f6bf3/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1839225257,
-      "title": "Pas vraiment",
-      "duration": 162,
-      "rank": 467803,
+      "id": 6297552,
+      "title": "Te Quiero",
+      "duration": 206,
+      "rank": 755553,
       "artist": {
         "name": "Stromae"
       },
       "album": {
-        "title": "Multitude"
+        "title": "Cheese",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/43bd78a4753df33da9efc2207c4286ee/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 91543088,
       "title": "Meltdown",
       "duration": 239,
-      "rank": 470446,
+      "rank": 520168,
       "artist": {
         "name": "Stromae"
       },
       "album": {
-        "title": "The Hunger Games: Mockingjay Pt. 1 (Original Motion Picture Soundtrack)"
+        "title": "The Hunger Games: Mockingjay Pt. 1 (Original Motion Picture Soundtrack)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/075b65e30a69f5b867d5e9b8da09c37d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1839225297,
+      "title": "Mauvaise journée",
+      "duration": 187,
+      "rank": 472112,
+      "artist": {
+        "name": "Stromae"
+      },
+      "album": {
+        "title": "Multitude",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/07d285aac432f1d6452da1a7694f6bf3/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 1616905182,
       "title": "humain à l'eau",
       "duration": 241,
-      "rank": 99001,
+      "rank": 134447,
       "artist": {
         "name": "Stromae"
       },
       "album": {
-        "title": "Racine Carrée (Standard US Version)"
+        "title": "Racine Carrée (Standard US Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/11ba822204e30a50868b0c40cbbfeab0/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 4031966931,
-      "title": "bâtard",
-      "duration": 208,
-      "rank": 367135,
+      "id": 1839225197,
+      "title": "Invaincu",
+      "duration": 125,
+      "rank": 465364,
       "artist": {
         "name": "Stromae"
       },
       "album": {
-        "title": "Dance/Electro Hits"
+        "title": "Multitude",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/07d285aac432f1d6452da1a7694f6bf3/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1761714707,
-      "title": "Alors On Danse (Remix - Explicit)",
+      "id": 1616905222,
+      "title": "avf",
       "duration": 224,
-      "rank": 120714,
+      "rank": 112230,
       "artist": {
         "name": "Stromae"
       },
       "album": {
-        "title": "Alors On Danse (Remix - Explicit)"
+        "title": "Racine Carrée (Standard US Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/11ba822204e30a50868b0c40cbbfeab0/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1839225267,
-      "title": "Riez",
-      "duration": 201,
-      "rank": 484901,
+      "id": 7046192,
+      "title": "Alors On Danse (Featuring Erik Hassle)",
+      "duration": 208,
+      "rank": 489172,
       "artist": {
         "name": "Stromae"
       },
       "album": {
-        "title": "Multitude"
+        "title": "Alors On Danse",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3da6a4ff75eea381fe780eb578e6e9f2/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1839225287,
-      "title": "Déclaration",
-      "duration": 184,
-      "rank": 459066,
+      "id": 1616905212,
+      "title": "merci",
+      "duration": 229,
+      "rank": 119614,
       "artist": {
         "name": "Stromae"
       },
       "album": {
-        "title": "Multitude"
+        "title": "Racine Carrée (Standard US Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/11ba822204e30a50868b0c40cbbfeab0/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 6297560,
-      "title": "House'llelujah",
-      "duration": 239,
-      "rank": 530502,
+      "id": 1839225277,
+      "title": "Mon amour",
+      "duration": 172,
+      "rank": 447027,
       "artist": {
         "name": "Stromae"
       },
       "album": {
-        "title": "Cheese"
+        "title": "Multitude",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/07d285aac432f1d6452da1a7694f6bf3/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1674114647,
+      "title": "Bonne journée",
+      "duration": 192,
+      "rank": 639045,
+      "artist": {
+        "name": "Stromae"
+      },
+      "album": {
+        "title": "Multitude",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/07d285aac432f1d6452da1a7694f6bf3/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -489,67 +347,73 @@
         "name": "Stromae"
       },
       "album": {
-        "title": "Cheese"
+        "title": "Cheese",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/43bd78a4753df33da9efc2207c4286ee/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 6297559,
-      "title": "Je Cours",
-      "duration": 195,
-      "rank": 534275,
+      "id": 3450512451,
+      "title": "Pardon",
+      "duration": 173,
+      "rank": 586476,
+      "artist": {
+        "name": "Burna Boy"
+      },
+      "album": {
+        "title": "No Sign of Weakness",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/af66f2a3785c256727e0a2b234a3b90a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 71428557,
+      "title": "papaoutai (Extended)",
+      "duration": 379,
+      "rank": 492358,
       "artist": {
         "name": "Stromae"
       },
       "album": {
-        "title": "Cheese"
+        "title": "papaoutai",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5bde88b05d8ab5f521952617cd35ead8/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 6297561,
-      "title": "Cheese",
-      "duration": 181,
-      "rank": 444493,
+      "id": 1616905202,
+      "title": "sommeil",
+      "duration": 220,
+      "rank": 77256,
       "artist": {
         "name": "Stromae"
       },
       "album": {
-        "title": "Cheese"
+        "title": "Racine Carrée (Standard US Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/11ba822204e30a50868b0c40cbbfeab0/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 6575059,
-      "title": "Rail De Musique",
-      "duration": 247,
-      "rank": 510954,
+      "id": 907306532,
+      "title": "Alors On Danse",
+      "duration": 214,
+      "rank": 90347,
       "artist": {
         "name": "Stromae"
       },
       "album": {
-        "title": "Cheese"
+        "title": "2009 Hits",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/1d387cb950e18715b02cd127348364de/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 5078975,
-      "title": "Up Saw Liz",
-      "duration": 216,
-      "rank": 414551,
+      "id": 1616905162,
+      "title": "moules frites",
+      "duration": 159,
+      "rank": 111525,
       "artist": {
         "name": "Stromae"
       },
       "album": {
-        "title": "Up Saw Liz"
-      }
-    },
-    {
-      "id": 71428560,
-      "title": "papaoutai (Liam Summers Remix)",
-      "duration": 245,
-      "rank": 354578,
-      "artist": {
-        "name": "Stromae"
-      },
-      "album": {
-        "title": "papaoutai"
+        "title": "Racine Carrée (Standard US Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/11ba822204e30a50868b0c40cbbfeab0/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -561,31 +425,216 @@
         "name": "Stromae"
       },
       "album": {
-        "title": "Cheese"
+        "title": "Cheese",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/43bd78a4753df33da9efc2207c4286ee/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 7046192,
-      "title": "Alors On Danse (Featuring Erik Hassle)",
-      "duration": 208,
-      "rank": 490443,
+      "id": 6297553,
+      "title": "Peace Or Violence",
+      "duration": 189,
+      "rank": 576837,
       "artist": {
         "name": "Stromae"
       },
       "album": {
-        "title": "Alors On Danse"
+        "title": "Cheese",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/43bd78a4753df33da9efc2207c4286ee/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1839225287,
+      "title": "Déclaration",
+      "duration": 184,
+      "rank": 444620,
+      "artist": {
+        "name": "Stromae"
+      },
+      "album": {
+        "title": "Multitude",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/07d285aac432f1d6452da1a7694f6bf3/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1839225257,
+      "title": "Pas vraiment",
+      "duration": 162,
+      "rank": 467803,
+      "artist": {
+        "name": "Stromae"
+      },
+      "album": {
+        "title": "Multitude",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/07d285aac432f1d6452da1a7694f6bf3/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 6297556,
+      "title": "Summertime",
+      "duration": 187,
+      "rank": 475676,
+      "artist": {
+        "name": "Stromae"
+      },
+      "album": {
+        "title": "Cheese",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/43bd78a4753df33da9efc2207c4286ee/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 6575059,
+      "title": "Rail De Musique",
+      "duration": 247,
+      "rank": 510954,
+      "artist": {
+        "name": "Stromae"
+      },
+      "album": {
+        "title": "Cheese",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/43bd78a4753df33da9efc2207c4286ee/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4031966931,
+      "title": "bâtard",
+      "duration": 208,
+      "rank": 277373,
+      "artist": {
+        "name": "Stromae"
+      },
+      "album": {
+        "title": "Dance/Electro Hits",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6ad159ddea96a4fd6c9df82848407703/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 71428559,
+      "title": "papaoutai (Nicolaz Remix)",
+      "duration": 351,
+      "rank": 348450,
+      "artist": {
+        "name": "Stromae"
+      },
+      "album": {
+        "title": "papaoutai",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5bde88b05d8ab5f521952617cd35ead8/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1674114607,
+      "title": "Riez",
+      "duration": 201,
+      "rank": 616269,
+      "artist": {
+        "name": "Stromae"
+      },
+      "album": {
+        "title": "Multitude",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/07d285aac432f1d6452da1a7694f6bf3/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1839225317,
+      "title": "Mon amour",
+      "duration": 187,
+      "rank": 427389,
+      "artist": {
+        "name": "Stromae"
+      },
+      "album": {
+        "title": "Multitude",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/07d285aac432f1d6452da1a7694f6bf3/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 5411299,
+      "title": "Alors On Danse (Extended Mix)",
+      "duration": 257,
+      "rank": 456046,
+      "artist": {
+        "name": "Stromae"
+      },
+      "album": {
+        "title": "Alors On Danse",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9bcd9e77f86bf813672f9e828dffe107/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 491498112,
+      "title": "Défiler (Bande originale de la capsule No. 5 Mosaert)",
+      "duration": 530,
+      "rank": 560599,
+      "artist": {
+        "name": "Stromae"
+      },
+      "album": {
+        "title": "Défiler (Bande originale de la capsule No. 5 Mosaert)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c85087cbeb12b2e4c1477d427bc90fd0/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 6297559,
+      "title": "Je Cours",
+      "duration": 195,
+      "rank": 534275,
+      "artist": {
+        "name": "Stromae"
+      },
+      "album": {
+        "title": "Cheese",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/43bd78a4753df33da9efc2207c4286ee/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 1913421727,
       "title": "papaoutai",
       "duration": 231,
-      "rank": 465862,
+      "rank": 480678,
       "artist": {
         "name": "Stromae"
       },
       "album": {
-        "title": "10's (Tens) Collected"
+        "title": "10's (Tens) Collected",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0343f54b7f73cfb3da092c859203082e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 11918646,
+      "title": "Peace Or Violence (Luuk Cox Extended Mix)",
+      "duration": 288,
+      "rank": 263256,
+      "artist": {
+        "name": "Stromae"
+      },
+      "album": {
+        "title": "Peace Or Violence Remixes",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/44254ae8d4b4f1225fb09e32f0ffaf0d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1761714707,
+      "title": "Alors On Danse (Remix - Explicit)",
+      "duration": 224,
+      "rank": 70510,
+      "artist": {
+        "name": "Stromae"
+      },
+      "album": {
+        "title": "Alors On Danse (Remix - Explicit)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c8c7151e38c73bc0985ecd86cf517979/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 6297562,
+      "title": "Alors On Danse (90's Remix)",
+      "duration": 171,
+      "rank": 466169,
+      "artist": {
+        "name": "Stromae"
+      },
+      "album": {
+        "title": "Cheese",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/43bd78a4753df33da9efc2207c4286ee/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -597,7 +646,8 @@
         "name": "Stromae"
       },
       "album": {
-        "title": "Cheese"
+        "title": "Cheese",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/43bd78a4753df33da9efc2207c4286ee/250x250-000000-80-0-0.jpg"
       }
     }
   ]

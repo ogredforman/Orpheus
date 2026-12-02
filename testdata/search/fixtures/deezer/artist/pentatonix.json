@@ -1,10 +1,36 @@
 {
   "data": [
     {
+      "id": 110956884,
+      "title": "Mary, Did You Know?",
+      "duration": 203,
+      "rank": 794844,
+      "artist": {
+        "name": "Pentatonix"
+      },
+      "album": {
+        "title": "That's Christmas To Me (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ae08e54ff4ee13c112980bf3656ae09e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 417766062,
+      "title": "God Rest Ye Merry Gentlemen",
+      "duration": 149,
+      "rank": 744611,
+      "artist": {
+        "name": "Pentatonix"
+      },
+      "album": {
+        "title": "A Pentatonix Christmas Deluxe",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9708fe3fe0aef7ea652b78b74e5a34fa/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
       "id": 139404595,
       "title": "Hallelujah",
       "duration": 268,
-      "rank": 829272,
+      "rank": 980148,
       "artist": {
         "name": "Pentatonix"
       },
@@ -17,7 +43,72 @@
       "id": 110956876,
       "title": "White Winter Hymnal (Fleet Foxes Cover)",
       "duration": 167,
-      "rank": 443550,
+      "rank": 600249,
+      "artist": {
+        "name": "Pentatonix"
+      },
+      "album": {
+        "title": "That's Christmas To Me (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ae08e54ff4ee13c112980bf3656ae09e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 417766052,
+      "title": "O Come, All Ye Faithful",
+      "duration": 215,
+      "rank": 546485,
+      "artist": {
+        "name": "Pentatonix"
+      },
+      "album": {
+        "title": "A Pentatonix Christmas Deluxe",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9708fe3fe0aef7ea652b78b74e5a34fa/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 110956882,
+      "title": "That's Christmas to Me",
+      "duration": 180,
+      "rank": 733611,
+      "artist": {
+        "name": "Pentatonix"
+      },
+      "album": {
+        "title": "That's Christmas To Me (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ae08e54ff4ee13c112980bf3656ae09e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 780043492,
+      "title": "Carol of the Bells",
+      "duration": 192,
+      "rank": 666483,
+      "artist": {
+        "name": "Pentatonix"
+      },
+      "album": {
+        "title": "The Best Of Pentatonix Christmas",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/546597e8b5c935072f917d35cd353925/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 78383477,
+      "title": "Little Drummer Boy",
+      "duration": 255,
+      "rank": 661219,
+      "artist": {
+        "name": "Pentatonix"
+      },
+      "album": {
+        "title": "PTXmas (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d8880396e73e480209a5810fc2327de7/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 110956886,
+      "title": "Dance of the Sugar Plum Fairy",
+      "duration": 126,
+      "rank": 446805,
       "artist": {
         "name": "Pentatonix"
       },
@@ -30,7 +121,7 @@
       "id": 110956874,
       "title": "Hark! The Herald Angels Sing",
       "duration": 192,
-      "rank": 355602,
+      "rank": 505548,
       "artist": {
         "name": "Pentatonix"
       },
@@ -40,29 +131,484 @@
       }
     },
     {
-      "id": 2498017381,
-      "title": "Children, Go Where I Send Thee",
-      "duration": 238,
-      "rank": 315709,
-      "artist": {
-        "name": "Pentatonix"
-      },
-      "album": {
-        "title": "The Greatest Christmas Hits",
-        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7cfa441f4b3b48d5b02bffe0223d8e42/250x250-000000-80-0-0.jpg"
-      }
-    },
-    {
-      "id": 110956884,
-      "title": "Mary, Did You Know?",
-      "duration": 203,
-      "rank": 586319,
+      "id": 110956896,
+      "title": "Joy to the World",
+      "duration": 140,
+      "rank": 609122,
       "artist": {
         "name": "Pentatonix"
       },
       "album": {
         "title": "That's Christmas To Me (Deluxe Edition)",
         "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ae08e54ff4ee13c112980bf3656ae09e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1978083297,
+      "title": "Kid On Christmas (feat. Meghan Trainor)",
+      "duration": 202,
+      "rank": 727841,
+      "artist": {
+        "name": "Pentatonix"
+      },
+      "album": {
+        "title": "Holidays Around the World",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3fae5defc19083799681daa1952ba9a7/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 110956880,
+      "title": "Winter Wonderland / Don't Worry Be Happy (feat. Tori Kelly)",
+      "duration": 207,
+      "rank": 610263,
+      "artist": {
+        "name": "Pentatonix"
+      },
+      "album": {
+        "title": "That's Christmas To Me (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ae08e54ff4ee13c112980bf3656ae09e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 417766092,
+      "title": "Up On The Housetop",
+      "duration": 135,
+      "rank": 459973,
+      "artist": {
+        "name": "Pentatonix"
+      },
+      "album": {
+        "title": "A Pentatonix Christmas Deluxe",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9708fe3fe0aef7ea652b78b74e5a34fa/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3101090201,
+      "title": "Christmastime Is Finally Here",
+      "duration": 235,
+      "rank": 506256,
+      "artist": {
+        "name": "Pentatonix"
+      },
+      "album": {
+        "title": "Christmastime Is Finally Here",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c10b4f72f537e6d2825a13c583e67842/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 417766072,
+      "title": "White Christmas (feat. The Manhattan Transfer)",
+      "duration": 198,
+      "rank": 485782,
+      "artist": {
+        "name": "Pentatonix"
+      },
+      "album": {
+        "title": "A Pentatonix Christmas Deluxe",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9708fe3fe0aef7ea652b78b74e5a34fa/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 417766082,
+      "title": "I'll Be Home For Christmas",
+      "duration": 207,
+      "rank": 469763,
+      "artist": {
+        "name": "Pentatonix"
+      },
+      "album": {
+        "title": "A Pentatonix Christmas Deluxe",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9708fe3fe0aef7ea652b78b74e5a34fa/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 780043612,
+      "title": "You're A Mean One, Mr. Grinch",
+      "duration": 180,
+      "rank": 508511,
+      "artist": {
+        "name": "Pentatonix"
+      },
+      "album": {
+        "title": "The Best Of Pentatonix Christmas",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/546597e8b5c935072f917d35cd353925/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 417766112,
+      "title": "Coventry Carol",
+      "duration": 182,
+      "rank": 416501,
+      "artist": {
+        "name": "Pentatonix"
+      },
+      "album": {
+        "title": "A Pentatonix Christmas Deluxe",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9708fe3fe0aef7ea652b78b74e5a34fa/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 417766192,
+      "title": "Let It Snow! Let It Snow! Let It Snow!",
+      "duration": 120,
+      "rank": 591446,
+      "artist": {
+        "name": "Pentatonix"
+      },
+      "album": {
+        "title": "A Pentatonix Christmas Deluxe",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9708fe3fe0aef7ea652b78b74e5a34fa/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 417766102,
+      "title": "The Christmas Sing-Along",
+      "duration": 196,
+      "rank": 421380,
+      "artist": {
+        "name": "Pentatonix"
+      },
+      "album": {
+        "title": "A Pentatonix Christmas Deluxe",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9708fe3fe0aef7ea652b78b74e5a34fa/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 417766152,
+      "title": "Merry Christmas, Happy Holidays",
+      "duration": 237,
+      "rank": 416122,
+      "artist": {
+        "name": "Pentatonix"
+      },
+      "album": {
+        "title": "A Pentatonix Christmas Deluxe",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9708fe3fe0aef7ea652b78b74e5a34fa/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 110956878,
+      "title": "Sleigh Ride",
+      "duration": 136,
+      "rank": 491122,
+      "artist": {
+        "name": "Pentatonix"
+      },
+      "album": {
+        "title": "That's Christmas To Me (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ae08e54ff4ee13c112980bf3656ae09e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 417766182,
+      "title": "Away In A Manger",
+      "duration": 184,
+      "rank": 495874,
+      "artist": {
+        "name": "Pentatonix"
+      },
+      "album": {
+        "title": "A Pentatonix Christmas Deluxe",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9708fe3fe0aef7ea652b78b74e5a34fa/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 780043552,
+      "title": "Do You Hear What I Hear?",
+      "duration": 214,
+      "rank": 611642,
+      "artist": {
+        "name": "Pentatonix"
+      },
+      "album": {
+        "title": "The Best Of Pentatonix Christmas",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/546597e8b5c935072f917d35cd353925/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 417766132,
+      "title": "Coldest Winter",
+      "duration": 148,
+      "rank": 413199,
+      "artist": {
+        "name": "Pentatonix"
+      },
+      "album": {
+        "title": "A Pentatonix Christmas Deluxe",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9708fe3fe0aef7ea652b78b74e5a34fa/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 110956890,
+      "title": "Santa Claus is Coming to Town",
+      "duration": 162,
+      "rank": 559969,
+      "artist": {
+        "name": "Pentatonix"
+      },
+      "album": {
+        "title": "That's Christmas To Me (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ae08e54ff4ee13c112980bf3656ae09e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 417766162,
+      "title": "Deck The Halls",
+      "duration": 166,
+      "rank": 531031,
+      "artist": {
+        "name": "Pentatonix"
+      },
+      "album": {
+        "title": "A Pentatonix Christmas Deluxe",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9708fe3fe0aef7ea652b78b74e5a34fa/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1137763532,
+      "title": "12 Days Of Christmas",
+      "duration": 184,
+      "rank": 536058,
+      "artist": {
+        "name": "Pentatonix"
+      },
+      "album": {
+        "title": "We Need A Little Christmas",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ff0c3a11f86e17eae4960df60d88dd7c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 110956888,
+      "title": "It's the Most Wonderful Time of the Year",
+      "duration": 180,
+      "rank": 525204,
+      "artist": {
+        "name": "Pentatonix"
+      },
+      "album": {
+        "title": "That's Christmas To Me (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ae08e54ff4ee13c112980bf3656ae09e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 78383429,
+      "title": "Daft Punk",
+      "duration": 248,
+      "rank": 609575,
+      "artist": {
+        "name": "Pentatonix"
+      },
+      "album": {
+        "title": "PTX, Vol. 2",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8c1eccb7c80c4cb47137a72111ad419a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1532278272,
+      "title": "Frosty The Snowman (feat. Alessia Cara)",
+      "duration": 137,
+      "rank": 529943,
+      "artist": {
+        "name": "Pentatonix"
+      },
+      "album": {
+        "title": "Evergreen",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7fe513b13a97f900e77d3c9f5122dd8e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 572362562,
+      "title": "Grown-Up Christmas List (feat. Kelly Clarkson)",
+      "duration": 282,
+      "rank": 438019,
+      "artist": {
+        "name": "Pentatonix"
+      },
+      "album": {
+        "title": "Christmas Is Here!",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/18750600044301ce57c56fee4ab9bd54/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 78383472,
+      "title": "O Come, O Come Emmanuel",
+      "duration": 213,
+      "rank": 356323,
+      "artist": {
+        "name": "Pentatonix"
+      },
+      "album": {
+        "title": "PTXmas (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d8880396e73e480209a5810fc2327de7/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 417766172,
+      "title": "How Great Thou Art (feat. Jennifer Hudson)",
+      "duration": 240,
+      "rank": 490007,
+      "artist": {
+        "name": "Pentatonix"
+      },
+      "album": {
+        "title": "A Pentatonix Christmas Deluxe",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9708fe3fe0aef7ea652b78b74e5a34fa/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 572362632,
+      "title": "Where Are You Christmas?",
+      "duration": 210,
+      "rank": 449458,
+      "artist": {
+        "name": "Pentatonix"
+      },
+      "album": {
+        "title": "Christmas Is Here!",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/18750600044301ce57c56fee4ab9bd54/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1532278322,
+      "title": "We Wish You A Merry Christmas",
+      "duration": 136,
+      "rank": 495094,
+      "artist": {
+        "name": "Pentatonix"
+      },
+      "album": {
+        "title": "Evergreen",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7fe513b13a97f900e77d3c9f5122dd8e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 780043542,
+      "title": "Joyful, Joyful",
+      "duration": 236,
+      "rank": 526960,
+      "artist": {
+        "name": "Pentatonix"
+      },
+      "album": {
+        "title": "The Best Of Pentatonix Christmas",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/546597e8b5c935072f917d35cd353925/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 110956902,
+      "title": "Have Yourself a Merry Little Christmas",
+      "duration": 202,
+      "rank": 458626,
+      "artist": {
+        "name": "Pentatonix"
+      },
+      "album": {
+        "title": "That's Christmas To Me (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ae08e54ff4ee13c112980bf3656ae09e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 780043502,
+      "title": "God Only Knows",
+      "duration": 168,
+      "rank": 884949,
+      "artist": {
+        "name": "Pentatonix"
+      },
+      "album": {
+        "title": "The Best Of Pentatonix Christmas",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/546597e8b5c935072f917d35cd353925/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1532278222,
+      "title": "Home For The Holidays",
+      "duration": 156,
+      "rank": 439791,
+      "artist": {
+        "name": "Pentatonix"
+      },
+      "album": {
+        "title": "Evergreen",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7fe513b13a97f900e77d3c9f5122dd8e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1137763562,
+      "title": "Amazing Grace (My Chains Are Gone)",
+      "duration": 265,
+      "rank": 566841,
+      "artist": {
+        "name": "Pentatonix"
+      },
+      "album": {
+        "title": "We Need A Little Christmas",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ff0c3a11f86e17eae4960df60d88dd7c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1532278212,
+      "title": "I Saw Three Ships",
+      "duration": 195,
+      "rank": 413977,
+      "artist": {
+        "name": "Pentatonix"
+      },
+      "album": {
+        "title": "Evergreen",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7fe513b13a97f900e77d3c9f5122dd8e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 572362552,
+      "title": "It's Beginning To Look A Lot Like Christmas",
+      "duration": 143,
+      "rank": 477724,
+      "artist": {
+        "name": "Pentatonix"
+      },
+      "album": {
+        "title": "Christmas Is Here!",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/18750600044301ce57c56fee4ab9bd54/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 572362532,
+      "title": "What Christmas Means To Me",
+      "duration": 174,
+      "rank": 472978,
+      "artist": {
+        "name": "Pentatonix"
+      },
+      "album": {
+        "title": "Christmas Is Here!",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/18750600044301ce57c56fee4ab9bd54/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 78383475,
+      "title": "O Holy Night",
+      "duration": 144,
+      "rank": 451210,
+      "artist": {
+        "name": "Pentatonix"
+      },
+      "album": {
+        "title": "PTXmas (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d8880396e73e480209a5810fc2327de7/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 572362542,
+      "title": "Rockin' Around the Christmas Tree",
+      "duration": 127,
+      "rank": 467590,
+      "artist": {
+        "name": "Pentatonix"
+      },
+      "album": {
+        "title": "Christmas Is Here!",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/18750600044301ce57c56fee4ab9bd54/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -79,81 +625,16 @@
       }
     },
     {
-      "id": 417766062,
-      "title": "God Rest Ye Merry Gentlemen",
-      "duration": 149,
-      "rank": 629627,
+      "id": 417766142,
+      "title": "Good To Be Bad",
+      "duration": 127,
+      "rank": 402352,
       "artist": {
         "name": "Pentatonix"
       },
       "album": {
         "title": "A Pentatonix Christmas Deluxe",
         "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9708fe3fe0aef7ea652b78b74e5a34fa/250x250-000000-80-0-0.jpg"
-      }
-    },
-    {
-      "id": 110956882,
-      "title": "That's Christmas to Me",
-      "duration": 180,
-      "rank": 528669,
-      "artist": {
-        "name": "Pentatonix"
-      },
-      "album": {
-        "title": "That's Christmas To Me (Deluxe Edition)",
-        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ae08e54ff4ee13c112980bf3656ae09e/250x250-000000-80-0-0.jpg"
-      }
-    },
-    {
-      "id": 78383477,
-      "title": "Little Drummer Boy",
-      "duration": 255,
-      "rank": 436962,
-      "artist": {
-        "name": "Pentatonix"
-      },
-      "album": {
-        "title": "PTXmas (Deluxe Edition)",
-        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d8880396e73e480209a5810fc2327de7/250x250-000000-80-0-0.jpg"
-      }
-    },
-    {
-      "id": 110956880,
-      "title": "Winter Wonderland / Don't Worry Be Happy (feat. Tori Kelly)",
-      "duration": 207,
-      "rank": 370331,
-      "artist": {
-        "name": "Pentatonix"
-      },
-      "album": {
-        "title": "That's Christmas To Me (Deluxe Edition)",
-        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ae08e54ff4ee13c112980bf3656ae09e/250x250-000000-80-0-0.jpg"
-      }
-    },
-    {
-      "id": 78383472,
-      "title": "O Come, O Come Emmanuel",
-      "duration": 213,
-      "rank": 258630,
-      "artist": {
-        "name": "Pentatonix"
-      },
-      "album": {
-        "title": "PTXmas (Deluxe Edition)",
-        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d8880396e73e480209a5810fc2327de7/250x250-000000-80-0-0.jpg"
-      }
-    },
-    {
-      "id": 110956892,
-      "title": "Silent Night",
-      "duration": 193,
-      "rank": 345850,
-      "artist": {
-        "name": "Pentatonix"
-      },
-      "album": {
-        "title": "That's Christmas To Me (Deluxe Edition)",
-        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ae08e54ff4ee13c112980bf3656ae09e/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -167,487 +648,6 @@
       "album": {
         "title": "PTX",
         "cover_medium": "https://cdn-images.dzcdn.net/images/cover/193f69f2714a8cad6c7feaba60f9484f/250x250-000000-80-0-0.jpg"
-      }
-    },
-    {
-      "id": 1137763562,
-      "title": "Amazing Grace (My Chains Are Gone)",
-      "duration": 265,
-      "rank": 465848,
-      "artist": {
-        "name": "Pentatonix"
-      },
-      "album": {
-        "title": "We Need A Little Christmas",
-        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ff0c3a11f86e17eae4960df60d88dd7c/250x250-000000-80-0-0.jpg"
-      }
-    },
-    {
-      "id": 110956878,
-      "title": "Sleigh Ride",
-      "duration": 136,
-      "rank": 313011,
-      "artist": {
-        "name": "Pentatonix"
-      },
-      "album": {
-        "title": "That's Christmas To Me (Deluxe Edition)",
-        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ae08e54ff4ee13c112980bf3656ae09e/250x250-000000-80-0-0.jpg"
-      }
-    },
-    {
-      "id": 780043492,
-      "title": "Carol of the Bells",
-      "duration": 192,
-      "rank": 522819,
-      "artist": {
-        "name": "Pentatonix"
-      },
-      "album": {
-        "title": "The Best Of Pentatonix Christmas",
-        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/546597e8b5c935072f917d35cd353925/250x250-000000-80-0-0.jpg"
-      }
-    },
-    {
-      "id": 78383429,
-      "title": "Daft Punk",
-      "duration": 248,
-      "rank": 565330,
-      "artist": {
-        "name": "Pentatonix"
-      },
-      "album": {
-        "title": "PTX, Vol. 2",
-        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8c1eccb7c80c4cb47137a72111ad419a/250x250-000000-80-0-0.jpg"
-      }
-    },
-    {
-      "id": 468202782,
-      "title": "Despacito x Shape Of You",
-      "duration": 198,
-      "rank": 457590,
-      "artist": {
-        "name": "Pentatonix"
-      },
-      "album": {
-        "title": "PTX Presents: Top Pop, Vol. I",
-        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/baadfde04d3bc0a03e8ee9fa8c215519/250x250-000000-80-0-0.jpg"
-      }
-    },
-    {
-      "id": 109700646,
-      "title": "Sing",
-      "duration": 177,
-      "rank": 408145,
-      "artist": {
-        "name": "Pentatonix"
-      },
-      "album": {
-        "title": "Pentatonix (Deluxe Version)",
-        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3a5b315d2ccfca819516de206b326a2f/250x250-000000-80-0-0.jpg"
-      }
-    },
-    {
-      "id": 417766052,
-      "title": "O Come, All Ye Faithful",
-      "duration": 215,
-      "rank": 368848,
-      "artist": {
-        "name": "Pentatonix"
-      },
-      "album": {
-        "title": "A Pentatonix Christmas Deluxe",
-        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9708fe3fe0aef7ea652b78b74e5a34fa/250x250-000000-80-0-0.jpg"
-      }
-    },
-    {
-      "id": 109700644,
-      "title": "Can't Sleep Love",
-      "duration": 173,
-      "rank": 379957,
-      "artist": {
-        "name": "Pentatonix"
-      },
-      "album": {
-        "title": "Pentatonix (Deluxe Version)",
-        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3a5b315d2ccfca819516de206b326a2f/250x250-000000-80-0-0.jpg"
-      }
-    },
-    {
-      "id": 1095051652,
-      "title": "when the party's over",
-      "duration": 191,
-      "rank": 519720,
-      "artist": {
-        "name": "Pentatonix"
-      },
-      "album": {
-        "title": "At Home",
-        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ba31e97a7631af9731ffdfbce476f611/250x250-000000-80-0-0.jpg"
-      }
-    },
-    {
-      "id": 417766172,
-      "title": "How Great Thou Art (feat. Jennifer Hudson)",
-      "duration": 240,
-      "rank": 267529,
-      "artist": {
-        "name": "Pentatonix"
-      },
-      "album": {
-        "title": "A Pentatonix Christmas Deluxe",
-        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9708fe3fe0aef7ea652b78b74e5a34fa/250x250-000000-80-0-0.jpg"
-      }
-    },
-    {
-      "id": 2375819685,
-      "title": "I Rise",
-      "duration": 200,
-      "rank": 347030,
-      "artist": {
-        "name": "Pentatonix"
-      },
-      "album": {
-        "title": "I Rise",
-        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ee7c1d234ac50215d4f6e5c74640f3c0/250x250-000000-80-0-0.jpg"
-      }
-    },
-    {
-      "id": 1532278272,
-      "title": "Frosty The Snowman (feat. Alessia Cara)",
-      "duration": 137,
-      "rank": 398480,
-      "artist": {
-        "name": "Pentatonix"
-      },
-      "album": {
-        "title": "Evergreen",
-        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7fe513b13a97f900e77d3c9f5122dd8e/250x250-000000-80-0-0.jpg"
-      }
-    },
-    {
-      "id": 1137763532,
-      "title": "12 Days Of Christmas",
-      "duration": 184,
-      "rank": 300008,
-      "artist": {
-        "name": "Pentatonix"
-      },
-      "album": {
-        "title": "We Need A Little Christmas",
-        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ff0c3a11f86e17eae4960df60d88dd7c/250x250-000000-80-0-0.jpg"
-      }
-    },
-    {
-      "id": 343545081,
-      "title": "Jolene (feat. Dolly Parton)",
-      "duration": 131,
-      "rank": 252176,
-      "artist": {
-        "name": "Pentatonix"
-      },
-      "album": {
-        "title": "PTX Vol. IV - Classics",
-        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b7df9f9e85e93f6d1262fb4764c25cec/250x250-000000-80-0-0.jpg"
-      }
-    },
-    {
-      "id": 780043612,
-      "title": "You're A Mean One, Mr. Grinch",
-      "duration": 180,
-      "rank": 291719,
-      "artist": {
-        "name": "Pentatonix"
-      },
-      "album": {
-        "title": "The Best Of Pentatonix Christmas",
-        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/546597e8b5c935072f917d35cd353925/250x250-000000-80-0-0.jpg"
-      }
-    },
-    {
-      "id": 417766082,
-      "title": "I'll Be Home For Christmas",
-      "duration": 207,
-      "rank": 316539,
-      "artist": {
-        "name": "Pentatonix"
-      },
-      "album": {
-        "title": "A Pentatonix Christmas Deluxe",
-        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9708fe3fe0aef7ea652b78b74e5a34fa/250x250-000000-80-0-0.jpg"
-      }
-    },
-    {
-      "id": 1078095402,
-      "title": "Mad World",
-      "duration": 212,
-      "rank": 397037,
-      "artist": {
-        "name": "Pentatonix"
-      },
-      "album": {
-        "title": "Mad World",
-        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/14d64d1eb196495e9e8ec582d2ece1a8/250x250-000000-80-0-0.jpg"
-      }
-    },
-    {
-      "id": 555251972,
-      "title": "Say Something",
-      "duration": 273,
-      "rank": 479389,
-      "artist": {
-        "name": "Pentatonix"
-      },
-      "album": {
-        "title": "PTX",
-        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/193f69f2714a8cad6c7feaba60f9484f/250x250-000000-80-0-0.jpg"
-      }
-    },
-    {
-      "id": 1532278322,
-      "title": "We Wish You A Merry Christmas",
-      "duration": 136,
-      "rank": 354525,
-      "artist": {
-        "name": "Pentatonix"
-      },
-      "album": {
-        "title": "Evergreen",
-        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7fe513b13a97f900e77d3c9f5122dd8e/250x250-000000-80-0-0.jpg"
-      }
-    },
-    {
-      "id": 572362632,
-      "title": "Where Are You Christmas?",
-      "duration": 210,
-      "rank": 281597,
-      "artist": {
-        "name": "Pentatonix"
-      },
-      "album": {
-        "title": "Christmas Is Here!",
-        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/18750600044301ce57c56fee4ab9bd54/250x250-000000-80-0-0.jpg"
-      }
-    },
-    {
-      "id": 343545071,
-      "title": "Can't Help Falling In Love",
-      "duration": 178,
-      "rank": 378428,
-      "artist": {
-        "name": "Pentatonix"
-      },
-      "album": {
-        "title": "PTX Vol. IV - Classics",
-        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b7df9f9e85e93f6d1262fb4764c25cec/250x250-000000-80-0-0.jpg"
-      }
-    },
-    {
-      "id": 780043552,
-      "title": "Do You Hear What I Hear?",
-      "duration": 214,
-      "rank": 406088,
-      "artist": {
-        "name": "Pentatonix"
-      },
-      "album": {
-        "title": "The Best Of Pentatonix Christmas",
-        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/546597e8b5c935072f917d35cd353925/250x250-000000-80-0-0.jpg"
-      }
-    },
-    {
-      "id": 1137763552,
-      "title": "My Favorite Things",
-      "duration": 172,
-      "rank": 397563,
-      "artist": {
-        "name": "Pentatonix"
-      },
-      "album": {
-        "title": "We Need A Little Christmas",
-        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ff0c3a11f86e17eae4960df60d88dd7c/250x250-000000-80-0-0.jpg"
-      }
-    },
-    {
-      "id": 780043542,
-      "title": "Joyful, Joyful",
-      "duration": 236,
-      "rank": 325812,
-      "artist": {
-        "name": "Pentatonix"
-      },
-      "album": {
-        "title": "The Best Of Pentatonix Christmas",
-        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/546597e8b5c935072f917d35cd353925/250x250-000000-80-0-0.jpg"
-      }
-    },
-    {
-      "id": 572362552,
-      "title": "It's Beginning To Look A Lot Like Christmas",
-      "duration": 143,
-      "rank": 315127,
-      "artist": {
-        "name": "Pentatonix"
-      },
-      "album": {
-        "title": "Christmas Is Here!",
-        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/18750600044301ce57c56fee4ab9bd54/250x250-000000-80-0-0.jpg"
-      }
-    },
-    {
-      "id": 709908532,
-      "title": "Can You Feel the Love Tonight",
-      "duration": 247,
-      "rank": 443070,
-      "artist": {
-        "name": "Pentatonix"
-      },
-      "album": {
-        "title": "Can You Feel the Love Tonight",
-        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3792e7161f37e95335bf7aed53aa6fbd/250x250-000000-80-0-0.jpg"
-      }
-    },
-    {
-      "id": 110956886,
-      "title": "Dance of the Sugar Plum Fairy",
-      "duration": 126,
-      "rank": 303094,
-      "artist": {
-        "name": "Pentatonix"
-      },
-      "album": {
-        "title": "That's Christmas To Me (Deluxe Edition)",
-        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ae08e54ff4ee13c112980bf3656ae09e/250x250-000000-80-0-0.jpg"
-      }
-    },
-    {
-      "id": 4366041371,
-      "title": "Man With The Bag",
-      "duration": 199,
-      "rank": 466001,
-      "artist": {
-        "name": "Pentatonix"
-      },
-      "album": {
-        "title": "Christmas in the City (Deluxe)",
-        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5886f146d717a66956a1ab3a5d0189e8/250x250-000000-80-0-0.jpg"
-      }
-    },
-    {
-      "id": 109700672,
-      "title": "Lean On",
-      "duration": 161,
-      "rank": 366644,
-      "artist": {
-        "name": "Pentatonix"
-      },
-      "album": {
-        "title": "Pentatonix (Deluxe Version)",
-        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3a5b315d2ccfca819516de206b326a2f/250x250-000000-80-0-0.jpg"
-      }
-    },
-    {
-      "id": 1978083297,
-      "title": "Kid On Christmas (feat. Meghan Trainor)",
-      "duration": 202,
-      "rank": 478422,
-      "artist": {
-        "name": "Pentatonix"
-      },
-      "album": {
-        "title": "Holidays Around the World",
-        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3fae5defc19083799681daa1952ba9a7/250x250-000000-80-0-0.jpg"
-      }
-    },
-    {
-      "id": 109700670,
-      "title": "Cheerleader (OMI Cover)",
-      "duration": 183,
-      "rank": 405130,
-      "artist": {
-        "name": "Pentatonix"
-      },
-      "album": {
-        "title": "Pentatonix (Deluxe Version)",
-        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3a5b315d2ccfca819516de206b326a2f/250x250-000000-80-0-0.jpg"
-      }
-    },
-    {
-      "id": 110956890,
-      "title": "Santa Claus is Coming to Town",
-      "duration": 162,
-      "rank": 376281,
-      "artist": {
-        "name": "Pentatonix"
-      },
-      "album": {
-        "title": "That's Christmas To Me (Deluxe Edition)",
-        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ae08e54ff4ee13c112980bf3656ae09e/250x250-000000-80-0-0.jpg"
-      }
-    },
-    {
-      "id": 1532278252,
-      "title": "The Prayer",
-      "duration": 261,
-      "rank": 296973,
-      "artist": {
-        "name": "Pentatonix"
-      },
-      "album": {
-        "title": "Evergreen",
-        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7fe513b13a97f900e77d3c9f5122dd8e/250x250-000000-80-0-0.jpg"
-      }
-    },
-    {
-      "id": 110956888,
-      "title": "It's the Most Wonderful Time of the Year",
-      "duration": 180,
-      "rank": 324650,
-      "artist": {
-        "name": "Pentatonix"
-      },
-      "album": {
-        "title": "That's Christmas To Me (Deluxe Edition)",
-        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ae08e54ff4ee13c112980bf3656ae09e/250x250-000000-80-0-0.jpg"
-      }
-    },
-    {
-      "id": 417766192,
-      "title": "Let It Snow! Let It Snow! Let It Snow!",
-      "duration": 120,
-      "rank": 330599,
-      "artist": {
-        "name": "Pentatonix"
-      },
-      "album": {
-        "title": "A Pentatonix Christmas Deluxe",
-        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9708fe3fe0aef7ea652b78b74e5a34fa/250x250-000000-80-0-0.jpg"
-      }
-    },
-    {
-      "id": 110956894,
-      "title": "Let It Go",
-      "duration": 202,
-      "rank": 364084,
-      "artist": {
-        "name": "Pentatonix"
-      },
-      "album": {
-        "title": "That's Christmas To Me (Deluxe Edition)",
-        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ae08e54ff4ee13c112980bf3656ae09e/250x250-000000-80-0-0.jpg"
-      }
-    },
-    {
-      "id": 85403956,
-      "title": "Rather Be (Clean Bandit Cover)",
-      "duration": 213,
-      "rank": 331417,
-      "artist": {
-        "name": "Pentatonix"
-      },
-      "album": {
-        "title": "PTX, Vol. III",
-        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c6efc61792c36ccc7a88129213261dcc/250x250-000000-80-0-0.jpg"
       }
     }
   ]

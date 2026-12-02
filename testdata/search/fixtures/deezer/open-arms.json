@@ -10,7 +10,8 @@
         "name": "SZA"
       },
       "album": {
-        "title": "SOS"
+        "title": "SOS",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/328d68300e654b21831b261e413780e0/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -23,20 +24,8 @@
         "name": "Jorge Rivera-Herrans"
       },
       "album": {
-        "title": "EPIC: The Troy Saga (Official Concept Album)"
-      }
-    },
-    {
-      "id": 3223113971,
-      "title": "Open Arms (just SZA)",
-      "duration": 216,
-      "rank": 521669,
-      "isrc": "USRC12500026",
-      "artist": {
-        "name": "SZA"
-      },
-      "album": {
-        "title": "SOS Deluxe: LANA"
+        "title": "EPIC: The Troy Saga (Official Concept Album)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f9d4f213aae207ccaacda3a9b7bb1898/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -49,280 +38,316 @@
         "name": "Journey"
       },
       "album": {
-        "title": "The Essential Journey"
+        "title": "The Essential Journey",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b4ec4a1a920d792dd7d8d15dc29f0a39/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3223113971,
+      "title": "Open Arms (just SZA)",
+      "duration": 216,
+      "rank": 525734,
+      "isrc": "USRC12500026",
+      "artist": {
+        "name": "SZA"
+      },
+      "album": {
+        "title": "SOS Deluxe: LANA",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/59bc09c9de157574278546857c0bd33d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 534472,
+      "title": "Open Arms (2024 Remaster)",
+      "duration": 198,
+      "rank": 329999,
+      "isrc": "USSM18100126",
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "Greatest Hits (2024 Remaster)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/41ccd8db6c17c02aaa1e7a9a965a721a/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 1013876,
       "title": "Open Arms",
       "duration": 209,
-      "rank": 431923,
+      "rank": 465474,
       "isrc": "USSM19501118",
       "artist": {
         "name": "Mariah Carey"
       },
       "album": {
-        "title": "Daydream"
+        "title": "Daydream",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/98ab83037b73f9fab9d97b5644ea2668/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 2097617607,
       "title": "open arms",
       "duration": 371,
-      "rank": 450012,
+      "rank": 417276,
       "isrc": "FR9W12200677",
       "artist": {
         "name": "November Ultra"
       },
       "album": {
-        "title": "bedroom walls"
-      }
-    },
-    {
-      "id": 3980007761,
-      "title": "Open Arms (ft. DEELA)",
-      "duration": 211,
-      "rank": 409929,
-      "isrc": "QM6N22664824",
-      "artist": {
-        "name": "Little Simz"
-      },
-      "album": {
-        "title": "Sugar Girl"
+        "title": "bedroom walls",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6ee5301249d1c309d1f83843dfe2d77e/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 111406308,
       "title": "Open Arms (2015 Remaster)",
       "duration": 274,
-      "rank": 446450,
+      "rank": 416930,
       "isrc": "USRH11508085",
       "artist": {
         "name": "Tracy Chapman"
       },
       "album": {
-        "title": "Greatest Hits"
+        "title": "Greatest Hits",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0d66609b766599101513d6c66264fcdf/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2536745731,
+      "title": "Open Arms",
+      "duration": 196,
+      "rank": 260030,
+      "isrc": "QZRD92303071",
+      "artist": {
+        "name": "Dolly Parton"
+      },
+      "album": {
+        "title": "Rockstar",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4f15b654dfb0dc6d506cfda53763f772/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1869378107,
+      "title": "Open Arms (2022 Remaster)",
+      "duration": 199,
+      "rank": 211445,
+      "isrc": "USSM18100125",
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "Escape (2022 Remaster)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0d4a3bfa2ee80789b86951e182a8e607/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3223114181,
+      "title": "Open Arms (feat. Travis Scott)",
+      "duration": 239,
+      "rank": 241619,
+      "isrc": "USRC12204602",
+      "artist": {
+        "name": "SZA"
+      },
+      "album": {
+        "title": "SOS Deluxe: LANA",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/59bc09c9de157574278546857c0bd33d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3980007761,
+      "title": "Open Arms (ft. DEELA)",
+      "duration": 211,
+      "rank": 391509,
+      "isrc": "QM6N22664824",
+      "artist": {
+        "name": "Little Simz"
+      },
+      "album": {
+        "title": "Sugar Girl",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/484fcef0715a78c2f573469bad6d68e0/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1758842157,
+      "title": "Open Arms",
+      "duration": 199,
+      "rank": 109532,
+      "isrc": "USUM70997171",
+      "artist": {
+        "name": "Boyz II Men"
+      },
+      "album": {
+        "title": "Love",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/250d1da234f6bd3461f0aa6ca6333d6f/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 3707554712,
       "title": "Open Arms (Hallelujah)",
       "duration": 225,
-      "rank": 367905,
+      "rank": 367822,
       "isrc": "QZHNC2490754",
       "artist": {
         "name": "Gavn!"
       },
       "album": {
-        "title": "Open Arms (Hallelujah)"
+        "title": "Open Arms (Hallelujah)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9b4979a19f029dc24cb87c0ab26971f4/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 3120268,
       "title": "Open Arms",
       "duration": 240,
-      "rank": 328489,
+      "rank": 318590,
       "isrc": "GBTM10400001",
       "artist": {
         "name": "Tina Turner"
       },
       "album": {
-        "title": "All the Best - the Hits"
+        "title": "All the Best - the Hits",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7b5022390f35e035d14edd5e0d6cfb92/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 2408477475,
-      "title": "Open Arms",
-      "duration": 190,
-      "rank": 230393,
-      "isrc": "TCAHI2386323",
+      "id": 2058563027,
+      "title": "Open Arms (feat. Travis Scott)",
+      "duration": 239,
+      "rank": 317221,
+      "isrc": "USRC12204602",
       "artist": {
-        "name": "Music Travel Love"
+        "name": "SZA"
       },
       "album": {
-        "title": "Open Arms"
+        "title": "SOS",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a3c3b409f0d5bd781821ec0fd79d5b15/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 75063719,
-      "title": "Open Arms",
-      "duration": 188,
-      "rank": 250217,
-      "isrc": "CAC221300017",
+      "id": 3233042991,
+      "title": "Open Arms (just SZA)",
+      "duration": 181,
+      "rank": 222530,
+      "isrc": "USRC12500087",
       "artist": {
-        "name": "Céline Dion"
+        "name": "SZA"
       },
       "album": {
-        "title": "Incredible feat. Ne-Yo"
-      }
-    },
-    {
-      "id": 541907302,
-      "title": "Open Arms (Plié)",
-      "duration": 122,
-      "rank": 231866,
-      "isrc": "TCACU1638487",
-      "artist": {
-        "name": "Nate Fifield"
-      },
-      "album": {
-        "title": "Pop Hits for Ballet Class, Vol. 2"
+        "title": "SOS Deluxe: LANA",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e4a1c9d6f882cd797cb85413382427ae/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 418274552,
       "title": "Open Arms",
       "duration": 186,
-      "rank": 225944,
+      "rank": 211344,
       "isrc": "GBHMU1700081",
       "artist": {
         "name": "PRETTYMUCH"
       },
       "album": {
-        "title": "Open Arms"
+        "title": "Open Arms",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e3d692bc39e78ea5cab5168132969b55/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 2763489171,
       "title": "Open Arms",
       "duration": 152,
-      "rank": 223432,
+      "rank": 178196,
       "isrc": "GBKPL2209838",
       "artist": {
         "name": "Ruby Waters"
       },
       "album": {
-        "title": "Open Arms"
+        "title": "Open Arms",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/1a5cfb8ca60773d8fb60d10552c606db/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1013916,
-      "title": "Open Arms (Live at The Summit, Houston, Texas, November 5, 1981)",
-      "duration": 194,
-      "rank": 223179,
-      "isrc": "USSM18100348",
+      "id": 4445936621,
+      "title": "Open Arms",
+      "duration": 301,
+      "rank": 100000,
+      "isrc": "QTAFE2620664",
       "artist": {
-        "name": "Journey"
+        "name": "The Alphas"
       },
       "album": {
-        "title": "Greatest Hits Live"
+        "title": "Open Arms",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f201f33dbf3e81578cf8107eed160be5/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 4146362482,
+      "id": 2300140725,
       "title": "open arms",
-      "duration": 214,
-      "rank": 184459,
-      "isrc": "USAT22604500",
+      "duration": 371,
+      "rank": 379353,
+      "isrc": "FR9W12200677",
       "artist": {
-        "name": "GAYLE"
+        "name": "November Ultra"
       },
       "album": {
-        "title": "Observing Chaos"
-      }
-    },
-    {
-      "id": 2618549222,
-      "title": "Open Arms",
-      "duration": 196,
-      "rank": 165116,
-      "isrc": "QZRD92303071",
-      "artist": {
-        "name": "Dolly Parton"
-      },
-      "album": {
-        "title": "Rockstar (Deluxe)"
-      }
-    },
-    {
-      "id": 65013066,
-      "title": "Open Arms",
-      "duration": 221,
-      "rank": 160443,
-      "isrc": "TCABM1316926",
-      "artist": {
-        "name": "Piano Songs Music Guru"
-      },
-      "album": {
-        "title": "Piano Songs: Piano Music Favorites, Famous Piano Songs, Instrumental Piano, Relaxing Piano Songs, Piano Love Songs"
-      }
-    },
-    {
-      "id": 1827424737,
-      "title": "Open Arms",
-      "duration": 164,
-      "rank": 138662,
-      "isrc": "USUG12205283",
-      "artist": {
-        "name": "Mozzy"
-      },
-      "album": {
-        "title": "Survivor's Guilt"
-      }
-    },
-    {
-      "id": 3795089362,
-      "title": "Open Arms",
-      "duration": 197,
-      "rank": 152943,
-      "isrc": "USM952600003",
-      "artist": {
-        "name": "Boyce Avenue"
-      },
-      "album": {
-        "title": "Open Arms"
+        "title": "bedroom walls : le salon",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5ba9e56644ebe63e8645c92b29e0228c/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 623092,
       "title": "Open Arms",
       "duration": 284,
-      "rank": 163873,
+      "rank": 187761,
       "isrc": "USSM10102378",
       "artist": {
         "name": "Ginuwine"
       },
       "album": {
-        "title": "The Life"
+        "title": "The Life",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9bfad51b86794bbaeaf83ec91ca5ff76/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1866489737,
+      "id": 2477687,
       "title": "Open Arms",
-      "duration": 197,
-      "rank": 159241,
-      "isrc": "GBKPL1669570",
+      "duration": 274,
+      "rank": 159158,
+      "isrc": "USEE10180906",
       "artist": {
-        "name": "Jordan Mackampa"
+        "name": "Tracy Chapman"
       },
       "album": {
-        "title": "Open Arms"
+        "title": "Matters of the Heart",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c0cb8990ccad1d1c775318e1ad87580e/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 4150031362,
-      "title": "Open Arms (Live at Rotterdam Ahoy)",
-      "duration": 225,
-      "rank": 141282,
-      "isrc": "USSM12603313",
+      "id": 1763147127,
+      "title": "open arms",
+      "duration": 293,
+      "rank": 70423,
+      "isrc": "GBUM71031112",
       "artist": {
-        "name": "Mariah Carey"
+        "name": "Elbow"
       },
       "album": {
-        "title": "Daydream (30th Anniversary Edition)"
+        "title": "build a rocket boys!",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/92afab2b5dbf49a21db599d818c9abb7/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 3586138741,
+      "id": 1585142272,
       "title": "Open Arms",
-      "duration": 312,
-      "rank": 165018,
-      "isrc": "BK4DA2551159",
+      "duration": 137,
+      "rank": 105452,
+      "isrc": "ZZOPM2119503",
       "artist": {
-        "name": "KotoYono"
+        "name": "YoungBoy Never Broke Again"
       },
       "album": {
-        "title": "Closer to You"
+        "title": "From The Bayou",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a3658b75a08519a6e3609ebdbbe56170/250x250-000000-80-0-0.jpg"
       }
     }
   ]

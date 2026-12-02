@@ -9,31 +9,47 @@
         "name": "Oasis"
       },
       "album": {
-        "title": "(What's The Story) Morning Glory?"
+        "title": "(What's The Story) Morning Glory?",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ddb062c517401ee74d8a4df6f895d75e/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 985722002,
       "title": "Don't Look Back In Anger",
       "duration": 287,
-      "rank": 936806,
+      "rank": 905159,
       "artist": {
         "name": "Oasis"
       },
       "album": {
-        "title": "Don't Look Back In Anger"
+        "title": "Don't Look Back In Anger",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c4368c79bbe5c88b38b5c2a2527c51e5/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 985985942,
       "title": "Champagne Supernova",
       "duration": 449,
-      "rank": 769360,
+      "rank": 736664,
       "artist": {
         "name": "Oasis"
       },
       "album": {
-        "title": "Stop The Clocks"
+        "title": "Stop The Clocks",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9fb38b8f280cbbe9ee5fd66621855a8a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 985721152,
+      "title": "Stand By Me",
+      "duration": 356,
+      "rank": 809310,
+      "artist": {
+        "name": "Oasis"
+      },
+      "album": {
+        "title": "Be Here Now",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/91672e3dc63cfe88532286d18fb14ae6/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -45,7 +61,8 @@
         "name": "Oasis"
       },
       "album": {
-        "title": "Stop Crying Your Heart Out"
+        "title": "Stop Crying Your Heart Out",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d28b859c76511ddc4ea905a928adb592/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -57,19 +74,8 @@
         "name": "Oasis"
       },
       "album": {
-        "title": "Supersonic"
-      }
-    },
-    {
-      "id": 985721152,
-      "title": "Stand By Me",
-      "duration": 356,
-      "rank": 816247,
-      "artist": {
-        "name": "Oasis"
-      },
-      "album": {
-        "title": "Be Here Now"
+        "title": "Supersonic",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c1c6ebb93069d1a4781a27e47cb5b0c5/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -81,67 +87,21 @@
         "name": "Oasis"
       },
       "album": {
-        "title": "Stop The Clocks"
-      }
-    },
-    {
-      "id": 985745692,
-      "title": "Roll With It",
-      "duration": 239,
-      "rank": 605865,
-      "artist": {
-        "name": "Oasis"
-      },
-      "album": {
-        "title": "(What's The Story) Morning Glory?"
+        "title": "Stop The Clocks",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9fb38b8f280cbbe9ee5fd66621855a8a/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 987064552,
       "title": "Live Forever (Remastered)",
       "duration": 276,
-      "rank": 728931,
+      "rank": 687886,
       "artist": {
         "name": "Oasis"
       },
       "album": {
-        "title": "Definitely Maybe (Deluxe Edition Remastered)"
-      }
-    },
-    {
-      "id": 985704102,
-      "title": "Whatever",
-      "duration": 381,
-      "rank": 752291,
-      "artist": {
-        "name": "Oasis"
-      },
-      "album": {
-        "title": "Whatever"
-      }
-    },
-    {
-      "id": 987053302,
-      "title": "She's Electric (Remastered)",
-      "duration": 220,
-      "rank": 655274,
-      "artist": {
-        "name": "Oasis"
-      },
-      "album": {
-        "title": "(What's The Story) Morning Glory? (Deluxe Remastered Edition)"
-      }
-    },
-    {
-      "id": 985979192,
-      "title": "Force Of Nature",
-      "duration": 291,
-      "rank": 301017,
-      "artist": {
-        "name": "Oasis"
-      },
-      "album": {
-        "title": "Heathen Chemistry"
+        "title": "Definitely Maybe (Deluxe Edition Remastered)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c2ba6e9c72949c33df02ce5fac4580f8/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -153,451 +113,541 @@
         "name": "Oasis"
       },
       "album": {
-        "title": "Be Here Now"
+        "title": "Be Here Now",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/91672e3dc63cfe88532286d18fb14ae6/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 985721122,
       "title": "D'You Know What I Mean?",
       "duration": 462,
-      "rank": 664171,
+      "rank": 625609,
       "artist": {
         "name": "Oasis"
       },
       "album": {
-        "title": "Be Here Now"
+        "title": "Be Here Now",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/91672e3dc63cfe88532286d18fb14ae6/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 985745772,
-      "title": "Morning Glory",
-      "duration": 303,
-      "rank": 651980,
+      "id": 985704102,
+      "title": "Whatever",
+      "duration": 381,
+      "rank": 752291,
       "artist": {
         "name": "Oasis"
       },
       "album": {
-        "title": "(What's The Story) Morning Glory?"
-      }
-    },
-    {
-      "id": 987064632,
-      "title": "Married With Children (Remastered)",
-      "duration": 195,
-      "rank": 590898,
-      "artist": {
-        "name": "Oasis"
-      },
-      "album": {
-        "title": "Definitely Maybe (Deluxe Edition Remastered)"
+        "title": "Whatever",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0e51f92cce37282970086d1f639fe9e5/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 987064622,
       "title": "Slide Away (Remastered)",
       "duration": 392,
-      "rank": 670972,
+      "rank": 640661,
       "artist": {
         "name": "Oasis"
       },
       "album": {
-        "title": "Definitely Maybe (Deluxe Edition Remastered)"
+        "title": "Definitely Maybe (Deluxe Edition Remastered)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c2ba6e9c72949c33df02ce5fac4580f8/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 985721212,
-      "title": "All Around The World",
-      "duration": 560,
-      "rank": 559134,
+      "id": 987053302,
+      "title": "She's Electric (Remastered)",
+      "duration": 220,
+      "rank": 622590,
       "artist": {
         "name": "Oasis"
       },
       "album": {
-        "title": "Be Here Now"
-      }
-    },
-    {
-      "id": 985722962,
-      "title": "Go Let It Out",
-      "duration": 278,
-      "rank": 503372,
-      "artist": {
-        "name": "Oasis"
-      },
-      "album": {
-        "title": "Standing On The Shoulder Of Giants"
-      }
-    },
-    {
-      "id": 985745682,
-      "title": "Hello",
-      "duration": 203,
-      "rank": 585188,
-      "artist": {
-        "name": "Oasis"
-      },
-      "album": {
-        "title": "(What's The Story) Morning Glory?"
-      }
-    },
-    {
-      "id": 985745722,
-      "title": "Hey Now!",
-      "duration": 341,
-      "rank": 519180,
-      "artist": {
-        "name": "Oasis"
-      },
-      "album": {
-        "title": "(What's The Story) Morning Glory?"
-      }
-    },
-    {
-      "id": 985952912,
-      "title": "Falling Down",
-      "duration": 260,
-      "rank": 358035,
-      "artist": {
-        "name": "Oasis"
-      },
-      "album": {
-        "title": "Dig Out Your Soul"
-      }
-    },
-    {
-      "id": 985985902,
-      "title": "Half The World Away",
-      "duration": 255,
-      "rank": 564083,
-      "artist": {
-        "name": "Oasis"
-      },
-      "album": {
-        "title": "Stop The Clocks"
-      }
-    },
-    {
-      "id": 1540063342,
-      "title": "Wonderwall (Live at Knebworth, 10 August '96)",
-      "duration": 244,
-      "rank": 462781,
-      "artist": {
-        "name": "Oasis"
-      },
-      "album": {
-        "title": "Wonderwall (Live at Knebworth, 10 August '96)"
+        "title": "(What's The Story) Morning Glory? (Deluxe Remastered Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ddb062c517401ee74d8a4df6f895d75e/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 985711432,
       "title": "Acquiesce",
       "duration": 264,
-      "rank": 595587,
+      "rank": 564927,
       "artist": {
         "name": "Oasis"
       },
       "album": {
-        "title": "The Masterplan"
+        "title": "The Masterplan",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/814cdcaef232a4d317c7e732ca990636/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1455167132,
-      "title": "Don't Look Back In Anger (Live at Knebworth, 11 August '96)",
-      "duration": 294,
-      "rank": 419803,
+      "id": 985745692,
+      "title": "Roll With It",
+      "duration": 239,
+      "rank": 604240,
       "artist": {
         "name": "Oasis"
       },
       "album": {
-        "title": "Knebworth 1996 (Live)"
+        "title": "(What's The Story) Morning Glory?",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ddb062c517401ee74d8a4df6f895d75e/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 985745752,
-      "title": "Cast No Shadow",
-      "duration": 294,
-      "rank": 566873,
+      "id": 985745772,
+      "title": "Morning Glory",
+      "duration": 303,
+      "rank": 616703,
       "artist": {
         "name": "Oasis"
       },
       "album": {
-        "title": "(What's The Story) Morning Glory?"
+        "title": "(What's The Story) Morning Glory?",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ddb062c517401ee74d8a4df6f895d75e/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 985985922,
-      "title": "Songbird",
-      "duration": 125,
-      "rank": 497804,
+      "id": 985745682,
+      "title": "Hello",
+      "duration": 203,
+      "rank": 552765,
       "artist": {
         "name": "Oasis"
       },
       "album": {
-        "title": "Stop The Clocks"
+        "title": "(What's The Story) Morning Glory?",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ddb062c517401ee74d8a4df6f895d75e/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 985979232,
+      "id": 985938442,
       "title": "Little By Little",
       "duration": 292,
-      "rank": 357693,
+      "rank": 564507,
       "artist": {
         "name": "Oasis"
       },
       "album": {
-        "title": "Heathen Chemistry"
+        "title": "Little By Little / She Is Love",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b6ecadaf32964f9dedac96b0b3a95335/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 985938162,
-      "title": "Let There Be Love",
-      "duration": 331,
-      "rank": 551671,
+      "id": 985979482,
+      "title": "Married With Children",
+      "duration": 192,
+      "rank": 351782,
       "artist": {
         "name": "Oasis"
       },
       "album": {
-        "title": "Let There Be Love"
+        "title": "Definitely Maybe",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c2ba6e9c72949c33df02ce5fac4580f8/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 985952892,
-      "title": "I'm Outta Time",
-      "duration": 250,
-      "rank": 575739,
+      "id": 985722952,
+      "title": "Fuckin' in the Bushes",
+      "duration": 198,
+      "rank": 542319,
       "artist": {
         "name": "Oasis"
       },
       "album": {
-        "title": "Dig Out Your Soul"
+        "title": "Standing On The Shoulder Of Giants",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6bdaf7d5a27fa156806e4522181b43a1/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 985952882,
-      "title": "The Shock Of The Lightning",
-      "duration": 299,
-      "rank": 450242,
+      "id": 985721212,
+      "title": "All Around The World",
+      "duration": 560,
+      "rank": 527370,
       "artist": {
         "name": "Oasis"
       },
       "album": {
-        "title": "Dig Out Your Soul"
-      }
-    },
-    {
-      "id": 985711562,
-      "title": "The Masterplan",
-      "duration": 322,
-      "rank": 391636,
-      "artist": {
-        "name": "Oasis"
-      },
-      "album": {
-        "title": "The Masterplan"
-      }
-    },
-    {
-      "id": 985711452,
-      "title": "Talk Tonight",
-      "duration": 261,
-      "rank": 352589,
-      "artist": {
-        "name": "Oasis"
-      },
-      "album": {
-        "title": "The Masterplan"
-      }
-    },
-    {
-      "id": 985723022,
-      "title": "Sunday Morning Call",
-      "duration": 312,
-      "rank": 451686,
-      "artist": {
-        "name": "Oasis"
-      },
-      "album": {
-        "title": "Standing On The Shoulder Of Giants"
-      }
-    },
-    {
-      "id": 985721172,
-      "title": "The Girl In The Dirty Shirt",
-      "duration": 349,
-      "rank": 409449,
-      "artist": {
-        "name": "Oasis"
-      },
-      "album": {
-        "title": "Be Here Now"
-      }
-    },
-    {
-      "id": 987053452,
-      "title": "Bonehead's Bank Holiday (Remastered)",
-      "duration": 242,
-      "rank": 543186,
-      "artist": {
-        "name": "Oasis"
-      },
-      "album": {
-        "title": "(What's The Story) Morning Glory? (Deluxe Remastered Edition)"
-      }
-    },
-    {
-      "id": 985979442,
-      "title": "Bring It On Down",
-      "duration": 257,
-      "rank": 394352,
-      "artist": {
-        "name": "Oasis"
-      },
-      "album": {
-        "title": "Definitely Maybe"
-      }
-    },
-    {
-      "id": 985711502,
-      "title": "Listen Up",
-      "duration": 381,
-      "rank": 478106,
-      "artist": {
-        "name": "Oasis"
-      },
-      "album": {
-        "title": "The Masterplan"
-      }
-    },
-    {
-      "id": 985985812,
-      "title": "Lyla",
-      "duration": 311,
-      "rank": 474404,
-      "artist": {
-        "name": "Oasis"
-      },
-      "album": {
-        "title": "Stop The Clocks"
-      }
-    },
-    {
-      "id": 2915295821,
-      "title": "Sad Song (Mauldeth Road West Demo, Nov '92)",
-      "duration": 274,
-      "rank": 429513,
-      "artist": {
-        "name": "Oasis"
-      },
-      "album": {
-        "title": "Sad Song (Mauldeth Road West Demo, Nov '92)"
-      }
-    },
-    {
-      "id": 985953012,
-      "title": "Turn Up The Sun",
-      "duration": 239,
-      "rank": 354056,
-      "artist": {
-        "name": "Oasis"
-      },
-      "album": {
-        "title": "Don't Believe The Truth"
-      }
-    },
-    {
-      "id": 2785951532,
-      "title": "Live Forever (Monnow Valley Version)",
-      "duration": 295,
-      "rank": 431362,
-      "artist": {
-        "name": "Oasis"
-      },
-      "album": {
-        "title": "Definitely Maybe (30th Anniversary Deluxe Edition)"
-      }
-    },
-    {
-      "id": 985938132,
-      "title": "Take Me Away",
-      "duration": 270,
-      "rank": 367670,
-      "artist": {
-        "name": "Oasis"
-      },
-      "album": {
-        "title": "Supersonic"
-      }
-    },
-    {
-      "id": 985721142,
-      "title": "Magic Pie",
-      "duration": 439,
-      "rank": 340011,
-      "artist": {
-        "name": "Oasis"
-      },
-      "album": {
-        "title": "Be Here Now"
+        "title": "Be Here Now",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/91672e3dc63cfe88532286d18fb14ae6/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 985979422,
       "title": "Columbia",
       "duration": 377,
-      "rank": 457279,
+      "rank": 415304,
       "artist": {
         "name": "Oasis"
       },
       "album": {
-        "title": "Definitely Maybe"
+        "title": "Definitely Maybe",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c2ba6e9c72949c33df02ce5fac4580f8/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 985711562,
+      "title": "The Masterplan",
+      "duration": 322,
+      "rank": 394907,
+      "artist": {
+        "name": "Oasis"
+      },
+      "album": {
+        "title": "The Masterplan",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/814cdcaef232a4d317c7e732ca990636/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 985745752,
+      "title": "Cast No Shadow",
+      "duration": 294,
+      "rank": 528269,
+      "artist": {
+        "name": "Oasis"
+      },
+      "album": {
+        "title": "(What's The Story) Morning Glory?",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ddb062c517401ee74d8a4df6f895d75e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 985979452,
+      "title": "Cigarettes \u0026 Alcohol",
+      "duration": 289,
+      "rank": 343339,
+      "artist": {
+        "name": "Oasis"
+      },
+      "album": {
+        "title": "Definitely Maybe",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c2ba6e9c72949c33df02ce5fac4580f8/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 985745742,
+      "title": "Some Might Say",
+      "duration": 327,
+      "rank": 539921,
+      "artist": {
+        "name": "Oasis"
+      },
+      "album": {
+        "title": "(What's The Story) Morning Glory?",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ddb062c517401ee74d8a4df6f895d75e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 985985902,
+      "title": "Half The World Away",
+      "duration": 255,
+      "rank": 528046,
+      "artist": {
+        "name": "Oasis"
+      },
+      "album": {
+        "title": "Stop The Clocks",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9fb38b8f280cbbe9ee5fd66621855a8a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 985952892,
+      "title": "I'm Outta Time",
+      "duration": 250,
+      "rank": 545138,
+      "artist": {
+        "name": "Oasis"
+      },
+      "album": {
+        "title": "Dig Out Your Soul",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/50df84ce73fbe9457edb674293f40155/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 985723002,
+      "title": "Gas Panic!",
+      "duration": 368,
+      "rank": 375345,
+      "artist": {
+        "name": "Oasis"
+      },
+      "album": {
+        "title": "Standing On The Shoulder Of Giants",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6bdaf7d5a27fa156806e4522181b43a1/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 985722962,
+      "title": "Go Let It Out",
+      "duration": 278,
+      "rank": 491022,
+      "artist": {
+        "name": "Oasis"
+      },
+      "album": {
+        "title": "Standing On The Shoulder Of Giants",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6bdaf7d5a27fa156806e4522181b43a1/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 985979182,
+      "title": "The Hindu Times",
+      "duration": 226,
+      "rank": 418679,
+      "artist": {
+        "name": "Oasis"
+      },
+      "album": {
+        "title": "Heathen Chemistry",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8c478eb33fd2f48255d1e5a8aea38387/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 985721522,
+      "title": "Talk Tonight",
+      "duration": 261,
+      "rank": 555895,
+      "artist": {
+        "name": "Oasis"
+      },
+      "album": {
+        "title": "Some Might Say",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/1aa922a8092c41d732eeac7f38e13ed1/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 985745722,
+      "title": "Hey Now!",
+      "duration": 341,
+      "rank": 480578,
+      "artist": {
+        "name": "Oasis"
+      },
+      "album": {
+        "title": "(What's The Story) Morning Glory?",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ddb062c517401ee74d8a4df6f895d75e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 985979382,
+      "title": "Rock 'n' Roll Star",
+      "duration": 323,
+      "rank": 361858,
+      "artist": {
+        "name": "Oasis"
+      },
+      "album": {
+        "title": "Definitely Maybe",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c2ba6e9c72949c33df02ce5fac4580f8/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 985985922,
+      "title": "Songbird",
+      "duration": 125,
+      "rank": 486352,
+      "artist": {
+        "name": "Oasis"
+      },
+      "album": {
+        "title": "Stop The Clocks",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9fb38b8f280cbbe9ee5fd66621855a8a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 985953012,
+      "title": "Turn Up The Sun",
+      "duration": 239,
+      "rank": 324162,
+      "artist": {
+        "name": "Oasis"
+      },
+      "album": {
+        "title": "Don't Believe The Truth",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/bb7913be675ca6dec8c7ab93873d4ae3/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 985952912,
+      "title": "Falling Down",
+      "duration": 260,
+      "rank": 340706,
+      "artist": {
+        "name": "Oasis"
+      },
+      "album": {
+        "title": "Dig Out Your Soul",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/50df84ce73fbe9457edb674293f40155/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1455167132,
+      "title": "Don't Look Back In Anger (Live at Knebworth, 11 August '96)",
+      "duration": 294,
+      "rank": 346288,
+      "artist": {
+        "name": "Oasis"
+      },
+      "album": {
+        "title": "Knebworth 1996 (Live)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/76dccf428027b8c4cfcbb5a3efb46a95/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 985952882,
+      "title": "The Shock Of The Lightning",
+      "duration": 299,
+      "rank": 424550,
+      "artist": {
+        "name": "Oasis"
+      },
+      "album": {
+        "title": "Dig Out Your Soul",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/50df84ce73fbe9457edb674293f40155/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2915295821,
+      "title": "Sad Song (Mauldeth Road West Demo, Nov '92)",
+      "duration": 274,
+      "rank": 457551,
+      "artist": {
+        "name": "Oasis"
+      },
+      "album": {
+        "title": "Sad Song (Mauldeth Road West Demo, Nov '92)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/fd306a294f3b93a0dd21489db0fe65f8/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 987064702,
+      "title": "D'Yer Wanna Be A Spaceman? (Remastered)",
+      "duration": 161,
+      "rank": 352049,
+      "artist": {
+        "name": "Oasis"
+      },
+      "album": {
+        "title": "Definitely Maybe (Deluxe Edition Remastered)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c2ba6e9c72949c33df02ce5fac4580f8/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3450600101,
+      "title": "Slide Away (Live from Cardiff, 4 July '25)",
+      "duration": 382,
+      "rank": 415303,
+      "artist": {
+        "name": "Oasis"
+      },
+      "album": {
+        "title": "Slide Away (Live from Cardiff, 4 July '25)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a8a18f8498ec177b02597246b6636a48/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 985938412,
+      "title": "The Importance Of Being Idle",
+      "duration": 219,
+      "rank": 496893,
+      "artist": {
+        "name": "Oasis"
+      },
+      "album": {
+        "title": "The Importance Of Being Idle",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e5eea46047b99a60bf2e5c2b4dbcfe9c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 985723012,
+      "title": "Where Did It All Go Wrong?",
+      "duration": 266,
+      "rank": 435677,
+      "artist": {
+        "name": "Oasis"
+      },
+      "album": {
+        "title": "Standing On The Shoulder Of Giants",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6bdaf7d5a27fa156806e4522181b43a1/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3517023591,
+      "title": "Bring It On Down (Live from Edinburgh, 9 August '25)",
+      "duration": 238,
+      "rank": 338393,
+      "artist": {
+        "name": "Oasis"
+      },
+      "album": {
+        "title": "Bring It On Down (Live from Edinburgh, 9 August '25)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/95d27a14395493f8f2b54fa42bb29f42/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 985721172,
+      "title": "The Girl In The Dirty Shirt",
+      "duration": 349,
+      "rank": 440379,
+      "artist": {
+        "name": "Oasis"
+      },
+      "album": {
+        "title": "Be Here Now",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/91672e3dc63cfe88532286d18fb14ae6/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 985711502,
+      "title": "Listen Up",
+      "duration": 381,
+      "rank": 434567,
+      "artist": {
+        "name": "Oasis"
+      },
+      "album": {
+        "title": "The Masterplan",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/814cdcaef232a4d317c7e732ca990636/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 985938162,
+      "title": "Let There Be Love",
+      "duration": 331,
+      "rank": 582004,
+      "artist": {
+        "name": "Oasis"
+      },
+      "album": {
+        "title": "Let There Be Love",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0b70fbea92ca333c3d95a68ee677a18e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 985711532,
+      "title": "(It's Good) To Be Free",
+      "duration": 258,
+      "rank": 302152,
+      "artist": {
+        "name": "Oasis"
+      },
+      "album": {
+        "title": "The Masterplan",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/814cdcaef232a4d317c7e732ca990636/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 985721202,
       "title": "Be Here Now",
       "duration": 313,
-      "rank": 348548,
+      "rank": 363646,
       "artist": {
         "name": "Oasis"
       },
       "album": {
-        "title": "Be Here Now"
-      }
-    },
-    {
-      "id": 987064662,
-      "title": "Sad Song (Remastered)",
-      "duration": 269,
-      "rank": 333116,
-      "artist": {
-        "name": "Oasis"
-      },
-      "album": {
-        "title": "Definitely Maybe (Deluxe Edition Remastered)"
-      }
-    },
-    {
-      "id": 985979392,
-      "title": "Shakermaker",
-      "duration": 308,
-      "rank": 416941,
-      "artist": {
-        "name": "Oasis"
-      },
-      "album": {
-        "title": "Definitely Maybe"
-      }
-    },
-    {
-      "id": 2785951472,
-      "title": "Cigarettes \u0026 Alcohol (Remastered)",
-      "duration": 289,
-      "rank": 526623,
-      "artist": {
-        "name": "Oasis"
-      },
-      "album": {
-        "title": "Definitely Maybe (30th Anniversary Deluxe Edition)"
+        "title": "Be Here Now",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/91672e3dc63cfe88532286d18fb14ae6/250x250-000000-80-0-0.jpg"
       }
     }
   ]

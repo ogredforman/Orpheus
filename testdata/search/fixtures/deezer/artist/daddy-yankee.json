@@ -1,18 +1,6 @@
 {
   "data": [
     {
-      "id": 4370238301,
-      "title": "POKITO",
-      "duration": 181,
-      "rank": 752105,
-      "artist": {
-        "name": "Daddy Yankee"
-      },
-      "album": {
-        "title": "LA POSTAL"
-      }
-    },
-    {
       "id": 3165861441,
       "title": "Gasolina",
       "duration": 192,
@@ -21,43 +9,21 @@
         "name": "Daddy Yankee"
       },
       "album": {
-        "title": "Barrio Fino (Bonus Track Version)"
+        "title": "Barrio Fino (Bonus Track Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d386e42d5c4dfb603e958371b79869f5/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 440252642,
-      "title": "Rompe",
-      "duration": 188,
-      "rank": 729103,
+      "id": 4370238301,
+      "title": "POKITO",
+      "duration": 181,
+      "rank": 676004,
       "artist": {
         "name": "Daddy Yankee"
       },
       "album": {
-        "title": "20 Number 1's Now"
-      }
-    },
-    {
-      "id": 4370238271,
-      "title": "COSITA",
-      "duration": 189,
-      "rank": 626923,
-      "artist": {
-        "name": "Daddy Yankee"
-      },
-      "album": {
-        "title": "LA POSTAL"
-      }
-    },
-    {
-      "id": 3165862381,
-      "title": "Salgo Pa' la Calle",
-      "duration": 267,
-      "rank": 637095,
-      "artist": {
-        "name": "Daddy Yankee"
-      },
-      "album": {
-        "title": "Talento de Barrio"
+        "title": "LA POSTAL",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/20bceb1fb7fa790db019ba844321e23a/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -69,31 +35,8 @@
         "name": "Anuel AA"
       },
       "album": {
-        "title": "China"
-      }
-    },
-    {
-      "id": 3165861481,
-      "title": "Tu Príncipe",
-      "duration": 205,
-      "rank": 621414,
-      "artist": {
-        "name": "Daddy Yankee"
-      },
-      "album": {
-        "title": "Barrio Fino (Bonus Track Version)"
-      }
-    },
-    {
-      "id": 3165861861,
-      "title": "Ella Me Levantó",
-      "duration": 209,
-      "rank": 666702,
-      "artist": {
-        "name": "Daddy Yankee"
-      },
-      "album": {
-        "title": "El Cartel: The Big Boss"
+        "title": "China",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9792592cb08a52adafe49e0d93c5c177/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -105,115 +48,86 @@
         "name": "Daddy Yankee"
       },
       "album": {
-        "title": "Barrio Fino (Bonus Track Version)"
+        "title": "Barrio Fino (Bonus Track Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d386e42d5c4dfb603e958371b79869f5/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 385049431,
-      "title": "Bella y Sensual",
-      "duration": 204,
-      "rank": 633824,
+      "id": 440252642,
+      "title": "Rompe",
+      "duration": 188,
+      "rank": 768820,
       "artist": {
         "name": "Daddy Yankee"
       },
       "album": {
-        "title": "Golden"
+        "title": "20 Number 1's Now",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4db783b9352e68b90c5c68fa7ba6af1b/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 4370238311,
-      "title": "PA' QUE LLORAR",
-      "duration": 184,
-      "rank": 617798,
+      "id": 889550882,
+      "title": "La Santa",
+      "duration": 206,
+      "rank": 675079,
+      "artist": {
+        "name": "Bad Bunny"
+      },
+      "album": {
+        "title": "YHLQMDLG",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0a6f32569d4785c5ef82f581086f4302/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3165862381,
+      "title": "Salgo Pa' la Calle",
+      "duration": 267,
+      "rank": 669538,
       "artist": {
         "name": "Daddy Yankee"
       },
       "album": {
-        "title": "LA POSTAL"
+        "title": "Talento de Barrio",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a693d1a26123741547161da7eb562813/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 3165862351,
-      "title": "Pose",
-      "duration": 217,
-      "rank": 594082,
+      "id": 3165861481,
+      "title": "Tu Príncipe",
+      "duration": 205,
+      "rank": 607902,
       "artist": {
         "name": "Daddy Yankee"
       },
       "album": {
-        "title": "Talento de Barrio"
+        "title": "Barrio Fino (Bonus Track Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d386e42d5c4dfb603e958371b79869f5/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 3165862361,
       "title": "Llamado de Emergencia",
       "duration": 239,
-      "rank": 625294,
+      "rank": 626703,
       "artist": {
         "name": "Daddy Yankee"
       },
       "album": {
-        "title": "Talento de Barrio"
+        "title": "Talento de Barrio",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a693d1a26123741547161da7eb562813/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 4370238281,
-      "title": "ALFOMBRA VOLADORA",
-      "duration": 144,
-      "rank": 611687,
+      "id": 3165861861,
+      "title": "Ella Me Levantó",
+      "duration": 209,
+      "rank": 700531,
       "artist": {
         "name": "Daddy Yankee"
       },
       "album": {
-        "title": "LA POSTAL"
-      }
-    },
-    {
-      "id": 619949882,
-      "title": "Con Calma",
-      "duration": 192,
-      "rank": 865545,
-      "artist": {
-        "name": "Daddy Yankee"
-      },
-      "album": {
-        "title": "Con Calma"
-      }
-    },
-    {
-      "id": 4332055722,
-      "title": "BOTZ",
-      "duration": 178,
-      "rank": 674360,
-      "artist": {
-        "name": "Daddy Yankee"
-      },
-      "album": {
-        "title": "BOTZ"
-      }
-    },
-    {
-      "id": 4370238251,
-      "title": "SE VA",
-      "duration": 160,
-      "rank": 650391,
-      "artist": {
-        "name": "Daddy Yankee"
-      },
-      "album": {
-        "title": "LA POSTAL"
-      }
-    },
-    {
-      "id": 1690137117,
-      "title": "X ÚLTIMA VEZ",
-      "duration": 192,
-      "rank": 556373,
-      "artist": {
-        "name": "Daddy Yankee"
-      },
-      "album": {
-        "title": "LEGENDADDY"
+        "title": "El Cartel: The Big Boss",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/53d8402a7999beec558ed2b0bbee2b3b/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -225,367 +139,21 @@
         "name": "Daddy Yankee"
       },
       "album": {
-        "title": "Barrio Fino (Bonus Track Version)"
+        "title": "Barrio Fino (Bonus Track Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d386e42d5c4dfb603e958371b79869f5/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 4370238331,
-      "title": "ENAWO",
+      "id": 385049431,
+      "title": "Bella y Sensual",
       "duration": 204,
-      "rank": 578164,
+      "rank": 633824,
       "artist": {
         "name": "Daddy Yankee"
       },
       "album": {
-        "title": "LA POSTAL"
-      }
-    },
-    {
-      "id": 889550882,
-      "title": "La Santa",
-      "duration": 206,
-      "rank": 645062,
-      "artist": {
-        "name": "Bad Bunny"
-      },
-      "album": {
-        "title": "YHLQMDLG"
-      }
-    },
-    {
-      "id": 4370238261,
-      "title": "ÚLTIMO BESO",
-      "duration": 187,
-      "rank": 621112,
-      "artist": {
-        "name": "Daddy Yankee"
-      },
-      "album": {
-        "title": "LA POSTAL"
-      }
-    },
-    {
-      "id": 3165862391,
-      "title": "¿Qué Tengo Que Hacer?",
-      "duration": 218,
-      "rank": 579528,
-      "artist": {
-        "name": "Daddy Yankee"
-      },
-      "album": {
-        "title": "Talento de Barrio"
-      }
-    },
-    {
-      "id": 58786621,
-      "title": "Llegamos A La Disco",
-      "duration": 453,
-      "rank": 543636,
-      "artist": {
-        "name": "Daddy Yankee"
-      },
-      "album": {
-        "title": "Prestige"
-      }
-    },
-    {
-      "id": 58786641,
-      "title": "Limbo",
-      "duration": 225,
-      "rank": 742640,
-      "artist": {
-        "name": "Daddy Yankee"
-      },
-      "album": {
-        "title": "Prestige"
-      }
-    },
-    {
-      "id": 4370238321,
-      "title": "LA CULPA ES MÍA",
-      "duration": 183,
-      "rank": 587804,
-      "artist": {
-        "name": "Daddy Yankee"
-      },
-      "album": {
-        "title": "LA POSTAL"
-      }
-    },
-    {
-      "id": 4370238351,
-      "title": "SIN TI",
-      "duration": 186,
-      "rank": 570019,
-      "artist": {
-        "name": "Daddy Yankee"
-      },
-      "album": {
-        "title": "LA POSTAL"
-      }
-    },
-    {
-      "id": 1761400417,
-      "title": "Machucando",
-      "duration": 179,
-      "rank": 470269,
-      "artist": {
-        "name": "Daddy Yankee"
-      },
-      "album": {
-        "title": "Barrio Fino En Directo"
-      }
-    },
-    {
-      "id": 3145717631,
-      "title": "Asesina (Remix)",
-      "duration": 327,
-      "rank": 547039,
-      "artist": {
-        "name": "Brytiago"
-      },
-      "album": {
-        "title": "Asesina (Remix)"
-      }
-    },
-    {
-      "id": 3596658472,
-      "title": "SONRÍELE",
-      "duration": 177,
-      "rank": 501274,
-      "artist": {
-        "name": "Daddy Yankee"
-      },
-      "album": {
-        "title": "LAMENTO EN BAILE"
-      }
-    },
-    {
-      "id": 660797632,
-      "title": "No Lo Trates",
-      "duration": 198,
-      "rank": 623506,
-      "artist": {
-        "name": "Pitbull"
-      },
-      "album": {
-        "title": "No Lo Trates"
-      }
-    },
-    {
-      "id": 110152078,
-      "title": "Mayor Que Yo 3",
-      "duration": 307,
-      "rank": 598195,
-      "artist": {
-        "name": "Luny Tunes"
-      },
-      "album": {
-        "title": "Mayor Que Yo 3"
-      }
-    },
-    {
-      "id": 400439022,
-      "title": "La Fórmula (feat. Chris Jedi)",
-      "duration": 232,
-      "rank": 488397,
-      "artist": {
-        "name": "De La Ghetto"
-      },
-      "album": {
-        "title": "La Formula (feat. Chris Jeday)"
-      }
-    },
-    {
-      "id": 4370238361,
-      "title": "ROSA LIVE",
-      "duration": 214,
-      "rank": 563688,
-      "artist": {
-        "name": "Daddy Yankee"
-      },
-      "album": {
-        "title": "LA POSTAL"
-      }
-    },
-    {
-      "id": 3165862651,
-      "title": "La Despedida",
-      "duration": 202,
-      "rank": 668452,
-      "artist": {
-        "name": "Daddy Yankee"
-      },
-      "album": {
-        "title": "Mundial"
-      }
-    },
-    {
-      "id": 4370238341,
-      "title": "ESOS OJITOS NO LLORAN",
-      "duration": 193,
-      "rank": 581623,
-      "artist": {
-        "name": "Daddy Yankee"
-      },
-      "album": {
-        "title": "LA POSTAL"
-      }
-    },
-    {
-      "id": 4370238291,
-      "title": "LA GIRA",
-      "duration": 168,
-      "rank": 592071,
-      "artist": {
-        "name": "Daddy Yankee"
-      },
-      "album": {
-        "title": "LA POSTAL"
-      }
-    },
-    {
-      "id": 427605032,
-      "title": "Havana (Remix)",
-      "duration": 199,
-      "rank": 587222,
-      "artist": {
-        "name": "Camila Cabello"
-      },
-      "album": {
-        "title": "Havana (Remix)"
-      }
-    },
-    {
-      "id": 58786711,
-      "title": "Ven Conmigo",
-      "duration": 221,
-      "rank": 545522,
-      "artist": {
-        "name": "Daddy Yankee"
-      },
-      "album": {
-        "title": "Prestige"
-      }
-    },
-    {
-      "id": 4370238381,
-      "title": "GHOSTING",
-      "duration": 204,
-      "rank": 565367,
-      "artist": {
-        "name": "Daddy Yankee"
-      },
-      "album": {
-        "title": "LA POSTAL"
-      }
-    },
-    {
-      "id": 1478097972,
-      "title": "Sacala",
-      "duration": 290,
-      "rank": 403128,
-      "artist": {
-        "name": "Daddy Yankee"
-      },
-      "album": {
-        "title": "Sangre Nueva"
-      }
-    },
-    {
-      "id": 411091822,
-      "title": "Vuelve",
-      "duration": 278,
-      "rank": 502622,
-      "artist": {
-        "name": "Daddy Yankee"
-      },
-      "album": {
-        "title": "Vuelve"
-      }
-    },
-    {
-      "id": 1387992152,
-      "title": "Donde Estan las Gatas",
-      "duration": 170,
-      "rank": 591792,
-      "artist": {
-        "name": "Alex Gargolas"
-      },
-      "album": {
-        "title": "Gargolas 3"
-      }
-    },
-    {
-      "id": 3165862951,
-      "title": "El Ritmo No Perdona",
-      "duration": 184,
-      "rank": 482074,
-      "artist": {
-        "name": "Daddy Yankee"
-      },
-      "album": {
-        "title": "Mundial (Deluxe Version)"
-      }
-    },
-    {
-      "id": 140036365,
-      "title": "La Rompe Corazones",
-      "duration": 204,
-      "rank": 592367,
-      "artist": {
-        "name": "Daddy Yankee"
-      },
-      "album": {
-        "title": "La Rompe Corazones"
-      }
-    },
-    {
-      "id": 1792502017,
-      "title": "Mayor Que Usted",
-      "duration": 233,
-      "rank": 488702,
-      "artist": {
-        "name": "Natti Natasha"
-      },
-      "album": {
-        "title": "Mayor Que Usted"
-      }
-    },
-    {
-      "id": 4370238371,
-      "title": "UMAMI",
-      "duration": 117,
-      "rank": 568446,
-      "artist": {
-        "name": "Daddy Yankee"
-      },
-      "album": {
-        "title": "LA POSTAL"
-      }
-    },
-    {
-      "id": 449537242,
-      "title": "Dura",
-      "duration": 200,
-      "rank": 672707,
-      "artist": {
-        "name": "Daddy Yankee"
-      },
-      "album": {
-        "title": "Dura"
-      }
-    },
-    {
-      "id": 451060672,
-      "title": "Azukita",
-      "duration": 226,
-      "rank": 612606,
-      "artist": {
-        "name": "Steve Aoki"
-      },
-      "album": {
-        "title": "Azukita"
+        "title": "Golden",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/15018200ebbcb39af7b84a09b254c0bc/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -597,7 +165,489 @@
         "name": "Yandel"
       },
       "album": {
-        "title": "Yankee 150"
+        "title": "Yankee 150",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/656b27d2b41d3ddf298347668e5a8467/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 58786641,
+      "title": "Limbo",
+      "duration": 225,
+      "rank": 742640,
+      "artist": {
+        "name": "Daddy Yankee"
+      },
+      "album": {
+        "title": "Prestige",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/04a95dd06db9a2941a47b3c730b34a7d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3165862351,
+      "title": "Pose",
+      "duration": 217,
+      "rank": 589787,
+      "artist": {
+        "name": "Daddy Yankee"
+      },
+      "album": {
+        "title": "Talento de Barrio",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a693d1a26123741547161da7eb562813/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1690137117,
+      "title": "X ÚLTIMA VEZ",
+      "duration": 192,
+      "rank": 556373,
+      "artist": {
+        "name": "Daddy Yankee"
+      },
+      "album": {
+        "title": "LEGENDADDY",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8adaf7c5ebd0c2feb49c04dbe114c58c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 619949882,
+      "title": "Con Calma",
+      "duration": 192,
+      "rank": 865545,
+      "artist": {
+        "name": "Daddy Yankee"
+      },
+      "album": {
+        "title": "Con Calma",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/25a6edea15aa8e093b90773ac06ceeaa/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 411091822,
+      "title": "Vuelve",
+      "duration": 278,
+      "rank": 497534,
+      "artist": {
+        "name": "Daddy Yankee"
+      },
+      "album": {
+        "title": "Vuelve",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f0f0fd940fa39155682f81a83096a7f3/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 660797632,
+      "title": "No Lo Trates",
+      "duration": 198,
+      "rank": 623506,
+      "artist": {
+        "name": "Pitbull"
+      },
+      "album": {
+        "title": "No Lo Trates",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7d9e85efa1eee7ee0cb6af34d1449c27/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3165862651,
+      "title": "La Despedida",
+      "duration": 202,
+      "rank": 668452,
+      "artist": {
+        "name": "Daddy Yankee"
+      },
+      "album": {
+        "title": "Mundial",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a3059bd6f3a63ea2b616fd5722275270/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 110152078,
+      "title": "Mayor Que Yo 3",
+      "duration": 307,
+      "rank": 598195,
+      "artist": {
+        "name": "Luny Tunes"
+      },
+      "album": {
+        "title": "Mayor Que Yo 3",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/82c90de52c5c0670b404ce80b77a0b2e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3596658472,
+      "title": "SONRÍELE",
+      "duration": 177,
+      "rank": 462492,
+      "artist": {
+        "name": "Daddy Yankee"
+      },
+      "album": {
+        "title": "LAMENTO EN BAILE",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4258536981ec8f1734e4893c013945b6/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 58786711,
+      "title": "Ven Conmigo",
+      "duration": 221,
+      "rank": 575545,
+      "artist": {
+        "name": "Daddy Yankee"
+      },
+      "album": {
+        "title": "Prestige",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/04a95dd06db9a2941a47b3c730b34a7d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4370238241,
+      "title": "BOTZ",
+      "duration": 178,
+      "rank": 538887,
+      "artist": {
+        "name": "Daddy Yankee"
+      },
+      "album": {
+        "title": "LA POSTAL",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/20bceb1fb7fa790db019ba844321e23a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 140036365,
+      "title": "La Rompe Corazones",
+      "duration": 204,
+      "rank": 592367,
+      "artist": {
+        "name": "Daddy Yankee"
+      },
+      "album": {
+        "title": "La Rompe Corazones",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/271afc9d4d9d144fdf37203b4d10ed3f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4370238281,
+      "title": "ALFOMBRA VOLADORA",
+      "duration": 144,
+      "rank": 498126,
+      "artist": {
+        "name": "Daddy Yankee"
+      },
+      "album": {
+        "title": "LA POSTAL",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/20bceb1fb7fa790db019ba844321e23a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3165862391,
+      "title": "¿Qué Tengo Que Hacer?",
+      "duration": 218,
+      "rank": 579528,
+      "artist": {
+        "name": "Daddy Yankee"
+      },
+      "album": {
+        "title": "Talento de Barrio",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a693d1a26123741547161da7eb562813/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1690137217,
+      "title": "BOMBÓN",
+      "duration": 182,
+      "rank": 595745,
+      "artist": {
+        "name": "Daddy Yankee"
+      },
+      "album": {
+        "title": "LEGENDADDY",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8adaf7c5ebd0c2feb49c04dbe114c58c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 58786621,
+      "title": "Llegamos A La Disco",
+      "duration": 453,
+      "rank": 550388,
+      "artist": {
+        "name": "Daddy Yankee"
+      },
+      "album": {
+        "title": "Prestige",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/04a95dd06db9a2941a47b3c730b34a7d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 427605032,
+      "title": "Havana (Remix)",
+      "duration": 199,
+      "rank": 624134,
+      "artist": {
+        "name": "Camila Cabello"
+      },
+      "album": {
+        "title": "Havana (Remix)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/70e7e8f63a38df718f7e713d0572969a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 58786591,
+      "title": "Pasarela",
+      "duration": 193,
+      "rank": 606953,
+      "artist": {
+        "name": "Daddy Yankee"
+      },
+      "album": {
+        "title": "Prestige",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/04a95dd06db9a2941a47b3c730b34a7d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 845382192,
+      "title": "Muévelo",
+      "duration": 194,
+      "rank": 627591,
+      "artist": {
+        "name": "Daddy Yankee"
+      },
+      "album": {
+        "title": "Muévelo",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0fdebeec9eb5d4ac85715c36a13504ee/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 429902402,
+      "title": "El Desorden",
+      "duration": 190,
+      "rank": 466455,
+      "artist": {
+        "name": "Ozuna"
+      },
+      "album": {
+        "title": "El Desorden",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b837b154c6a5f802ba0a0d0e2febc935/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4370238331,
+      "title": "ENAWO",
+      "duration": 204,
+      "rank": 477315,
+      "artist": {
+        "name": "Daddy Yankee"
+      },
+      "album": {
+        "title": "LA POSTAL",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/20bceb1fb7fa790db019ba844321e23a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 58786701,
+      "title": "Lovumba",
+      "duration": 219,
+      "rank": 596461,
+      "artist": {
+        "name": "Daddy Yankee"
+      },
+      "album": {
+        "title": "Prestige",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/04a95dd06db9a2941a47b3c730b34a7d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1387992152,
+      "title": "Donde Estan las Gatas",
+      "duration": 170,
+      "rank": 591792,
+      "artist": {
+        "name": "Alex Gargolas"
+      },
+      "album": {
+        "title": "Gargolas 3",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c5f2ec00f1baf1011925991b2c19da6b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 491445092,
+      "title": "Dura (Remix)",
+      "duration": 241,
+      "rank": 537983,
+      "artist": {
+        "name": "Daddy Yankee"
+      },
+      "album": {
+        "title": "Dura (Remix)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/01741ec2f56be9446be99a802e44a151/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2144511117,
+      "title": "LA HORA Y EL DÍA",
+      "duration": 217,
+      "rank": 398063,
+      "artist": {
+        "name": "Daddy Yankee"
+      },
+      "album": {
+        "title": "LA HORA Y EL DÍA",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/fa770207e463dcbf0c322a98648648fc/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 943738582,
+      "title": "PAM",
+      "duration": 201,
+      "rank": 527503,
+      "artist": {
+        "name": "Justin Quiles"
+      },
+      "album": {
+        "title": "PAM",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/86bc91f25296cfea756dd80f7e0b7c25/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1792502017,
+      "title": "Mayor Que Usted",
+      "duration": 233,
+      "rank": 496663,
+      "artist": {
+        "name": "Natti Natasha"
+      },
+      "album": {
+        "title": "Mayor Que Usted",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a86336d7dcb14c06be3a9f5b81cf536f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 449537242,
+      "title": "Dura",
+      "duration": 200,
+      "rank": 672707,
+      "artist": {
+        "name": "Daddy Yankee"
+      },
+      "album": {
+        "title": "Dura",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6452939ae7a063e167e5c25d91082af3/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 699922432,
+      "title": "Instagram",
+      "duration": 186,
+      "rank": 581701,
+      "artist": {
+        "name": "Dimitri Vegas \u0026 Like Mike"
+      },
+      "album": {
+        "title": "Instagram",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f693c75e8953597f8b667d3bc4889560/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1168789202,
+      "title": "De Vuelta Pa' La Vuelta",
+      "duration": 231,
+      "rank": 519683,
+      "artist": {
+        "name": "Daddy Yankee"
+      },
+      "album": {
+        "title": "De Vuelta Pa' La Vuelta",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0cc6b1aa5a3dc8992e80671fe343e6b3/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1065099122,
+      "title": "No Se Da Cuenta",
+      "duration": 231,
+      "rank": 405170,
+      "artist": {
+        "name": "Ozuna"
+      },
+      "album": {
+        "title": "ENOC",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/815c3d27a09949d79ad5e92b675aea60/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2007226067,
+      "title": "BAILAR CONTIGO",
+      "duration": 223,
+      "rank": 518160,
+      "artist": {
+        "name": "The Black Eyed Peas"
+      },
+      "album": {
+        "title": "ELEVATION",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/65a57d64e7a918a5c76a45ce4ab9a81b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4370238311,
+      "title": "PA' QUE LLORAR",
+      "duration": 184,
+      "rank": 502531,
+      "artist": {
+        "name": "Daddy Yankee"
+      },
+      "album": {
+        "title": "LA POSTAL",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/20bceb1fb7fa790db019ba844321e23a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3145717631,
+      "title": "Asesina (Remix)",
+      "duration": 327,
+      "rank": 547039,
+      "artist": {
+        "name": "Brytiago"
+      },
+      "album": {
+        "title": "Asesina (Remix)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/fb1eb76ebe831bbfca0c629cc85be421/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 400439022,
+      "title": "La Fórmula (feat. Chris Jedi)",
+      "duration": 232,
+      "rank": 488397,
+      "artist": {
+        "name": "De La Ghetto"
+      },
+      "album": {
+        "title": "La Formula (feat. Chris Jeday)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5f3d68b7cdd56b8879fcb1f8baf03932/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 627413132,
+      "title": "Sábado Rebelde",
+      "duration": 240,
+      "rank": 453411,
+      "artist": {
+        "name": "Daddy Yankee"
+      },
+      "album": {
+        "title": "Sábado Rebelde",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9a66f12fa79428c3af303c04d29c95a6/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1761400427,
+      "title": "Gangsta Zone",
+      "duration": 213,
+      "rank": 430202,
+      "artist": {
+        "name": "Daddy Yankee"
+      },
+      "album": {
+        "title": "Barrio Fino En Directo",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5710485dca4dc9e855c7b623e2c689ea/250x250-000000-80-0-0.jpg"
       }
     }
   ]

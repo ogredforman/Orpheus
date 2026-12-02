@@ -1,45 +1,6 @@
 {
   "data": [
     {
-      "id": 4267454252,
-      "title": "Bonfire",
-      "duration": 150,
-      "rank": 550379,
-      "isrc": "NLZ542600519",
-      "artist": {
-        "name": "KSHMR"
-      },
-      "album": {
-        "title": "Bonfire"
-      }
-    },
-    {
-      "id": 4141691221,
-      "title": "Bonfire",
-      "duration": 181,
-      "rank": 523364,
-      "isrc": "ZZA0Z2602998",
-      "artist": {
-        "name": "Nomadique"
-      },
-      "album": {
-        "title": "Bonfire"
-      }
-    },
-    {
-      "id": 33993921,
-      "title": "Bonfire",
-      "duration": 272,
-      "rank": 505870,
-      "isrc": "GBAHT1200225",
-      "artist": {
-        "name": "Knife Party"
-      },
-      "album": {
-        "title": "Rage Valley"
-      }
-    },
-    {
       "id": 3025696011,
       "title": "Bonfire",
       "duration": 192,
@@ -49,280 +10,344 @@
         "name": "Childish Gambino"
       },
       "album": {
-        "title": "Camp"
+        "title": "Camp",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/206697ef5a060454db2e107360543189/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 128548331,
+      "id": 4267454252,
       "title": "Bonfire",
-      "duration": 183,
-      "rank": 475669,
-      "isrc": "DEUM71601997",
+      "duration": 150,
+      "rank": 785818,
+      "isrc": "NLZ542600519",
       "artist": {
-        "name": "felix jaehn"
+        "name": "KSHMR"
       },
       "album": {
-        "title": "Bonfire"
+        "title": "Bonfire",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d3e9cb339f3009ccc7c79152150f30c6/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 4208695672,
-      "title": "bonfire (booty bounce)",
-      "duration": 101,
-      "rank": 371504,
-      "isrc": "DEUM72604057",
+      "id": 33993921,
+      "title": "Bonfire",
+      "duration": 272,
+      "rank": 510538,
+      "isrc": "GBAHT1200225",
       "artist": {
-        "name": "felix jaehn"
+        "name": "Knife Party"
       },
       "album": {
-        "title": "bonfire (booty bounce)"
+        "title": "Rage Valley",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a62c65fe5d8e972479b74b46d66c902c/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 3626983342,
       "title": "bonfire",
       "duration": 280,
-      "rank": 362136,
+      "rank": 335071,
       "isrc": "KRMIM1925217",
       "artist": {
         "name": "wave to earth"
       },
       "album": {
-        "title": "wave 0.01"
+        "title": "wave 0.01",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8ccc7283b0f5cc2a6ee7643faa835aff/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 409701952,
-      "title": "You Make Me Feel",
-      "duration": 284,
-      "rank": 413352,
-      "isrc": "DEDQ90800059",
+      "id": 1536549232,
+      "title": "Bonfire Heart",
+      "duration": 236,
+      "rank": 280278,
+      "isrc": "GBAHS2100505",
       "artist": {
-        "name": "Bonfire"
+        "name": "James Blunt"
       },
       "album": {
-        "title": "You Make Me Feel - The Ballads"
+        "title": "The Stars Beneath My Feet (2004 - 2021)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6ec97276d8e46b7ae5df1ff9787c31d8/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 3684230172,
-      "title": "Bonfire",
-      "duration": 167,
-      "rank": 340957,
-      "isrc": "DEXW62500330",
-      "artist": {
-        "name": "Lilly Bay"
-      },
-      "album": {
-        "title": "Bonfire"
-      }
-    },
-    {
-      "id": 2220801817,
-      "title": "Bonfire",
+      "id": 71148356,
+      "title": "Bonfire Heart",
       "duration": 238,
-      "rank": 288977,
-      "isrc": "DES232300170",
+      "rank": 238890,
+      "isrc": "GBAHS1300301",
       "artist": {
-        "name": "Tudor"
+        "name": "James Blunt"
       },
       "album": {
-        "title": "Bonfire"
+        "title": "Bonfire Heart EP",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5684d82b5c039cbf590ebfcc65cb3bd5/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 854475482,
+      "id": 3571024,
       "title": "Bonfire",
-      "duration": 134,
-      "rank": 245322,
-      "isrc": "USQX92000225",
+      "duration": 179,
+      "rank": 170390,
+      "isrc": "USBN10900025",
       "artist": {
-        "name": "Sonya Belousova"
+        "name": "Craig Morgan"
       },
       "album": {
-        "title": "The Witcher (Music from the Netflix Original Series)"
+        "title": "That's Why",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/775ee3aec297c1fa9bf3585cbb02dea8/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 3069017521,
-      "title": "Bonfire",
-      "duration": 148,
-      "rank": 218062,
-      "isrc": "DEUM72313253",
+      "id": 1744565807,
+      "title": "Bonfire (A Rest)",
+      "duration": 330,
+      "rank": 178820,
+      "isrc": "TCAGE2296915",
       "artist": {
-        "name": "Nathan Evans"
+        "name": "Aviators"
       },
       "album": {
-        "title": "1994"
-      }
-    },
-    {
-      "id": 3134694021,
-      "title": "Bonfire",
-      "duration": 325,
-      "rank": 202469,
-      "isrc": "DEVU51745086",
-      "artist": {
-        "name": "DJ Koze"
-      },
-      "album": {
-        "title": "Knock Knock"
+        "title": "Modern Mythology",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c0f69fb6ac626863be32ec410d14c836/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 139968933,
       "title": "Bonfire",
       "duration": 203,
-      "rank": 213193,
+      "rank": 89813,
       "isrc": "AUTSA1600009",
       "artist": {
         "name": "Woodes"
       },
       "album": {
-        "title": "Bonfire"
+        "title": "Bonfire",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/55667f6abcf6cf5ebde29d1a31ad3a97/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 144097546,
-      "title": "Power Train",
-      "duration": 422,
-      "rank": 205832,
-      "isrc": "DENV61600548",
+      "id": 409701952,
+      "title": "You Make Me Feel",
+      "duration": 284,
+      "rank": 365383,
+      "isrc": "DEDQ90800059",
       "artist": {
         "name": "Bonfire"
       },
       "album": {
-        "title": "Byte the Bullet"
-      }
-    },
-    {
-      "id": 465329062,
-      "title": "Stand or Fall",
-      "duration": 197,
-      "rank": 196754,
-      "isrc": "DEU601707458",
-      "artist": {
-        "name": "Bonfire"
-      },
-      "album": {
-        "title": "Temple of Lies"
-      }
-    },
-    {
-      "id": 465329032,
-      "title": "Temple of Lies",
-      "duration": 288,
-      "rank": 196615,
-      "isrc": "DEU601707455",
-      "artist": {
-        "name": "Bonfire"
-      },
-      "album": {
-        "title": "Temple of Lies"
+        "title": "You Make Me Feel - The Ballads",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/45f16c2d4f824cb0dfb136b0bc597697/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 2190544,
       "title": "You Make Me Feel",
       "duration": 333,
-      "rank": 209257,
+      "rank": 233121,
       "isrc": "DEZ690500017",
       "artist": {
         "name": "Bonfire"
       },
       "album": {
-        "title": "One Acoustic Night"
+        "title": "One Acoustic Night",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/bdc8c9476715df334256926c80f27299/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 400551002,
-      "title": "If It Wasn't for You",
-      "duration": 305,
-      "rank": 207331,
-      "isrc": "DEU601707331",
-      "artist": {
-        "name": "Bonfire"
-      },
-      "album": {
-        "title": "Fuel to the Flames"
-      }
-    },
-    {
-      "id": 2202296127,
+      "id": 11094168,
       "title": "Bonfire",
-      "duration": 156,
-      "rank": 174024,
-      "isrc": "FRX281941309",
+      "duration": 249,
+      "rank": 99317,
+      "isrc": "USME30901541",
       "artist": {
-        "name": "TVORCHI"
+        "name": "Third Eye Blind"
       },
       "album": {
-        "title": "Bonfire"
+        "title": "Ursa Major",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4d3cbd3dcace0326528471850312c45c/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 398339672,
-      "title": "The Stroke (Live)",
-      "duration": 224,
-      "rank": 171199,
-      "isrc": "DEDQ91100102",
-      "artist": {
-        "name": "Bonfire"
-      },
-      "album": {
-        "title": "Live in Wacken (Live)"
-      }
-    },
-    {
-      "id": 144097554,
-      "title": "Lonely Nights",
-      "duration": 288,
-      "rank": 180613,
-      "isrc": "DENV61600552",
-      "artist": {
-        "name": "Bonfire"
-      },
-      "album": {
-        "title": "Byte the Bullet"
-      }
-    },
-    {
-      "id": 702005182,
+      "id": 729058732,
       "title": "Bonfire",
-      "duration": 166,
-      "rank": 196051,
-      "isrc": "NOAAC1900056",
+      "duration": 209,
+      "rank": 179786,
+      "isrc": "AUBEC1917335",
       "artist": {
-        "name": "Peder Elias"
+        "name": "Club Roulette"
       },
       "album": {
-        "title": "Bonfire"
+        "title": "Bonfire",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/fd2a2f911015ada302ac91a0af034cc6/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 3050436681,
-      "title": "I Died Tonight",
-      "duration": 281,
-      "rank": 184557,
-      "isrc": "ITG272500128",
+      "id": 2556557762,
+      "title": "Bonfire",
+      "duration": 206,
+      "rank": 90965,
+      "isrc": "NZAM02223203",
+      "artist": {
+        "name": "Corrella"
+      },
+      "album": {
+        "title": "Road From 26",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/56dab66508dc6cf218d81fcdb2114f20/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 854475482,
+      "title": "Bonfire",
+      "duration": 134,
+      "rank": 266468,
+      "isrc": "USQX92000225",
+      "artist": {
+        "name": "Sonya Belousova"
+      },
+      "album": {
+        "title": "The Witcher (Music from the Netflix Original Series)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/57b68ce060e32d6738f283162a6ae755/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4411442791,
+      "title": "BONFIRE",
+      "duration": 136,
+      "rank": 100000,
+      "isrc": "QTAF42652240",
+      "artist": {
+        "name": "Zynphonic"
+      },
+      "album": {
+        "title": "BONFIRE",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4973099150df40214d95ecda0fa777be/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4404290801,
+      "title": "Bonfire",
+      "duration": 188,
+      "rank": 100000,
+      "isrc": "QZNJZ2637237",
+      "artist": {
+        "name": "Amash"
+      },
+      "album": {
+        "title": "Tales Of A Sinner",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/43d0678bcd1ddf7d2492aae3bbf2bb2d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4415379351,
+      "title": "Bonfire",
+      "duration": 240,
+      "rank": 100000,
+      "isrc": "QTAF52692464",
+      "artist": {
+        "name": "Parking Lot Birds"
+      },
+      "album": {
+        "title": "The Worst Day Of Our Lives",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8b0a3a4e5bf443981d6e80d7c5d4fd1a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2220801817,
+      "title": "Bonfire",
+      "duration": 238,
+      "rank": 304543,
+      "isrc": "DES232300170",
+      "artist": {
+        "name": "Tudor"
+      },
+      "album": {
+        "title": "Bonfire",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5212204335ec1a902b8f57a3c3dcdcb7/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3025866261,
+      "title": "Bonfire",
+      "duration": 194,
+      "rank": 149821,
+      "isrc": "CAUM81129167",
+      "artist": {
+        "name": "Childish Gambino"
+      },
+      "album": {
+        "title": "Bonfire",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6e6e3a82fefcd7fd016073de3697f71e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 128548331,
+      "title": "Bonfire",
+      "duration": 183,
+      "rank": 481823,
+      "isrc": "DEUM71601997",
+      "artist": {
+        "name": "felix jaehn"
+      },
+      "album": {
+        "title": "Bonfire",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7c55c82245b36b723a7d4075096ff96f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 144097546,
+      "title": "Power Train",
+      "duration": 422,
+      "rank": 165074,
+      "isrc": "DENV61600548",
       "artist": {
         "name": "Bonfire"
       },
       "album": {
-        "title": "I Died Tonight"
+        "title": "Byte the Bullet",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/1604819e5757bd73dfd2c7d7e108b8db/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 2190531,
-      "title": "Who's Foolin' Who",
-      "duration": 286,
-      "rank": 157078,
-      "isrc": "DEZ690500005",
+      "id": 465329042,
+      "title": "On the Wings of an Angel",
+      "duration": 270,
+      "rank": 106138,
+      "isrc": "DEU601707457",
       "artist": {
         "name": "Bonfire"
       },
       "album": {
-        "title": "One Acoustic Night"
+        "title": "Temple of Lies",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f720a5b96e78731d48487fdc07c04747/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 119812234,
+      "title": "Bonfire",
+      "duration": 96,
+      "rank": 143154,
+      "isrc": "SEYOK1608856",
+      "artist": {
+        "name": "Brenky"
+      },
+      "album": {
+        "title": "Daily Route",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f3c1943b734f74dc5d130045b591a6c6/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 67549635,
+      "title": "Bonfire",
+      "duration": 208,
+      "rank": 149016,
+      "isrc": "USA5W1300034",
+      "artist": {
+        "name": "Building 429"
+      },
+      "album": {
+        "title": "We Won't Be Shaken",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e20a852570f8e223a2de41f6445a4d7b/250x250-000000-80-0-0.jpg"
       }
     }
   ]

@@ -10,85 +10,120 @@
         "name": "James Blunt"
       },
       "album": {
-        "title": "Back to Bedlam"
+        "title": "Back to Bedlam",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/46785350b6f2a9daafacff35af8e055c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3015849111,
+      "title": "You're Beautiful (2024 Remaster)",
+      "duration": 213,
+      "rank": 224845,
+      "isrc": "GBAHS2400255",
+      "artist": {
+        "name": "James Blunt"
+      },
+      "album": {
+        "title": "Back To Bedlam (20th Anniversary Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/db6b9d59874b1b6c9ee4a91828b58b0b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 6685804,
+      "title": "You're Beautiful",
+      "duration": 213,
+      "rank": 172731,
+      "isrc": "USAT20505338",
+      "artist": {
+        "name": "James Blunt"
+      },
+      "album": {
+        "title": "Back to Bedlam",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/46785350b6f2a9daafacff35af8e055c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1536549202,
+      "title": "You’re Beautiful",
+      "duration": 213,
+      "rank": 217350,
+      "isrc": "GBAHS2100502",
+      "artist": {
+        "name": "James Blunt"
+      },
+      "album": {
+        "title": "The Stars Beneath My Feet (2004 - 2021)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6ec97276d8e46b7ae5df1ff9787c31d8/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 6518577,
       "title": "You're Beautiful (Live in Ireland)",
       "duration": 218,
-      "rank": 319183,
+      "rank": 321103,
       "isrc": "USAT20610022",
       "artist": {
         "name": "James Blunt"
       },
       "album": {
-        "title": "Chasing Time: The Bedlam Sessions"
+        "title": "Chasing Time: The Bedlam Sessions",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/af92294349a5a61f3a46f926ad04827f/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 3015849221,
       "title": "You're Beautiful (Demo)",
       "duration": 197,
-      "rank": 198198,
+      "rank": 224013,
       "isrc": "GBAHS2400265",
       "artist": {
         "name": "James Blunt"
       },
       "album": {
-        "title": "Back To Bedlam (20th Anniversary Edition)"
+        "title": "Back To Bedlam (20th Anniversary Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/db6b9d59874b1b6c9ee4a91828b58b0b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 6518586,
+      "title": "You're Beautiful (Demo)",
+      "duration": 204,
+      "rank": 157674,
+      "isrc": "USAT20502904",
+      "artist": {
+        "name": "James Blunt"
+      },
+      "album": {
+        "title": "Chasing Time: The Bedlam Sessions",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/af92294349a5a61f3a46f926ad04827f/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 1422063882,
       "title": "You’re Beautiful - ASMR Sessions",
       "duration": 132,
-      "rank": 144081,
+      "rank": 163945,
       "isrc": "GBAHS2100430",
       "artist": {
         "name": "James Blunt"
       },
       "album": {
-        "title": "You’re Beautiful - ASMR Sessions"
+        "title": "You’re Beautiful - ASMR Sessions",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/36049a6c96f8dd9acf6a0984fe326cd3/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 132233604,
-      "title": "You're Beautiful (in the style of James Blunt)",
-      "duration": 213,
-      "rank": 3593,
-      "isrc": "BGA261636102",
+      "id": 3201327431,
+      "title": "James Blunt - You're Beautiful - Piano Cover",
+      "duration": 203,
+      "rank": 30654,
+      "isrc": "SE5XG2501198",
       "artist": {
-        "name": "Pop Music Workshop"
+        "name": "Piano Covers"
       },
       "album": {
-        "title": "Free Guitar Backing Tracks, Vol. 8"
-      }
-    },
-    {
-      "id": 3616384,
-      "title": "You're Beautiful (Clean dit)",
-      "duration": 202,
-      "rank": 52405,
-      "isrc": "USAT20402931",
-      "artist": {
-        "name": "James Blunt"
-      },
-      "album": {
-        "title": "Only Hits"
-      }
-    },
-    {
-      "id": 3867088301,
-      "title": "You're Beautiful",
-      "duration": 217,
-      "rank": 100000,
-      "isrc": "UKUWX2501858",
-      "artist": {
-        "name": "Diamond String Orchestra"
-      },
-      "album": {
-        "title": "Orchestral String Versions of James Blunt"
+        "title": "James Blunt - You're Beautiful - Piano Cover",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/efe3134ca97dff6b752eecee39652112/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -101,163 +136,22 @@
         "name": "Tony Topham"
       },
       "album": {
-        "title": "Covers"
+        "title": "Covers",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8af0164cc3fddadfef7638231222793f/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 3201327431,
-      "title": "James Blunt - You're Beautiful - Piano Cover",
-      "duration": 203,
-      "rank": 53751,
-      "isrc": "SE5XG2501198",
-      "artist": {
-        "name": "Piano Covers"
-      },
-      "album": {
-        "title": "James Blunt - You're Beautiful - Piano Cover"
-      }
-    },
-    {
-      "id": 16864860,
-      "title": "You're Beautiful (Karaoke Versión James Blunt )",
-      "duration": 210,
-      "rank": 18804,
-      "isrc": "ESO2C1100562",
-      "artist": {
-        "name": "Hitsound Productions"
-      },
-      "album": {
-        "title": "The Best Karaoke of the 2000 Vol.10"
-      }
-    },
-    {
-      "id": 61367024,
-      "title": "You're Beautiful",
+      "id": 61367026,
+      "title": "You're Beautiful (Karaoke Version) [Originally Performed By James Blunt]",
       "duration": 201,
-      "rank": 64166,
-      "isrc": "FR3Z80600023",
+      "rank": 18714,
+      "isrc": "FR3Z80600024",
       "artist": {
         "name": "Love Karaoke Symphony"
       },
       "album": {
-        "title": "You're Beautiful (Karaoke Version) [Originally Performed By James Blunt]"
-      }
-    },
-    {
-      "id": 2986736191,
-      "title": "You're Beautiful (By James Blunt) (Instrumental Karaoke Version)",
-      "duration": 207,
-      "rank": 60405,
-      "isrc": "KSB012322547",
-      "artist": {
-        "name": "ZZang KARAOKE"
-      },
-      "album": {
-        "title": "ZZang KARAOKE 2024 POP Vol.169"
-      }
-    },
-    {
-      "id": 5888746,
-      "title": "You're Beautiful (In The Style Of James Blunt)",
-      "duration": 208,
-      "rank": 18457,
-      "isrc": "USA2P0815827",
-      "artist": {
-        "name": "Zoom Karaoke"
-      },
-      "album": {
-        "title": "Zoom Karaoke - Pop Pack 1"
-      }
-    },
-    {
-      "id": 380729571,
-      "title": "You're Beautiful (Karaoke Version Originally Performed By James Blunt)",
-      "duration": 210,
-      "rank": 21086,
-      "isrc": "DELJ81748020",
-      "artist": {
-        "name": "Stagesound Karaoke"
-      },
-      "album": {
-        "title": "Sing The Hits Of James Blunt"
-      }
-    },
-    {
-      "id": 61167715,
-      "title": "You're Beautiful (Originally Performed By James Blunt) [Karaoke Version]",
-      "duration": 204,
-      "rank": 13554,
-      "isrc": "USA561335905",
-      "artist": {
-        "name": "Doc Maf Ensemble"
-      },
-      "album": {
-        "title": "Karaoke International 2000-2010 Vol. 4"
-      }
-    },
-    {
-      "id": 75673643,
-      "title": "You're Beautiful (Originally Performed by James Blunt) [Karaoke Version]",
-      "duration": 202,
-      "rank": 26938,
-      "isrc": "QMDA61488137",
-      "artist": {
-        "name": "XOXO"
-      },
-      "album": {
-        "title": "50 Ways to Say I Love You"
-      }
-    },
-    {
-      "id": 114588546,
-      "title": "You're Beautiful (Karaoke Version) [Originally Performed By James Blunt]",
-      "duration": 194,
-      "rank": 24902,
-      "isrc": "DEKB71481757",
-      "artist": {
-        "name": "Tommy Melody"
-      },
-      "album": {
-        "title": "Tommy Melody - Instrumentals, Vol. 90"
-      }
-    },
-    {
-      "id": 381195511,
-      "title": "You're Beautiful (Karaoke Version) [Originally Performed by James Blunt]",
-      "duration": 198,
-      "rank": 0,
-      "isrc": "DEKB71610405",
-      "artist": {
-        "name": "Karaoke Jam Band"
-      },
-      "album": {
-        "title": "Karaoke Instrumentals, Vol. 5"
-      }
-    },
-    {
-      "id": 14978409,
-      "title": "You're Beautiful (Karaoke Version) (Originally Performed By James Blunt)",
-      "duration": 189,
-      "rank": 1070,
-      "isrc": "DEY340401483",
-      "artist": {
-        "name": "R Master"
-      },
-      "album": {
-        "title": "10 Hits Everybody Should Sing (International Bests)"
-      }
-    },
-    {
-      "id": 87241093,
-      "title": "You're Beautiful (In the Style of James Blunt) [Karaoke Version]",
-      "duration": 209,
-      "rank": 28756,
-      "isrc": "USA2P1396785",
-      "artist": {
-        "name": "Off The Record Karaoke"
-      },
-      "album": {
-        "title": "You're Beautiful (In the Style of James Blunt) [Karaoke Version]"
+        "title": "You're Beautiful (Karaoke Version) [Originally Performed By James Blunt]",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/dab292eabfe55e0101909fe6dd2b7f2f/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -270,20 +164,64 @@
         "name": "Studio Group"
       },
       "album": {
-        "title": "Karaoke Pop: Find Me (Odyssey To Anyoona)"
+        "title": "Karaoke Pop: Find Me (Odyssey To Anyoona)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/bdc93aaaffed074150e9c80e61d11927/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 3890739071,
-      "title": "You're Beautiful (Originally Performed by James Blunt) (Piano Karaoke Version)",
-      "duration": 198,
-      "rank": 16013,
-      "isrc": "AURFF2201699",
+      "id": 75094401,
+      "title": "You're Beautiful (Originally Performed by James Blunt) [Karaoke Version]",
+      "duration": 202,
+      "rank": 7873,
+      "isrc": "QMDA61488187",
       "artist": {
-        "name": "Sing2Piano"
+        "name": "XOXO"
       },
       "album": {
-        "title": "You're Beautiful (Originally Performed by James Blunt) (Piano Karaoke Version)"
+        "title": "Best Valentine's Day Love Songs",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f89cb6e9b3480bec1939b89b258b3d9e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 16396954,
+      "title": "You're Beautiful (Karaoke Version Originally Performed by James Blunt)",
+      "duration": 204,
+      "rank": 15872,
+      "isrc": "USA371610200",
+      "artist": {
+        "name": "Doc Karaoke Ensemble"
+      },
+      "album": {
+        "title": "Karaoke International Vol. 13",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3cd5ee0287c69409b7d9d841e17c3dc3/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 7095683,
+      "title": "You're Beautiful (Karaoke With Background Vocals)[In the style of James Blunt]",
+      "duration": 208,
+      "rank": 26832,
+      "isrc": "USM4H0812922",
+      "artist": {
+        "name": "ProSound Karaoke Band"
+      },
+      "album": {
+        "title": "Karaoke: In the Style of James Blunt (Professional Performance Tracks)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/45dd4e8ce817f641d79577ba24e62a3e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 61367024,
+      "title": "You're Beautiful",
+      "duration": 201,
+      "rank": 32556,
+      "isrc": "FR3Z80600023",
+      "artist": {
+        "name": "Love Karaoke Symphony"
+      },
+      "album": {
+        "title": "You're Beautiful (Karaoke Version) [Originally Performed By James Blunt]",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/dab292eabfe55e0101909fe6dd2b7f2f/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -296,7 +234,8 @@
         "name": "Karaoke Carpool"
       },
       "album": {
-        "title": "Karaoke Carpool Presents James Blunt (Karaoke Version)"
+        "title": "Karaoke Carpool Presents James Blunt (Karaoke Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/cc8a5d9963637e39934272f57e4962ca/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -309,20 +248,106 @@
         "name": "R Master"
       },
       "album": {
-        "title": "10 Hits Everybody Should Sing (International Bests)"
+        "title": "10 Hits Everybody Should Sing (International Bests)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3ff1a1727f24b7fa68ee801bb95a1903/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 7140801,
-      "title": "You're Beautiful (Karaoke With Background Vocals) [In the Style of James Blunt]",
-      "duration": 208,
-      "rank": 27165,
-      "isrc": "USM4H0812922",
+      "id": 915619442,
+      "title": "You're Beautiful (Karaoke Version) [Originally Performed By James Blunt]",
+      "duration": 194,
+      "rank": 17912,
+      "isrc": "DEKB71475944",
       "artist": {
-        "name": "ProSound Karaoke Band"
+        "name": "Anna Gramm"
       },
       "album": {
-        "title": "Sing Tenor Rock, Vol.3 (Karaoke Performance Tracks)"
+        "title": "Karaoke Night, Vol. 23 (Karaoke Sing Along Chart Buster Hits)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/57b3df43924167a7c1e6a853bdd99500/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3890739071,
+      "title": "You're Beautiful (Originally Performed by James Blunt) (Piano Karaoke Version)",
+      "duration": 198,
+      "rank": 16013,
+      "isrc": "AURFF2201699",
+      "artist": {
+        "name": "Sing2Piano"
+      },
+      "album": {
+        "title": "You're Beautiful (Originally Performed by James Blunt) (Piano Karaoke Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/19187dbcc694d65ef855d518c3af38ca/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2758250011,
+      "title": "REDZONE - JAMES BLUNT YOUR BEATIFUL (Ins)",
+      "duration": 184,
+      "rank": 100000,
+      "isrc": "QZWDW2301939",
+      "artist": {
+        "name": "HOKAGE MUSIC"
+      },
+      "album": {
+        "title": "SONGS BARAT REMIX FULL BASS 2022 (INS)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/763b41a6c877dd7af8dcf480a9947563/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 381195511,
+      "title": "You're Beautiful (Karaoke Version) [Originally Performed by James Blunt]",
+      "duration": 198,
+      "rank": 0,
+      "isrc": "DEKB71610405",
+      "artist": {
+        "name": "Karaoke Jam Band"
+      },
+      "album": {
+        "title": "Karaoke Instrumentals, Vol. 5",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/43803b5e68e71771dd75e1a747ff7e50/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 5888746,
+      "title": "You're Beautiful (In The Style Of James Blunt)",
+      "duration": 208,
+      "rank": 18457,
+      "isrc": "USA2P0815827",
+      "artist": {
+        "name": "Zoom Karaoke"
+      },
+      "album": {
+        "title": "Zoom Karaoke - Pop Pack 1",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/af19e8ad75ba8cc4f6bc4570016bdcb9/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 74105365,
+      "title": "You're Beautiful (Originally Performed by James Blunt) [Karaoke Version]",
+      "duration": 202,
+      "rank": 11568,
+      "isrc": "QMBZ91358797",
+      "artist": {
+        "name": "Love You Always"
+      },
+      "album": {
+        "title": "50 Valentine's Day Love Songs for Couples",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/46545d7a71a3bab750cb8bc236aff920/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2738013531,
+      "title": "James Blunt Your Beatiful",
+      "duration": 238,
+      "rank": 1224,
+      "isrc": "QZN882309087",
+      "artist": {
+        "name": "Pulutan Music"
+      },
+      "album": {
+        "title": "James Blunt Your Beatiful",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f17845ba3c536f872e7230d642b01f3f/250x250-000000-80-0-0.jpg"
       }
     }
   ]

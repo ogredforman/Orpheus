@@ -9,7 +9,8 @@
         "name": "Rammstein"
       },
       "album": {
-        "title": "Sehnsucht"
+        "title": "Sehnsucht",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e24ae59ad933185bd6689d388eb0f256/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -21,43 +22,34 @@
         "name": "Rammstein"
       },
       "album": {
-        "title": "Mutter"
-      }
-    },
-    {
-      "id": 678687242,
-      "title": "Deutschland",
-      "duration": 322,
-      "rank": 837727,
-      "artist": {
-        "name": "Rammstein"
-      },
-      "album": {
-        "title": "Rammstein"
-      }
-    },
-    {
-      "id": 14381644,
-      "title": "Rein raus",
-      "duration": 190,
-      "rank": 687759,
-      "artist": {
-        "name": "Rammstein"
-      },
-      "album": {
-        "title": "Mutter"
+        "title": "Mutter",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6eabee34f76bd01d2562469d41c63c4d/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 14381640,
       "title": "Feuer frei!",
       "duration": 188,
-      "rank": 723486,
+      "rank": 707977,
       "artist": {
         "name": "Rammstein"
       },
       "album": {
-        "title": "Mutter"
+        "title": "Mutter",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6eabee34f76bd01d2562469d41c63c4d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 678687242,
+      "title": "Deutschland",
+      "duration": 322,
+      "rank": 834777,
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Rammstein",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4886636be143303aa0df47cd6d93983e/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -69,7 +61,8 @@
         "name": "Rammstein"
       },
       "album": {
-        "title": "Mutter"
+        "title": "Mutter",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6eabee34f76bd01d2562469d41c63c4d/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -81,43 +74,8 @@
         "name": "Rammstein"
       },
       "album": {
-        "title": "Sehnsucht"
-      }
-    },
-    {
-      "id": 678687252,
-      "title": "Radio",
-      "duration": 277,
-      "rank": 702289,
-      "artist": {
-        "name": "Rammstein"
-      },
-      "album": {
-        "title": "Rammstein"
-      }
-    },
-    {
-      "id": 630594472,
-      "title": "Mein Teil",
-      "duration": 272,
-      "rank": 658079,
-      "artist": {
-        "name": "Rammstein"
-      },
-      "album": {
-        "title": "Reise, Reise"
-      }
-    },
-    {
-      "id": 678687272,
-      "title": "Ausländer",
-      "duration": 232,
-      "rank": 725585,
-      "artist": {
-        "name": "Rammstein"
-      },
-      "album": {
-        "title": "Rammstein"
+        "title": "Sehnsucht",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e24ae59ad933185bd6689d388eb0f256/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -129,475 +87,567 @@
         "name": "Rammstein"
       },
       "album": {
-        "title": "Mutter"
+        "title": "Mutter",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6eabee34f76bd01d2562469d41c63c4d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 630594472,
+      "title": "Mein Teil",
+      "duration": 272,
+      "rank": 642548,
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Reise, Reise",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/633b009c486f17d1aef7fef6b1151201/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 14381644,
+      "title": "Rein raus",
+      "duration": 190,
+      "rank": 641887,
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Mutter",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6eabee34f76bd01d2562469d41c63c4d/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 630594512,
       "title": "Amerika",
       "duration": 226,
-      "rank": 772262,
+      "rank": 739304,
       "artist": {
         "name": "Rammstein"
       },
       "album": {
-        "title": "Reise, Reise"
-      }
-    },
-    {
-      "id": 14381637,
-      "title": "Links 2 3 4",
-      "duration": 216,
-      "rank": 681754,
-      "artist": {
-        "name": "Rammstein"
-      },
-      "album": {
-        "title": "Mutter"
+        "title": "Reise, Reise",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/633b009c486f17d1aef7fef6b1151201/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 630594492,
       "title": "Keine Lust",
       "duration": 222,
-      "rank": 622750,
+      "rank": 621647,
       "artist": {
         "name": "Rammstein"
       },
       "album": {
-        "title": "Reise, Reise"
+        "title": "Reise, Reise",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/633b009c486f17d1aef7fef6b1151201/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1728067547,
-      "title": "Dicke Titten",
-      "duration": 218,
-      "rank": 646169,
+      "id": 14381637,
+      "title": "Links 2 3 4",
+      "duration": 216,
+      "rank": 637170,
       "artist": {
         "name": "Rammstein"
       },
       "album": {
-        "title": "Zeit"
+        "title": "Mutter",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6eabee34f76bd01d2562469d41c63c4d/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 630594352,
-      "title": "Te quiero puta!",
-      "duration": 236,
-      "rank": 621071,
+      "id": 4422162151,
+      "title": "Links 2 3 4 (Live in Mexico City)",
+      "duration": 309,
+      "rank": 668748,
       "artist": {
         "name": "Rammstein"
       },
       "album": {
-        "title": "Rosenrot"
+        "title": "Live in Mexico City",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9688f2add90cde9ac644889d0ad0ed7a/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 630764822,
-      "title": "Ich tu dir weh",
-      "duration": 302,
-      "rank": 391749,
+      "id": 678687272,
+      "title": "Ausländer",
+      "duration": 232,
+      "rank": 725585,
       "artist": {
         "name": "Rammstein"
       },
       "album": {
-        "title": "Liebe ist für alle da"
+        "title": "Rammstein",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4886636be143303aa0df47cd6d93983e/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1728067457,
-      "title": "Armee der Tristen",
-      "duration": 205,
-      "rank": 670889,
-      "artist": {
-        "name": "Rammstein"
-      },
-      "album": {
-        "title": "Zeit"
-      }
-    },
-    {
-      "id": 678687262,
-      "title": "Zeig dich",
-      "duration": 256,
-      "rank": 589430,
-      "artist": {
-        "name": "Rammstein"
-      },
-      "album": {
-        "title": "Rammstein"
-      }
-    },
-    {
-      "id": 678687292,
-      "title": "Puppe",
-      "duration": 273,
-      "rank": 590395,
-      "artist": {
-        "name": "Rammstein"
-      },
-      "album": {
-        "title": "Rammstein"
-      }
-    },
-    {
-      "id": 678687332,
-      "title": "Tattoo",
+      "id": 4422162141,
+      "title": "Zick Zack (Live in Mexico City)",
       "duration": 250,
-      "rank": 569875,
+      "rank": 681344,
       "artist": {
         "name": "Rammstein"
       },
       "album": {
-        "title": "Rammstein"
-      }
-    },
-    {
-      "id": 14539454,
-      "title": "Sonne",
-      "duration": 246,
-      "rank": 597292,
-      "artist": {
-        "name": "Rammstein"
-      },
-      "album": {
-        "title": "Made In Germany 1995 - 2011 (Special Edition)"
-      }
-    },
-    {
-      "id": 630594522,
-      "title": "Moskau",
-      "duration": 256,
-      "rank": 652258,
-      "artist": {
-        "name": "Rammstein"
-      },
-      "album": {
-        "title": "Reise, Reise"
-      }
-    },
-    {
-      "id": 630595102,
-      "title": "Sehnsucht",
-      "duration": 242,
-      "rank": 586696,
-      "artist": {
-        "name": "Rammstein"
-      },
-      "album": {
-        "title": "Sehnsucht"
-      }
-    },
-    {
-      "id": 1728067467,
-      "title": "Zeit",
-      "duration": 321,
-      "rank": 642463,
-      "artist": {
-        "name": "Rammstein"
-      },
-      "album": {
-        "title": "Zeit"
-      }
-    },
-    {
-      "id": 14381641,
-      "title": "Mutter",
-      "duration": 268,
-      "rank": 645703,
-      "artist": {
-        "name": "Rammstein"
-      },
-      "album": {
-        "title": "Mutter"
-      }
-    },
-    {
-      "id": 1157017152,
-      "title": "Du riechst so gut",
-      "duration": 290,
-      "rank": 623760,
-      "artist": {
-        "name": "Rammstein"
-      },
-      "album": {
-        "title": "Herzeleid (Remastered 2020)"
-      }
-    },
-    {
-      "id": 630594272,
-      "title": "Benzin",
-      "duration": 226,
-      "rank": 588988,
-      "artist": {
-        "name": "Rammstein"
-      },
-      "album": {
-        "title": "Rosenrot"
-      }
-    },
-    {
-      "id": 630594462,
-      "title": "Reise, Reise",
-      "duration": 251,
-      "rank": 600049,
-      "artist": {
-        "name": "Rammstein"
-      },
-      "album": {
-        "title": "Reise, Reise"
-      }
-    },
-    {
-      "id": 1728067537,
-      "title": "Angst",
-      "duration": 224,
-      "rank": 638848,
-      "artist": {
-        "name": "Rammstein"
-      },
-      "album": {
-        "title": "Zeit"
-      }
-    },
-    {
-      "id": 14381643,
-      "title": "Zwitter",
-      "duration": 258,
-      "rank": 526116,
-      "artist": {
-        "name": "Rammstein"
-      },
-      "album": {
-        "title": "Mutter"
-      }
-    },
-    {
-      "id": 1157017132,
-      "title": "Asche zu Asche",
-      "duration": 231,
-      "rank": 581772,
-      "artist": {
-        "name": "Rammstein"
-      },
-      "album": {
-        "title": "Herzeleid (Remastered 2020)"
-      }
-    },
-    {
-      "id": 1728067587,
-      "title": "Adieu",
-      "duration": 278,
-      "rank": 658761,
-      "artist": {
-        "name": "Rammstein"
-      },
-      "album": {
-        "title": "Zeit"
-      }
-    },
-    {
-      "id": 1728067497,
-      "title": "Zick Zack",
-      "duration": 244,
-      "rank": 605470,
-      "artist": {
-        "name": "Rammstein"
-      },
-      "album": {
-        "title": "Zeit"
-      }
-    },
-    {
-      "id": 630764862,
-      "title": "Frühling in Paris",
-      "duration": 285,
-      "rank": 284692,
-      "artist": {
-        "name": "Rammstein"
-      },
-      "album": {
-        "title": "Liebe ist für alle da"
-      }
-    },
-    {
-      "id": 630594552,
-      "title": "Ohne dich",
-      "duration": 271,
-      "rank": 643343,
-      "artist": {
-        "name": "Rammstein"
-      },
-      "album": {
-        "title": "Reise, Reise"
+        "title": "Live in Mexico City",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9688f2add90cde9ac644889d0ad0ed7a/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 630595152,
       "title": "Bück dich",
       "duration": 201,
-      "rank": 515258,
+      "rank": 511766,
       "artist": {
         "name": "Rammstein"
       },
       "album": {
-        "title": "Sehnsucht"
+        "title": "Sehnsucht",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e24ae59ad933185bd6689d388eb0f256/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 630595102,
+      "title": "Sehnsucht",
+      "duration": 242,
+      "rank": 585603,
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Sehnsucht",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e24ae59ad933185bd6689d388eb0f256/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 678687252,
+      "title": "Radio",
+      "duration": 277,
+      "rank": 651500,
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Rammstein",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4886636be143303aa0df47cd6d93983e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 630594352,
+      "title": "Te quiero puta!",
+      "duration": 236,
+      "rank": 632239,
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Rosenrot",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2d24239c39f349dc4439661ede023cd3/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4422162191,
+      "title": "Puppe (Live in Mexico City)",
+      "duration": 359,
+      "rank": 646002,
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Live in Mexico City",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9688f2add90cde9ac644889d0ad0ed7a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 630594302,
+      "title": "Spring",
+      "duration": 325,
+      "rank": 490437,
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Rosenrot",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2d24239c39f349dc4439661ede023cd3/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1728067587,
+      "title": "Adieu",
+      "duration": 278,
+      "rank": 640956,
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Zeit",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8f1604733de258398816027728710a4b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4422162201,
+      "title": "Heirate mich (Live in Mexico City)",
+      "duration": 424,
+      "rank": 635943,
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Live in Mexico City",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9688f2add90cde9ac644889d0ad0ed7a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4422162271,
+      "title": "Sonne (Live in Mexico City)",
+      "duration": 306,
+      "rank": 629250,
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Live in Mexico City",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9688f2add90cde9ac644889d0ad0ed7a/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 14381642,
       "title": "Spieluhr",
       "duration": 287,
-      "rank": 584468,
+      "rank": 534440,
       "artist": {
         "name": "Rammstein"
       },
       "album": {
-        "title": "Mutter"
+        "title": "Mutter",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6eabee34f76bd01d2562469d41c63c4d/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 678687312,
-      "title": "Diamant",
-      "duration": 153,
-      "rank": 539927,
+      "id": 4422162161,
+      "title": "Sehnsucht (Live in Mexico City)",
+      "duration": 270,
+      "rank": 637771,
       "artist": {
         "name": "Rammstein"
       },
       "album": {
-        "title": "Rammstein"
+        "title": "Live in Mexico City",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9688f2add90cde9ac644889d0ad0ed7a/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 678687282,
-      "title": "Sex",
-      "duration": 236,
-      "rank": 559336,
+      "id": 630594522,
+      "title": "Moskau",
+      "duration": 256,
+      "rank": 606627,
       "artist": {
         "name": "Rammstein"
       },
       "album": {
-        "title": "Rammstein"
+        "title": "Reise, Reise",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/633b009c486f17d1aef7fef6b1151201/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 630594802,
-      "title": "Stripped",
-      "duration": 265,
-      "rank": 532063,
+      "id": 1728067537,
+      "title": "Angst",
+      "duration": 224,
+      "rank": 604417,
       "artist": {
         "name": "Rammstein"
       },
       "album": {
-        "title": "Raritäten (1994 - 2012)"
+        "title": "Zeit",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8f1604733de258398816027728710a4b/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1157017102,
-      "title": "Wollt ihr das Bett in Flammen sehen",
-      "duration": 319,
-      "rank": 516467,
+      "id": 630594282,
+      "title": "Mann gegen Mann",
+      "duration": 231,
+      "rank": 553639,
       "artist": {
         "name": "Rammstein"
       },
       "album": {
-        "title": "Herzeleid (Remastered 2020)"
+        "title": "Rosenrot",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2d24239c39f349dc4439661ede023cd3/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 630594482,
-      "title": "Dalai Lama",
-      "duration": 338,
-      "rank": 511685,
+      "id": 4422162131,
+      "title": "Armee der Tristen (Live in Mexico City)",
+      "duration": 289,
+      "rank": 684147,
       "artist": {
         "name": "Rammstein"
       },
       "album": {
-        "title": "Reise, Reise"
+        "title": "Live in Mexico City",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9688f2add90cde9ac644889d0ad0ed7a/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 630594292,
-      "title": "Rosenrot",
-      "duration": 235,
-      "rank": 617881,
+      "id": 14381643,
+      "title": "Zwitter",
+      "duration": 258,
+      "rank": 521140,
       "artist": {
         "name": "Rammstein"
       },
       "album": {
-        "title": "Rosenrot"
-      }
-    },
-    {
-      "id": 1728067517,
-      "title": "OK",
-      "duration": 243,
-      "rank": 515339,
-      "artist": {
-        "name": "Rammstein"
-      },
-      "album": {
-        "title": "Zeit"
+        "title": "Mutter",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6eabee34f76bd01d2562469d41c63c4d/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 630594332,
       "title": "Zerstören",
       "duration": 329,
-      "rank": 454443,
+      "rank": 487321,
       "artist": {
         "name": "Rammstein"
       },
       "album": {
-        "title": "Rosenrot"
+        "title": "Rosenrot",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2d24239c39f349dc4439661ede023cd3/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 630595132,
-      "title": "Bestrafe mich",
-      "duration": 216,
-      "rank": 504345,
+      "id": 630764822,
+      "title": "Ich tu dir weh",
+      "duration": 302,
+      "rank": 339165,
       "artist": {
         "name": "Rammstein"
       },
       "album": {
-        "title": "Sehnsucht"
+        "title": "Liebe ist für alle da",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8ce27e55842f8f5eb1fe1100814fad0f/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 630594362,
-      "title": "Feuer und Wasser",
-      "duration": 312,
-      "rank": 464482,
+      "id": 4296024472,
+      "title": "Armee der Tristen (Live in Mexico City)",
+      "duration": 289,
+      "rank": 508753,
       "artist": {
         "name": "Rammstein"
       },
       "album": {
-        "title": "Rosenrot"
+        "title": "Armee der Tristen (Live in Mexico City)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/34d9b9928d0f16aa5b1cf2aaa5873086/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1157017112,
-      "title": "Der Meister",
+      "id": 1728067497,
+      "title": "Zick Zack",
+      "duration": 244,
+      "rank": 569984,
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Zeit",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8f1604733de258398816027728710a4b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1728067457,
+      "title": "Armee der Tristen",
+      "duration": 205,
+      "rank": 661194,
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Zeit",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8f1604733de258398816027728710a4b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 678687292,
+      "title": "Puppe",
+      "duration": 273,
+      "rank": 598266,
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Rammstein",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4886636be143303aa0df47cd6d93983e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 630594292,
+      "title": "Rosenrot",
+      "duration": 235,
+      "rank": 618591,
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Rosenrot",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2d24239c39f349dc4439661ede023cd3/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4422162341,
+      "title": "Adieu (Live in Mexico City)",
+      "duration": 356,
+      "rank": 541777,
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Live in Mexico City",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9688f2add90cde9ac644889d0ad0ed7a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4422162181,
+      "title": "Mein Herz brennt (Live in Mexico City)",
+      "duration": 339,
+      "rank": 668792,
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Live in Mexico City",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9688f2add90cde9ac644889d0ad0ed7a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 14539454,
+      "title": "Sonne",
+      "duration": 246,
+      "rank": 599071,
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Made In Germany 1995 - 2011 (Special Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/53c332c3e0196d3abac1840421e84184/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1157017102,
+      "title": "Wollt ihr das Bett in Flammen sehen",
+      "duration": 319,
+      "rank": 538110,
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Herzeleid (Remastered 2020)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/669622d8756cb793ddbbe525dd34e9ad/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1728067547,
+      "title": "Dicke Titten",
+      "duration": 218,
+      "rank": 625667,
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Zeit",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8f1604733de258398816027728710a4b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4422162241,
+      "title": "Radio (Live in Mexico City)",
+      "duration": 328,
+      "rank": 606534,
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Live in Mexico City",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9688f2add90cde9ac644889d0ad0ed7a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 678687332,
+      "title": "Tattoo",
       "duration": 250,
-      "rank": 485699,
+      "rank": 566421,
       "artist": {
         "name": "Rammstein"
       },
       "album": {
-        "title": "Herzeleid (Remastered 2020)"
+        "title": "Rammstein",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4886636be143303aa0df47cd6d93983e/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 678687302,
-      "title": "Was ich liebe",
-      "duration": 270,
-      "rank": 587058,
+      "id": 1157017122,
+      "title": "Weisses Fleisch",
+      "duration": 215,
+      "rank": 492130,
       "artist": {
         "name": "Rammstein"
       },
       "album": {
-        "title": "Rammstein"
+        "title": "Herzeleid (Remastered 2020)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/669622d8756cb793ddbbe525dd34e9ad/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 630594462,
+      "title": "Reise, Reise",
+      "duration": 251,
+      "rank": 591228,
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Reise, Reise",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/633b009c486f17d1aef7fef6b1151201/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 630595192,
+      "title": "Eifersucht",
+      "duration": 215,
+      "rank": 477838,
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Sehnsucht",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e24ae59ad933185bd6689d388eb0f256/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4422162231,
+      "title": "Deutschland (Live in Mexico City)",
+      "duration": 311,
+      "rank": 658136,
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Live in Mexico City",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9688f2add90cde9ac644889d0ad0ed7a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4422162261,
+      "title": "Du hast (Live in Mexico City)",
+      "duration": 299,
+      "rank": 614182,
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Live in Mexico City",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9688f2add90cde9ac644889d0ad0ed7a/250x250-000000-80-0-0.jpg"
       }
     }
   ]

@@ -10,72 +10,246 @@
         "name": "Michael Jackson"
       },
       "album": {
-        "title": "Michael Jackson's This Is It"
+        "title": "Michael Jackson's This Is It",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a0ad67d1beb761f2cb9f8b60e5bcf07a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 831313,
+      "title": "Billie Jean",
+      "duration": 293,
+      "rank": 791744,
+      "isrc": "USSM19902991",
+      "artist": {
+        "name": "Michael Jackson"
+      },
+      "album": {
+        "title": "Thriller",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f01e09ceb8ad1e96707c1b4aadb5911b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 555641,
+      "title": "Billie Jean",
+      "duration": 293,
+      "rank": 673268,
+      "isrc": "USSM19902991",
+      "artist": {
+        "name": "Michael Jackson"
+      },
+      "album": {
+        "title": "Thriller 25 Super Deluxe Edition",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/92a024220a9532489c75c9d994835697/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1467306632,
+      "title": "Billie Jean",
+      "duration": 260,
+      "rank": 290008,
+      "isrc": "USQX91301063",
+      "artist": {
+        "name": "The Civil Wars"
+      },
+      "album": {
+        "title": "Between the Bars",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f4f82b78d7d14e4af5d091f7eeaf035f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 8164626,
+      "title": "Billie Jean",
+      "duration": 294,
+      "rank": 507396,
+      "isrc": "USSM18200001",
+      "artist": {
+        "name": "Michael Jackson"
+      },
+      "album": {
+        "title": "HIStory - PAST, PRESENT AND FUTURE - BOOK I",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/fbed9a8cfcdd8a5e48cebbea8d8078ea/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 3660816482,
       "title": "Billie Jean",
       "duration": 188,
-      "rank": 640479,
+      "rank": 678972,
       "isrc": "NLYK92500955",
       "artist": {
         "name": "Sunset Chasers"
       },
       "album": {
-        "title": "Billie Jean"
+        "title": "Billie Jean",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/cf3b0394a9f3fd962f99c22602c493f8/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1037612692,
+      "id": 584262432,
       "title": "Billie Jean",
-      "duration": 174,
-      "rank": 543003,
-      "isrc": "FR9W12013795",
+      "duration": 281,
+      "rank": 447967,
+      "isrc": "USUM70730465",
       "artist": {
-        "name": "Liim’s"
+        "name": "Chris Cornell"
       },
       "album": {
-        "title": "Angelo..."
+        "title": "Chris Cornell (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a2aa2bd680cdd35dad731218ac46d11c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2015880647,
+      "title": "Billie Jean (Long Version)",
+      "duration": 380,
+      "rank": 449130,
+      "isrc": "USSM10800026",
+      "artist": {
+        "name": "Michael Jackson"
+      },
+      "album": {
+        "title": "Thriller 40",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ad147d71933eb449a3bc3417e2f8b62d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3503349331,
+      "title": "BILLIE JEAN",
+      "duration": 168,
+      "rank": 264942,
+      "isrc": "USRC12500992",
+      "artist": {
+        "name": "Joey Valence \u0026 Brae"
+      },
+      "album": {
+        "title": "HYPERYOUTH",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e6914245e15b3c08c8d9db586d5d4312/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 13129199,
+      "title": "Billie Jean",
+      "duration": 293,
+      "rank": 381225,
+      "isrc": "USSM19902991",
+      "artist": {
+        "name": "Michael Jackson"
+      },
+      "album": {
+        "title": "Number Ones",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d602fda192ef89e16da0768448dfe4a3/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2978967511,
+      "title": "Billie Jean (In the style of Breaking Benjamin)",
+      "duration": 289,
+      "rank": 260189,
+      "isrc": "QZPJ32181700",
+      "artist": {
+        "name": "Anthony Vincent"
+      },
+      "album": {
+        "title": "Billie Jean (In the style of Breaking Benjamin)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/39c631d1d03ae8458baef4b03f7516a6/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 622474542,
+      "title": "Billie Jean",
+      "duration": 294,
+      "rank": 282456,
+      "isrc": "USAT21900614",
+      "artist": {
+        "name": "Weezer"
+      },
+      "album": {
+        "title": "Weezer (Teal Album)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3f24bc187290f1fed3eb8f1778c60fb3/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 3906837001,
       "title": "Billie Jean",
       "duration": 193,
-      "rank": 503248,
+      "rank": 500568,
       "isrc": "NLYK92600254",
       "artist": {
         "name": "Deco"
       },
       "album": {
-        "title": "Billie Jean"
+        "title": "Billie Jean",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/1d605acaa7cb4cb9875946779d7718ee/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1099612672,
-      "title": "Billie Jean (Remix)",
-      "duration": 197,
-      "rank": 496312,
-      "isrc": "FR9W12027122",
-      "artist": {
-        "name": "RK"
-      },
-      "album": {
-        "title": "Billie Jean (Remix)"
-      }
-    },
-    {
-      "id": 1006913892,
+      "id": 3967022591,
       "title": "Billie Jean",
-      "duration": 141,
-      "rank": 460282,
-      "isrc": "FR9W12014385",
+      "duration": 293,
+      "rank": 618840,
+      "isrc": "USSM19902991",
       "artist": {
-        "name": "RK"
+        "name": "Michael Jackson"
       },
       "album": {
-        "title": "Neverland"
+        "title": "Michael: Songs From The Motion Picture",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e4c533db8c3c0bd0c231b0fc00132321/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2891507332,
+      "title": "Billie Jean (BAMI Remix)",
+      "duration": 165,
+      "rank": 356725,
+      "isrc": "NLT2H2400920",
+      "artist": {
+        "name": "Gianni Blu"
+      },
+      "album": {
+        "title": "Billie Jean (BAMI Remix)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3a2f99e60b47206fc0cdfdad976aad70/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1762968207,
+      "title": "Billie Jean",
+      "duration": 281,
+      "rank": 139095,
+      "isrc": "USUM70730465",
+      "artist": {
+        "name": "Chris Cornell"
+      },
+      "album": {
+        "title": "Carry On",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/bd0a06050440b3d5178620130947ae5f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 14874863,
+      "title": "Billie Jean",
+      "duration": 293,
+      "rank": 441706,
+      "isrc": "USSM19902991",
+      "artist": {
+        "name": "Michael Jackson"
+      },
+      "album": {
+        "title": "The Essential Michael Jackson",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/041e3b8fc5ed298264b6e374b825b24f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3496635781,
+      "title": "Billie Jean (His Eyes Were Like Mine)",
+      "duration": 152,
+      "rank": 331894,
+      "isrc": "QZWFQ2549486",
+      "artist": {
+        "name": "ROEINON"
+      },
+      "album": {
+        "title": "Billie Jean (His Eyes Were Like Mine)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5ca591af54a6b858e2cfcd57d1c655de/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -88,241 +262,92 @@
         "name": "Judson Mancebo"
       },
       "album": {
-        "title": "Babies Love Michael Jackson"
+        "title": "Babies Love Michael Jackson",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d773ad459de4a4926e236635e2a531fe/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 2015880647,
-      "title": "Billie Jean (Long Version)",
-      "duration": 380,
-      "rank": 456517,
-      "isrc": "USSM10800026",
+      "id": 3524211861,
+      "title": "Billie Jean (Hoodtrap)",
+      "duration": 301,
+      "rank": 161129,
+      "isrc": "MXA3V2445665",
+      "artist": {
+        "name": "HoodTrapJerk"
+      },
+      "album": {
+        "title": "Billie Jean (Hoodtrap)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/bc5551020c8b1a9e793d5a3a6f028602/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2015880497,
+      "title": "Billie Jean",
+      "duration": 293,
+      "rank": 325882,
+      "isrc": "USSM19902991",
       "artist": {
         "name": "Michael Jackson"
       },
       "album": {
-        "title": "Thriller 40"
+        "title": "Thriller 40",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ad147d71933eb449a3bc3417e2f8b62d/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 584262432,
+      "id": 3993709271,
+      "title": "Billie Jean Indian Remix",
+      "duration": 96,
+      "rank": 256495,
+      "isrc": "AUXN22615900",
+      "artist": {
+        "name": "Vindaloo Singh"
+      },
+      "album": {
+        "title": "Michael 2026 Movie Soundtrack Indian Version",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c993458f7e7dd03bdce1952b9e230851/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1233272752,
       "title": "Billie Jean",
-      "duration": 281,
-      "rank": 481029,
-      "isrc": "USUM70730465",
+      "duration": 223,
+      "rank": 102811,
+      "isrc": "QM9AA2033377",
       "artist": {
-        "name": "Chris Cornell"
+        "name": "Girl Named Tom"
       },
       "album": {
-        "title": "Chris Cornell (Deluxe Edition)"
+        "title": "Hits from the Road",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/25d785ca655c49dae88e4d3f27c9349a/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1122060362,
-      "title": "BILLIE JEAN",
-      "duration": 134,
-      "rank": 401613,
-      "isrc": "FRUM72001413",
+      "id": 1099612672,
+      "title": "Billie Jean (Remix)",
+      "duration": 197,
+      "rank": 498693,
+      "isrc": "FR9W12027122",
       "artist": {
-        "name": "Green Montana"
+        "name": "RK"
       },
       "album": {
-        "title": "ALASKA"
-      }
-    },
-    {
-      "id": 67589986,
-      "title": "Billie Jean",
-      "duration": 236,
-      "rank": 393710,
-      "isrc": "TCABO1320162",
-      "artist": {
-        "name": "Daniela Andrade"
-      },
-      "album": {
-        "title": "Billie Jean"
+        "title": "Billie Jean (Remix)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/09925e7b96b14cd147a8eaeaff0fa9e0/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 555655,
       "title": "Billie Jean (1981 Home Demo)",
       "duration": 140,
-      "rank": 377215,
+      "rank": 340916,
       "isrc": "USSM10107865",
       "artist": {
         "name": "Michael Jackson"
       },
       "album": {
-        "title": "Thriller 25 Super Deluxe Edition"
-      }
-    },
-    {
-      "id": 845661532,
-      "title": "Billie Jean",
-      "duration": 178,
-      "rank": 381740,
-      "isrc": "QZJD82000001",
-      "artist": {
-        "name": "Jennel Garcia"
-      },
-      "album": {
-        "title": "Billie Jean"
-      }
-    },
-    {
-      "id": 555650,
-      "title": "Billie Jean (2008 Kanye West Mix) (feat. Kanye West) (Thriller 25th Anniversary Remix)",
-      "duration": 275,
-      "rank": 371059,
-      "isrc": "USSM10705931",
-      "artist": {
-        "name": "Michael Jackson"
-      },
-      "album": {
-        "title": "Thriller 25 Super Deluxe Edition"
-      }
-    },
-    {
-      "id": 2891507332,
-      "title": "Billie Jean (BAMI Remix)",
-      "duration": 165,
-      "rank": 387433,
-      "isrc": "NLT2H2400920",
-      "artist": {
-        "name": "Gianni Blu"
-      },
-      "album": {
-        "title": "Billie Jean (BAMI Remix)"
-      }
-    },
-    {
-      "id": 4065297911,
-      "title": "Billie Jean",
-      "duration": 149,
-      "rank": 364646,
-      "isrc": "QT3F82614321",
-      "artist": {
-        "name": "Pekace"
-      },
-      "album": {
-        "title": "Billie Jean"
-      }
-    },
-    {
-      "id": 4033628991,
-      "title": "Billie Jean",
-      "duration": 192,
-      "rank": 344278,
-      "isrc": "NLT2H2602014",
-      "artist": {
-        "name": "TWOPILOTS"
-      },
-      "album": {
-        "title": "Billie Jean"
-      }
-    },
-    {
-      "id": 3139677901,
-      "title": "Billie Jean",
-      "duration": 121,
-      "rank": 329620,
-      "isrc": "TCAJC2474027",
-      "artist": {
-        "name": "La Folie"
-      },
-      "album": {
-        "title": "Billie Jean"
-      }
-    },
-    {
-      "id": 2692348322,
-      "title": "Billie Jean",
-      "duration": 160,
-      "rank": 348473,
-      "isrc": "BE8LH2400125",
-      "artist": {
-        "name": "Slowsho"
-      },
-      "album": {
-        "title": "Billie Jean"
-      }
-    },
-    {
-      "id": 3496635781,
-      "title": "Billie Jean (His Eyes Were Like Mine)",
-      "duration": 152,
-      "rank": 314357,
-      "isrc": "QZWFQ2549486",
-      "artist": {
-        "name": "ROEINON"
-      },
-      "album": {
-        "title": "Billie Jean (His Eyes Were Like Mine)"
-      }
-    },
-    {
-      "id": 1676938,
-      "title": "Billie Jean",
-      "duration": 214,
-      "rank": 384582,
-      "isrc": "ARF410701468",
-      "artist": {
-        "name": "Jamie Lancaster"
-      },
-      "album": {
-        "title": "Jazz and 80s - Part Two"
-      }
-    },
-    {
-      "id": 3853458701,
-      "title": "Billie Jean Indian Remix",
-      "duration": 96,
-      "rank": 325368,
-      "isrc": "AUXN22607223",
-      "artist": {
-        "name": "Vindaloo Singh"
-      },
-      "album": {
-        "title": "Billie Jean Indian Remix"
-      }
-    },
-    {
-      "id": 68457814,
-      "title": "Billie Jean",
-      "duration": 213,
-      "rank": 327461,
-      "isrc": "HKG291200233",
-      "artist": {
-        "name": "Susan Wong"
-      },
-      "album": {
-        "title": "My LIVE Stories"
-      }
-    },
-    {
-      "id": 622474542,
-      "title": "Billie Jean",
-      "duration": 294,
-      "rank": 294533,
-      "isrc": "USAT21900614",
-      "artist": {
-        "name": "Weezer"
-      },
-      "album": {
-        "title": "Weezer (Teal Album)"
-      }
-    },
-    {
-      "id": 10988475,
-      "title": "Billie Jean",
-      "duration": 311,
-      "rank": 310971,
-      "isrc": "USAPB0810027",
-      "artist": {
-        "name": "Heath Brandon"
-      },
-      "album": {
-        "title": "Stand Clear of the Closing Doors"
+        "title": "Thriller 25 Super Deluxe Edition",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/92a024220a9532489c75c9d994835697/250x250-000000-80-0-0.jpg"
       }
     }
   ]

@@ -1,339 +1,393 @@
 {
   "data": [
     {
-      "id": 1058129442,
-      "title": "the absence",
-      "duration": 156,
-      "rank": 221126,
-      "artist": {
-        "name": "_BY.ALEXANDER"
-      },
-      "album": {
-        "title": "000 CHANNEL BLACK"
-      }
-    },
-    {
-      "id": 1039658072,
-      "title": "TRUMPETS",
-      "duration": 235,
-      "rank": 360029,
-      "artist": {
-        "name": "_BY.ALEXANDER"
-      },
-      "album": {
-        "title": "TRUMPETS"
-      }
-    },
-    {
-      "id": 4151266522,
-      "title": "the decoupling of the nuclear family FEAT HAWA, GHOSTFACE KILLAH \u0026 RAPSODY",
-      "duration": 229,
-      "rank": 111908,
-      "artist": {
-        "name": "_BY.ALEXANDER"
-      },
-      "album": {
-        "title": "MEMORIES FOR SALE ---AT---\u003e 66 GREENE ST SOHO NY (DELUXE)"
-      }
-    },
-    {
       "id": 3047073261,
       "title": "BLUH BLUH BLUH",
       "duration": 140,
-      "rank": 302135,
+      "rank": 312884,
       "artist": {
         "name": "_BY.ALEXANDER"
       },
       "album": {
-        "title": "MEMORIES FOR SALE ---AT---\u003e 66 GREENE ST SOHO NY"
-      }
-    },
-    {
-      "id": 1058129522,
-      "title": "THE MONSTER \u0026 THE MUSE",
-      "duration": 342,
-      "rank": 123775,
-      "artist": {
-        "name": "_BY.ALEXANDER"
-      },
-      "album": {
-        "title": "000 CHANNEL BLACK"
-      }
-    },
-    {
-      "id": 3047073281,
-      "title": "TRUMPETS (Retake)",
-      "duration": 258,
-      "rank": 252488,
-      "artist": {
-        "name": "_BY.ALEXANDER"
-      },
-      "album": {
-        "title": "MEMORIES FOR SALE ---AT---\u003e 66 GREENE ST SOHO NY"
-      }
-    },
-    {
-      "id": 1058129482,
-      "title": "DEAR THERAPIST",
-      "duration": 397,
-      "rank": 226510,
-      "artist": {
-        "name": "_BY.ALEXANDER"
-      },
-      "album": {
-        "title": "000 CHANNEL BLACK"
-      }
-    },
-    {
-      "id": 3047073221,
-      "title": "FRIENDZONE",
-      "duration": 211,
-      "rank": 155774,
-      "artist": {
-        "name": "_BY.ALEXANDER"
-      },
-      "album": {
-        "title": "MEMORIES FOR SALE ---AT---\u003e 66 GREENE ST SOHO NY"
-      }
-    },
-    {
-      "id": 3047073271,
-      "title": "Psychopathic Nostalgia",
-      "duration": 267,
-      "rank": 180370,
-      "artist": {
-        "name": "_BY.ALEXANDER"
-      },
-      "album": {
-        "title": "MEMORIES FOR SALE ---AT---\u003e 66 GREENE ST SOHO NY"
-      }
-    },
-    {
-      "id": 3047073231,
-      "title": "TASTE",
-      "duration": 98,
-      "rank": 118158,
-      "artist": {
-        "name": "_BY.ALEXANDER"
-      },
-      "album": {
-        "title": "MEMORIES FOR SALE ---AT---\u003e 66 GREENE ST SOHO NY"
-      }
-    },
-    {
-      "id": 1058129502,
-      "title": "My Margaret",
-      "duration": 241,
-      "rank": 298729,
-      "artist": {
-        "name": "_BY.ALEXANDER"
-      },
-      "album": {
-        "title": "000 CHANNEL BLACK"
-      }
-    },
-    {
-      "id": 3047073241,
-      "title": "FOCUS",
-      "duration": 226,
-      "rank": 178570,
-      "artist": {
-        "name": "_BY.ALEXANDER"
-      },
-      "album": {
-        "title": "MEMORIES FOR SALE ---AT---\u003e 66 GREENE ST SOHO NY"
-      }
-    },
-    {
-      "id": 3047073251,
-      "title": "DEAR DAD",
-      "duration": 237,
-      "rank": 143819,
-      "artist": {
-        "name": "_BY.ALEXANDER"
-      },
-      "album": {
-        "title": "MEMORIES FOR SALE ---AT---\u003e 66 GREENE ST SOHO NY"
-      }
-    },
-    {
-      "id": 3047073211,
-      "title": "BYA",
-      "duration": 167,
-      "rank": 126053,
-      "artist": {
-        "name": "_BY.ALEXANDER"
-      },
-      "album": {
-        "title": "MEMORIES FOR SALE ---AT---\u003e 66 GREENE ST SOHO NY"
-      }
-    },
-    {
-      "id": 1058129462,
-      "title": "BLOOM IN PARIS",
-      "duration": 308,
-      "rank": 185788,
-      "artist": {
-        "name": "_BY.ALEXANDER"
-      },
-      "album": {
-        "title": "000 CHANNEL BLACK"
-      }
-    },
-    {
-      "id": 1058129452,
-      "title": "STALLING",
-      "duration": 242,
-      "rank": 181728,
-      "artist": {
-        "name": "_BY.ALEXANDER"
-      },
-      "album": {
-        "title": "000 CHANNEL BLACK"
-      }
-    },
-    {
-      "id": 1058129512,
-      "title": "FAITH",
-      "duration": 268,
-      "rank": 143222,
-      "artist": {
-        "name": "_BY.ALEXANDER"
-      },
-      "album": {
-        "title": "000 CHANNEL BLACK"
-      }
-    },
-    {
-      "id": 1058129422,
-      "title": "le merveilleux résumé",
-      "duration": 125,
-      "rank": 181771,
-      "artist": {
-        "name": "_BY.ALEXANDER"
-      },
-      "album": {
-        "title": "000 CHANNEL BLACK"
-      }
-    },
-    {
-      "id": 3047073321,
-      "title": "I collapsed",
-      "duration": 249,
-      "rank": 161921,
-      "artist": {
-        "name": "_BY.ALEXANDER"
-      },
-      "album": {
-        "title": "MEMORIES FOR SALE ---AT---\u003e 66 GREENE ST SOHO NY"
-      }
-    },
-    {
-      "id": 3047073311,
-      "title": "FIRE W FIRE",
-      "duration": 241,
-      "rank": 109117,
-      "artist": {
-        "name": "_BY.ALEXANDER"
-      },
-      "album": {
-        "title": "MEMORIES FOR SALE ---AT---\u003e 66 GREENE ST SOHO NY"
-      }
-    },
-    {
-      "id": 1058129472,
-      "title": "à l'extérieur",
-      "duration": 188,
-      "rank": 108527,
-      "artist": {
-        "name": "_BY.ALEXANDER"
-      },
-      "album": {
-        "title": "000 CHANNEL BLACK"
-      }
-    },
-    {
-      "id": 4151266582,
-      "title": "BLOOM IN SOHO FEAT JD. REID, DIEGO CORTEZ, HAWA \u0026 Jean-Michel Basquiat",
-      "duration": 527,
-      "rank": 83626,
-      "artist": {
-        "name": "_BY.ALEXANDER"
-      },
-      "album": {
-        "title": "MEMORIES FOR SALE ---AT---\u003e 66 GREENE ST SOHO NY (DELUXE)"
-      }
-    },
-    {
-      "id": 4151266542,
-      "title": "NO FUTURE /dear freedom",
-      "duration": 247,
-      "rank": 90595,
-      "artist": {
-        "name": "_BY.ALEXANDER"
-      },
-      "album": {
-        "title": "MEMORIES FOR SALE ---AT---\u003e 66 GREENE ST SOHO NY (DELUXE)"
-      }
-    },
-    {
-      "id": 1058129492,
-      "title": "THE CHEF \u0026 THE DJ",
-      "duration": 173,
-      "rank": 165687,
-      "artist": {
-        "name": "_BY.ALEXANDER"
-      },
-      "album": {
-        "title": "000 CHANNEL BLACK"
-      }
-    },
-    {
-      "id": 4151266592,
-      "title": "IN YOUR ocean FEAT ZOE REX",
-      "duration": 155,
-      "rank": 58603,
-      "artist": {
-        "name": "_BY.ALEXANDER"
-      },
-      "album": {
-        "title": "MEMORIES FOR SALE ---AT---\u003e 66 GREENE ST SOHO NY (DELUXE)"
-      }
-    },
-    {
-      "id": 4151266552,
-      "title": "HIT ME FEAT JENNA PASCALE",
-      "duration": 144,
-      "rank": 120981,
-      "artist": {
-        "name": "_BY.ALEXANDER"
-      },
-      "album": {
-        "title": "MEMORIES FOR SALE ---AT---\u003e 66 GREENE ST SOHO NY (DELUXE)"
+        "title": "MEMORIES FOR SALE ---AT---\u003e 66 GREENE ST SOHO NY",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0b963fe2ced80fb1174374171488a733/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 4151266572,
       "title": "the truth at a distance FEAT NALI \u0026 HAWA",
       "duration": 206,
-      "rank": 91764,
+      "rank": 94134,
       "artist": {
         "name": "_BY.ALEXANDER"
       },
       "album": {
-        "title": "MEMORIES FOR SALE ---AT---\u003e 66 GREENE ST SOHO NY (DELUXE)"
+        "title": "MEMORIES FOR SALE ---AT---\u003e 66 GREENE ST SOHO NY (DELUXE)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5f9d483bb4db7227391348c0165a2749/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1039658072,
+      "title": "TRUMPETS",
+      "duration": 235,
+      "rank": 368786,
+      "artist": {
+        "name": "_BY.ALEXANDER"
+      },
+      "album": {
+        "title": "TRUMPETS",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ccd727c55efdf64594bdafdca71c96c1/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1058129442,
+      "title": "the absence",
+      "duration": 156,
+      "rank": 200926,
+      "artist": {
+        "name": "_BY.ALEXANDER"
+      },
+      "album": {
+        "title": "000 CHANNEL BLACK",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/91cc4445d2e98a54ec00250a7094b39d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1058129452,
+      "title": "STALLING",
+      "duration": 242,
+      "rank": 234371,
+      "artist": {
+        "name": "_BY.ALEXANDER"
+      },
+      "album": {
+        "title": "000 CHANNEL BLACK",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/91cc4445d2e98a54ec00250a7094b39d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1058129472,
+      "title": "à l'extérieur",
+      "duration": 188,
+      "rank": 114919,
+      "artist": {
+        "name": "_BY.ALEXANDER"
+      },
+      "album": {
+        "title": "000 CHANNEL BLACK",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/91cc4445d2e98a54ec00250a7094b39d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1058129462,
+      "title": "BLOOM IN PARIS",
+      "duration": 308,
+      "rank": 217403,
+      "artist": {
+        "name": "_BY.ALEXANDER"
+      },
+      "album": {
+        "title": "000 CHANNEL BLACK",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/91cc4445d2e98a54ec00250a7094b39d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4151266592,
+      "title": "IN YOUR ocean FEAT ZOE REX",
+      "duration": 155,
+      "rank": 79124,
+      "artist": {
+        "name": "_BY.ALEXANDER"
+      },
+      "album": {
+        "title": "MEMORIES FOR SALE ---AT---\u003e 66 GREENE ST SOHO NY (DELUXE)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5f9d483bb4db7227391348c0165a2749/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4151266512,
+      "title": "___________FUTURE MEMORIES________ MY EMPTY STOMACH FEAT HAWA, THEO CROKER, MAXO",
+      "duration": 611,
+      "rank": 144211,
+      "artist": {
+        "name": "_BY.ALEXANDER"
+      },
+      "album": {
+        "title": "MEMORIES FOR SALE ---AT---\u003e 66 GREENE ST SOHO NY (DELUXE)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5f9d483bb4db7227391348c0165a2749/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1058129512,
+      "title": "FAITH",
+      "duration": 268,
+      "rank": 89358,
+      "artist": {
+        "name": "_BY.ALEXANDER"
+      },
+      "album": {
+        "title": "000 CHANNEL BLACK",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/91cc4445d2e98a54ec00250a7094b39d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1058129422,
+      "title": "le merveilleux résumé",
+      "duration": 125,
+      "rank": 239861,
+      "artist": {
+        "name": "_BY.ALEXANDER"
+      },
+      "album": {
+        "title": "000 CHANNEL BLACK",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/91cc4445d2e98a54ec00250a7094b39d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4151266552,
+      "title": "HIT ME FEAT JENNA PASCALE",
+      "duration": 144,
+      "rank": 106667,
+      "artist": {
+        "name": "_BY.ALEXANDER"
+      },
+      "album": {
+        "title": "MEMORIES FOR SALE ---AT---\u003e 66 GREENE ST SOHO NY (DELUXE)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5f9d483bb4db7227391348c0165a2749/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1058129482,
+      "title": "DEAR THERAPIST",
+      "duration": 397,
+      "rank": 177755,
+      "artist": {
+        "name": "_BY.ALEXANDER"
+      },
+      "album": {
+        "title": "000 CHANNEL BLACK",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/91cc4445d2e98a54ec00250a7094b39d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1058129502,
+      "title": "My Margaret",
+      "duration": 241,
+      "rank": 321568,
+      "artist": {
+        "name": "_BY.ALEXANDER"
+      },
+      "album": {
+        "title": "000 CHANNEL BLACK",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/91cc4445d2e98a54ec00250a7094b39d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3047073241,
+      "title": "FOCUS",
+      "duration": 226,
+      "rank": 137612,
+      "artist": {
+        "name": "_BY.ALEXANDER"
+      },
+      "album": {
+        "title": "MEMORIES FOR SALE ---AT---\u003e 66 GREENE ST SOHO NY",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0b963fe2ced80fb1174374171488a733/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 4151266532,
       "title": "KING KONG FEAT HAWA \u0026 THEO CROKER",
       "duration": 136,
-      "rank": 64076,
+      "rank": 89505,
       "artist": {
         "name": "_BY.ALEXANDER"
       },
       "album": {
-        "title": "MEMORIES FOR SALE ---AT---\u003e 66 GREENE ST SOHO NY (DELUXE)"
+        "title": "MEMORIES FOR SALE ---AT---\u003e 66 GREENE ST SOHO NY (DELUXE)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5f9d483bb4db7227391348c0165a2749/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4151266522,
+      "title": "the decoupling of the nuclear family FEAT HAWA, GHOSTFACE KILLAH \u0026 RAPSODY",
+      "duration": 229,
+      "rank": 85916,
+      "artist": {
+        "name": "_BY.ALEXANDER"
+      },
+      "album": {
+        "title": "MEMORIES FOR SALE ---AT---\u003e 66 GREENE ST SOHO NY (DELUXE)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5f9d483bb4db7227391348c0165a2749/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4151266582,
+      "title": "BLOOM IN SOHO FEAT JD. REID, DIEGO CORTEZ, HAWA \u0026 Jean-Michel Basquiat",
+      "duration": 527,
+      "rank": 113359,
+      "artist": {
+        "name": "_BY.ALEXANDER"
+      },
+      "album": {
+        "title": "MEMORIES FOR SALE ---AT---\u003e 66 GREENE ST SOHO NY (DELUXE)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5f9d483bb4db7227391348c0165a2749/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4151266542,
+      "title": "NO FUTURE /dear freedom",
+      "duration": 247,
+      "rank": 78459,
+      "artist": {
+        "name": "_BY.ALEXANDER"
+      },
+      "album": {
+        "title": "MEMORIES FOR SALE ---AT---\u003e 66 GREENE ST SOHO NY (DELUXE)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5f9d483bb4db7227391348c0165a2749/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3047073221,
+      "title": "FRIENDZONE",
+      "duration": 211,
+      "rank": 178595,
+      "artist": {
+        "name": "_BY.ALEXANDER"
+      },
+      "album": {
+        "title": "MEMORIES FOR SALE ---AT---\u003e 66 GREENE ST SOHO NY",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0b963fe2ced80fb1174374171488a733/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1058129492,
+      "title": "THE CHEF \u0026 THE DJ",
+      "duration": 173,
+      "rank": 140995,
+      "artist": {
+        "name": "_BY.ALEXANDER"
+      },
+      "album": {
+        "title": "000 CHANNEL BLACK",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/91cc4445d2e98a54ec00250a7094b39d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4151266562,
+      "title": "IF SHE LAUGHS",
+      "duration": 168,
+      "rank": 92392,
+      "artist": {
+        "name": "_BY.ALEXANDER"
+      },
+      "album": {
+        "title": "MEMORIES FOR SALE ---AT---\u003e 66 GREENE ST SOHO NY (DELUXE)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5f9d483bb4db7227391348c0165a2749/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3047073281,
+      "title": "TRUMPETS (Retake)",
+      "duration": 258,
+      "rank": 232429,
+      "artist": {
+        "name": "_BY.ALEXANDER"
+      },
+      "album": {
+        "title": "MEMORIES FOR SALE ---AT---\u003e 66 GREENE ST SOHO NY",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0b963fe2ced80fb1174374171488a733/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1058129522,
+      "title": "THE MONSTER \u0026 THE MUSE",
+      "duration": 342,
+      "rank": 159540,
+      "artist": {
+        "name": "_BY.ALEXANDER"
+      },
+      "album": {
+        "title": "000 CHANNEL BLACK",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/91cc4445d2e98a54ec00250a7094b39d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3047073311,
+      "title": "FIRE W FIRE",
+      "duration": 241,
+      "rank": 94021,
+      "artist": {
+        "name": "_BY.ALEXANDER"
+      },
+      "album": {
+        "title": "MEMORIES FOR SALE ---AT---\u003e 66 GREENE ST SOHO NY",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0b963fe2ced80fb1174374171488a733/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3047073271,
+      "title": "Psychopathic Nostalgia",
+      "duration": 267,
+      "rank": 80442,
+      "artist": {
+        "name": "_BY.ALEXANDER"
+      },
+      "album": {
+        "title": "MEMORIES FOR SALE ---AT---\u003e 66 GREENE ST SOHO NY",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0b963fe2ced80fb1174374171488a733/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3047073231,
+      "title": "TASTE",
+      "duration": 98,
+      "rank": 62013,
+      "artist": {
+        "name": "_BY.ALEXANDER"
+      },
+      "album": {
+        "title": "MEMORIES FOR SALE ---AT---\u003e 66 GREENE ST SOHO NY",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0b963fe2ced80fb1174374171488a733/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3047073251,
+      "title": "DEAR DAD",
+      "duration": 237,
+      "rank": 71115,
+      "artist": {
+        "name": "_BY.ALEXANDER"
+      },
+      "album": {
+        "title": "MEMORIES FOR SALE ---AT---\u003e 66 GREENE ST SOHO NY",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0b963fe2ced80fb1174374171488a733/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3047073211,
+      "title": "BYA",
+      "duration": 167,
+      "rank": 70969,
+      "artist": {
+        "name": "_BY.ALEXANDER"
+      },
+      "album": {
+        "title": "MEMORIES FOR SALE ---AT---\u003e 66 GREENE ST SOHO NY",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0b963fe2ced80fb1174374171488a733/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3047073321,
+      "title": "I collapsed",
+      "duration": 249,
+      "rank": 54869,
+      "artist": {
+        "name": "_BY.ALEXANDER"
+      },
+      "album": {
+        "title": "MEMORIES FOR SALE ---AT---\u003e 66 GREENE ST SOHO NY",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0b963fe2ced80fb1174374171488a733/250x250-000000-80-0-0.jpg"
       }
     }
   ]

@@ -4,325 +4,350 @@
       "id": 60726278,
       "title": "Gangnam Style (강남스타일)",
       "duration": 219,
-      "rank": 776504,
+      "rank": 820099,
       "isrc": "USUM71210283",
       "artist": {
         "name": "Psy"
       },
       "album": {
-        "title": "Gangnam Style (강남스타일)"
-      }
-    },
-    {
-      "id": 3313959541,
-      "title": "Gangnam Style",
-      "duration": 213,
-      "rank": 314903,
-      "isrc": "ATN262526211",
-      "artist": {
-        "name": "Feuerschwanz"
-      },
-      "album": {
-        "title": "Gangnam Style"
+        "title": "Gangnam Style (강남스타일)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/45e4493fcc15997085491debddcf049e/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 2153937227,
       "title": "Gangnam Style (Sped Up)",
       "duration": 199,
-      "rank": 304728,
+      "rank": 302831,
       "isrc": "USUM72301738",
       "artist": {
         "name": "Psy"
       },
       "album": {
-        "title": "Sped Up Hits Vol. 1"
+        "title": "Sped Up Hits Vol. 1",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6df3753062012e5427f939a1583b11cc/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 3938741901,
-      "title": "Gangnam Style (Slowed + Low Honor)",
-      "duration": 155,
-      "rank": 297349,
-      "isrc": "GX8LD2690574",
-      "artist": {
-        "name": "Ascend"
-      },
-      "album": {
-        "title": "Gangnam Style (Slowed + Low Honor)"
-      }
-    },
-    {
-      "id": 2338411695,
-      "title": "Gangnam Style",
-      "duration": 144,
-      "rank": 272081,
-      "isrc": "ZA56E2303625",
-      "artist": {
-        "name": "Savage"
-      },
-      "album": {
-        "title": "That Uzere Boy"
-      }
-    },
-    {
-      "id": 3726285432,
-      "title": "Gangnam Style Funny Indian Remix",
-      "duration": 100,
-      "rank": 284591,
-      "isrc": "AUXN22549884",
-      "artist": {
-        "name": "Vindaloo Singh"
-      },
-      "album": {
-        "title": "Funny Indian Hip Hop Songs, Vol. 2"
-      }
-    },
-    {
-      "id": 62270049,
-      "title": "Gangnam Style (Glee Cast Version)",
-      "duration": 217,
-      "rank": 220291,
-      "isrc": "USQX91202101",
-      "artist": {
-        "name": "Glee Cast"
-      },
-      "album": {
-        "title": "Glee: The Music, Season 4 Volume 1"
-      }
-    },
-    {
-      "id": 3693711182,
-      "title": "Gangnam Style (Piano rendition of PSY)",
-      "duration": 109,
-      "rank": 224696,
-      "isrc": "FR9W12522601",
-      "artist": {
-        "name": "The Lullabeats"
-      },
-      "album": {
-        "title": "K-Pop for Babies"
-      }
-    },
-    {
-      "id": 121480382,
-      "title": "Gangnam Style (Metal Cover)",
-      "duration": 293,
-      "rank": 204623,
-      "isrc": "USE831543043",
-      "artist": {
-        "name": "Leo"
-      },
-      "album": {
-        "title": "Leo Metal Covers Volume 7"
-      }
-    },
-    {
-      "id": 2258168927,
-      "title": "GANGNAM STYLE - (TECHNO)",
-      "duration": 148,
-      "rank": 177508,
-      "isrc": "GX8LE2302996",
-      "artist": {
-        "name": "BassTon"
-      },
-      "album": {
-        "title": "GANGNAM STYLE - (TECHNO)"
-      }
-    },
-    {
-      "id": 2205726617,
-      "title": "Gangnam Style (feat. DJ Maphorisa \u0026 Kabza De Small)",
-      "duration": 350,
-      "rank": 181407,
-      "isrc": "ZB1OS2300163",
-      "artist": {
-        "name": "Mas Musiq"
-      },
-      "album": {
-        "title": "Gangnam Style (feat. DJ Maphorisa \u0026 Kabza De Small)"
-      }
-    },
-    {
-      "id": 574110732,
-      "title": "Gangnam Style (Acoustic Version)",
-      "duration": 251,
-      "rank": 158887,
-      "isrc": "USX9P1245266",
-      "artist": {
-        "name": "Ra-On"
-      },
-      "album": {
-        "title": "Gangnam Style (Acoustic Version)"
-      }
-    },
-    {
-      "id": 65020954,
-      "title": "Gangnam Style (강남스타일) (Diplo Remix Explicit Version)",
-      "duration": 205,
-      "rank": 177997,
-      "isrc": "USUM71301900",
+      "id": 394338432,
+      "title": "Gangnam style",
+      "duration": 219,
+      "rank": 393338,
+      "isrc": "FR0Z50017628",
       "artist": {
         "name": "Psy"
       },
       "album": {
-        "title": "Gangnam Style (강남스타일) (Remix Style EP Explicit Version)"
-      }
-    },
-    {
-      "id": 2403599295,
-      "title": "Gangnam Style (Prince Kaybee Remix)",
-      "duration": 327,
-      "rank": 126147,
-      "isrc": "ZAC012300735",
-      "artist": {
-        "name": "Mas Musiq"
-      },
-      "album": {
-        "title": "Gangnam Style (Prince Kaybee Remix)"
-      }
-    },
-    {
-      "id": 2291892085,
-      "title": "Gangnam Style",
-      "duration": 221,
-      "rank": 135018,
-      "isrc": "USETB2300079",
-      "artist": {
-        "name": "The Cleverlys"
-      },
-      "album": {
-        "title": "Solid Butter"
+        "title": "Until the morning 2",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4260e0e68a0f48406e3c9b7f8734b1cb/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 3851152121,
       "title": "GANGNAM STYLE (HARDTEK ULTRA SLOWED)",
       "duration": 99,
-      "rank": 111006,
+      "rank": 207430,
       "isrc": "GB8KE2604191",
       "artist": {
         "name": "TRVXER"
       },
       "album": {
-        "title": "GANGNAM STYLE – HARDTEKK"
+        "title": "GANGNAM STYLE – HARDTEKK",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/1d3b1b4aa133ade9b695f92424547b21/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 65020955,
-      "title": "Gangnam Style (강남스타일) (Afrojack Remix)",
-      "duration": 367,
-      "rank": 141753,
-      "isrc": "USUM71301901",
+      "id": 4442064291,
+      "title": "Gangnam Style (TECHNO GYM REMIX)",
+      "duration": 140,
+      "rank": 100000,
+      "isrc": "QTAFC2698781",
+      "artist": {
+        "name": "Deep Cafe Mirage"
+      },
+      "album": {
+        "title": "Gangnam Style (TECHNO GYM REMIX)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ae53d88e3e014005c39a73d81a0ce1aa/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3313959541,
+      "title": "Gangnam Style",
+      "duration": 213,
+      "rank": 310186,
+      "isrc": "ATN262526211",
+      "artist": {
+        "name": "Feuerschwanz"
+      },
+      "album": {
+        "title": "Gangnam Style",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/48885656dea91be2797fc01a64609576/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3726285432,
+      "title": "Gangnam Style Funny Indian Remix",
+      "duration": 100,
+      "rank": 292310,
+      "isrc": "AUXN22549884",
+      "artist": {
+        "name": "Vindaloo Singh"
+      },
+      "album": {
+        "title": "Funny Indian Hip Hop Songs, Vol. 2",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/cff00caf9e83b3eba8e8eec44f289ee6/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2205726617,
+      "title": "Gangnam Style (feat. DJ Maphorisa \u0026 Kabza De Small)",
+      "duration": 350,
+      "rank": 204556,
+      "isrc": "ZB1OS2300163",
+      "artist": {
+        "name": "Mas Musiq"
+      },
+      "album": {
+        "title": "Gangnam Style (feat. DJ Maphorisa \u0026 Kabza De Small)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/56b9e65ca62c804a277c10d776ed8de7/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 65020954,
+      "title": "Gangnam Style (강남스타일) (Diplo Remix Explicit Version)",
+      "duration": 205,
+      "rank": 157407,
+      "isrc": "USUM71301900",
       "artist": {
         "name": "Psy"
       },
       "album": {
-        "title": "Gangnam Style (강남스타일) (Remix Style EP Explicit Version)"
+        "title": "Gangnam Style (강남스타일) (Remix Style EP Explicit Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/416b47dad92b4981a8b625cdb01c5e6b/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1761658057,
+      "id": 2291892085,
       "title": "Gangnam Style",
-      "duration": 193,
-      "rank": 103193,
-      "isrc": "USRZO1231316",
-      "artist": {
-        "name": "KIDZ BOP Kids"
-      },
-      "album": {
-        "title": "Kidz Bop 23"
-      }
-    },
-    {
-      "id": 61505225,
-      "title": "Gangnam Style",
-      "duration": 218,
-      "rank": 104528,
-      "isrc": "DEZ921200777",
-      "artist": {
-        "name": "Oppa"
-      },
-      "album": {
-        "title": "Gangnam Style"
-      }
-    },
-    {
-      "id": 2185799607,
-      "title": "Gangnam Style",
-      "duration": 205,
-      "rank": 95532,
-      "isrc": "ES03S1803806",
-      "artist": {
-        "name": "Tim Horn"
-      },
-      "album": {
-        "title": "Música de Academia: Músicas de Motivaçao para Treinar Pesado e Malhar Musculação No Gym"
-      }
-    },
-    {
-      "id": 91684004,
-      "title": "Gangnam Style (Instrumental Version)",
-      "duration": 234,
-      "rank": 71394,
-      "isrc": "TCACC1426808",
-      "artist": {
-        "name": "InstaTrax"
-      },
-      "album": {
-        "title": "Top Instrumental Hits, Vol. 4"
-      }
-    },
-    {
-      "id": 3894911371,
-      "title": "GANGNAM STYLE (slowed to perfection)",
-      "duration": 259,
-      "rank": 104596,
-      "isrc": "MXA3V2605721",
-      "artist": {
-        "name": "Dark Triad Hardstyle"
-      },
-      "album": {
-        "title": "GANGNAM STYLE (Hardstyle/Hardtekk Low Honor TikTok Bell)"
-      }
-    },
-    {
-      "id": 119519718,
-      "title": "Gangnam Style (Acoustic Version)",
       "duration": 221,
-      "rank": 81354,
-      "isrc": "GBRBE0790359",
+      "rank": 189996,
+      "isrc": "USETB2300079",
       "artist": {
-        "name": "Veer Glider"
+        "name": "The Cleverlys"
       },
       "album": {
-        "title": "Stripped \u0026 Acoustic Radio Songs - Vol. 9"
+        "title": "Solid Butter",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3ea6675d2b58001a4be41efd84dace8a/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 3075185851,
       "title": "Gangnam Style",
       "duration": 147,
-      "rank": 85090,
+      "rank": 118419,
       "isrc": "US64M1503004",
       "artist": {
         "name": "Richard Cheese"
       },
       "album": {
-        "title": "Supermassive Black Tux"
+        "title": "Supermassive Black Tux",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6b8433b08a52e39c5398921174a9acf4/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 60951570,
-      "title": "Gangnam Style (Karaoke Version Originally Perfomed By PSY)",
-      "duration": 222,
-      "rank": 95123,
-      "isrc": "FR6V81328998",
+      "id": 2338411695,
+      "title": "Gangnam Style",
+      "duration": 144,
+      "rank": 208441,
+      "isrc": "ZA56E2303625",
       "artist": {
-        "name": "Top Chart 2012"
+        "name": "Savage"
       },
       "album": {
-        "title": "Gangman Style (Karaoke Version Originally Perfomed By PSY)"
+        "title": "That Uzere Boy",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/04e63337b22a91b90ec1099e080c20f2/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4323489832,
+      "title": "Gangnam Style (Live)",
+      "duration": 220,
+      "rank": 156656,
+      "isrc": "QZYJQ2002768",
+      "artist": {
+        "name": "Country's Family Reunion"
+      },
+      "album": {
+        "title": "The Cleverlys at Larry's Country Diner (Live / Vol. 1)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2f53ada26ba5cf1acd931129a2cf4fd4/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 121480382,
+      "title": "Gangnam Style (Metal Cover)",
+      "duration": 293,
+      "rank": 169092,
+      "isrc": "USE831543043",
+      "artist": {
+        "name": "Leo"
+      },
+      "album": {
+        "title": "Leo Metal Covers Volume 7",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/385728556c29457e6112ccdc8591904d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3429085251,
+      "title": "Gangnam Style",
+      "duration": 214,
+      "rank": 199830,
+      "isrc": "ATN262526211",
+      "artist": {
+        "name": "Feuerschwanz"
+      },
+      "album": {
+        "title": "Knightclub",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2dd66a6015306591217acbcf5b649fa1/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 60923828,
+      "title": "Gangnam Style (강남스타일) (Radio Mix)",
+      "duration": 224,
+      "rank": 62803,
+      "isrc": "USGZ21242371",
+      "artist": {
+        "name": "Korean Express"
+      },
+      "album": {
+        "title": "Gangnam Style (강남스타일)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0c586f7c06b14e1ba99cd5c1b0ecc590/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3938741901,
+      "title": "Gangnam Style (Slowed + Low Honor)",
+      "duration": 155,
+      "rank": 254268,
+      "isrc": "GX8LD2690574",
+      "artist": {
+        "name": "Ascend"
+      },
+      "album": {
+        "title": "Gangnam Style (Slowed + Low Honor)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a9c95b376461eb812f1d6af356c4a6a2/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 78383491,
+      "title": "Gangnam Style (Live)",
+      "duration": 163,
+      "rank": 139965,
+      "isrc": "US4DG1200234",
+      "artist": {
+        "name": "Pentatonix"
+      },
+      "album": {
+        "title": "Gangnam Style (Live)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5dd15b2e873e93dad86a6e285946b3f5/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3693711182,
+      "title": "Gangnam Style (Piano rendition of PSY)",
+      "duration": 109,
+      "rank": 149716,
+      "isrc": "FR9W12522601",
+      "artist": {
+        "name": "The Lullabeats"
+      },
+      "album": {
+        "title": "K-Pop for Babies",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/83457709699c8055688434567c6eeeb8/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4158103812,
+      "title": "Gangnam Style (Remix Pagodão)",
+      "duration": 131,
+      "rank": 177359,
+      "isrc": "QZAKB2542126",
+      "artist": {
+        "name": "Malafaia Na Voz"
+      },
+      "album": {
+        "title": "Gangnam Style (Remix Pagodão)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/dc8ff0aa3a06dd10e7734f672c7a08d4/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2728587011,
+      "title": "Gangnam Style",
+      "duration": 220,
+      "rank": 54864,
+      "isrc": "QZHNA2403688",
+      "artist": {
+        "name": "Nik Nocturnal"
+      },
+      "album": {
+        "title": "Gangnam Style",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/adbf101a2fc3a0bdda1d8aeb790dbfcb/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 85304340,
+      "title": "Gangnam Style (Radio Edit)",
+      "duration": 219,
+      "rank": 89844,
+      "isrc": "DESL51300036",
+      "artist": {
+        "name": "DJ Opa"
+      },
+      "album": {
+        "title": "Gangnam Style",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c85ea4bf62fc65825a8104356a428e94/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 65020957,
+      "title": "Gangnam Style (강남스타일) (Instrumental)",
+      "duration": 219,
+      "rank": 193659,
+      "isrc": "USUM71301907",
+      "artist": {
+        "name": "Psy"
+      },
+      "album": {
+        "title": "Gangnam Style (강남스타일) (Remix Style EP Explicit Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/416b47dad92b4981a8b625cdb01c5e6b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 62270049,
+      "title": "Gangnam Style (Glee Cast Version)",
+      "duration": 217,
+      "rank": 149738,
+      "isrc": "USQX91202101",
+      "artist": {
+        "name": "Glee Cast"
+      },
+      "album": {
+        "title": "Glee: The Music, Season 4 Volume 1",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d07c6df242af763c77f66f5d2e880e65/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 65190753,
+      "title": "Gangnam Style (Radio Mix)",
+      "duration": 220,
+      "rank": 40582,
+      "isrc": "USQY51333501",
+      "artist": {
+        "name": "Cha Cha Slide DJ's"
+      },
+      "album": {
+        "title": "Gangnam Style",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a5292a0eab1f278bf83b7bb7e0a8237c/250x250-000000-80-0-0.jpg"
       }
     }
   ]

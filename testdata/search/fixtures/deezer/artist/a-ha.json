@@ -9,67 +9,60 @@
         "name": "a-ha"
       },
       "album": {
-        "title": "Hunting High and Low"
+        "title": "Hunting High and Low",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e0ce8977ab98d73bcea00fc838ece034/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 664115,
       "title": "The Sun Always Shines on T.V.",
       "duration": 302,
-      "rank": 801939,
+      "rank": 770385,
       "artist": {
         "name": "a-ha"
       },
       "album": {
-        "title": "Hunting High and Low"
+        "title": "Hunting High and Low",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e0ce8977ab98d73bcea00fc838ece034/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 432951302,
       "title": "Take On Me (2017 Acoustic)",
       "duration": 185,
-      "rank": 703300,
+      "rank": 710926,
       "artist": {
         "name": "a-ha"
       },
       "album": {
-        "title": "Take On Me (2017 Acoustic)"
-      }
-    },
-    {
-      "id": 6463613,
-      "title": "Crying in the Rain",
-      "duration": 262,
-      "rank": 711397,
-      "artist": {
-        "name": "a-ha"
-      },
-      "album": {
-        "title": "East of the Sun, West of the Moon"
-      }
-    },
-    {
-      "id": 4094802,
-      "title": "Stay on These Roads",
-      "duration": 284,
-      "rank": 703764,
-      "artist": {
-        "name": "a-ha"
-      },
-      "album": {
-        "title": "Stay on These Roads"
+        "title": "Take On Me (2017 Acoustic)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/1a28cc1fde787f09921e900ac60c84bf/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 412539792,
       "title": "Take On Me (MTV Unplugged)",
       "duration": 253,
-      "rank": 662348,
+      "rank": 694634,
       "artist": {
         "name": "a-ha"
       },
       "album": {
-        "title": "MTV Unplugged - Summer Solstice"
+        "title": "MTV Unplugged - Summer Solstice",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/17a72bef8b06d425c5a5087956a1cfbd/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 6463613,
+      "title": "Crying in the Rain",
+      "duration": 262,
+      "rank": 715565,
+      "artist": {
+        "name": "a-ha"
+      },
+      "album": {
+        "title": "East of the Sun, West of the Moon",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c79804ef54033e72fb62167f4598ef25/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -81,55 +74,8 @@
         "name": "a-ha"
       },
       "album": {
-        "title": "Time and Again: The Ultimate a-ha"
-      }
-    },
-    {
-      "id": 120434346,
-      "title": "I've Been Losing You (2016 Remaster)",
-      "duration": 264,
-      "rank": 575532,
-      "artist": {
-        "name": "a-ha"
-      },
-      "album": {
-        "title": "Time and Again: The Ultimate a-ha"
-      }
-    },
-    {
-      "id": 5932520,
-      "title": "The Living Daylights",
-      "duration": 254,
-      "rank": 458580,
-      "artist": {
-        "name": "a-ha"
-      },
-      "album": {
-        "title": "The Singles: 1984-2004"
-      }
-    },
-    {
-      "id": 4094807,
-      "title": "The Living Daylights",
-      "duration": 287,
-      "rank": 558276,
-      "artist": {
-        "name": "a-ha"
-      },
-      "album": {
-        "title": "Stay on These Roads"
-      }
-    },
-    {
-      "id": 859733152,
-      "title": "Take on Me (1985 Single Mix; 2015 Remaster)",
-      "duration": 288,
-      "rank": 395327,
-      "artist": {
-        "name": "a-ha"
-      },
-      "album": {
-        "title": "Hunting High and Low (30th Anniversary Edition)"
+        "title": "Time and Again: The Ultimate a-ha",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/02a32dc306237089a06ec3ec061f83c0/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -141,55 +87,34 @@
         "name": "a-ha"
       },
       "album": {
-        "title": "Hunting High and Low"
+        "title": "Hunting High and Low",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e0ce8977ab98d73bcea00fc838ece034/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 565208182,
-      "title": "Take on Me (Symphonic Version)",
-      "duration": 231,
-      "rank": 424527,
+      "id": 6593028,
+      "title": "The Sun Always Shines on T.V. (Extended Version)",
+      "duration": 505,
+      "rank": 362432,
       "artist": {
         "name": "a-ha"
       },
       "album": {
-        "title": "Take on Me (Symphonic Version)"
+        "title": "Hunting High and Low (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c6e1c81758b0abb444888c863f686deb/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 107369408,
-      "title": "Take on Me (Kygo Remix)",
-      "duration": 226,
-      "rank": 463178,
+      "id": 120434346,
+      "title": "I've Been Losing You (2016 Remaster)",
+      "duration": 264,
+      "rank": 637564,
       "artist": {
         "name": "a-ha"
       },
       "album": {
-        "title": "Take on Me (Kygo Remix)"
-      }
-    },
-    {
-      "id": 4094810,
-      "title": "You Are the One",
-      "duration": 230,
-      "rank": 575087,
-      "artist": {
-        "name": "a-ha"
-      },
-      "album": {
-        "title": "Stay on These Roads"
-      }
-    },
-    {
-      "id": 1791053247,
-      "title": "I'm In",
-      "duration": 306,
-      "rank": 280998,
-      "artist": {
-        "name": "a-ha"
-      },
-      "album": {
-        "title": "I'm In"
+        "title": "Time and Again: The Ultimate a-ha",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/02a32dc306237089a06ec3ec061f83c0/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -201,7 +126,60 @@
         "name": "a-ha"
       },
       "album": {
-        "title": "Hunting High and Low (Deluxe Edition)"
+        "title": "Hunting High and Low (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c6e1c81758b0abb444888c863f686deb/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 859733152,
+      "title": "Take on Me (1985 Single Mix; 2015 Remaster)",
+      "duration": 288,
+      "rank": 359245,
+      "artist": {
+        "name": "a-ha"
+      },
+      "album": {
+        "title": "Hunting High and Low (30th Anniversary Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5fde89af52b63d986186343ccabb2b7c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 5932520,
+      "title": "The Living Daylights",
+      "duration": 254,
+      "rank": 456973,
+      "artist": {
+        "name": "a-ha"
+      },
+      "album": {
+        "title": "The Singles: 1984-2004",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/072a44473ac6ca5e75ed9dba24d688b7/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 6593002,
+      "title": "Hunting High and Low (Extended Remix)",
+      "duration": 363,
+      "rank": 361976,
+      "artist": {
+        "name": "a-ha"
+      },
+      "album": {
+        "title": "Hunting High and Low (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c6e1c81758b0abb444888c863f686deb/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 664113,
+      "title": "Living a Boy's Adventure Tale",
+      "duration": 302,
+      "rank": 372169,
+      "artist": {
+        "name": "a-ha"
+      },
+      "album": {
+        "title": "Hunting High and Low",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e0ce8977ab98d73bcea00fc838ece034/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -213,7 +191,8 @@
         "name": "a-ha"
       },
       "album": {
-        "title": "Take On Me (MTV Unplugged / Edit)"
+        "title": "Take On Me (MTV Unplugged / Edit)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a6454f4afe9570ade3b816b3ba950746/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -225,187 +204,86 @@
         "name": "a-ha"
       },
       "album": {
-        "title": "Hunting High and Low (Deluxe Edition)"
+        "title": "Hunting High and Low (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c6e1c81758b0abb444888c863f686deb/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 120434350,
-      "title": "Manhattan Skyline (2016 Remaster)",
+      "id": 4094807,
+      "title": "The Living Daylights",
       "duration": 287,
-      "rank": 393686,
+      "rank": 589497,
       "artist": {
         "name": "a-ha"
       },
       "album": {
-        "title": "Time and Again: The Ultimate a-ha"
+        "title": "Stay on These Roads",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c5607f2b8cf53b750a2a91b1b24a5af7/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 120434368,
-      "title": "Lifelines (2016 Remaster)",
-      "duration": 255,
-      "rank": 498734,
+      "id": 664111,
+      "title": "The Blue Sky",
+      "duration": 156,
+      "rank": 267392,
       "artist": {
         "name": "a-ha"
       },
       "album": {
-        "title": "Time and Again: The Ultimate a-ha"
+        "title": "Hunting High and Low",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e0ce8977ab98d73bcea00fc838ece034/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 412539632,
-      "title": "The Sun Always Shines On TV (MTV Unplugged)",
-      "duration": 267,
-      "rank": 537432,
-      "artist": {
-        "name": "a-ha"
-      },
-      "album": {
-        "title": "MTV Unplugged - Summer Solstice"
-      }
-    },
-    {
-      "id": 6593028,
-      "title": "The Sun Always Shines on T.V. (Extended Version)",
-      "duration": 505,
-      "rank": 334951,
-      "artist": {
-        "name": "a-ha"
-      },
-      "album": {
-        "title": "Hunting High and Low (Deluxe Edition)"
-      }
-    },
-    {
-      "id": 762334322,
-      "title": "Minor Earth, Major Sky (2019 Remaster)",
-      "duration": 323,
-      "rank": 323190,
-      "artist": {
-        "name": "a-ha"
-      },
-      "album": {
-        "title": "Minor Earth, Major Sky (Deluxe Edition)"
-      }
-    },
-    {
-      "id": 6592709,
-      "title": "Scoundrel Days",
-      "duration": 240,
-      "rank": 542765,
-      "artist": {
-        "name": "a-ha"
-      },
-      "album": {
-        "title": "Scoundrel Days (Deluxe Edition)"
-      }
-    },
-    {
-      "id": 6463614,
-      "title": "Early Morning",
-      "duration": 179,
-      "rank": 265805,
-      "artist": {
-        "name": "a-ha"
-      },
-      "album": {
-        "title": "East of the Sun, West of the Moon"
-      }
-    },
-    {
-      "id": 105720028,
-      "title": "The Wake",
+      "id": 107369408,
+      "title": "Take on Me (Kygo Remix)",
       "duration": 226,
-      "rank": 414988,
+      "rank": 500842,
       "artist": {
         "name": "a-ha"
       },
       "album": {
-        "title": "Cast In Steel"
+        "title": "Take on Me (Kygo Remix)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e28fe6ad604fe182b971bb2ce194dd4f/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 120434364,
-      "title": "Summer Moved On (2016 Remaster)",
-      "duration": 277,
-      "rank": 475177,
+      "id": 4094802,
+      "title": "Stay on These Roads",
+      "duration": 284,
+      "rank": 703764,
       "artist": {
         "name": "a-ha"
       },
       "album": {
-        "title": "Time and Again: The Ultimate a-ha"
+        "title": "Stay on These Roads",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c5607f2b8cf53b750a2a91b1b24a5af7/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 6593002,
-      "title": "Hunting High and Low (Extended Remix)",
-      "duration": 363,
-      "rank": 353802,
+      "id": 5932519,
+      "title": "Manhattan Skyline (2004 Remaster)",
+      "duration": 261,
+      "rank": 364587,
       "artist": {
         "name": "a-ha"
       },
       "album": {
-        "title": "Hunting High and Low (Deluxe Edition)"
+        "title": "The Singles: 1984-2004",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/072a44473ac6ca5e75ed9dba24d688b7/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 6592719,
-      "title": "I've Been Losing You (Extended Version)",
-      "duration": 423,
-      "rank": 293220,
+      "id": 565208182,
+      "title": "Take on Me (Symphonic Version)",
+      "duration": 231,
+      "rank": 422010,
       "artist": {
         "name": "a-ha"
       },
       "album": {
-        "title": "Scoundrel Days (Deluxe Edition)"
-      }
-    },
-    {
-      "id": 412539662,
-      "title": "Stay On These Roads (MTV Unplugged)",
-      "duration": 377,
-      "rank": 487553,
-      "artist": {
-        "name": "a-ha"
-      },
-      "album": {
-        "title": "MTV Unplugged - Summer Solstice"
-      }
-    },
-    {
-      "id": 5932514,
-      "title": "The Sun Always Shines on T.V.",
-      "duration": 282,
-      "rank": 421105,
-      "artist": {
-        "name": "a-ha"
-      },
-      "album": {
-        "title": "The Singles: 1984-2004"
-      }
-    },
-    {
-      "id": 1949698117,
-      "title": "True North",
-      "duration": 295,
-      "rank": 401173,
-      "artist": {
-        "name": "a-ha"
-      },
-      "album": {
-        "title": "True North"
-      }
-    },
-    {
-      "id": 7574494,
-      "title": "Analogue (All I Want)",
-      "duration": 228,
-      "rank": 376644,
-      "artist": {
-        "name": "a-ha"
-      },
-      "album": {
-        "title": "Analogue"
+        "title": "Take on Me (Symphonic Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c7f039cd2e8d51793f635db3ebc4f987/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -417,31 +295,268 @@
         "name": "a-ha"
       },
       "album": {
-        "title": "Hunting High and Low"
+        "title": "Hunting High and Low",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e0ce8977ab98d73bcea00fc838ece034/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 7574491,
-      "title": "Celice",
-      "duration": 219,
-      "rank": 323453,
+      "id": 6592709,
+      "title": "Scoundrel Days",
+      "duration": 240,
+      "rank": 542765,
       "artist": {
         "name": "a-ha"
       },
       "album": {
-        "title": "Analogue"
+        "title": "Scoundrel Days (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ee8c372acf1a29d149157c60b7feb097/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 6592992,
-      "title": "The Blue Sky",
-      "duration": 156,
-      "rank": 406905,
+      "id": 412539632,
+      "title": "The Sun Always Shines On TV (MTV Unplugged)",
+      "duration": 267,
+      "rank": 500107,
       "artist": {
         "name": "a-ha"
       },
       "album": {
-        "title": "Hunting High and Low (Deluxe Edition)"
+        "title": "MTV Unplugged - Summer Solstice",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/17a72bef8b06d425c5a5087956a1cfbd/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 109106284,
+      "title": "There's Never a Forever Thing (2015 Remaster)",
+      "duration": 171,
+      "rank": 327725,
+      "artist": {
+        "name": "a-ha"
+      },
+      "album": {
+        "title": "Stay on These Roads (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7e2e018d2e1014977ba04ce382b200b6/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 5932524,
+      "title": "Move to Memphis (2004 Remaster)",
+      "duration": 253,
+      "rank": 177334,
+      "artist": {
+        "name": "a-ha"
+      },
+      "album": {
+        "title": "The Singles: 1984-2004",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/072a44473ac6ca5e75ed9dba24d688b7/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 664121,
+      "title": "Here I Stand and Face the Rain",
+      "duration": 270,
+      "rank": 374460,
+      "artist": {
+        "name": "a-ha"
+      },
+      "album": {
+        "title": "Hunting High and Low",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e0ce8977ab98d73bcea00fc838ece034/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 109106292,
+      "title": "Stay on These Roads (Extended Remix)",
+      "duration": 371,
+      "rank": 386628,
+      "artist": {
+        "name": "a-ha"
+      },
+      "album": {
+        "title": "Stay on These Roads (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7e2e018d2e1014977ba04ce382b200b6/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 109106276,
+      "title": "Touchy! (2015 Remaster)",
+      "duration": 273,
+      "rank": 405219,
+      "artist": {
+        "name": "a-ha"
+      },
+      "album": {
+        "title": "Stay on These Roads (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7e2e018d2e1014977ba04ce382b200b6/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4094803,
+      "title": "The Blood That Moves the Body",
+      "duration": 246,
+      "rank": 330488,
+      "artist": {
+        "name": "a-ha"
+      },
+      "album": {
+        "title": "Stay on These Roads",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c5607f2b8cf53b750a2a91b1b24a5af7/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 664119,
+      "title": "I Dream Myself Alive",
+      "duration": 190,
+      "rank": 256546,
+      "artist": {
+        "name": "a-ha"
+      },
+      "album": {
+        "title": "Hunting High and Low",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e0ce8977ab98d73bcea00fc838ece034/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 120434364,
+      "title": "Summer Moved On (2016 Remaster)",
+      "duration": 277,
+      "rank": 496465,
+      "artist": {
+        "name": "a-ha"
+      },
+      "album": {
+        "title": "Time and Again: The Ultimate a-ha",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/02a32dc306237089a06ec3ec061f83c0/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 412539742,
+      "title": "Memorial Beach (MTV Unplugged)",
+      "duration": 271,
+      "rank": 306379,
+      "artist": {
+        "name": "a-ha"
+      },
+      "album": {
+        "title": "MTV Unplugged - Summer Solstice",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/17a72bef8b06d425c5a5087956a1cfbd/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 72547186,
+      "title": "Manhattan Skyline",
+      "duration": 290,
+      "rank": 200676,
+      "artist": {
+        "name": "a-ha"
+      },
+      "album": {
+        "title": "Headlines and Deadlines - The Hits of a-ha",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3b3cfd5012861e48326208e30aec6b35/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 5932515,
+      "title": "Train of Thought (Remix; 2004 Remaster)",
+      "duration": 255,
+      "rank": 259029,
+      "artist": {
+        "name": "a-ha"
+      },
+      "album": {
+        "title": "The Singles: 1984-2004",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/072a44473ac6ca5e75ed9dba24d688b7/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 412539782,
+      "title": "Hunting High And Low (MTV Unplugged)",
+      "duration": 356,
+      "rank": 464610,
+      "artist": {
+        "name": "a-ha"
+      },
+      "album": {
+        "title": "MTV Unplugged - Summer Solstice",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/17a72bef8b06d425c5a5087956a1cfbd/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 885725312,
+      "title": "You Are the One (Remix; 2016 Remaster)",
+      "duration": 231,
+      "rank": 221779,
+      "artist": {
+        "name": "a-ha"
+      },
+      "album": {
+        "title": "Greatest Hits - Japanese Singles Collection",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/929fdb1debda3732e1726eab0210204e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 6463614,
+      "title": "Early Morning",
+      "duration": 179,
+      "rank": 282570,
+      "artist": {
+        "name": "a-ha"
+      },
+      "album": {
+        "title": "East of the Sun, West of the Moon",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c79804ef54033e72fb62167f4598ef25/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1949698107,
+      "title": "Between The Halo And The Horn",
+      "duration": 251,
+      "rank": 297622,
+      "artist": {
+        "name": "a-ha"
+      },
+      "album": {
+        "title": "True North",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/98da12b76b2dc1d4f4f471dcdc0e37f2/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 5932514,
+      "title": "The Sun Always Shines on T.V.",
+      "duration": 282,
+      "rank": 454882,
+      "artist": {
+        "name": "a-ha"
+      },
+      "album": {
+        "title": "The Singles: 1984-2004",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/072a44473ac6ca5e75ed9dba24d688b7/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 6592710,
+      "title": "The Swing of Things",
+      "duration": 254,
+      "rank": 429574,
+      "artist": {
+        "name": "a-ha"
+      },
+      "album": {
+        "title": "Scoundrel Days (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ee8c372acf1a29d149157c60b7feb097/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 412539662,
+      "title": "Stay On These Roads (MTV Unplugged)",
+      "duration": 377,
+      "rank": 487553,
+      "artist": {
+        "name": "a-ha"
+      },
+      "album": {
+        "title": "MTV Unplugged - Summer Solstice",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/17a72bef8b06d425c5a5087956a1cfbd/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -453,151 +568,86 @@
         "name": "a-ha"
       },
       "album": {
-        "title": "Minor Earth, Major Sky (Deluxe Edition)"
+        "title": "Minor Earth, Major Sky (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/060d9ae1c6c4575bacd65c7e6c578fc2/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 5932531,
-      "title": "Lifelines (2004 Remaster)",
-      "duration": 238,
-      "rank": 249867,
+      "id": 762084282,
+      "title": "Lifelines (2019 Remaster)",
+      "duration": 256,
+      "rank": 249380,
       "artist": {
         "name": "a-ha"
       },
       "album": {
-        "title": "The Singles: 1984-2004"
+        "title": "Lifelines (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/373d22aab87acc243c200696a5e547d1/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 664113,
-      "title": "Living a Boy's Adventure Tale",
-      "duration": 302,
-      "rank": 363748,
+      "id": 4094810,
+      "title": "You Are the One",
+      "duration": 230,
+      "rank": 575087,
       "artist": {
         "name": "a-ha"
       },
       "album": {
-        "title": "Hunting High and Low"
+        "title": "Stay on These Roads",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c5607f2b8cf53b750a2a91b1b24a5af7/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 6592710,
-      "title": "The Swing of Things",
-      "duration": 254,
-      "rank": 415189,
-      "artist": {
-        "name": "a-ha"
-      },
-      "album": {
-        "title": "Scoundrel Days (Deluxe Edition)"
-      }
-    },
-    {
-      "id": 885725242,
-      "title": "I've Been Losing You (Edit)",
-      "duration": 221,
-      "rank": 340216,
-      "artist": {
-        "name": "a-ha"
-      },
-      "album": {
-        "title": "Greatest Hits - Japanese Singles Collection"
-      }
-    },
-    {
-      "id": 859733182,
-      "title": "The Sun Always Shines on T.V. (Extended Version #1; 2015 Remaster)",
+      "id": 6593000,
+      "title": "The Sun Always Shines on T.V. (Extended Mix)",
       "duration": 429,
-      "rank": 141070,
+      "rank": 375151,
       "artist": {
         "name": "a-ha"
       },
       "album": {
-        "title": "Hunting High and Low (30th Anniversary Edition)"
+        "title": "Hunting High and Low (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c6e1c81758b0abb444888c863f686deb/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 412539682,
-      "title": "Over The Treetops (MTV Unplugged)",
-      "duration": 403,
-      "rank": 312159,
+      "id": 664118,
+      "title": "Love Is Reason",
+      "duration": 187,
+      "rank": 346421,
       "artist": {
         "name": "a-ha"
       },
       "album": {
-        "title": "MTV Unplugged - Summer Solstice"
+        "title": "Hunting High and Low",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e0ce8977ab98d73bcea00fc838ece034/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 4094808,
-      "title": "There's Never a Forever Thing",
-      "duration": 171,
-      "rank": 624452,
+      "id": 7574491,
+      "title": "Celice",
+      "duration": 219,
+      "rank": 371310,
       "artist": {
         "name": "a-ha"
       },
       "album": {
-        "title": "Stay on These Roads"
+        "title": "Analogue",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3296e80602b299609e50b5e30605b8d2/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 412539772,
-      "title": "The Living Daylights (MTV Unplugged)",
-      "duration": 349,
-      "rank": 325592,
+      "id": 762334342,
+      "title": "Velvet (2019 Remaster)",
+      "duration": 259,
+      "rank": 382718,
       "artist": {
         "name": "a-ha"
       },
       "album": {
-        "title": "MTV Unplugged - Summer Solstice"
-      }
-    },
-    {
-      "id": 664242,
-      "title": "Scoundrel Days",
-      "duration": 242,
-      "rank": 347749,
-      "artist": {
-        "name": "a-ha"
-      },
-      "album": {
-        "title": "Scoundrel Days"
-      }
-    },
-    {
-      "id": 412539672,
-      "title": "This Alone Is Love (MTV Unplugged)",
-      "duration": 367,
-      "rank": 329778,
-      "artist": {
-        "name": "a-ha"
-      },
-      "album": {
-        "title": "MTV Unplugged - Summer Solstice"
-      }
-    },
-    {
-      "id": 664248,
-      "title": "October",
-      "duration": 235,
-      "rank": 315060,
-      "artist": {
-        "name": "a-ha"
-      },
-      "album": {
-        "title": "Scoundrel Days"
-      }
-    },
-    {
-      "id": 109106274,
-      "title": "The Blood That Moves the Body (2015 Remaster)",
-      "duration": 247,
-      "rank": 394933,
-      "artist": {
-        "name": "a-ha"
-      },
-      "album": {
-        "title": "Stay on These Roads (Deluxe Edition)"
+        "title": "Minor Earth, Major Sky (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/060d9ae1c6c4575bacd65c7e6c578fc2/250x250-000000-80-0-0.jpg"
       }
     }
   ]

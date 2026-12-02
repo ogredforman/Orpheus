@@ -10,46 +10,64 @@
         "name": "Daddy Yankee"
       },
       "album": {
-        "title": "Con Calma"
+        "title": "Con Calma",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/25a6edea15aa8e093b90773ac06ceeaa/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 667792262,
       "title": "Con Calma (Remix)",
       "duration": 181,
-      "rank": 582906,
+      "rank": 610799,
       "isrc": "US2BU1900425",
       "artist": {
         "name": "Daddy Yankee"
       },
       "album": {
-        "title": "Con Calma (Remix)"
+        "title": "Con Calma (Remix)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b2e1002f54e3d69a61f4894d94d8dbd9/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1042430942,
+      "title": "Con Calma",
+      "duration": 192,
+      "rank": 391624,
+      "isrc": "US2BU1900125",
+      "artist": {
+        "name": "Daddy Yankee"
+      },
+      "album": {
+        "title": "Beach Cocktail Party",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/667376b6c4176e87d8e1e095928d3370/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 1183706182,
       "title": "Con Calma (Live)",
       "duration": 189,
-      "rank": 190814,
+      "rank": 243227,
       "isrc": "USA2P2045817",
       "artist": {
         "name": "Daddy Yankee"
       },
       "album": {
-        "title": "2K20, Pt. 3 (Live)"
+        "title": "2K20, Pt. 3 (Live)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ea41aa79f241ce6b68cceafbdf317c10/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 637312692,
-      "title": "Con Calma (16-Bit Daddy Yankee \u0026 Snow Emulation)",
-      "duration": 189,
-      "rank": 98694,
-      "isrc": "AUXN21816042",
+      "id": 688262342,
+      "title": "Con Calma",
+      "duration": 196,
+      "rank": 108284,
+      "isrc": "NLRD51969765",
       "artist": {
-        "name": "Arcade Player"
+        "name": "Alegrìa Amaya"
       },
       "album": {
-        "title": "The Impossible Game Soundtrack, Vol. 7"
+        "title": "Con Calma (Daddy Yankee \u0026 Snow Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b4e466544479b55c75eba5d6670cbe62/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -62,85 +80,8 @@
         "name": "Chiptune Punks"
       },
       "album": {
-        "title": "Bitpop Hits, Vol. 5"
-      }
-    },
-    {
-      "id": 633419792,
-      "title": "Con Calma (8-Bit Daddy Yankee \u0026 Snow Emulation)",
-      "duration": 188,
-      "rank": 25752,
-      "isrc": "AUXN21815937",
-      "artist": {
-        "name": "8-Bit Arcade"
-      },
-      "album": {
-        "title": "By Request, Vol. 19"
-      }
-    },
-    {
-      "id": 688262342,
-      "title": "Con Calma",
-      "duration": 196,
-      "rank": 55338,
-      "isrc": "NLRD51969765",
-      "artist": {
-        "name": "Alegrìa Amaya"
-      },
-      "album": {
-        "title": "Con Calma (Daddy Yankee \u0026 Snow Version)"
-      }
-    },
-    {
-      "id": 2433638695,
-      "title": "Con Calma",
-      "duration": 135,
-      "rank": 21521,
-      "isrc": "ARA822300567",
-      "artist": {
-        "name": "Sweet Little Band"
-      },
-      "album": {
-        "title": "Babies Go Daddy Yankee"
-      }
-    },
-    {
-      "id": 631319142,
-      "title": "Con Calma (Originally Performed by Daddy Yankee and Snow) [Instrumental]",
-      "duration": 191,
-      "rank": 6648,
-      "isrc": "QZ22B2061350",
-      "artist": {
-        "name": "3 Dope Brothas"
-      },
-      "album": {
-        "title": "Con Calma (Originally Performed by Daddy Yankee and Snow) [Instrumental]"
-      }
-    },
-    {
-      "id": 1976629057,
-      "title": "Con Calma (Made Popular By Daddy Yankee \u0026 Snow) [Karaoke Version]",
-      "duration": 193,
-      "rank": 7823,
-      "isrc": "USSYS1045570",
-      "artist": {
-        "name": "Party Tyme Karaoke"
-      },
-      "album": {
-        "title": "Party Tyme 212 (Spanish Karaoke Versions)"
-      }
-    },
-    {
-      "id": 709623182,
-      "title": "Con Calma (Karaoke Version Originally Performed by Daddy Yankee \u0026 Snow)",
-      "duration": 213,
-      "rank": 13459,
-      "isrc": "DEXO51984020",
-      "artist": {
-        "name": "Don Sharicon"
-      },
-      "album": {
-        "title": "Instrumental Playback Hits - Karaoke Remix Playlist 2019.1"
+        "title": "Bitpop Hits, Vol. 5",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/26710ca0aae0ac5e91478a5adffc03eb/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -153,7 +94,8 @@
         "name": "Alejandra Roggero"
       },
       "album": {
-        "title": "Con Calma (Instrumental Version Originally Performed By Daddy Yankee \u0026 Snow)"
+        "title": "Con Calma (Instrumental Version Originally Performed By Daddy Yankee \u0026 Snow)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/05327be167637d0f5f0611167de4a7e7/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -166,7 +108,36 @@
         "name": "Alejandra Roggero"
       },
       "album": {
-        "title": "Con Calma (Instrumental Version Originally Performed By Daddy Yankee \u0026 Snow)"
+        "title": "Con Calma (Instrumental Version Originally Performed By Daddy Yankee \u0026 Snow)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/05327be167637d0f5f0611167de4a7e7/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2433638695,
+      "title": "Con Calma",
+      "duration": 135,
+      "rank": 21521,
+      "isrc": "ARA822300567",
+      "artist": {
+        "name": "Sweet Little Band"
+      },
+      "album": {
+        "title": "Babies Go Daddy Yankee",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/bbabcb96820d9166725943fe927fa6be/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 709623182,
+      "title": "Con Calma (Karaoke Version Originally Performed by Daddy Yankee \u0026 Snow)",
+      "duration": 213,
+      "rank": 13459,
+      "isrc": "DEXO51984020",
+      "artist": {
+        "name": "Don Sharicon"
+      },
+      "album": {
+        "title": "Instrumental Playback Hits - Karaoke Remix Playlist 2019.1",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b848a620af2cab0fd82a2fdb9df521fb/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -179,46 +150,204 @@
         "name": "Twinkle Twinkle Little Rock Star"
       },
       "album": {
-        "title": "Lullaby Versions of Daddy Yankee"
+        "title": "Lullaby Versions of Daddy Yankee",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/904f59524675fe8b29c686a517ee37c1/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 3449653961,
-      "title": "Con Calma",
+      "id": 1976629057,
+      "title": "Con Calma (Made Popular By Daddy Yankee \u0026 Snow) [Karaoke Version]",
+      "duration": 193,
+      "rank": 7823,
+      "isrc": "USSYS1045570",
+      "artist": {
+        "name": "Party Tyme Karaoke"
+      },
+      "album": {
+        "title": "Party Tyme 212 (Spanish Karaoke Versions)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6bdedc0a3f11da80ce74611cd268679d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 633419792,
+      "title": "Con Calma (8-Bit Daddy Yankee \u0026 Snow Emulation)",
+      "duration": 188,
+      "rank": 25752,
+      "isrc": "AUXN21815937",
+      "artist": {
+        "name": "8-Bit Arcade"
+      },
+      "album": {
+        "title": "By Request, Vol. 19",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7df1ccf1d159774d7f9ed0792e34055f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 637312692,
+      "title": "Con Calma (16-Bit Daddy Yankee \u0026 Snow Emulation)",
+      "duration": 189,
+      "rank": 107684,
+      "isrc": "AUXN21816042",
+      "artist": {
+        "name": "Arcade Player"
+      },
+      "album": {
+        "title": "The Impossible Game Soundtrack, Vol. 7",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/cd168c3059444c1941d8015f2eefd75b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1573617,
+      "title": "Oye Mi Canto",
       "duration": 240,
-      "rank": 22138,
-      "isrc": "UKUWX2500796",
+      "rank": 654109,
+      "isrc": "USUM70608729",
       "artist": {
-        "name": "The Cat and Owl"
+        "name": "N.O.R.E."
       },
       "album": {
-        "title": "Lullaby Versions of Daddy Yankee"
+        "title": "N.O.R.E. Y La Familia",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2087a277ca8955f91fa4fc64cbdedaec/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 2891767432,
-      "title": "Con Calma (Instrumental)",
-      "duration": 174,
-      "rank": 25016,
-      "isrc": "USG7D2452404",
+      "id": 58786711,
+      "title": "Ven Conmigo",
+      "duration": 221,
+      "rank": 575545,
+      "isrc": "USNPD1200028",
       "artist": {
-        "name": "Smooth Jazz All Stars"
+        "name": "Daddy Yankee"
       },
       "album": {
-        "title": "Smooth Jazz Renditions of Daddy Yankee (Instrumental)"
+        "title": "Prestige",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/04a95dd06db9a2941a47b3c730b34a7d/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 3661647602,
-      "title": "A Todas Horas",
-      "duration": 236,
-      "rank": 100000,
-      "isrc": "BK4DA2318791",
+      "id": 1749794527,
+      "title": "Baila Conmigo",
+      "duration": 189,
+      "rank": 700294,
+      "isrc": "FR0Z50087520",
       "artist": {
-        "name": "Jennifer Rojo"
+        "name": "Dj David,G"
       },
       "album": {
-        "title": "Mil Opiniones"
+        "title": "Guaracha Retro",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5fed7804fc2b10acf86e9a3af061c0f9/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 110152078,
+      "title": "Mayor Que Yo 3",
+      "duration": 307,
+      "rank": 598195,
+      "isrc": "USUM71515417",
+      "artist": {
+        "name": "Luny Tunes"
+      },
+      "album": {
+        "title": "Mayor Que Yo 3",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/82c90de52c5c0670b404ce80b77a0b2e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1387992152,
+      "title": "Donde Estan las Gatas",
+      "duration": 170,
+      "rank": 591792,
+      "isrc": "QM4TW2026983",
+      "artist": {
+        "name": "Alex Gargolas"
+      },
+      "album": {
+        "title": "Gargolas 3",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c5f2ec00f1baf1011925991b2c19da6b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2007226067,
+      "title": "BAILAR CONTIGO",
+      "duration": 223,
+      "rank": 518160,
+      "isrc": "USSM12209676",
+      "artist": {
+        "name": "The Black Eyed Peas"
+      },
+      "album": {
+        "title": "ELEVATION",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/65a57d64e7a918a5c76a45ce4ab9a81b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4074657,
+      "title": "Donde Hubo Fuego",
+      "duration": 206,
+      "rank": 379381,
+      "isrc": "FR6V80960027",
+      "artist": {
+        "name": "Daddy Yankee"
+      },
+      "album": {
+        "title": "12 Discipulos",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7439144949ce0ac532c6257e46f9508a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1166662642,
+      "title": "Si Supieras (Live)",
+      "duration": 238,
+      "rank": 393742,
+      "isrc": "USA2P2044034",
+      "artist": {
+        "name": "Daddy Yankee"
+      },
+      "album": {
+        "title": "2K20, Pt. 2 (Live)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0959f2815b643cec4372286d1d5d6009/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1067878162,
+      "title": "Don Don",
+      "duration": 275,
+      "rank": 427811,
+      "isrc": "US2BU2091120",
+      "artist": {
+        "name": "Daddy Yankee"
+      },
+      "album": {
+        "title": "Don Don",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/736f4ae4db5888ea77a572dcd54ae2b9/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 140421813,
+      "title": "Hasta el Amanecer (feat. Daddy Yankee)",
+      "duration": 190,
+      "rank": 446194,
+      "isrc": "USSD11600113",
+      "artist": {
+        "name": "Nicky Jam"
+      },
+      "album": {
+        "title": "Fénix",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/68b6ebdd0514f16c57a87552a33d26d3/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4370238361,
+      "title": "ROSA LIVE",
+      "duration": 214,
+      "rank": 428690,
+      "isrc": "QT8CP2694596",
+      "artist": {
+        "name": "Daddy Yankee"
+      },
+      "album": {
+        "title": "LA POSTAL",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/20bceb1fb7fa790db019ba844321e23a/250x250-000000-80-0-0.jpg"
       }
     }
   ]

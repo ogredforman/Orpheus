@@ -9,19 +9,21 @@
         "name": "The Killers"
       },
       "album": {
-        "title": "Direct Hits"
+        "title": "Direct Hits",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/727528cdf2e2a99d397e872fe2bd856e/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 71955236,
       "title": "Somebody Told Me",
       "duration": 198,
-      "rank": 601523,
+      "rank": 606534,
       "artist": {
         "name": "The Killers"
       },
       "album": {
-        "title": "Direct Hits"
+        "title": "Direct Hits",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/727528cdf2e2a99d397e872fe2bd856e/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -33,7 +35,8 @@
         "name": "The Killers"
       },
       "album": {
-        "title": "Sam's Town"
+        "title": "Sam's Town",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/daaf443d20af3ec952c2504a02032e49/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -45,19 +48,8 @@
         "name": "The Killers"
       },
       "album": {
-        "title": "Direct Hits"
-      }
-    },
-    {
-      "id": 71955239,
-      "title": "Smile Like You Mean It",
-      "duration": 234,
-      "rank": 405515,
-      "artist": {
-        "name": "The Killers"
-      },
-      "album": {
-        "title": "Direct Hits"
+        "title": "Direct Hits",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/727528cdf2e2a99d397e872fe2bd856e/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -69,7 +61,34 @@
         "name": "The Killers"
       },
       "album": {
-        "title": "Direct Hits"
+        "title": "Direct Hits",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/727528cdf2e2a99d397e872fe2bd856e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 71955239,
+      "title": "Smile Like You Mean It",
+      "duration": 234,
+      "rank": 404891,
+      "artist": {
+        "name": "The Killers"
+      },
+      "album": {
+        "title": "Direct Hits",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/727528cdf2e2a99d397e872fe2bd856e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1041329362,
+      "title": "Jenny Was A Friend Of Mine",
+      "duration": 244,
+      "rank": 325215,
+      "artist": {
+        "name": "The Killers"
+      },
+      "album": {
+        "title": "Hot Fuss",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8d9fdd5ce1f7e5a4a3774697df0347f3/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -81,7 +100,8 @@
         "name": "The Killers"
       },
       "album": {
-        "title": "Sam's Town"
+        "title": "Sam's Town",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/daaf443d20af3ec952c2504a02032e49/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -93,391 +113,164 @@
         "name": "The Killers"
       },
       "album": {
-        "title": "Wonderful Wonderful"
+        "title": "Wonderful Wonderful",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9011a35cfee665303d7dea98f1977a72/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1041329362,
-      "title": "Jenny Was A Friend Of Mine",
-      "duration": 244,
-      "rank": 368664,
+      "id": 1149023292,
+      "title": "Don't Shoot Me Santa",
+      "duration": 243,
+      "rank": 439927,
       "artist": {
         "name": "The Killers"
       },
       "album": {
-        "title": "Hot Fuss"
-      }
-    },
-    {
-      "id": 1217629782,
-      "title": "Caution",
-      "duration": 269,
-      "rank": 450232,
-      "artist": {
-        "name": "The Killers"
-      },
-      "album": {
-        "title": "Imploding The Mirage (Deluxe)"
-      }
-    },
-    {
-      "id": 71955255,
-      "title": "Spaceman",
-      "duration": 284,
-      "rank": 522076,
-      "artist": {
-        "name": "The Killers"
-      },
-      "album": {
-        "title": "Direct Hits"
-      }
-    },
-    {
-      "id": 1041329422,
-      "title": "On Top",
-      "duration": 259,
-      "rank": 294759,
-      "artist": {
-        "name": "The Killers"
-      },
-      "album": {
-        "title": "Hot Fuss"
+        "title": "Don't Waste Your Wishes",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b66f126732994dd6f2e814e6d688b6e1/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 1041329432,
       "title": "Change Your Mind",
       "duration": 191,
-      "rank": 364881,
+      "rank": 356389,
       "artist": {
         "name": "The Killers"
       },
       "album": {
-        "title": "Hot Fuss"
+        "title": "Hot Fuss",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8d9fdd5ce1f7e5a4a3774697df0347f3/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1041329412,
-      "title": "Andy, You're A Star",
-      "duration": 194,
-      "rank": 291424,
+      "id": 60741573,
+      "title": "Battle Born",
+      "duration": 313,
+      "rank": 326426,
       "artist": {
         "name": "The Killers"
       },
       "album": {
-        "title": "Hot Fuss"
+        "title": "Battle Born",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/30777e3d096f15fac51251b78d7a6dc5/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1103274,
-      "title": "Shadowplay",
-      "duration": 249,
-      "rank": 446042,
+      "id": 1052617632,
+      "title": "Fire In Bone",
+      "duration": 233,
+      "rank": 337620,
       "artist": {
         "name": "The Killers"
       },
       "album": {
-        "title": "Sawdust"
-      }
-    },
-    {
-      "id": 1109955,
-      "title": "For Reasons Unknown",
-      "duration": 212,
-      "rank": 494378,
-      "artist": {
-        "name": "The Killers"
-      },
-      "album": {
-        "title": "Sam's Town"
-      }
-    },
-    {
-      "id": 60741563,
-      "title": "Runaways (Album Version)",
-      "duration": 244,
-      "rank": 534335,
-      "artist": {
-        "name": "The Killers"
-      },
-      "album": {
-        "title": "Battle Born"
-      }
-    },
-    {
-      "id": 71955257,
-      "title": "A Dustland Fairytale",
-      "duration": 225,
-      "rank": 395366,
-      "artist": {
-        "name": "The Killers"
-      },
-      "album": {
-        "title": "Direct Hits"
-      }
-    },
-    {
-      "id": 1109951,
-      "title": "Sam's Town",
-      "duration": 245,
-      "rank": 400502,
-      "artist": {
-        "name": "The Killers"
-      },
-      "album": {
-        "title": "Sam's Town"
-      }
-    },
-    {
-      "id": 1456996542,
-      "title": "Quiet Town",
-      "duration": 285,
-      "rank": 472398,
-      "artist": {
-        "name": "The Killers"
-      },
-      "album": {
-        "title": "Pressure Machine"
-      }
-    },
-    {
-      "id": 521607322,
-      "title": "This Is Your Life",
-      "duration": 221,
-      "rank": 353095,
-      "artist": {
-        "name": "The Killers"
-      },
-      "album": {
-        "title": "Day \u0026 Age (Bonus Tracks)"
-      }
-    },
-    {
-      "id": 1109959,
-      "title": "Bones",
-      "duration": 226,
-      "rank": 434275,
-      "artist": {
-        "name": "The Killers"
-      },
-      "album": {
-        "title": "Sam's Town"
-      }
-    },
-    {
-      "id": 1041329442,
-      "title": "Believe Me Natalie",
-      "duration": 307,
-      "rank": 236199,
-      "artist": {
-        "name": "The Killers"
-      },
-      "album": {
-        "title": "Hot Fuss"
+        "title": "Imploding The Mirage",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/50fa8e87b33cd6ce45d092c3b388d21b/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 1052617442,
       "title": "Blowback",
       "duration": 239,
-      "rank": 381695,
+      "rank": 354951,
       "artist": {
         "name": "The Killers"
       },
       "album": {
-        "title": "Imploding The Mirage"
+        "title": "Imploding The Mirage",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/50fa8e87b33cd6ce45d092c3b388d21b/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1103281,
-      "title": "Move Away",
-      "duration": 229,
-      "rank": 408584,
+      "id": 1109951,
+      "title": "Sam's Town",
+      "duration": 245,
+      "rank": 391076,
       "artist": {
         "name": "The Killers"
       },
       "album": {
-        "title": "Sawdust"
+        "title": "Sam's Town",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/daaf443d20af3ec952c2504a02032e49/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1103275,
-      "title": "All The Pretty Faces",
-      "duration": 286,
-      "rank": 317768,
+      "id": 1052617592,
+      "title": "Lightning Fields",
+      "duration": 258,
+      "rank": 286037,
       "artist": {
         "name": "The Killers"
       },
       "album": {
-        "title": "Sawdust"
+        "title": "Imploding The Mirage",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/50fa8e87b33cd6ce45d092c3b388d21b/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1103273,
-      "title": "Tranquilize",
-      "duration": 225,
-      "rank": 386531,
+      "id": 1041329412,
+      "title": "Andy, You're A Star",
+      "duration": 194,
+      "rank": 263167,
       "artist": {
         "name": "The Killers"
       },
       "album": {
-        "title": "Sawdust"
+        "title": "Hot Fuss",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8d9fdd5ce1f7e5a4a3774697df0347f3/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1109955,
+      "title": "For Reasons Unknown",
+      "duration": 212,
+      "rank": 489591,
+      "artist": {
+        "name": "The Killers"
+      },
+      "album": {
+        "title": "Sam's Town",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/daaf443d20af3ec952c2504a02032e49/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 60741568,
       "title": "Miss Atomic Bomb",
       "duration": 293,
-      "rank": 458361,
+      "rank": 492365,
       "artist": {
         "name": "The Killers"
       },
       "album": {
-        "title": "Battle Born"
+        "title": "Battle Born",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/30777e3d096f15fac51251b78d7a6dc5/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 407173362,
-      "title": "Run For Cover",
-      "duration": 222,
-      "rank": 409595,
+      "id": 521607292,
+      "title": "Spaceman",
+      "duration": 284,
+      "rank": 358841,
       "artist": {
         "name": "The Killers"
       },
       "album": {
-        "title": "Wonderful Wonderful (Deluxe)"
+        "title": "Day \u0026 Age (Bonus Tracks)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/db61446d39e954a94fb3f39ffcee54fb/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 60741565,
-      "title": "Here With Me",
-      "duration": 292,
-      "rank": 472396,
+      "id": 71955259,
+      "title": "Runaways",
+      "duration": 244,
+      "rank": 262181,
       "artist": {
         "name": "The Killers"
       },
       "album": {
-        "title": "Battle Born"
-      }
-    },
-    {
-      "id": 1052617432,
-      "title": "My Own Soul’s Warning",
-      "duration": 274,
-      "rank": 393194,
-      "artist": {
-        "name": "The Killers"
-      },
-      "album": {
-        "title": "Imploding The Mirage"
-      }
-    },
-    {
-      "id": 71955267,
-      "title": "Shot At The Night",
-      "duration": 241,
-      "rank": 530867,
-      "artist": {
-        "name": "The Killers"
-      },
-      "album": {
-        "title": "Direct Hits"
-      }
-    },
-    {
-      "id": 1109964,
-      "title": "This River Is Wild",
-      "duration": 278,
-      "rank": 343302,
-      "artist": {
-        "name": "The Killers"
-      },
-      "album": {
-        "title": "Sam's Town"
-      }
-    },
-    {
-      "id": 1041329472,
-      "title": "Glamorous Indie Rock \u0026 Roll",
-      "duration": 255,
-      "rank": 237726,
-      "artist": {
-        "name": "The Killers"
-      },
-      "album": {
-        "title": "Hot Fuss"
-      }
-    },
-    {
-      "id": 1103276,
-      "title": "Leave The Bourbon On The Shelf",
-      "duration": 218,
-      "rank": 234063,
-      "artist": {
-        "name": "The Killers"
-      },
-      "album": {
-        "title": "Sawdust"
-      }
-    },
-    {
-      "id": 1052617642,
-      "title": "Running Towards A Place",
-      "duration": 253,
-      "rank": 328158,
-      "artist": {
-        "name": "The Killers"
-      },
-      "album": {
-        "title": "Imploding The Mirage"
-      }
-    },
-    {
-      "id": 1041329462,
-      "title": "Everything Will Be Alright",
-      "duration": 345,
-      "rank": 231723,
-      "artist": {
-        "name": "The Killers"
-      },
-      "album": {
-        "title": "Hot Fuss"
-      }
-    },
-    {
-      "id": 1109958,
-      "title": "Uncle Jonny",
-      "duration": 265,
-      "rank": 327823,
-      "artist": {
-        "name": "The Killers"
-      },
-      "album": {
-        "title": "Sam's Town"
-      }
-    },
-    {
-      "id": 2416726705,
-      "title": "Your Side of Town",
-      "duration": 188,
-      "rank": 365262,
-      "artist": {
-        "name": "The Killers"
-      },
-      "album": {
-        "title": "Your Side of Town"
-      }
-    },
-    {
-      "id": 1103277,
-      "title": "Sweet Talk",
-      "duration": 258,
-      "rank": 249042,
-      "artist": {
-        "name": "The Killers"
-      },
-      "album": {
-        "title": "Sawdust"
+        "title": "Direct Hits",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/727528cdf2e2a99d397e872fe2bd856e/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -489,55 +282,112 @@
         "name": "The Killers"
       },
       "album": {
-        "title": "Imploding The Mirage"
+        "title": "Imploding The Mirage",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/50fa8e87b33cd6ce45d092c3b388d21b/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1103288,
-      "title": "Romeo And Juliet",
-      "duration": 326,
-      "rank": 506791,
+      "id": 1149023322,
+      "title": "Boots",
+      "duration": 327,
+      "rank": 308556,
       "artist": {
         "name": "The Killers"
       },
       "album": {
-        "title": "Sawdust"
+        "title": "Don't Waste Your Wishes",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b66f126732994dd6f2e814e6d688b6e1/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1109954,
-      "title": "Bling (Confession Of A King)",
-      "duration": 248,
-      "rank": 379274,
+      "id": 1041329462,
+      "title": "Everything Will Be Alright",
+      "duration": 345,
+      "rank": 215675,
       "artist": {
         "name": "The Killers"
       },
       "album": {
-        "title": "Sam's Town"
+        "title": "Hot Fuss",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8d9fdd5ce1f7e5a4a3774697df0347f3/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1041329452,
-      "title": "Midnight Show",
-      "duration": 243,
-      "rank": 227503,
+      "id": 1052617432,
+      "title": "My Own Soul’s Warning",
+      "duration": 274,
+      "rank": 396108,
       "artist": {
         "name": "The Killers"
       },
       "album": {
-        "title": "Hot Fuss"
+        "title": "Imploding The Mirage",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/50fa8e87b33cd6ce45d092c3b388d21b/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1052617592,
-      "title": "Lightning Fields",
-      "duration": 258,
-      "rank": 316098,
+      "id": 1052617642,
+      "title": "Running Towards A Place",
+      "duration": 253,
+      "rank": 308333,
       "artist": {
         "name": "The Killers"
       },
       "album": {
-        "title": "Imploding The Mirage"
+        "title": "Imploding The Mirage",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/50fa8e87b33cd6ce45d092c3b388d21b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1109959,
+      "title": "Bones",
+      "duration": 226,
+      "rank": 434275,
+      "artist": {
+        "name": "The Killers"
+      },
+      "album": {
+        "title": "Sam's Town",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/daaf443d20af3ec952c2504a02032e49/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1109964,
+      "title": "This River Is Wild",
+      "duration": 278,
+      "rank": 316544,
+      "artist": {
+        "name": "The Killers"
+      },
+      "album": {
+        "title": "Sam's Town",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/daaf443d20af3ec952c2504a02032e49/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1149023282,
+      "title": "A Great Big Sled",
+      "duration": 259,
+      "rank": 365217,
+      "artist": {
+        "name": "The Killers"
+      },
+      "album": {
+        "title": "Don't Waste Your Wishes",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b66f126732994dd6f2e814e6d688b6e1/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 407173362,
+      "title": "Run For Cover",
+      "duration": 222,
+      "rank": 409595,
+      "artist": {
+        "name": "The Killers"
+      },
+      "album": {
+        "title": "Wonderful Wonderful (Deluxe)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/cacad2c74302eb9a6efa85a052abf1c0/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -549,55 +399,255 @@
         "name": "The Killers"
       },
       "album": {
-        "title": "Caution (Radio Edit)"
+        "title": "Caution (Radio Edit)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ca91eb27771d286d57a06eda563a166e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1457026462,
+      "title": "Pressure Machine (Abridged)",
+      "duration": 284,
+      "rank": 290464,
+      "artist": {
+        "name": "The Killers"
+      },
+      "album": {
+        "title": "Pressure Machine (Abridged)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/244debd9e3ee42a11d32d491232f5837/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1052617662,
+      "title": "When The Dreams Run Dry",
+      "duration": 282,
+      "rank": 269125,
+      "artist": {
+        "name": "The Killers"
+      },
+      "album": {
+        "title": "Imploding The Mirage",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/50fa8e87b33cd6ce45d092c3b388d21b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 71937639,
+      "title": "Shot At The Night",
+      "duration": 241,
+      "rank": 314399,
+      "artist": {
+        "name": "The Killers"
+      },
+      "album": {
+        "title": "Direct Hits",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d913f22c6778aab9ce1739e4ac05d3ce/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1041329422,
+      "title": "On Top",
+      "duration": 259,
+      "rank": 251839,
+      "artist": {
+        "name": "The Killers"
+      },
+      "album": {
+        "title": "Hot Fuss",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8d9fdd5ce1f7e5a4a3774697df0347f3/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 71955257,
+      "title": "A Dustland Fairytale",
+      "duration": 225,
+      "rank": 394127,
+      "artist": {
+        "name": "The Killers"
+      },
+      "album": {
+        "title": "Direct Hits",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/727528cdf2e2a99d397e872fe2bd856e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1052617542,
+      "title": "Caution",
+      "duration": 269,
+      "rank": 317015,
+      "artist": {
+        "name": "The Killers"
+      },
+      "album": {
+        "title": "Imploding The Mirage",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/50fa8e87b33cd6ce45d092c3b388d21b/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 71955268,
       "title": "Just Another Girl",
       "duration": 260,
-      "rank": 476939,
+      "rank": 468728,
       "artist": {
         "name": "The Killers"
       },
       "album": {
-        "title": "Direct Hits"
+        "title": "Direct Hits",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/727528cdf2e2a99d397e872fe2bd856e/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1109965,
-      "title": "Why Do I Keep Counting?",
-      "duration": 263,
-      "rank": 289407,
+      "id": 1052617672,
+      "title": "Imploding The Mirage",
+      "duration": 248,
+      "rank": 278304,
       "artist": {
         "name": "The Killers"
       },
       "album": {
-        "title": "Sam's Town"
+        "title": "Imploding The Mirage",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/50fa8e87b33cd6ce45d092c3b388d21b/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 407173122,
-      "title": "Wonderful Wonderful",
-      "duration": 309,
-      "rank": 249304,
+      "id": 1041329442,
+      "title": "Believe Me Natalie",
+      "duration": 307,
+      "rank": 204535,
       "artist": {
         "name": "The Killers"
       },
       "album": {
-        "title": "Wonderful Wonderful"
+        "title": "Hot Fuss",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8d9fdd5ce1f7e5a4a3774697df0347f3/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1052617632,
-      "title": "Fire In Bone",
-      "duration": 233,
-      "rank": 357683,
+      "id": 1052617652,
+      "title": "My God",
+      "duration": 219,
+      "rank": 268743,
       "artist": {
         "name": "The Killers"
       },
       "album": {
-        "title": "Imploding The Mirage"
+        "title": "Imploding The Mirage",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/50fa8e87b33cd6ce45d092c3b388d21b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 71955264,
+      "title": "The Way It Was",
+      "duration": 231,
+      "rank": 460449,
+      "artist": {
+        "name": "The Killers"
+      },
+      "album": {
+        "title": "Direct Hits",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/727528cdf2e2a99d397e872fe2bd856e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 407173142,
+      "title": "Rut",
+      "duration": 264,
+      "rank": 284308,
+      "artist": {
+        "name": "The Killers"
+      },
+      "album": {
+        "title": "Wonderful Wonderful",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9011a35cfee665303d7dea98f1977a72/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1041329472,
+      "title": "Glamorous Indie Rock \u0026 Roll",
+      "duration": 255,
+      "rank": 246687,
+      "artist": {
+        "name": "The Killers"
+      },
+      "album": {
+        "title": "Hot Fuss",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8d9fdd5ce1f7e5a4a3774697df0347f3/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1041329452,
+      "title": "Midnight Show",
+      "duration": 243,
+      "rank": 183037,
+      "artist": {
+        "name": "The Killers"
+      },
+      "album": {
+        "title": "Hot Fuss",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8d9fdd5ce1f7e5a4a3774697df0347f3/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1109954,
+      "title": "Bling (Confession Of A King)",
+      "duration": 248,
+      "rank": 346260,
+      "artist": {
+        "name": "The Killers"
+      },
+      "album": {
+        "title": "Sam's Town",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/daaf443d20af3ec952c2504a02032e49/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1149023342,
+      "title": "The Cowboys' Christmas Ball",
+      "duration": 210,
+      "rank": 429143,
+      "artist": {
+        "name": "The Killers"
+      },
+      "album": {
+        "title": "Don't Waste Your Wishes",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b66f126732994dd6f2e814e6d688b6e1/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1109961,
+      "title": "My List",
+      "duration": 248,
+      "rank": 281129,
+      "artist": {
+        "name": "The Killers"
+      },
+      "album": {
+        "title": "Sam's Town",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/daaf443d20af3ec952c2504a02032e49/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1103288,
+      "title": "Romeo And Juliet",
+      "duration": 326,
+      "rank": 506791,
+      "artist": {
+        "name": "The Killers"
+      },
+      "album": {
+        "title": "Sawdust",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d9ec166db3cb79f59bdab2daea889044/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1149023302,
+      "title": "Joseph, Better You Than Me",
+      "duration": 290,
+      "rank": 439608,
+      "artist": {
+        "name": "The Killers"
+      },
+      "album": {
+        "title": "Don't Waste Your Wishes",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b66f126732994dd6f2e814e6d688b6e1/250x250-000000-80-0-0.jpg"
       }
     }
   ]

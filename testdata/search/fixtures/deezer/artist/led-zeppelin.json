@@ -9,7 +9,8 @@
         "name": "Led Zeppelin"
       },
       "album": {
-        "title": "Led Zeppelin IV (Deluxe Edition)"
+        "title": "Led Zeppelin IV (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/460a0edd96f743be03b7405eac38c633/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -21,7 +22,8 @@
         "name": "Led Zeppelin"
       },
       "album": {
-        "title": "Led Zeppelin III (Deluxe Edition)"
+        "title": "Led Zeppelin III (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/37788af586af4ab83c7cfdc6fe4ad3bc/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -33,19 +35,8 @@
         "name": "Led Zeppelin"
       },
       "album": {
-        "title": "Led Zeppelin II (Deluxe Edition)"
-      }
-    },
-    {
-      "id": 88003853,
-      "title": "Black Dog (Remaster)",
-      "duration": 295,
-      "rank": 725966,
-      "artist": {
-        "name": "Led Zeppelin"
-      },
-      "album": {
-        "title": "Led Zeppelin IV (Deluxe Edition)"
+        "title": "Led Zeppelin II (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a5fdd04471cb7d6ec8a663621bdd9bee/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -57,31 +48,21 @@
         "name": "Led Zeppelin"
       },
       "album": {
-        "title": "Physical Graffiti (Deluxe Edition)"
+        "title": "Physical Graffiti (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b856ee1b505a82b9c8a762eaa2f8f064/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 78671033,
-      "title": "Ramble On (Remaster)",
-      "duration": 274,
-      "rank": 627445,
+      "id": 88003853,
+      "title": "Black Dog (Remaster)",
+      "duration": 295,
+      "rank": 740771,
       "artist": {
         "name": "Led Zeppelin"
       },
       "album": {
-        "title": "Led Zeppelin II (Deluxe Edition)"
-      }
-    },
-    {
-      "id": 88003855,
-      "title": "Rock and Roll (Remaster)",
-      "duration": 220,
-      "rank": 651651,
-      "artist": {
-        "name": "Led Zeppelin"
-      },
-      "album": {
-        "title": "Led Zeppelin IV (Deluxe Edition)"
+        "title": "Led Zeppelin IV (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/460a0edd96f743be03b7405eac38c633/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -93,7 +74,21 @@
         "name": "Led Zeppelin"
       },
       "album": {
-        "title": "Led Zeppelin IV (Remaster)"
+        "title": "Led Zeppelin IV (Remaster)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2047754dc07232def42ec26a9a854544/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 78671033,
+      "title": "Ramble On (Remaster)",
+      "duration": 274,
+      "rank": 627445,
+      "artist": {
+        "name": "Led Zeppelin"
+      },
+      "album": {
+        "title": "Led Zeppelin II (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a5fdd04471cb7d6ec8a663621bdd9bee/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -105,7 +100,8 @@
         "name": "Led Zeppelin"
       },
       "album": {
-        "title": "Led Zeppelin (Remaster)"
+        "title": "Led Zeppelin (Remaster)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e7e504911214f3ce512fecf78f42fbed/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -117,43 +113,21 @@
         "name": "Led Zeppelin"
       },
       "album": {
-        "title": "Led Zeppelin II (Deluxe Edition)"
+        "title": "Led Zeppelin II (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a5fdd04471cb7d6ec8a663621bdd9bee/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 78670918,
-      "title": "Babe I'm Gonna Leave You (Remaster)",
-      "duration": 402,
-      "rank": 684188,
+      "id": 88003855,
+      "title": "Rock and Roll (Remaster)",
+      "duration": 220,
+      "rank": 651651,
       "artist": {
         "name": "Led Zeppelin"
       },
       "album": {
-        "title": "Led Zeppelin (Deluxe Edition)"
-      }
-    },
-    {
-      "id": 111628800,
-      "title": "Over the Hills and Far Away (Remaster)",
-      "duration": 290,
-      "rank": 518458,
-      "artist": {
-        "name": "Led Zeppelin"
-      },
-      "album": {
-        "title": "Houses of the Holy (Remaster)"
-      }
-    },
-    {
-      "id": 111628806,
-      "title": "D'yer Mak'er (Remaster)",
-      "duration": 262,
-      "rank": 598104,
-      "artist": {
-        "name": "Led Zeppelin"
-      },
-      "album": {
-        "title": "Houses of the Holy (Remaster)"
+        "title": "Led Zeppelin IV (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/460a0edd96f743be03b7405eac38c633/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -165,31 +139,73 @@
         "name": "Led Zeppelin"
       },
       "album": {
-        "title": "Led Zeppelin (Deluxe Edition)"
+        "title": "Led Zeppelin (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/094600a763a5abfefb97157a031f578d/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 104348252,
-      "title": "All My Love (Remaster)",
-      "duration": 353,
-      "rank": 577832,
+      "id": 78670918,
+      "title": "Babe I'm Gonna Leave You (Remaster)",
+      "duration": 402,
+      "rank": 716458,
       "artist": {
         "name": "Led Zeppelin"
       },
       "album": {
-        "title": "In Through the out Door (Deluxe Edition)"
+        "title": "Led Zeppelin (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/094600a763a5abfefb97157a031f578d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 111628798,
+      "title": "The Rain Song (Remaster)",
+      "duration": 459,
+      "rank": 572720,
+      "artist": {
+        "name": "Led Zeppelin"
+      },
+      "album": {
+        "title": "Houses of the Holy (Remaster)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/87df66f7805c5bd5fdf353def5c3425f/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 111628810,
       "title": "The Ocean (Remaster)",
       "duration": 271,
-      "rank": 560580,
+      "rank": 637538,
       "artist": {
         "name": "Led Zeppelin"
       },
       "album": {
-        "title": "Houses of the Holy (Remaster)"
+        "title": "Houses of the Holy (Remaster)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/87df66f7805c5bd5fdf353def5c3425f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 111628806,
+      "title": "D'yer Mak'er (Remaster)",
+      "duration": 262,
+      "rank": 591557,
+      "artist": {
+        "name": "Led Zeppelin"
+      },
+      "album": {
+        "title": "Houses of the Holy (Remaster)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/87df66f7805c5bd5fdf353def5c3425f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 104324942,
+      "title": "Hey, Hey, What Can I Do (Remaster)",
+      "duration": 236,
+      "rank": 360701,
+      "artist": {
+        "name": "Led Zeppelin"
+      },
+      "album": {
+        "title": "Coda (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b609d669a09fb4a419a5622f62e317a3/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -201,127 +217,151 @@
         "name": "Led Zeppelin"
       },
       "album": {
-        "title": "Led Zeppelin II (Deluxe Edition)"
+        "title": "Led Zeppelin II (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a5fdd04471cb7d6ec8a663621bdd9bee/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 111628798,
-      "title": "The Rain Song (Remaster)",
-      "duration": 459,
-      "rank": 538366,
+      "id": 78652588,
+      "title": "Tangerine (Remaster)",
+      "duration": 191,
+      "rank": 476674,
       "artist": {
         "name": "Led Zeppelin"
       },
       "album": {
-        "title": "Houses of the Holy (Remaster)"
+        "title": "Led Zeppelin III (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/37788af586af4ab83c7cfdc6fe4ad3bc/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 104348246,
-      "title": "Fool in the Rain (Remaster)",
-      "duration": 370,
-      "rank": 409665,
+      "id": 104348252,
+      "title": "All My Love (Remaster)",
+      "duration": 353,
+      "rank": 577832,
       "artist": {
         "name": "Led Zeppelin"
       },
       "album": {
-        "title": "In Through the out Door (Deluxe Edition)"
+        "title": "In Through the out Door (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6b8a443b8586caa3795c0bbe97774eb0/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 104324942,
-      "title": "Hey, Hey, What Can I Do (Remaster)",
-      "duration": 236,
-      "rank": 365324,
+      "id": 111628800,
+      "title": "Over the Hills and Far Away (Remaster)",
+      "duration": 290,
+      "rank": 518458,
       "artist": {
         "name": "Led Zeppelin"
       },
       "album": {
-        "title": "Coda (Deluxe Edition)"
+        "title": "Houses of the Holy (Remaster)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/87df66f7805c5bd5fdf353def5c3425f/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 111628784,
-      "title": "The Battle of Evermore (Remaster)",
-      "duration": 351,
-      "rank": 551744,
+      "id": 78671028,
+      "title": "The Lemon Song (Remaster)",
+      "duration": 379,
+      "rank": 404653,
       "artist": {
         "name": "Led Zeppelin"
       },
       "album": {
-        "title": "Led Zeppelin IV (Remaster)"
+        "title": "Led Zeppelin II (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a5fdd04471cb7d6ec8a663621bdd9bee/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 78652585,
       "title": "Since I've Been Loving You (Remaster)",
       "duration": 444,
-      "rank": 644917,
+      "rank": 683904,
       "artist": {
         "name": "Led Zeppelin"
       },
       "album": {
-        "title": "Led Zeppelin III (Deluxe Edition)"
+        "title": "Led Zeppelin III (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/37788af586af4ab83c7cfdc6fe4ad3bc/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 104348256,
-      "title": "I'm Gonna Crawl (Remaster)",
-      "duration": 331,
-      "rank": 447014,
+      "id": 78621546,
+      "title": "I Can't Quit You Baby (Remaster)",
+      "duration": 282,
+      "rank": 517677,
       "artist": {
         "name": "Led Zeppelin"
       },
       "album": {
-        "title": "In Through the out Door (Deluxe Edition)"
-      }
-    },
-    {
-      "id": 111628804,
-      "title": "Dancing Days (Remaster)",
-      "duration": 223,
-      "rank": 411096,
-      "artist": {
-        "name": "Led Zeppelin"
-      },
-      "album": {
-        "title": "Houses of the Holy (Remaster)"
-      }
-    },
-    {
-      "id": 111628788,
-      "title": "Misty Mountain Hop (Remaster)",
-      "duration": 278,
-      "rank": 492470,
-      "artist": {
-        "name": "Led Zeppelin"
-      },
-      "album": {
-        "title": "Led Zeppelin IV (Remaster)"
-      }
-    },
-    {
-      "id": 78652590,
-      "title": "Bron-Y-Aur Stomp (Remaster)",
-      "duration": 257,
-      "rank": 450548,
-      "artist": {
-        "name": "Led Zeppelin"
-      },
-      "album": {
-        "title": "Led Zeppelin III (Deluxe Edition)"
+        "title": "Led Zeppelin (Remaster)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e7e504911214f3ce512fecf78f42fbed/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 78621541,
       "title": "Your Time Is Gonna Come (Remaster)",
       "duration": 274,
-      "rank": 451134,
+      "rank": 486376,
       "artist": {
         "name": "Led Zeppelin"
       },
       "album": {
-        "title": "Led Zeppelin (Remaster)"
+        "title": "Led Zeppelin (Remaster)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e7e504911214f3ce512fecf78f42fbed/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 104348246,
+      "title": "Fool in the Rain (Remaster)",
+      "duration": 370,
+      "rank": 407668,
+      "artist": {
+        "name": "Led Zeppelin"
+      },
+      "album": {
+        "title": "In Through the out Door (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6b8a443b8586caa3795c0bbe97774eb0/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 111628784,
+      "title": "The Battle of Evermore (Remaster)",
+      "duration": 351,
+      "rank": 557229,
+      "artist": {
+        "name": "Led Zeppelin"
+      },
+      "album": {
+        "title": "Led Zeppelin IV (Remaster)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2047754dc07232def42ec26a9a854544/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 104348256,
+      "title": "I'm Gonna Crawl (Remaster)",
+      "duration": 331,
+      "rank": 448254,
+      "artist": {
+        "name": "Led Zeppelin"
+      },
+      "album": {
+        "title": "In Through the out Door (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6b8a443b8586caa3795c0bbe97774eb0/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 111628808,
+      "title": "No Quarter (Remaster)",
+      "duration": 422,
+      "rank": 485419,
+      "artist": {
+        "name": "Led Zeppelin"
+      },
+      "album": {
+        "title": "Houses of the Holy (Remaster)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/87df66f7805c5bd5fdf353def5c3425f/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -333,79 +373,47 @@
         "name": "Led Zeppelin"
       },
       "album": {
-        "title": "Physical Graffiti (Deluxe Edition)"
+        "title": "Physical Graffiti (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b856ee1b505a82b9c8a762eaa2f8f064/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 78670919,
-      "title": "You Shook Me (Remaster)",
-      "duration": 388,
-      "rank": 524993,
+      "id": 78631094,
+      "title": "That's the Way (Remaster)",
+      "duration": 337,
+      "rank": 423701,
       "artist": {
         "name": "Led Zeppelin"
       },
       "album": {
-        "title": "Led Zeppelin (Deluxe Edition)"
+        "title": "Led Zeppelin III (Remaster)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4b5aa3cfebd03138926557336e7891f9/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 78671032,
-      "title": "Living Loving Maid (She's Just a Woman) (Remaster)",
-      "duration": 159,
-      "rank": 416080,
+      "id": 111628788,
+      "title": "Misty Mountain Hop (Remaster)",
+      "duration": 278,
+      "rank": 506315,
       "artist": {
         "name": "Led Zeppelin"
       },
       "album": {
-        "title": "Led Zeppelin II (Deluxe Edition)"
+        "title": "Led Zeppelin IV (Remaster)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2047754dc07232def42ec26a9a854544/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 61929656,
-      "title": "Kashmir (Live: O2 Arena, London - December 10, 2007)",
-      "duration": 546,
-      "rank": 588415,
+      "id": 78621544,
+      "title": "Communication Breakdown (Remaster)",
+      "duration": 150,
+      "rank": 446008,
       "artist": {
         "name": "Led Zeppelin"
       },
       "album": {
-        "title": "Celebration Day"
-      }
-    },
-    {
-      "id": 768668,
-      "title": "Ten Years Gone (1990 Remaster)",
-      "duration": 391,
-      "rank": 288191,
-      "artist": {
-        "name": "Led Zeppelin"
-      },
-      "album": {
-        "title": "Physical Graffiti (1994 Remaster)"
-      }
-    },
-    {
-      "id": 78621548,
-      "title": "How Many More Times (Remaster)",
-      "duration": 507,
-      "rank": 450297,
-      "artist": {
-        "name": "Led Zeppelin"
-      },
-      "album": {
-        "title": "Led Zeppelin (Remaster)"
-      }
-    },
-    {
-      "id": 104342684,
-      "title": "Tea for One (Remaster)",
-      "duration": 568,
-      "rank": 357735,
-      "artist": {
-        "name": "Led Zeppelin"
-      },
-      "album": {
-        "title": "Presence (Remaster)"
+        "title": "Led Zeppelin (Remaster)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e7e504911214f3ce512fecf78f42fbed/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -417,139 +425,60 @@
         "name": "Led Zeppelin"
       },
       "album": {
-        "title": "Houses of the Holy (Remaster)"
+        "title": "Houses of the Holy (Remaster)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/87df66f7805c5bd5fdf353def5c3425f/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 78671028,
-      "title": "The Lemon Song (Remaster)",
-      "duration": 379,
-      "rank": 417089,
+      "id": 111628790,
+      "title": "Four Sticks (Remaster)",
+      "duration": 285,
+      "rank": 448675,
       "artist": {
         "name": "Led Zeppelin"
       },
       "album": {
-        "title": "Led Zeppelin II (Deluxe Edition)"
+        "title": "Led Zeppelin IV (Remaster)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2047754dc07232def42ec26a9a854544/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 78621546,
-      "title": "I Can't Quit You Baby (Remaster)",
-      "duration": 282,
-      "rank": 484196,
+      "id": 78671027,
+      "title": "What Is and What Should Never Be (Remaster)",
+      "duration": 286,
+      "rank": 436304,
       "artist": {
         "name": "Led Zeppelin"
       },
       "album": {
-        "title": "Led Zeppelin (Remaster)"
+        "title": "Led Zeppelin II (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a5fdd04471cb7d6ec8a663621bdd9bee/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 78631094,
-      "title": "That's the Way (Remaster)",
-      "duration": 337,
-      "rank": 460103,
+      "id": 78631085,
+      "title": "Celebration Day (Remaster)",
+      "duration": 210,
+      "rank": 406195,
       "artist": {
         "name": "Led Zeppelin"
       },
       "album": {
-        "title": "Led Zeppelin III (Remaster)"
+        "title": "Led Zeppelin III (Remaster)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4b5aa3cfebd03138926557336e7891f9/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 95319210,
-      "title": "Houses of the Holy (Remaster)",
-      "duration": 244,
-      "rank": 377729,
+      "id": 95085788,
+      "title": "Ten Years Gone (Remaster)",
+      "duration": 394,
+      "rank": 451529,
       "artist": {
         "name": "Led Zeppelin"
       },
       "album": {
-        "title": "Physical Graffiti (Remaster)"
-      }
-    },
-    {
-      "id": 95319208,
-      "title": "In My Time of Dying (Remaster)",
-      "duration": 668,
-      "rank": 415697,
-      "artist": {
-        "name": "Led Zeppelin"
-      },
-      "album": {
-        "title": "Physical Graffiti (Remaster)"
-      }
-    },
-    {
-      "id": 78631090,
-      "title": "Gallows Pole (Remaster)",
-      "duration": 297,
-      "rank": 421892,
-      "artist": {
-        "name": "Led Zeppelin"
-      },
-      "album": {
-        "title": "Led Zeppelin III (Remaster)"
-      }
-    },
-    {
-      "id": 78671036,
-      "title": "Bring It on Home (Remaster)",
-      "duration": 259,
-      "rank": 422977,
-      "artist": {
-        "name": "Led Zeppelin"
-      },
-      "album": {
-        "title": "Led Zeppelin II (Deluxe Edition)"
-      }
-    },
-    {
-      "id": 78671039,
-      "title": "What Is and What Should Never Be (Rough Mix with Vocal)",
-      "duration": 273,
-      "rank": 269826,
-      "artist": {
-        "name": "Led Zeppelin"
-      },
-      "album": {
-        "title": "Led Zeppelin II (Deluxe Edition)"
-      }
-    },
-    {
-      "id": 78621544,
-      "title": "Communication Breakdown (Remaster)",
-      "duration": 150,
-      "rank": 400333,
-      "artist": {
-        "name": "Led Zeppelin"
-      },
-      "album": {
-        "title": "Led Zeppelin (Remaster)"
-      }
-    },
-    {
-      "id": 95319220,
-      "title": "Down by the Seaside (Remaster)",
-      "duration": 315,
-      "rank": 396068,
-      "artist": {
-        "name": "Led Zeppelin"
-      },
-      "album": {
-        "title": "Physical Graffiti (Remaster)"
-      }
-    },
-    {
-      "id": 78631083,
-      "title": "Friends (Remaster)",
-      "duration": 233,
-      "rank": 404388,
-      "artist": {
-        "name": "Led Zeppelin"
-      },
-      "album": {
-        "title": "Led Zeppelin III (Remaster)"
+        "title": "Physical Graffiti (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b856ee1b505a82b9c8a762eaa2f8f064/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -561,43 +490,164 @@
         "name": "Led Zeppelin"
       },
       "album": {
-        "title": "Presence (Deluxe Edition)"
+        "title": "Presence (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/023fe81d8e931ce3e83ce7485cd3bb94/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 95319204,
-      "title": "Custard Pie (Remaster)",
-      "duration": 255,
-      "rank": 410380,
+      "id": 61929656,
+      "title": "Kashmir (Live: O2 Arena, London - December 10, 2007)",
+      "duration": 546,
+      "rank": 597159,
       "artist": {
         "name": "Led Zeppelin"
       },
       "album": {
-        "title": "Physical Graffiti (Remaster)"
+        "title": "Celebration Day",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/cbd6548619cb05dcffe949f237cc47d7/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 104324940,
-      "title": "Travelling Riverside Blues (BBC Session) (Remastered)",
-      "duration": 311,
-      "rank": 298140,
+      "id": 78671036,
+      "title": "Bring It on Home (Remaster)",
+      "duration": 259,
+      "rank": 422977,
       "artist": {
         "name": "Led Zeppelin"
       },
       "album": {
-        "title": "Coda (Deluxe Edition)"
+        "title": "Led Zeppelin II (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a5fdd04471cb7d6ec8a663621bdd9bee/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 95085782,
+      "title": "In the Light (Remaster)",
+      "duration": 527,
+      "rank": 408036,
+      "artist": {
+        "name": "Led Zeppelin"
+      },
+      "album": {
+        "title": "Physical Graffiti (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b856ee1b505a82b9c8a762eaa2f8f064/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 78631090,
+      "title": "Gallows Pole (Remaster)",
+      "duration": 297,
+      "rank": 426000,
+      "artist": {
+        "name": "Led Zeppelin"
+      },
+      "album": {
+        "title": "Led Zeppelin III (Remaster)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4b5aa3cfebd03138926557336e7891f9/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 78621548,
+      "title": "How Many More Times (Remaster)",
+      "duration": 507,
+      "rank": 481545,
+      "artist": {
+        "name": "Led Zeppelin"
+      },
+      "album": {
+        "title": "Led Zeppelin (Remaster)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e7e504911214f3ce512fecf78f42fbed/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 78671039,
+      "title": "What Is and What Should Never Be (Rough Mix with Vocal)",
+      "duration": 273,
+      "rank": 260420,
+      "artist": {
+        "name": "Led Zeppelin"
+      },
+      "album": {
+        "title": "Led Zeppelin II (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a5fdd04471cb7d6ec8a663621bdd9bee/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 78671032,
+      "title": "Living Loving Maid (She's Just a Woman) (Remaster)",
+      "duration": 159,
+      "rank": 428441,
+      "artist": {
+        "name": "Led Zeppelin"
+      },
+      "album": {
+        "title": "Led Zeppelin II (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a5fdd04471cb7d6ec8a663621bdd9bee/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 78621543,
+      "title": "Black Mountain Side (Remaster)",
+      "duration": 132,
+      "rank": 399064,
+      "artist": {
+        "name": "Led Zeppelin"
+      },
+      "album": {
+        "title": "Led Zeppelin (Remaster)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e7e504911214f3ce512fecf78f42fbed/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 104342654,
       "title": "Achilles Last Stand (Remaster)",
       "duration": 631,
-      "rank": 366121,
+      "rank": 344984,
       "artist": {
         "name": "Led Zeppelin"
       },
       "album": {
-        "title": "Presence (Remaster)"
+        "title": "Presence (Remaster)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a5f42fd007d375c31a4c0edd079ff0b5/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 95085778,
+      "title": "Trampled Under Foot (Remaster)",
+      "duration": 336,
+      "rank": 403088,
+      "artist": {
+        "name": "Led Zeppelin"
+      },
+      "album": {
+        "title": "Physical Graffiti (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b856ee1b505a82b9c8a762eaa2f8f064/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 78670919,
+      "title": "You Shook Me (Remaster)",
+      "duration": 388,
+      "rank": 531587,
+      "artist": {
+        "name": "Led Zeppelin"
+      },
+      "album": {
+        "title": "Led Zeppelin (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/094600a763a5abfefb97157a031f578d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 111628804,
+      "title": "Dancing Days (Remaster)",
+      "duration": 223,
+      "rank": 418149,
+      "artist": {
+        "name": "Led Zeppelin"
+      },
+      "album": {
+        "title": "Houses of the Holy (Remaster)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/87df66f7805c5bd5fdf353def5c3425f/250x250-000000-80-0-0.jpg"
       }
     }
   ]

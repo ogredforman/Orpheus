@@ -10,59 +10,120 @@
         "name": "Gym Class Heroes"
       },
       "album": {
-        "title": "The Papercut Chronicles"
-      }
-    },
-    {
-      "id": 2223942467,
-      "title": "Cupid's Chokehold (Club Mix)",
-      "duration": 130,
-      "rank": 164109,
-      "isrc": "USRH12301352",
-      "artist": {
-        "name": "Gym Class Heroes"
-      },
-      "album": {
-        "title": "Cupid's Chokehold (Club Mix)"
-      }
-    },
-    {
-      "id": 1575161832,
-      "title": "Cupid's Chokehold",
-      "duration": 251,
-      "rank": 157009,
-      "isrc": "FR26V1548717",
-      "artist": {
-        "name": "Aslove"
-      },
-      "album": {
-        "title": "Covers"
+        "title": "The Papercut Chronicles",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d75be311f5aba14b534eef0a22b801e4/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 708037,
       "title": "Cupid's Chokehold / Breakfast in America (Radio Mix)",
       "duration": 237,
-      "rank": 613881,
+      "rank": 663066,
       "isrc": "USAT20621892",
       "artist": {
         "name": "Gym Class Heroes"
       },
       "album": {
-        "title": "As Cruel as School Children"
+        "title": "As Cruel as School Children",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3c1336089785f66ce4a98ae1e7a67173/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2223942467,
+      "title": "Cupid's Chokehold (Club Mix)",
+      "duration": 130,
+      "rank": 169459,
+      "isrc": "USRH12301352",
+      "artist": {
+        "name": "Gym Class Heroes"
+      },
+      "album": {
+        "title": "Cupid's Chokehold (Club Mix)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/799e75e9248f67023d6257c8750b0e8d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1469974272,
+      "title": "cupid's chokehold",
+      "duration": 150,
+      "rank": 65383,
+      "isrc": "QZN882146501",
+      "artist": {
+        "name": "Rajstar"
+      },
+      "album": {
+        "title": "cupid's chokehold",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8c8d95c83c7407b93ae7013a0fc39186/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1575161832,
+      "title": "Cupid's Chokehold",
+      "duration": 251,
+      "rank": 151177,
+      "isrc": "FR26V1548717",
+      "artist": {
+        "name": "Aslove"
+      },
+      "album": {
+        "title": "Covers",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/88b9231126dd83ab3ffbce35625bb552/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 707798,
+      "title": "Cupid's Chokehold / Breakfast in America (Radio Mix)",
+      "duration": 237,
+      "rank": 425841,
+      "isrc": "USAT20621892",
+      "artist": {
+        "name": "Gym Class Heroes"
+      },
+      "album": {
+        "title": "As Cruel as School Children",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3c1336089785f66ce4a98ae1e7a67173/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 115031854,
       "title": "Cupid's Chokehold",
       "duration": 205,
-      "rank": 62515,
+      "rank": 64955,
       "isrc": "ITB001500365",
       "artist": {
         "name": "Urban Strangers"
       },
       "album": {
-        "title": "Runaway"
+        "title": "Runaway",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/86f00118102d5b854ca4d4455d436507/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1749326717,
+      "title": "Cupid's Chokehold",
+      "duration": 236,
+      "rank": 56948,
+      "isrc": "ZAC010700258",
+      "artist": {
+        "name": "Audiogroove"
+      },
+      "album": {
+        "title": "100% Top Hits 2007",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0ac58f4323b3e675ec4143bdd30e3cc1/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 61637061,
+      "title": "Cupid's Chokehold",
+      "duration": 244,
+      "rank": 32691,
+      "isrc": "CAM460700793",
+      "artist": {
+        "name": "The CDM Chartbreakers"
+      },
+      "album": {
+        "title": "100% Top Hits",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/949bdd47c3b979bb717696daeeb3a692/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -75,111 +136,120 @@
         "name": "Rikardo"
       },
       "album": {
-        "title": "Cupid's Chokehold"
+        "title": "Cupid's Chokehold",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ab6c99b3056842e03ed1bd75611687ef/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1749326717,
-      "title": "Cupid's Chokehold",
-      "duration": 236,
-      "rank": 24378,
-      "isrc": "ZAC010700258",
+      "id": 3657969,
+      "title": "Cupid's Chokehold / Breakfast in America (Radio Mix)",
+      "duration": 237,
+      "rank": 272210,
+      "isrc": "USAT20621892",
       "artist": {
-        "name": "Audiogroove"
+        "name": "Gym Class Heroes"
       },
       "album": {
-        "title": "100% Top Hits 2007"
+        "title": "Cupid's Chokehold / Breakfast in America",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0a5d27a4850a3c305af3e2e6e4aa4227/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1469974272,
-      "title": "cupid's chokehold",
-      "duration": 150,
-      "rank": 25216,
-      "isrc": "QZN882146501",
+      "id": 3487866641,
+      "title": "Cupid's Chokehold / Breakfast in America (Radio Mix)",
+      "duration": 237,
+      "rank": 185233,
+      "isrc": "USAT20621892",
       "artist": {
-        "name": "Rajstar"
+        "name": "Gym Class Heroes"
       },
       "album": {
-        "title": "cupid's chokehold"
-      }
-    },
-    {
-      "id": 61637061,
-      "title": "Cupid's Chokehold",
-      "duration": 244,
-      "rank": 61821,
-      "isrc": "CAM460700793",
-      "artist": {
-        "name": "The CDM Chartbreakers"
-      },
-      "album": {
-        "title": "100% Top Hits"
+        "title": "VCast Collection",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7cb5303512714bbb97e944645ff8559b/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 2120179687,
       "title": "cupid's chokehold - sped up + reverb",
       "duration": 203,
-      "rank": 106726,
+      "rank": 83245,
       "isrc": "GBSMU0136349",
       "artist": {
         "name": "Pearl"
       },
       "album": {
-        "title": "cupid's chokehold - sped up + reverb"
-      }
-    },
-    {
-      "id": 3467529701,
-      "title": "Cupid's Chokehold / Breakfast in America",
-      "duration": 208,
-      "rank": 86338,
-      "isrc": "UK42F2500877",
-      "artist": {
-        "name": "Adam Christopher"
-      },
-      "album": {
-        "title": "Cupid's Chokehold / Breakfast in America"
-      }
-    },
-    {
-      "id": 3203904681,
-      "title": "Cupid's Chokehold (Sped Up) - Take a Look at My Girlfriend",
-      "duration": 195,
-      "rank": 94529,
-      "isrc": "QZNJX2257927",
-      "artist": {
-        "name": "Madax"
-      },
-      "album": {
-        "title": "Cupid's Chokehold (Sped Up) - Take a Look at My Girlfriend"
+        "title": "cupid's chokehold - sped up + reverb",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5f23acf3d38cb9cba92896edfb96e0b3/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 2011420827,
       "title": "Cupid's Chokehold / Breakfast in America - sped up",
       "duration": 172,
-      "rank": 38201,
+      "rank": 70166,
       "isrc": "GX8KD2296750",
       "artist": {
         "name": "Way 2 Fast"
       },
       "album": {
-        "title": "Cupid's Chokehold / Breakfast in America - sped up"
+        "title": "Cupid's Chokehold / Breakfast in America - sped up",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/055b4b2890077f8f9df259125a8bbe2c/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 4217114432,
-      "title": "CH4INS4W",
-      "duration": 130,
-      "rank": 84753,
-      "isrc": "SE6XW2606570",
+      "id": 3203904681,
+      "title": "Cupid's Chokehold (Sped Up) - Take a Look at My Girlfriend",
+      "duration": 195,
+      "rank": 27186,
+      "isrc": "QZNJX2257927",
       "artist": {
-        "name": "FirstAIDKitty"
+        "name": "Madax"
       },
       "album": {
-        "title": "CH4INS4W"
+        "title": "Cupid's Chokehold (Sped Up) - Take a Look at My Girlfriend",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/49184e8fd26d7ad72933e80b7516fa5a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1762903527,
+      "title": "Cupid's Chokehold / Breakfast In America",
+      "duration": 246,
+      "rank": 22057,
+      "isrc": "USRZR0715108",
+      "artist": {
+        "name": "KIDZ BOP Kids"
+      },
+      "album": {
+        "title": "Kidz Bop 12",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/fd6580077bdd759589006dbefe9856c6/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3467529701,
+      "title": "Cupid's Chokehold / Breakfast in America",
+      "duration": 208,
+      "rank": 21580,
+      "isrc": "UK42F2500877",
+      "artist": {
+        "name": "Adam Christopher"
+      },
+      "album": {
+        "title": "Cupid's Chokehold / Breakfast in America",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/130f8d0f519265e99821e9c6783af43a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1872436177,
+      "title": "Cupid's Chokehold - Nightcore",
+      "duration": 203,
+      "rank": 31501,
+      "isrc": "GBSMU0133183",
+      "artist": {
+        "name": "Neko"
+      },
+      "album": {
+        "title": "Cupid's Chokehold - Nightcore",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c09672d8f329fb15752932478400f93c/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -192,111 +262,78 @@
         "name": "bern"
       },
       "album": {
-        "title": "Cupid's Chokehold (Breakfast in America) (Dubstep)"
+        "title": "Cupid's Chokehold (Breakfast in America) (Dubstep)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3685c0b6ed08a5a3bf640b5e70224747/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1400607852,
+      "id": 2352761615,
       "title": "Cupid's Chokehold",
-      "duration": 205,
-      "rank": 22178,
-      "isrc": "QZHNB2115812",
+      "duration": 65,
+      "rank": 13488,
+      "isrc": "ITS582308187",
       "artist": {
-        "name": "PRiS"
+        "name": "John Toso"
       },
       "album": {
-        "title": "Cupid's Chokehold"
+        "title": "Irvine Island Compilation 2023",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ec9610fdc23ef527858b9bf7b34131a7/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 76094415,
-      "title": "Cupid's Chokehold",
-      "duration": 241,
-      "rank": 1077,
-      "isrc": "USQWA1208148",
+      "id": 63620869,
+      "title": "Cupid's Chokehold (Dance)",
+      "duration": 215,
+      "rank": 8794,
+      "isrc": "USEWC0760061",
       "artist": {
-        "name": "Players Since Creation"
+        "name": "Comassola"
       },
       "album": {
-        "title": "Valentine's Day Delight: Seductive Hip-Hop"
+        "title": "Radical Re-Interpretations: A Transformation of Hits Volume 1",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d1f7d68c2162681330bc98f913154e9d/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 4348699962,
+      "id": 3542195021,
+      "title": "Cupids Chokehold (Breakfast in America)",
+      "duration": 269,
+      "rank": 10231,
+      "isrc": "SE5XG2513659",
+      "artist": {
+        "name": "The Covey Band"
+      },
+      "album": {
+        "title": "Cupids Chokehold (Breakfast in America)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/10f703d70282b06a759797f6bc82240f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2332355225,
       "title": "Cupid's Chokehold",
       "duration": 70,
-      "rank": 100000,
+      "rank": 10509,
       "isrc": "QZDA71988151",
       "artist": {
         "name": "Xian Bell"
       },
       "album": {
-        "title": "You Were In My Dream"
+        "title": "You Were In My Dream",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6847e968fc4e186225bf3fcf327af52c/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 123571920,
+      "id": 2473359921,
       "title": "Cupid's Chokehold",
-      "duration": 238,
-      "rank": 21358,
-      "isrc": "ARJ271601114",
+      "duration": 89,
+      "rank": 28301,
+      "isrc": "KRNAR2333117",
       "artist": {
-        "name": "Lo Mejor de los Duetos"
+        "name": "Lee Sang Gul"
       },
       "album": {
-        "title": "Lo Mejor de los Duetos, Vol.8"
-      }
-    },
-    {
-      "id": 3202725581,
-      "title": "cupids chokehold.",
-      "duration": 149,
-      "rank": 100000,
-      "isrc": "QZDA52534977",
-      "artist": {
-        "name": "Gideon McManus"
-      },
-      "album": {
-        "title": "songs that made me tiktok famous."
-      }
-    },
-    {
-      "id": 3096905021,
-      "title": "Cupids Chokehold",
-      "duration": 180,
-      "rank": 100000,
-      "isrc": "USY242408698",
-      "artist": {
-        "name": "Echo Grim"
-      },
-      "album": {
-        "title": "The Lazarus Effect"
-      }
-    },
-    {
-      "id": 4299873612,
-      "title": "CUPID'S CHOKEHOLD (HARDSTYLE)",
-      "duration": 126,
-      "rank": 100000,
-      "isrc": "GX8LD2228659",
-      "artist": {
-        "name": "Poseidon"
-      },
-      "album": {
-        "title": "CUPID'S CHOKEHOLD (HARDSTYLE)"
-      }
-    },
-    {
-      "id": 1280319532,
-      "title": "Cupids Chokehold",
-      "duration": 219,
-      "rank": 21291,
-      "isrc": "TCAFM2103536",
-      "artist": {
-        "name": "Paul Bakker"
-      },
-      "album": {
-        "title": "Cupids Chokehold"
+        "title": "Relaxing Baby",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9ae6475df0980e88252bd851209a1539/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -309,20 +346,8 @@
         "name": "Diamond String Orchestra"
       },
       "album": {
-        "title": "00s Pop Hits, Vol. 2"
-      }
-    },
-    {
-      "id": 3612376902,
-      "title": "Cupids Chokehold",
-      "duration": 238,
-      "rank": 100000,
-      "isrc": "QT3FH2583841",
-      "artist": {
-        "name": "Come Monster!"
-      },
-      "album": {
-        "title": "Cupids Chokehold"
+        "title": "00s Pop Hits, Vol. 2",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/93305c63efbafac806f51d3e4ba43990/250x250-000000-80-0-0.jpg"
       }
     }
   ]

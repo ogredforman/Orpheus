@@ -1,250 +1,255 @@
 {
   "data": [
     {
-      "id": 71428557,
-      "title": "papaoutai (Extended)",
-      "duration": 379,
-      "rank": 525725,
-      "isrc": "BET671300194",
+      "id": 67234288,
+      "title": "Papaoutai",
+      "duration": 232,
+      "rank": 625178,
+      "isrc": "BET671300160",
       "artist": {
         "name": "Stromae"
       },
       "album": {
-        "title": "papaoutai"
-      }
-    },
-    {
-      "id": 1913421727,
-      "title": "papaoutai",
-      "duration": 231,
-      "rank": 465862,
-      "isrc": "BE67E1300023",
-      "artist": {
-        "name": "Stromae"
-      },
-      "album": {
-        "title": "10's (Tens) Collected"
-      }
-    },
-    {
-      "id": 85403960,
-      "title": "Papaoutai (Stromae Cover) (feat. Lindsey Stirling)",
-      "duration": 213,
-      "rank": 371688,
-      "isrc": "USRC11401839",
-      "artist": {
-        "name": "Pentatonix"
-      },
-      "album": {
-        "title": "PTX, Vol. III"
-      }
-    },
-    {
-      "id": 71428558,
-      "title": "papaoutai (Mystique Remix)",
-      "duration": 300,
-      "rank": 318341,
-      "isrc": "BET671300197",
-      "artist": {
-        "name": "Stromae"
-      },
-      "album": {
-        "title": "papaoutai"
-      }
-    },
-    {
-      "id": 71428560,
-      "title": "papaoutai (Liam Summers Remix)",
-      "duration": 245,
-      "rank": 354578,
-      "isrc": "BET671300195",
-      "artist": {
-        "name": "Stromae"
-      },
-      "album": {
-        "title": "papaoutai"
-      }
-    },
-    {
-      "id": 71428559,
-      "title": "papaoutai (Nicolaz Remix)",
-      "duration": 351,
-      "rank": 308726,
-      "isrc": "BET671300193",
-      "artist": {
-        "name": "Stromae"
-      },
-      "album": {
-        "title": "papaoutai"
+        "title": "Papaoutai",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5bde88b05d8ab5f521952617cd35ead8/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 3837950551,
       "title": "Papaoutai (Afro Soul)",
       "duration": 279,
-      "rank": 840461,
+      "rank": 809970,
       "isrc": "QT6G42596182",
       "artist": {
         "name": "mikeeysmind"
       },
       "album": {
-        "title": "Papaoutai (Afro Soul)"
+        "title": "Papaoutai (Afro Soul)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3fae18af528f94051fc30bb30376969c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 71428556,
+      "title": "Papaoutai",
+      "duration": 232,
+      "rank": 377719,
+      "isrc": "BET671300160",
+      "artist": {
+        "name": "Stromae"
+      },
+      "album": {
+        "title": "papaoutai",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5bde88b05d8ab5f521952617cd35ead8/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 71428557,
+      "title": "papaoutai (Extended)",
+      "duration": 379,
+      "rank": 492358,
+      "isrc": "BET671300194",
+      "artist": {
+        "name": "Stromae"
+      },
+      "album": {
+        "title": "papaoutai",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5bde88b05d8ab5f521952617cd35ead8/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 85403960,
+      "title": "Papaoutai (Stromae Cover) (feat. Lindsey Stirling)",
+      "duration": 213,
+      "rank": 384378,
+      "isrc": "USRC11401839",
+      "artist": {
+        "name": "Pentatonix"
+      },
+      "album": {
+        "title": "PTX, Vol. III",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c6efc61792c36ccc7a88129213261dcc/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1153346492,
+      "title": "Papaoutai",
+      "duration": 232,
+      "rank": 306622,
+      "isrc": "BET671300160",
+      "artist": {
+        "name": "Stromae"
+      },
+      "album": {
+        "title": "Musica per lavorare in uffico",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5c2d540069ac9a5de3ae1b37ac8ca19b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 71428559,
+      "title": "papaoutai (Nicolaz Remix)",
+      "duration": 351,
+      "rank": 348450,
+      "isrc": "BET671300193",
+      "artist": {
+        "name": "Stromae"
+      },
+      "album": {
+        "title": "papaoutai",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5bde88b05d8ab5f521952617cd35ead8/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1913421727,
+      "title": "papaoutai",
+      "duration": 231,
+      "rank": 480678,
+      "isrc": "BE67E1300023",
+      "artist": {
+        "name": "Stromae"
+      },
+      "album": {
+        "title": "10's (Tens) Collected",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0343f54b7f73cfb3da092c859203082e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 971896212,
+      "title": "Papaoutai",
+      "duration": 232,
+      "rank": 316869,
+      "isrc": "BET671300160",
+      "artist": {
+        "name": "Stromae"
+      },
+      "album": {
+        "title": "Anniversaire enfants",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ef86ee3bdaab44a140966775ad81ac25/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 71428560,
+      "title": "papaoutai (Liam Summers Remix)",
+      "duration": 245,
+      "rank": 294723,
+      "isrc": "BET671300195",
+      "artist": {
+        "name": "Stromae"
+      },
+      "album": {
+        "title": "papaoutai",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5bde88b05d8ab5f521952617cd35ead8/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 71428558,
+      "title": "papaoutai (Mystique Remix)",
+      "duration": 300,
+      "rank": 292786,
+      "isrc": "BET671300197",
+      "artist": {
+        "name": "Stromae"
+      },
+      "album": {
+        "title": "papaoutai",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5bde88b05d8ab5f521952617cd35ead8/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 555251902,
+      "title": "Papaoutai (Stromae Cover) (feat. Lindsey Stirling)",
+      "duration": 213,
+      "rank": 190044,
+      "isrc": "USRC11401839",
+      "artist": {
+        "name": "Pentatonix"
+      },
+      "album": {
+        "title": "PTX",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/193f69f2714a8cad6c7feaba60f9484f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1616905232,
+      "title": "papaoutai (Bonus track)",
+      "duration": 231,
+      "rank": 44556,
+      "isrc": "BE67E1300023",
+      "artist": {
+        "name": "Stromae"
+      },
+      "album": {
+        "title": "Racine Carrée (Standard US Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/11ba822204e30a50868b0c40cbbfeab0/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 3656280222,
       "title": "Papaoutai (Instrumental Slowed)",
       "duration": 136,
-      "rank": 450707,
+      "rank": 435892,
       "isrc": "GXHZG2511752",
       "artist": {
         "name": "DJ Unzensiert"
       },
       "album": {
-        "title": "Papaoutai (Instrumental)"
+        "title": "Papaoutai (Instrumental)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0373f6e34d753de3726089986ef745c4/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3921312981,
+      "title": "Papaoutai (Afro Soul)",
+      "duration": 279,
+      "rank": 235500,
+      "isrc": "QT6G42596182",
+      "artist": {
+        "name": "mikeeysmind"
+      },
+      "album": {
+        "title": "Summer Hits 2026",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/43fef503d132eb84831034c9c8e2e865/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4010263951,
+      "title": "Papaoutai (Afro Soul)",
+      "duration": 279,
+      "rank": 297573,
+      "isrc": "QT6G42596182",
+      "artist": {
+        "name": "mikeeysmind"
+      },
+      "album": {
+        "title": "Afro House 2026",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/bc4479615ba9485bf3745a274b6b2b23/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 4311859332,
       "title": "Stromae,Papaoutai (Amapiano soul)",
       "duration": 139,
-      "rank": 104403,
+      "rank": 163870,
       "isrc": "QZDA72657095",
       "artist": {
         "name": "PatKun"
       },
       "album": {
-        "title": "Stromae,Papaoutai (Amapiano soul)"
+        "title": "Stromae,Papaoutai (Amapiano soul)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/027356c25821f4accbb1b308875a0108/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 4375237451,
-      "title": "Stromae - PAPAOUTAI - Afrohouse",
-      "duration": 225,
-      "rank": 100000,
-      "isrc": "QTA9T2613349",
+      "id": 4054800621,
+      "title": "Papaoutei (Stromae Remix)",
+      "duration": 259,
+      "rank": 50048,
+      "isrc": "GXHND2650312",
       "artist": {
-        "name": "Geka Record"
+        "name": "Sjavas99"
       },
       "album": {
-        "title": "AFRORA"
-      }
-    },
-    {
-      "id": 3922854231,
-      "title": "Papaoutai (Afro Soul) Stromae",
-      "duration": 190,
-      "rank": 21664,
-      "isrc": "QZTAZ2668994",
-      "artist": {
-        "name": "ZygmaFox"
-      },
-      "album": {
-        "title": "Papaoutai (Afro Soul) Stromae"
-      }
-    },
-    {
-      "id": 4030757991,
-      "title": "Papaoutai (Afro Soul) Stromae",
-      "duration": 242,
-      "rank": 100000,
-      "isrc": "QZZ7S2670866",
-      "artist": {
-        "name": "Bokamoso music"
-      },
-      "album": {
-        "title": "Papaoutai (Afro Soul) Stromae"
-      }
-    },
-    {
-      "id": 2815084732,
-      "title": "Papaoutai (8-Bit Stromae Emulation)",
-      "duration": 212,
-      "rank": 13237,
-      "isrc": "AUXN22460756",
-      "artist": {
-        "name": "8-Bit Arcade"
-      },
-      "album": {
-        "title": "By Request, Vol. 259"
-      }
-    },
-    {
-      "id": 4300246762,
-      "title": "PAPAOUTAI (TECHNO)",
-      "duration": 169,
-      "rank": 100000,
-      "isrc": "GX8KD2397747",
-      "artist": {
-        "name": "BassTon"
-      },
-      "album": {
-        "title": "PAPAOUTAI (TECHNO)"
-      }
-    },
-    {
-      "id": 70637501,
-      "title": "Papaoutai - Ringtone Tribute to Stromae",
-      "duration": 30,
-      "rank": 15700,
-      "isrc": "USVEI1216701",
-      "artist": {
-        "name": "2013 Ringtone Legends"
-      },
-      "album": {
-        "title": "Papaoutai - Ringtone Tribute to Stromae"
-      }
-    },
-    {
-      "id": 2815085772,
-      "title": "Papaoutai (Karaoke Version Originally Performed by Stromae)",
-      "duration": 213,
-      "rank": 24138,
-      "isrc": "AUXN22460932",
-      "artist": {
-        "name": "Backing Business"
-      },
-      "album": {
-        "title": "Pristine Karaoke, Vol. 150"
-      }
-    },
-    {
-      "id": 81223346,
-      "title": "Papaoutai (Originally Performed By Stromae, Instrumental Version)",
-      "duration": 236,
-      "rank": 2488,
-      "isrc": "ITB551413104",
-      "artist": {
-        "name": "Sounds Good"
-      },
-      "album": {
-        "title": "Sing My Song Vol 16"
-      }
-    },
-    {
-      "id": 74229279,
-      "title": "Papaoutai (Karaoke Version) (Originally Performed By Stromae)",
-      "duration": 241,
-      "rank": 24850,
-      "isrc": "DEHB51258540",
-      "artist": {
-        "name": "Clara Oaks"
-      },
-      "album": {
-        "title": "Papaoutai (Karaoke Version)"
-      }
-    },
-    {
-      "id": 71246304,
-      "title": "Papaoutai (In the Style of Stromae) [Karaoke Version]",
-      "duration": 217,
-      "rank": 11668,
-      "isrc": "USV351392566",
-      "artist": {
-        "name": "Karaoke Pop Stars"
-      },
-      "album": {
-        "title": "Top 40 Karaoke 2013, Vol. 6"
+        "title": "Papaoutei (Stromae Remix)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/cce13615c1800adfe0808655e8c95739/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -257,7 +262,8 @@
         "name": "Ron Page"
       },
       "album": {
-        "title": "Papaoutai : Tribute to Stromae, Cut"
+        "title": "Papaoutai : Tribute to Stromae, Cut",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5b3aea4fe7df0cdc19f84f3979ea1217/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -270,33 +276,36 @@
         "name": "Ron Page"
       },
       "album": {
-        "title": "Papaoutai : Tribute to Stromae, Cut"
+        "title": "Papaoutai : Tribute to Stromae, Cut",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5b3aea4fe7df0cdc19f84f3979ea1217/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 74360247,
-      "title": "Papaoutai (Acoustic Piano in the Style of Stromae) [Karaoke Version]",
-      "duration": 233,
-      "rank": 0,
-      "isrc": "DEE601301812",
+      "id": 70637501,
+      "title": "Papaoutai - Ringtone Tribute to Stromae",
+      "duration": 30,
+      "rank": 15700,
+      "isrc": "USVEI1216701",
       "artist": {
-        "name": "Goodtune Karaoke"
+        "name": "2013 Ringtone Legends"
       },
       "album": {
-        "title": "Songs for Everybody (Acoustic Piano Karaoke)"
+        "title": "Papaoutai - Ringtone Tribute to Stromae",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5d795922a543f8557ca539ffee3f82f3/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 73753324,
-      "title": "Papaoutai",
-      "duration": 230,
-      "rank": 21571,
-      "isrc": "BET231320574",
+      "id": 4030757991,
+      "title": "Papaoutai (Afro Soul) Stromae",
+      "duration": 242,
+      "rank": 3403,
+      "isrc": "QZZ7S2670866",
       "artist": {
-        "name": "Adken"
+        "name": "Bokamoso music"
       },
       "album": {
-        "title": "Under Control: Tribute To Calvin Harris, Stromae"
+        "title": "Papaoutai (Afro Soul) Stromae",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4c503cff21ed83ffa9b9b9aa62dd6dc5/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -309,7 +318,36 @@
         "name": "Adken"
       },
       "album": {
-        "title": "Under Control: Tribute To Calvin Harris, Stromae"
+        "title": "Under Control: Tribute To Calvin Harris, Stromae",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/1273199c73e4f8996107e39b018e2f5e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2815084732,
+      "title": "Papaoutai (8-Bit Stromae Emulation)",
+      "duration": 212,
+      "rank": 13237,
+      "isrc": "AUXN22460756",
+      "artist": {
+        "name": "8-Bit Arcade"
+      },
+      "album": {
+        "title": "By Request, Vol. 259",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c4daccfce734ae0a7b6bdac756987aa9/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 74360247,
+      "title": "Papaoutai (Acoustic Piano in the Style of Stromae) [Karaoke Version]",
+      "duration": 233,
+      "rank": 0,
+      "isrc": "DEE601301812",
+      "artist": {
+        "name": "Goodtune Karaoke"
+      },
+      "album": {
+        "title": "Songs for Everybody (Acoustic Piano Karaoke)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/45a65dd429cde97de83b007dd8baa99d/250x250-000000-80-0-0.jpg"
       }
     }
   ]

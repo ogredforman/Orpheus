@@ -10,20 +10,36 @@
         "name": "Nirvana"
       },
       "album": {
-        "title": "MTV Unplugged In New York"
+        "title": "MTV Unplugged In New York",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/fe1082c5ef54876802146897e76b592e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1200386682,
+      "title": "About A Girl (Live)",
+      "duration": 217,
+      "rank": 410581,
+      "isrc": "USGF19972701",
+      "artist": {
+        "name": "Nirvana"
+      },
+      "album": {
+        "title": "MTV Unplugged In New York (25th Anniversary)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4aa68bcb9d7f8e687cf1bbb4c44ac47b/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 3173814271,
       "title": "About a Girl",
       "duration": 189,
-      "rank": 161320,
+      "rank": 41892,
       "isrc": "FRIDO2415977",
       "artist": {
         "name": "Chris Staples"
       },
       "album": {
-        "title": "A Tribute to Nirvana, The Songs of MTV Unplugged in New York"
+        "title": "A Tribute to Nirvana, The Songs of MTV Unplugged in New York",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/fb47f8caa135ef51e49f9a2281c50f4d/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -36,7 +52,134 @@
         "name": "The Karaoke Channel"
       },
       "album": {
-        "title": "The Karaoke Channel - Sing About a Girl (Unplugged Version) Like Nirvana"
+        "title": "The Karaoke Channel - Sing About a Girl (Unplugged Version) Like Nirvana",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/30bed46f1fea2b2e8ec9a42b2a94ca2d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3482752551,
+      "title": "Something About You",
+      "duration": 153,
+      "rank": 793483,
+      "isrc": "GBMYF2000174",
+      "artist": {
+        "name": "Eyedress"
+      },
+      "album": {
+        "title": "Something About You",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/542f3cf269ecd13c216546a718a6dc22/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 7442932,
+      "title": "Right Above It",
+      "duration": 271,
+      "rank": 615710,
+      "isrc": "USCM51000537",
+      "artist": {
+        "name": "Lil Wayne"
+      },
+      "album": {
+        "title": "I Am Not A Human Being",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a0ee57f4b26a2d3b7e4c371c94f9d53f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 529900441,
+      "title": "About A Girl",
+      "duration": 166,
+      "rank": 711895,
+      "isrc": "USUG10200084",
+      "artist": {
+        "name": "Nirvana"
+      },
+      "album": {
+        "title": "Nirvana",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/753428fbca4850a4a63ce9e59a73a21c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1137168482,
+      "title": "About A Girl",
+      "duration": 168,
+      "rank": 510495,
+      "isrc": "USSUB0983403",
+      "artist": {
+        "name": "Nirvana"
+      },
+      "album": {
+        "title": "Bleach (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5c4474eb462a904d3b3e0ac13213e836/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 105836208,
+      "title": "I Kissed A Girl (Live At MTV Unplugged, 2009)",
+      "duration": 251,
+      "rank": 616688,
+      "isrc": "USCA20905182",
+      "artist": {
+        "name": "Katy Perry"
+      },
+      "album": {
+        "title": "Unplugged (Live At MTV Unplugged, New York, NY/2009)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/35da5d8b864af3cbf81591a5b24495f9/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3482872141,
+      "title": "Something About You",
+      "duration": 153,
+      "rank": 551947,
+      "isrc": "GBMYF2000174",
+      "artist": {
+        "name": "Eyedress"
+      },
+      "album": {
+        "title": "Mulholland Drive",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a184e5f31b362df2f891091bded96894/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2347015625,
+      "title": "This Song Is Not About A Girl",
+      "duration": 254,
+      "rank": 461649,
+      "isrc": "AUFF01300490",
+      "artist": {
+        "name": "Flume"
+      },
+      "album": {
+        "title": "Lockjaw",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9789b1c5117626666588bb60a2809ab5/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1190213,
+      "title": "About a Girl",
+      "duration": 210,
+      "rank": 296514,
+      "isrc": "USAT20802934",
+      "artist": {
+        "name": "The Academy Is..."
+      },
+      "album": {
+        "title": "Fast Times At Barrington High",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0e3a14afb783ca5482e8e9a43470832e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2814894,
+      "title": "Waiting for a Girl Like You (Nearly Unplugged)",
+      "duration": 170,
+      "rank": 298577,
+      "isrc": "USAT20803017",
+      "artist": {
+        "name": "Foreigner"
+      },
+      "album": {
+        "title": "4 (Expanded)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a7545dbac40fbecabeafc4847bcba549/250x250-000000-80-0-0.jpg"
       }
     }
   ]

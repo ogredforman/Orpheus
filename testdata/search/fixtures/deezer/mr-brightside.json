@@ -1,328 +1,353 @@
 {
   "data": [
     {
-      "id": 689411472,
-      "title": "Mr. Brightside (Jacques Lu Cont's Thin White Duke Radio Remix)",
-      "duration": 279,
-      "rank": 465327,
-      "isrc": "USIR20500155",
+      "id": 71955234,
+      "title": "Mr. Brightside",
+      "duration": 223,
+      "rank": 711026,
+      "isrc": "USIR20400274",
       "artist": {
         "name": "The Killers"
       },
       "album": {
-        "title": "Mr. Brightside (Remixes)"
+        "title": "Direct Hits",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/727528cdf2e2a99d397e872fe2bd856e/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 511061402,
-      "title": "Mr. Brightside (Live From The Royal Albert Hall / 2009)",
-      "duration": 233,
-      "rank": 340512,
-      "isrc": "USUM70997811",
+      "id": 1041329372,
+      "title": "Mr. Brightside",
+      "duration": 223,
+      "rank": 429348,
+      "isrc": "USIR20400274",
       "artist": {
         "name": "The Killers"
       },
       "album": {
-        "title": "Live From The Royal Albert Hall"
+        "title": "Hot Fuss",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8d9fdd5ce1f7e5a4a3774697df0347f3/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1103289,
-      "title": "Mr. Brightside (Jacques Lu Cont's Thin White Duke Mix)",
-      "duration": 528,
-      "rank": 408782,
-      "isrc": "USIR20500022",
-      "artist": {
-        "name": "The Killers"
-      },
-      "album": {
-        "title": "Sawdust"
-      }
-    },
-    {
-      "id": 3036869401,
-      "title": "Mr. Brightside (From \"Tell Me Lies Season 2 \")",
-      "duration": 247,
-      "rank": 353522,
-      "isrc": "USHR12448762",
-      "artist": {
-        "name": "Tell Me Lies – Cast"
-      },
-      "album": {
-        "title": "Mr. Brightside (From \"Tell Me Lies Season 2 \")"
-      }
-    },
-    {
-      "id": 3879366691,
+      "id": 4417623991,
       "title": "Mr. Brightside",
-      "duration": 230,
-      "rank": 360141,
-      "isrc": "DEA612600339",
+      "duration": 165,
+      "rank": 469349,
+      "isrc": "QMFMG2635074",
       "artist": {
-        "name": "Part Time Killer"
+        "name": "Crystal Rock"
       },
       "album": {
-        "title": "Mr. Brightside"
-      }
-    },
-    {
-      "id": 3308797121,
-      "title": "Mr. Brightside",
-      "duration": 212,
-      "rank": 332843,
-      "isrc": "USA2P2515942",
-      "artist": {
-        "name": "ItaloBrothers"
-      },
-      "album": {
-        "title": "Mr. Brightside"
-      }
-    },
-    {
-      "id": 3853156901,
-      "title": "MR BRIGHTSIDE (CHIEF Remix)",
-      "duration": 178,
-      "rank": 337479,
-      "isrc": "CA5KR2637713",
-      "artist": {
-        "name": "Chief"
-      },
-      "album": {
-        "title": "MR BRIGHTSIDE (CHIEF Remix)"
-      }
-    },
-    {
-      "id": 3962997281,
-      "title": "Mr. Brightside",
-      "duration": 206,
-      "rank": 306825,
-      "isrc": "GBMA22396681",
-      "artist": {
-        "name": "The Whiskey Brothers"
-      },
-      "album": {
-        "title": "On My Way"
-      }
-    },
-    {
-      "id": 3553744181,
-      "title": "Mr. Brightside (Tabata)",
-      "duration": 242,
-      "rank": 306762,
-      "isrc": "TCAGC2228965",
-      "artist": {
-        "name": "Tabata Songs"
-      },
-      "album": {
-        "title": "2000s Tabata Mixtape"
-      }
-    },
-    {
-      "id": 2672783852,
-      "title": "Mr. Brightside",
-      "duration": 184,
-      "rank": 298385,
-      "isrc": "QM4TX2401597",
-      "artist": {
-        "name": "Nerds At Raves"
-      },
-      "album": {
-        "title": "Mr. Brightside"
+        "title": "Mr. Brightside",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c31a04261c6c6398fda346fbe2beb391/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 1634369142,
       "title": "Mr. Brightside",
       "duration": 272,
-      "rank": 292627,
+      "rank": 257160,
       "isrc": "CAN111600246",
       "artist": {
         "name": "Run River North"
       },
       "album": {
-        "title": "Superstition"
+        "title": "Superstition",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b13f651f21a5f7dee2af15ef577b3e9a/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 2964302151,
-      "title": "Mr. Brightside",
-      "duration": 182,
-      "rank": 269279,
-      "isrc": "NL4VT2100426",
+      "id": 3907596741,
+      "title": "A Bar Song (Irish Folk)",
+      "duration": 147,
+      "rank": 547410,
+      "isrc": "QZTAS2677138",
       "artist": {
-        "name": "STVW"
+        "name": "CoverSideMusic"
       },
       "album": {
-        "title": "Mr. Brightside"
-      }
-    },
-    {
-      "id": 689411492,
-      "title": "Mr. Brightside (Jacques Lu Cont's Thin White Duke Short Version)",
-      "duration": 374,
-      "rank": 235837,
-      "isrc": "USUM71906079",
-      "artist": {
-        "name": "The Killers"
-      },
-      "album": {
-        "title": "Mr. Brightside (Remixes)"
-      }
-    },
-    {
-      "id": 899266482,
-      "title": "Mr Brightside (Acoustic)",
-      "duration": 219,
-      "rank": 228194,
-      "isrc": "UK42F2000092",
-      "artist": {
-        "name": "Matt Johnson"
-      },
-      "album": {
-        "title": "Mr Brightside (Acoustic)"
-      }
-    },
-    {
-      "id": 2566178042,
-      "title": "Mr. Brightside",
-      "duration": 165,
-      "rank": 223201,
-      "isrc": "QZZEB2314551",
-      "artist": {
-        "name": "Arcando"
-      },
-      "album": {
-        "title": "Mr. Brightside"
-      }
-    },
-    {
-      "id": 3195858591,
-      "title": "Mr. Brightside",
-      "duration": 194,
-      "rank": 271085,
-      "isrc": "SEBGA2500034",
-      "artist": {
-        "name": "Bear Serenity"
-      },
-      "album": {
-        "title": "Mr. Brightside"
-      }
-    },
-    {
-      "id": 2124628797,
-      "title": "Mr. Brightside",
-      "duration": 216,
-      "rank": 235502,
-      "isrc": "QZTL92394049",
-      "artist": {
-        "name": "Izzy Perri"
-      },
-      "album": {
-        "title": "Mr. Brightside"
-      }
-    },
-    {
-      "id": 629691622,
-      "title": "Mr. Brightside",
-      "duration": 222,
-      "rank": 202448,
-      "isrc": "DEU601808066",
-      "artist": {
-        "name": "Emil Bulls"
-      },
-      "album": {
-        "title": "Mixtape"
-      }
-    },
-    {
-      "id": 1720548387,
-      "title": "Mr. Brightside",
-      "duration": 124,
-      "rank": 229473,
-      "isrc": "NLT2H2200271",
-      "artist": {
-        "name": "Peaceful Melody"
-      },
-      "album": {
-        "title": "Mr. Brightside"
-      }
-    },
-    {
-      "id": 2427113875,
-      "title": "Mr. Brightside",
-      "duration": 172,
-      "rank": 192855,
-      "isrc": "DEA622302211",
-      "artist": {
-        "name": "Paradigm"
-      },
-      "album": {
-        "title": "Mr. Brightside"
-      }
-    },
-    {
-      "id": 3795106262,
-      "title": "Mr. Brightside (Hyperpop Version)",
-      "duration": 173,
-      "rank": 182008,
-      "isrc": "QZ93L2128751",
-      "artist": {
-        "name": "Boy Jr."
-      },
-      "album": {
-        "title": "Simping For The Villain / Mr. Brightside (Hyperpop Version)"
-      }
-    },
-    {
-      "id": 3946614291,
-      "title": "Mr. Brightside",
-      "duration": 222,
-      "rank": 182226,
-      "isrc": "QZHN71917162",
-      "artist": {
-        "name": "First to Eleven"
-      },
-      "album": {
-        "title": "Covers, Vol. 4"
-      }
-    },
-    {
-      "id": 811154432,
-      "title": "Mr. Brightside (Workout Remix 180 BPM)",
-      "duration": 278,
-      "rank": 167602,
-      "isrc": "USCBK1912450",
-      "artist": {
-        "name": "Power Music Workout"
-      },
-      "album": {
-        "title": "180 BPM Running Workout Mix Vol. 4 (non-Stop Running Mix)"
-      }
-    },
-    {
-      "id": 3031531121,
-      "title": "Mr. Brightside (In the style of Avenged Sevenfold)",
-      "duration": 238,
-      "rank": 231111,
-      "isrc": "QT2VB2451472",
-      "artist": {
-        "name": "Anthony Vincent"
-      },
-      "album": {
-        "title": "Mr. Brightside (In the style of Avenged Sevenfold)"
+        "title": "A Bar Song (Irish Folk)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/aa29eed58eb972a76e58a39e4d6332a5/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 1547965712,
       "title": "Mr. Brightside",
       "duration": 228,
-      "rank": 165973,
+      "rank": 200126,
       "isrc": "USAT22106956",
       "artist": {
         "name": "Hayley Kiyoko"
       },
       "album": {
-        "title": "Mr. Brightside"
+        "title": "Mr. Brightside",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a1467cfbea5c454c8b92ccb77816afdc/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4414021161,
+      "title": "Mr. Brightside",
+      "duration": 222,
+      "rank": 330051,
+      "isrc": "QTAB32766742",
+      "artist": {
+        "name": "Our Last Night"
+      },
+      "album": {
+        "title": "Covers Only, Vol. 2",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/cdf5003f272f3a4cf9e9941b6bf1f7f3/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4417624001,
+      "title": "Mr. Brightside (Extended Mix)",
+      "duration": 212,
+      "rank": 219077,
+      "isrc": "QMFMG2635075",
+      "artist": {
+        "name": "Crystal Rock"
+      },
+      "album": {
+        "title": "Mr. Brightside",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c31a04261c6c6398fda346fbe2beb391/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3580435641,
+      "title": "Mr. Brightside",
+      "duration": 221,
+      "rank": 154591,
+      "isrc": "USHR22312703",
+      "artist": {
+        "name": "Fame on Fire"
+      },
+      "album": {
+        "title": "2023 Covers",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f3b4253386fe81f1f2f6ce0ce3dacdd8/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1720548387,
+      "title": "Mr. Brightside",
+      "duration": 124,
+      "rank": 208170,
+      "isrc": "NLT2H2200271",
+      "artist": {
+        "name": "Peaceful Melody"
+      },
+      "album": {
+        "title": "Mr. Brightside",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/1f6e689ea7cdb434a826e00de883727d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3541591921,
+      "title": "Mr. Brightside",
+      "duration": 224,
+      "rank": 152457,
+      "isrc": "QZZ7R2569300",
+      "artist": {
+        "name": "Social Repose"
+      },
+      "album": {
+        "title": "Mr. Brightside",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c67c5c7972a5fdd93e14d894d0aa4cf2/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1035363862,
+      "title": "Mr. Brightside",
+      "duration": 226,
+      "rank": 248342,
+      "isrc": "NL1ZN2000366",
+      "artist": {
+        "name": "Don Diablo"
+      },
+      "album": {
+        "title": "Mr. Brightside",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/31fcf6ae3b0340e42a1b2fc72e861e56/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 689411472,
+      "title": "Mr. Brightside (Jacques Lu Cont's Thin White Duke Radio Remix)",
+      "duration": 279,
+      "rank": 475968,
+      "isrc": "USIR20500155",
+      "artist": {
+        "name": "The Killers"
+      },
+      "album": {
+        "title": "Mr. Brightside (Remixes)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0690d69d27f0d718fcc95f23af702286/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 63710443,
+      "title": "Mr. Brightside",
+      "duration": 220,
+      "rank": 141930,
+      "isrc": "US25T9919258",
+      "artist": {
+        "name": "Vitamin String Quartet"
+      },
+      "album": {
+        "title": "Vsq Performs the Killers",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b4b068f76ea9afa7bcf0c2f71652cf9f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 71955269,
+      "title": "Mr. Brightside (Original Demo)",
+      "duration": 261,
+      "rank": 279734,
+      "isrc": "USUM71312340",
+      "artist": {
+        "name": "The Killers"
+      },
+      "album": {
+        "title": "Direct Hits",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/727528cdf2e2a99d397e872fe2bd856e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3853156901,
+      "title": "MR BRIGHTSIDE (CHIEF Remix)",
+      "duration": 178,
+      "rank": 297335,
+      "isrc": "CA5KR2637713",
+      "artist": {
+        "name": "Chief"
+      },
+      "album": {
+        "title": "MR BRIGHTSIDE (CHIEF Remix)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0ea79ad2034b3cb9277adaa34f7d818a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2596968142,
+      "title": "Mr. Brightside",
+      "duration": 191,
+      "rank": 120763,
+      "isrc": "QZWFN2384508",
+      "artist": {
+        "name": "Mac Glocky"
+      },
+      "album": {
+        "title": "Fantasy Covers",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e6f8312d37345f30460b7b358985fc08/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 987126882,
+      "title": "Mr. Brightside",
+      "duration": 223,
+      "rank": 152871,
+      "isrc": "QMMUK1800031",
+      "artist": {
+        "name": "WVNDER"
+      },
+      "album": {
+        "title": "Got You Covered, Vol. 2",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8293a5cf4a669088b134c57e990b9977/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1103289,
+      "title": "Mr. Brightside (Jacques Lu Cont's Thin White Duke Mix)",
+      "duration": 528,
+      "rank": 443423,
+      "isrc": "USIR20500022",
+      "artist": {
+        "name": "The Killers"
+      },
+      "album": {
+        "title": "Sawdust",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d9ec166db3cb79f59bdab2daea889044/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2672783852,
+      "title": "Mr. Brightside",
+      "duration": 184,
+      "rank": 260053,
+      "isrc": "QM4TX2401597",
+      "artist": {
+        "name": "Nerds At Raves"
+      },
+      "album": {
+        "title": "Mr. Brightside",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2ea551a382f7365b0c2491a2901feec0/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3036869401,
+      "title": "Mr. Brightside (From \"Tell Me Lies Season 2 \")",
+      "duration": 247,
+      "rank": 319510,
+      "isrc": "USHR12448762",
+      "artist": {
+        "name": "Tell Me Lies – Cast"
+      },
+      "album": {
+        "title": "Mr. Brightside (From \"Tell Me Lies Season 2 \")",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/1fe721e77484beb755bd283c5d1eaec5/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3308797121,
+      "title": "Mr. Brightside",
+      "duration": 212,
+      "rank": 349423,
+      "isrc": "USA2P2515942",
+      "artist": {
+        "name": "ItaloBrothers"
+      },
+      "album": {
+        "title": "Mr. Brightside",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/fdf91b9bb7d73063f3f1f87465318e58/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3031531121,
+      "title": "Mr. Brightside (In the style of Avenged Sevenfold)",
+      "duration": 238,
+      "rank": 242297,
+      "isrc": "QT2VB2451472",
+      "artist": {
+        "name": "Anthony Vincent"
+      },
+      "album": {
+        "title": "Mr. Brightside (In the style of Avenged Sevenfold)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/aa0c5db1b1047f97ae44e66f4e088805/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4449169411,
+      "title": "Mr. Brightside",
+      "duration": 307,
+      "rank": 100000,
+      "isrc": "USY282698570",
+      "artist": {
+        "name": "Krieg Starr"
+      },
+      "album": {
+        "title": "Sonder",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/bb62af4bb27f49ac7392e162c4335053/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3879366691,
+      "title": "Mr. Brightside",
+      "duration": 230,
+      "rank": 379312,
+      "isrc": "DEA612600339",
+      "artist": {
+        "name": "Part Time Killer"
+      },
+      "album": {
+        "title": "Mr. Brightside",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/1fd5de4b63bc9807d1686803e2687262/250x250-000000-80-0-0.jpg"
       }
     }
   ]

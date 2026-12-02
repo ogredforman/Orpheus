@@ -9,7 +9,8 @@
         "name": "Edith Piaf"
       },
       "album": {
-        "title": "30ème Anniversaire"
+        "title": "30ème Anniversaire",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/87afc8224345f31fd3d367d77fb4d8b4/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -21,7 +22,8 @@
         "name": "Edith Piaf"
       },
       "album": {
-        "title": "30ème Anniversaire"
+        "title": "30ème Anniversaire",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/87afc8224345f31fd3d367d77fb4d8b4/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -33,31 +35,21 @@
         "name": "Andrea Bocelli"
       },
       "album": {
-        "title": "Passione (Remastered)"
+        "title": "Passione (Remastered)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/520eb3f8cae6af051efc70c218d2bd38/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 10507781,
       "title": "Non, Je Ne Regrette Rien",
       "duration": 141,
-      "rank": 127885,
+      "rank": 109986,
       "artist": {
         "name": "Edith Piaf"
       },
       "album": {
-        "title": "Canciones Con Historia: Edith Piaf"
-      }
-    },
-    {
-      "id": 2461889415,
-      "title": "Hymne à l'amour (Symphonique, orch. Samuel Pegg)",
-      "duration": 211,
-      "rank": 455768,
-      "artist": {
-        "name": "Edith Piaf"
-      },
-      "album": {
-        "title": "Symphonique"
+        "title": "Canciones Con Historia: Edith Piaf",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/24a2bf18c51c6a60a68e0323aa09b9ea/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -69,283 +61,125 @@
         "name": "Edith Piaf"
       },
       "album": {
-        "title": "milord"
+        "title": "milord",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/027a79885c0c4ce70cb058c35128634b/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 2858647362,
-      "title": "La foule (Symphonique) (Saint-Honoré Remix)",
-      "duration": 134,
-      "rank": 595096,
+      "id": 29190691,
+      "title": "Hymne à l'amour",
+      "duration": 206,
+      "rank": 778379,
       "artist": {
         "name": "Edith Piaf"
       },
       "album": {
-        "title": "La foule (Symphonique) (Saint-Honoré Remix)"
+        "title": "Le disque d'or",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/10f0b233da7b74200375759a65c3247c/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 3129934,
       "title": "Padam padam",
       "duration": 197,
-      "rank": 356826,
+      "rank": 357374,
       "artist": {
         "name": "Edith Piaf"
       },
       "album": {
-        "title": "30ème Anniversaire"
+        "title": "30ème Anniversaire",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/87afc8224345f31fd3d367d77fb4d8b4/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 29190771,
+      "title": "L'homme à la moto",
+      "duration": 124,
+      "rank": 549523,
+      "artist": {
+        "name": "Edith Piaf"
+      },
+      "album": {
+        "title": "Le disque d'or",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/10f0b233da7b74200375759a65c3247c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3129930,
+      "title": "Bal dans ma rue",
+      "duration": 179,
+      "rank": 201670,
+      "artist": {
+        "name": "Edith Piaf"
+      },
+      "album": {
+        "title": "30ème Anniversaire",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/87afc8224345f31fd3d367d77fb4d8b4/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 5841040,
       "title": "La Vie En Rose (Buddha Lounge Remix)",
       "duration": 367,
-      "rank": 146000,
+      "rank": 97085,
       "artist": {
         "name": "Edith Piaf"
       },
       "album": {
-        "title": "Buddha Lounge Soundtrack"
+        "title": "Buddha Lounge Soundtrack",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3daabecfbe4355435907c10402661dce/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 69323030,
-      "title": "La foule",
-      "duration": 168,
-      "rank": 87336,
+      "id": 862424642,
+      "title": "Le Noël de la rue (2012 Remastered)",
+      "duration": 201,
+      "rank": 517580,
       "artist": {
         "name": "Edith Piaf"
       },
       "album": {
-        "title": "222. La chanson française"
-      }
-    },
-    {
-      "id": 2461889395,
-      "title": "Mon manège à moi (Tu me fais tourner la tête) (Symphonique, orch. Nathan Stornetta)",
-      "duration": 193,
-      "rank": 487083,
-      "artist": {
-        "name": "Edith Piaf"
-      },
-      "album": {
-        "title": "Symphonique"
-      }
-    },
-    {
-      "id": 29190781,
-      "title": "Les Amants d'un jour",
-      "duration": 194,
-      "rank": 592143,
-      "artist": {
-        "name": "Edith Piaf"
-      },
-      "album": {
-        "title": "Le disque d'or"
-      }
-    },
-    {
-      "id": 3129969,
-      "title": "Les Mots d'amour",
-      "duration": 206,
-      "rank": 148297,
-      "artist": {
-        "name": "Edith Piaf"
-      },
-      "album": {
-        "title": "30ème Anniversaire"
-      }
-    },
-    {
-      "id": 2165862527,
-      "title": "Non Je Ne Regrette Rien",
-      "duration": 151,
-      "rank": 243133,
-      "artist": {
-        "name": "Edith Piaf"
-      },
-      "album": {
-        "title": "Non Je Ne Regrette Rien"
-      }
-    },
-    {
-      "id": 4481512,
-      "title": "Hymne A L'Amour (If You Love Me) (Himno Al Amor)",
-      "duration": 204,
-      "rank": 35774,
-      "artist": {
-        "name": "Edith Piaf"
-      },
-      "album": {
-        "title": "\"Serie All Stars Music\" Nº23 Exclusive Remastered From Original Vinyl First Edition (Vintage Lps)"
+        "title": "Hymne à la môme (2012 Remastered)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2f1fcb594c59e7097e74a957019bfa34/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 3365234,
       "title": "Les Amants",
       "duration": 235,
-      "rank": 440116,
+      "rank": 400123,
       "artist": {
         "name": "Edith Piaf"
       },
       "album": {
-        "title": "Platinum Charles Dumont"
+        "title": "Platinum Charles Dumont",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ef8c268a1f3f35dcfb6ab059fd40e28b/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 3155349,
-      "title": "A quoi ça sert l'amour ?",
-      "duration": 146,
-      "rank": 268689,
+      "id": 69323030,
+      "title": "La foule",
+      "duration": 168,
+      "rank": 81430,
       "artist": {
         "name": "Edith Piaf"
       },
       "album": {
-        "title": "Eternelle"
+        "title": "222. La chanson française",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f08818ec01fb8c85ceaa08839aea23da/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 3129937,
-      "title": "Johnny tu n'es pas un ange",
-      "duration": 131,
-      "rank": 171268,
+      "id": 2461889475,
+      "title": "A quoi ça sert l'amour ? (En duo avec Théo Sarapo) (Symphonique, orch. Martin Batchelar)",
+      "duration": 151,
+      "rank": 295613,
       "artist": {
         "name": "Edith Piaf"
       },
       "album": {
-        "title": "30ème Anniversaire"
-      }
-    },
-    {
-      "id": 1090203112,
-      "title": "Mon manege a moi",
-      "duration": 174,
-      "rank": 45310,
-      "artist": {
-        "name": "Edith Piaf"
-      },
-      "album": {
-        "title": "Platinum Album"
-      }
-    },
-    {
-      "id": 3145456,
-      "title": "Sous le ciel de Paris",
-      "duration": 213,
-      "rank": 619113,
-      "artist": {
-        "name": "Edith Piaf"
-      },
-      "album": {
-        "title": "Platinum Collection"
-      }
-    },
-    {
-      "id": 2461889375,
-      "title": "La foule (Symphonique, orch. Nathan Stornetta)",
-      "duration": 179,
-      "rank": 259948,
-      "artist": {
-        "name": "Edith Piaf"
-      },
-      "album": {
-        "title": "Symphonique"
-      }
-    },
-    {
-      "id": 5494729,
-      "title": "La Vie En Rose",
-      "duration": 182,
-      "rank": 37815,
-      "artist": {
-        "name": "Edith Piaf"
-      },
-      "album": {
-        "title": "Vintage French Song Nº 83 - EPs Collectors, \"Chansons Parisiennes\""
-      }
-    },
-    {
-      "id": 3447854,
-      "title": "Tu es partout",
-      "duration": 170,
-      "rank": 255213,
-      "artist": {
-        "name": "Edith Piaf"
-      },
-      "album": {
-        "title": "1936-1945 (Vol. 2)"
-      }
-    },
-    {
-      "id": 109834188,
-      "title": "Autumn Leaves (Remasterisé En 2015)",
-      "duration": 207,
-      "rank": 67045,
-      "artist": {
-        "name": "Edith Piaf"
-      },
-      "album": {
-        "title": "100ème anniversaire - Best of 40 titres"
-      }
-    },
-    {
-      "id": 4481521,
-      "title": "L'Homme A La Moto",
-      "duration": 121,
-      "rank": 32534,
-      "artist": {
-        "name": "Edith Piaf"
-      },
-      "album": {
-        "title": "\"Serie All Stars Music\" Nº23 Exclusive Remastered From Original Vinyl First Edition (Vintage Lps)"
-      }
-    },
-    {
-      "id": 2461889445,
-      "title": "Sous le ciel de Paris (Symphonique, orch. Martin Batchelar)",
-      "duration": 206,
-      "rank": 445197,
-      "artist": {
-        "name": "Edith Piaf"
-      },
-      "album": {
-        "title": "Symphonique"
-      }
-    },
-    {
-      "id": 2461889455,
-      "title": "Mon dieu (Symphonique, orch. Nathan Stornetta)",
-      "duration": 208,
-      "rank": 360666,
-      "artist": {
-        "name": "Edith Piaf"
-      },
-      "album": {
-        "title": "Symphonique"
-      }
-    },
-    {
-      "id": 2461889465,
-      "title": "Notre dame de Paris (Symphonique, orch. Samuel Pegg)",
-      "duration": 193,
-      "rank": 267028,
-      "artist": {
-        "name": "Edith Piaf"
-      },
-      "album": {
-        "title": "Symphonique"
-      }
-    },
-    {
-      "id": 5355665,
-      "title": "La vie en rose (English version)",
-      "duration": 204,
-      "rank": 30056,
-      "artist": {
-        "name": "Edith Piaf"
-      },
-      "album": {
-        "title": "Les génies de la chanson : Edith Piaf in English"
+        "title": "Symphonique",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ed9c9f5ae1c9a8c18e583ccefa306065/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -357,247 +191,463 @@
         "name": "Theo Sarapo"
       },
       "album": {
-        "title": "Triple Best Of"
+        "title": "Triple Best Of",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9b68b5178915b4a964de212ea7569d6b/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 10028635,
-      "title": "Je t'ai dans la peau",
-      "duration": 168,
-      "rank": 314604,
+      "id": 3156621,
+      "title": "Mon Dieu",
+      "duration": 205,
+      "rank": 544091,
       "artist": {
         "name": "Edith Piaf"
       },
       "album": {
-        "title": "Edith Piaf - All The Best"
+        "title": "milord",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/027a79885c0c4ce70cb058c35128634b/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 3129968,
-      "title": "La Valse de l'amour",
-      "duration": 140,
-      "rank": 249288,
+      "id": 29190801,
+      "title": "L'Accordéoniste",
+      "duration": 217,
+      "rank": 474529,
       "artist": {
         "name": "Edith Piaf"
       },
       "album": {
-        "title": "30ème Anniversaire"
+        "title": "Le disque d'or",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/10f0b233da7b74200375759a65c3247c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3129927,
+      "title": "J'm'en fous pas mal",
+      "duration": 260,
+      "rank": 157882,
+      "artist": {
+        "name": "Edith Piaf"
+      },
+      "album": {
+        "title": "30ème Anniversaire",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/87afc8224345f31fd3d367d77fb4d8b4/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2461683975,
+      "title": "La foule (Symphonique, orch. Nathan Stornetta)",
+      "duration": 179,
+      "rank": 461615,
+      "artist": {
+        "name": "Edith Piaf"
+      },
+      "album": {
+        "title": "La foule (Symphonique, orch. Nathan Stornetta)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/10afed52ced962d18671a512c592e163/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2461889455,
+      "title": "Mon dieu (Symphonique, orch. Nathan Stornetta)",
+      "duration": 208,
+      "rank": 294519,
+      "artist": {
+        "name": "Edith Piaf"
+      },
+      "album": {
+        "title": "Symphonique",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ed9c9f5ae1c9a8c18e583ccefa306065/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 89311501,
       "title": "Plus bleu que tes yeux",
       "duration": 183,
-      "rank": 574018,
+      "rank": 572262,
       "artist": {
         "name": "Charles Aznavour"
       },
       "album": {
-        "title": "Plus bleu"
+        "title": "Plus bleu",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0363c269f12b3017a35678a621575860/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 3446744,
-      "title": "J'm'en fous pas mal",
-      "duration": 256,
-      "rank": 364414,
+      "id": 14600414,
+      "title": "Paris",
+      "duration": 162,
+      "rank": 342400,
       "artist": {
         "name": "Edith Piaf"
       },
       "album": {
-        "title": "Triple Best Of"
+        "title": "La Môme De Paris",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b5fd5fa65d5d010dc5958d80b91d7fd7/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 78269012,
-      "title": "Non je ne regrette rien",
-      "duration": 141,
-      "rank": 287207,
+      "id": 2858647362,
+      "title": "La foule (Symphonique) (Saint-Honoré Remix)",
+      "duration": 134,
+      "rank": 595096,
       "artist": {
         "name": "Edith Piaf"
       },
       "album": {
-        "title": "30 Grandes"
+        "title": "La foule (Symphonique) (Saint-Honoré Remix)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6c6f6b149d5fa7a56fb55a5ada89ed86/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2461889445,
+      "title": "Sous le ciel de Paris (Symphonique, orch. Martin Batchelar)",
+      "duration": 206,
+      "rank": 403952,
+      "artist": {
+        "name": "Edith Piaf"
+      },
+      "album": {
+        "title": "Symphonique",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ed9c9f5ae1c9a8c18e583ccefa306065/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3129929,
+      "title": "Les Amants de Paris (avec Les Compagnons de la chanson)",
+      "duration": 192,
+      "rank": 328893,
+      "artist": {
+        "name": "Edith Piaf"
+      },
+      "album": {
+        "title": "30ème Anniversaire",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/87afc8224345f31fd3d367d77fb4d8b4/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 2461889485,
       "title": "La vie en rose (Symphonique, orch. Nathan Stornetta)",
       "duration": 196,
-      "rank": 324614,
+      "rank": 298782,
       "artist": {
         "name": "Edith Piaf"
       },
       "album": {
-        "title": "Symphonique"
+        "title": "Symphonique",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ed9c9f5ae1c9a8c18e583ccefa306065/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 5241391,
-      "title": "Milord",
-      "duration": 264,
-      "rank": 31905,
+      "id": 862425362,
+      "title": "Enfin le printemps (2012 Remastered)",
+      "duration": 151,
+      "rank": 212244,
       "artist": {
         "name": "Edith Piaf"
       },
       "album": {
-        "title": "Vintage French Song Nº 69 - EPs Collectors, \"Milord\""
+        "title": "Hymne à la môme (2012 Remastered)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2f1fcb594c59e7097e74a957019bfa34/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 3145435,
-      "title": "C'est l'amour",
-      "duration": 179,
-      "rank": 304120,
+      "id": 3129944,
+      "title": "Les Amants d'un jour",
+      "duration": 194,
+      "rank": 150576,
       "artist": {
         "name": "Edith Piaf"
       },
       "album": {
-        "title": "Platinum Collection"
-      }
-    },
-    {
-      "id": 3129945,
-      "title": "Autumn Leaves",
-      "duration": 208,
-      "rank": 169447,
-      "artist": {
-        "name": "Edith Piaf"
-      },
-      "album": {
-        "title": "30ème Anniversaire"
-      }
-    },
-    {
-      "id": 3129938,
-      "title": "La Goualante du pauvre Jean",
-      "duration": 122,
-      "rank": 126756,
-      "artist": {
-        "name": "Edith Piaf"
-      },
-      "album": {
-        "title": "30ème Anniversaire"
-      }
-    },
-    {
-      "id": 3128994,
-      "title": "C'est un gars",
-      "duration": 248,
-      "rank": 292988,
-      "artist": {
-        "name": "Charles Aznavour"
-      },
-      "album": {
-        "title": "Duos"
-      }
-    },
-    {
-      "id": 10113460,
-      "title": "Jézébel",
-      "duration": 187,
-      "rank": 55268,
-      "artist": {
-        "name": "Edith Piaf"
-      },
-      "album": {
-        "title": "Les 100 plus belles chansons d'Edith Piaf"
-      }
-    },
-    {
-      "id": 2461889435,
-      "title": "Padam, Padam (Symphonique, orch. Samuel Pegg)",
-      "duration": 201,
-      "rank": 332694,
-      "artist": {
-        "name": "Edith Piaf"
-      },
-      "album": {
-        "title": "Symphonique"
-      }
-    },
-    {
-      "id": 13462661,
-      "title": "Paris",
-      "duration": 162,
-      "rank": 61831,
-      "artist": {
-        "name": "Edith Piaf"
-      },
-      "album": {
-        "title": "Edith Piaf - The Best Of"
+        "title": "30ème Anniversaire",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/87afc8224345f31fd3d367d77fb4d8b4/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 2461889425,
       "title": "L'homme à la moto (Symphonique, orch. Martin Batchelar)",
       "duration": 127,
-      "rank": 333997,
+      "rank": 348771,
       "artist": {
         "name": "Edith Piaf"
       },
       "album": {
-        "title": "Symphonique"
+        "title": "Symphonique",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ed9c9f5ae1c9a8c18e583ccefa306065/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 14735782,
       "title": "Plus bleu que tes yeux (Live au Palais des Congrès, Paris / 1997)",
       "duration": 224,
-      "rank": 211049,
+      "rank": 162538,
       "artist": {
         "name": "Edith Piaf"
       },
       "album": {
-        "title": "Palais des Congrès 97/98"
+        "title": "Palais des Congrès 97/98",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/1caa467506a0bebe344654a40cab401a/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 2461889475,
-      "title": "A quoi ça sert l'amour ? (En duo avec Théo Sarapo) (Symphonique, orch. Martin Batchelar)",
-      "duration": 151,
-      "rank": 311546,
-      "artist": {
-        "name": "Edith Piaf"
-      },
-      "album": {
-        "title": "Symphonique"
-      }
-    },
-    {
-      "id": 5418265,
-      "title": "Non je ne regrette rien (Live à l'Olympia 1960)",
-      "duration": 188,
-      "rank": 68625,
-      "artist": {
-        "name": "Edith Piaf"
-      },
-      "album": {
-        "title": "A L'Olympia 1961"
-      }
-    },
-    {
-      "id": 13578195,
+      "id": 6687698,
       "title": "La Vie En Rose (Buddha Lounge Remix)",
       "duration": 302,
-      "rank": 12254,
+      "rank": 100239,
       "artist": {
         "name": "Edith Piaf"
       },
       "album": {
-        "title": "100 Spa Relaxation Essentials - Yoga - Meditation Sounds"
+        "title": "100 Buddha Chillout Hits",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a2ab26d2f740209b68a3e15d4f04edb9/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 3156610,
-      "title": "Cri du coeur",
-      "duration": 159,
-      "rank": 297898,
+      "id": 3446761,
+      "title": "Sous le ciel de Paris",
+      "duration": 212,
+      "rank": 131290,
       "artist": {
         "name": "Edith Piaf"
       },
       "album": {
-        "title": "milord"
+        "title": "Triple Best Of",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9b68b5178915b4a964de212ea7569d6b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3446748,
+      "title": "Autumn Leaves",
+      "duration": 208,
+      "rank": 234171,
+      "artist": {
+        "name": "Edith Piaf"
+      },
+      "album": {
+        "title": "Triple Best Of",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9b68b5178915b4a964de212ea7569d6b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3145449,
+      "title": "Notre Dame de Paris",
+      "duration": 187,
+      "rank": 99967,
+      "artist": {
+        "name": "Edith Piaf"
+      },
+      "album": {
+        "title": "Platinum Collection",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5436e4417120d91b5381c83227d93732/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2461889415,
+      "title": "Hymne à l'amour (Symphonique, orch. Samuel Pegg)",
+      "duration": 211,
+      "rank": 419457,
+      "artist": {
+        "name": "Edith Piaf"
+      },
+      "album": {
+        "title": "Symphonique",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ed9c9f5ae1c9a8c18e583ccefa306065/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2461889395,
+      "title": "Mon manège à moi (Tu me fais tourner la tête) (Symphonique, orch. Nathan Stornetta)",
+      "duration": 193,
+      "rank": 477393,
+      "artist": {
+        "name": "Edith Piaf"
+      },
+      "album": {
+        "title": "Symphonique",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ed9c9f5ae1c9a8c18e583ccefa306065/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1130300772,
+      "title": "Sous le ciel de Paris (Remasterisé en 2012)",
+      "duration": 205,
+      "rank": 332379,
+      "artist": {
+        "name": "Edith Piaf"
+      },
+      "album": {
+        "title": "Les chansons d'or",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2fcd518378fc0b605f81f99e25b49749/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3129969,
+      "title": "Les Mots d'amour",
+      "duration": 206,
+      "rank": 103201,
+      "artist": {
+        "name": "Edith Piaf"
+      },
+      "album": {
+        "title": "30ème Anniversaire",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/87afc8224345f31fd3d367d77fb4d8b4/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4481512,
+      "title": "Hymne A L'Amour (If You Love Me) (Himno Al Amor)",
+      "duration": 204,
+      "rank": 78595,
+      "artist": {
+        "name": "Edith Piaf"
+      },
+      "album": {
+        "title": "\"Serie All Stars Music\" Nº23 Exclusive Remastered From Original Vinyl First Edition (Vintage Lps)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/54c0974b794d719ee766dcb9b219a63d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 109834132,
+      "title": "Je hais les dimanches (Remasterisé en 2015)",
+      "duration": 202,
+      "rank": 188591,
+      "artist": {
+        "name": "Edith Piaf"
+      },
+      "album": {
+        "title": "100ème anniversaire - Best of 40 titres",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/11f0b4555dbff5342b94e0beb5c1b556/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4550538,
+      "title": "Johnny, Tu N'es Pas Un Ange",
+      "duration": 125,
+      "rank": 38694,
+      "artist": {
+        "name": "Edith Piaf"
+      },
+      "album": {
+        "title": "Vintage French Song Nº24 - EPs Collectors \"La Goualante Du Pauvre Jean\"",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e8fc696d131e918c6c18a79288217725/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 291417,
+      "title": "Mon légionnaire",
+      "duration": 208,
+      "rank": 123149,
+      "artist": {
+        "name": "Edith Piaf"
+      },
+      "album": {
+        "title": "La môme Piaf",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/05cc0aba956fcd55d94bdb71d39f097f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2461889435,
+      "title": "Padam, Padam (Symphonique, orch. Samuel Pegg)",
+      "duration": 201,
+      "rank": 309223,
+      "artist": {
+        "name": "Edith Piaf"
+      },
+      "album": {
+        "title": "Symphonique",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ed9c9f5ae1c9a8c18e583ccefa306065/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 78269012,
+      "title": "Non je ne regrette rien",
+      "duration": 141,
+      "rank": 239813,
+      "artist": {
+        "name": "Edith Piaf"
+      },
+      "album": {
+        "title": "30 Grandes",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/aba2c6c4a195be9015dd655030a81327/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 79836484,
+      "title": "Non, je ne regrette rien",
+      "duration": 149,
+      "rank": 301361,
+      "artist": {
+        "name": "Edith Piaf"
+      },
+      "album": {
+        "title": "Je ne regrette rien - The Essential Edith Piaf",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8a719728efe70f24d43048f209803834/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 10028635,
+      "title": "Je t'ai dans la peau",
+      "duration": 168,
+      "rank": 301269,
+      "artist": {
+        "name": "Edith Piaf"
+      },
+      "album": {
+        "title": "Edith Piaf - All The Best",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6b59d49ee088aa33ae67febf86a3ac52/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 109834130,
+      "title": "Plus bleu que tes yeux (Remasterisé en 2015)",
+      "duration": 192,
+      "rank": 338001,
+      "artist": {
+        "name": "Edith Piaf"
+      },
+      "album": {
+        "title": "100ème anniversaire - Best of 40 titres",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/11f0b4555dbff5342b94e0beb5c1b556/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1130300762,
+      "title": "Jézébel (Remasterisé en 2015)",
+      "duration": 187,
+      "rank": 161105,
+      "artist": {
+        "name": "Edith Piaf"
+      },
+      "album": {
+        "title": "Les chansons d'or",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2fcd518378fc0b605f81f99e25b49749/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 432277052,
+      "title": "Les trois cloches (Remasterisé en 2015)",
+      "duration": 249,
+      "rank": 417482,
+      "artist": {
+        "name": "Edith Piaf"
+      },
+      "album": {
+        "title": "Edith Piaf",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ad48b3be604ef1450d9706f33d7f8746/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3446784,
+      "title": "Le ''Ça ira''",
+      "duration": 142,
+      "rank": 368306,
+      "artist": {
+        "name": "Edith Piaf"
+      },
+      "album": {
+        "title": "Triple Best Of",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9b68b5178915b4a964de212ea7569d6b/250x250-000000-80-0-0.jpg"
       }
     }
   ]

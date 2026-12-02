@@ -10,20 +10,22 @@
         "name": "The Weeknd"
       },
       "album": {
-        "title": "After Hours"
+        "title": "After Hours",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/fd00ebd6d30d7253f813dba3bb1c66a9/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 851937072,
-      "title": "Blinding Lights (Acoustic Version)",
-      "duration": 241,
-      "rank": 627159,
-      "isrc": "SE5IB1901680",
+      "id": 2695430402,
+      "title": "Blinding Lights (Country Version)",
+      "duration": 186,
+      "rank": 406298,
+      "isrc": "CALZP2400006",
       "artist": {
-        "name": "Victoria Voss"
+        "name": "Tebey"
       },
       "album": {
-        "title": "Blinding Lights (Acoustic Version)"
+        "title": "Blinding Lights (Country Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9ee55b6d172852e4473fbed9bd232ba3/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -36,293 +38,316 @@
         "name": "Loi"
       },
       "album": {
-        "title": "Blinding Lights"
-      }
-    },
-    {
-      "id": 2177992817,
-      "title": "Blinding Lights",
-      "duration": 204,
-      "rank": 584837,
-      "isrc": "SEBGA2300260",
-      "artist": {
-        "name": "Pablo Cepeda"
-      },
-      "album": {
-        "title": "Bossa Nova Pop Hits"
-      }
-    },
-    {
-      "id": 3638278102,
-      "title": "Blinding Lights",
-      "duration": 171,
-      "rank": 592298,
-      "isrc": "NLYK92500949",
-      "artist": {
-        "name": "Emily Dawn"
-      },
-      "album": {
-        "title": "Blinding Lights"
-      }
-    },
-    {
-      "id": 1584368692,
-      "title": "Blinding Lights",
-      "duration": 252,
-      "rank": 496977,
-      "isrc": "FRS182119862",
-      "artist": {
-        "name": "Marianne"
-      },
-      "album": {
-        "title": "Coverz"
+        "title": "Blinding Lights",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/76b15cefa4d1f4d447bb4592b079876b/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 959480292,
       "title": "Blinding Lights",
       "duration": 214,
-      "rank": 525155,
+      "rank": 489186,
       "isrc": "USWB12001485",
       "artist": {
         "name": "Teddy Swims"
       },
       "album": {
-        "title": "Blinding Lights"
+        "title": "Blinding Lights",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/28c5a6b7405450430463382258a6cf21/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1260978162,
+      "id": 908859852,
       "title": "Blinding Lights",
-      "duration": 177,
-      "rank": 451730,
-      "isrc": "USUM72103027",
-      "artist": {
-        "name": "X Ambassadors"
-      },
-      "album": {
-        "title": "Blinding Lights"
-      }
-    },
-    {
-      "id": 1161752782,
-      "title": "Blinding Lights (Remix)",
-      "duration": 216,
-      "rank": 471337,
-      "isrc": "USUG12004507",
+      "duration": 200,
+      "rank": 547586,
+      "isrc": "USUG11904206",
       "artist": {
         "name": "The Weeknd"
       },
       "album": {
-        "title": "Blinding Lights (Remix)"
-      }
-    },
-    {
-      "id": 2166259437,
-      "title": "Blinding Lights (Live)",
-      "duration": 253,
-      "rank": 425595,
-      "isrc": "USUG12301431",
-      "artist": {
-        "name": "The Weeknd"
-      },
-      "album": {
-        "title": "Live At SoFi Stadium"
-      }
-    },
-    {
-      "id": 1876126737,
-      "title": "Blinding Lights",
-      "duration": 173,
-      "rank": 443851,
-      "isrc": "GBKPL2150965",
-      "artist": {
-        "name": "BAWK"
-      },
-      "album": {
-        "title": "Blinding Lights"
-      }
-    },
-    {
-      "id": 3553744751,
-      "title": "Blinding Lights (Tabata)",
-      "duration": 241,
-      "rank": 433404,
-      "isrc": "TCAES2032405",
-      "artist": {
-        "name": "Tabata Songs"
-      },
-      "album": {
-        "title": "2010s Tabata Mixtape"
+        "title": "After Hours",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f520bf0be2e3cfc476824e75d20a164a/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 3130146151,
       "title": "Blinding Lights",
       "duration": 176,
-      "rank": 447636,
+      "rank": 472474,
       "isrc": "SE6HN2076241",
       "artist": {
         "name": "Revelries"
       },
       "album": {
-        "title": "Blinding Lights"
+        "title": "Blinding Lights",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5c3a3fe90e8e981d906358791f1ded95/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 2695430402,
-      "title": "Blinding Lights (Country Version)",
-      "duration": 186,
-      "rank": 432665,
-      "isrc": "CALZP2400006",
-      "artist": {
-        "name": "Tebey"
-      },
-      "album": {
-        "title": "Blinding Lights (Country Version)"
-      }
-    },
-    {
-      "id": 2531041661,
-      "title": "Blinding Lights (Piano Arrangement)",
-      "duration": 225,
-      "rank": 395945,
-      "isrc": "CALVP2094185",
-      "artist": {
-        "name": "Alexandre Pachabezian"
-      },
-      "album": {
-        "title": "Piano Covers, Vol.1"
-      }
-    },
-    {
-      "id": 2203579527,
+      "id": 3638278102,
       "title": "Blinding Lights",
-      "duration": 228,
-      "rank": 391229,
-      "isrc": "SEBGA2300631",
+      "duration": 171,
+      "rank": 560703,
+      "isrc": "NLYK92500949",
       "artist": {
-        "name": "The Northern Lights Quintet"
+        "name": "Emily Dawn"
       },
       "album": {
-        "title": "Songs Vol. 2"
-      }
-    },
-    {
-      "id": 1043884262,
-      "title": "Blinding Lights",
-      "duration": 218,
-      "rank": 369515,
-      "isrc": "SE5IB2001090",
-      "artist": {
-        "name": "Ouvindo"
-      },
-      "album": {
-        "title": "Blinding Lights"
-      }
-    },
-    {
-      "id": 1670331822,
-      "title": "Blinding Lights (Acoustic)",
-      "duration": 195,
-      "rank": 381755,
-      "isrc": "TCAFJ2199281",
-      "artist": {
-        "name": "Music Travel Love"
-      },
-      "album": {
-        "title": "Covering the World (2021)"
-      }
-    },
-    {
-      "id": 2438931115,
-      "title": "Blinding Lights (Techno)",
-      "duration": 104,
-      "rank": 317036,
-      "isrc": "GX4R52383762",
-      "artist": {
-        "name": "Astech"
-      },
-      "album": {
-        "title": "Blinding Lights (Techno)"
-      }
-    },
-    {
-      "id": 1776729137,
-      "title": "Blinding Lights",
-      "duration": 193,
-      "rank": 369460,
-      "isrc": "USAT22206882",
-      "artist": {
-        "name": "All Time Low"
-      },
-      "album": {
-        "title": "Blinding Lights"
+        "title": "Blinding Lights",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a0a1bec307256fe6a99bbc7d71303e70/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 2074005367,
       "title": "Blinding Lights",
       "duration": 183,
-      "rank": 342249,
+      "rank": 386367,
       "isrc": "GBUM72107472",
       "artist": {
         "name": "Saint Asonia"
       },
       "album": {
-        "title": "Blinding Lights"
+        "title": "Blinding Lights",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0fe4b4f7fe93f7858dde58fb1ba0aec1/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1029031612,
+      "id": 1776729137,
       "title": "Blinding Lights",
-      "duration": 206,
-      "rank": 330999,
-      "isrc": "ARF412000195",
+      "duration": 193,
+      "rank": 322682,
+      "isrc": "USAT22206882",
       "artist": {
-        "name": "Glambeats Corp."
+        "name": "All Time Low"
       },
       "album": {
-        "title": "Blinding Lights"
+        "title": "Blinding Lights",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/63ca0fbda3b709985430774915a98370/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1267006962,
-      "title": "Blinding Lights (Joris Voorn Remix)",
-      "duration": 313,
-      "rank": 320646,
-      "isrc": "NLEW22100004",
+      "id": 1584368692,
+      "title": "Blinding Lights",
+      "duration": 252,
+      "rank": 513825,
+      "isrc": "FRS182119862",
       "artist": {
-        "name": "Alex Kennon"
+        "name": "Marianne"
       },
       "album": {
-        "title": "Blinding Lights (Joris Voorn Remix)"
+        "title": "Coverz",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/69fe76992b190810b7d9fcc6aa2cde35/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1876126737,
+      "title": "Blinding Lights",
+      "duration": 173,
+      "rank": 415228,
+      "isrc": "GBKPL2150965",
+      "artist": {
+        "name": "BAWK"
+      },
+      "album": {
+        "title": "Blinding Lights",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2b81d6b6a41a003ef03e4990963668ee/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1260978162,
+      "title": "Blinding Lights",
+      "duration": 177,
+      "rank": 483307,
+      "isrc": "USUM72103027",
+      "artist": {
+        "name": "X Ambassadors"
+      },
+      "album": {
+        "title": "Blinding Lights",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b41207eff347b38686307d157cf5ba6d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1516016232,
+      "title": "Blinding Lights",
+      "duration": 189,
+      "rank": 309854,
+      "isrc": "ATN262108712",
+      "artist": {
+        "name": "Feuerschwanz"
+      },
+      "album": {
+        "title": "Memento Mori (Deluxe Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/220eb0b77172fefbff1dd050da4d71ee/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1014931282,
+      "title": "Blinding Lights",
+      "duration": 201,
+      "rank": 301382,
+      "isrc": "USEWC2091058",
+      "artist": {
+        "name": "Vitamin String Quartet"
+      },
+      "album": {
+        "title": "VSQ Performs the Hits of 2020",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0487b9f06b86de36fadf185327f22480/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1161752782,
+      "title": "Blinding Lights (Remix)",
+      "duration": 216,
+      "rank": 468293,
+      "isrc": "USUG12004507",
+      "artist": {
+        "name": "The Weeknd"
+      },
+      "album": {
+        "title": "Blinding Lights (Remix)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/555be3736048d8370077be6e4cb6a369/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 851937072,
+      "title": "Blinding Lights (Acoustic Version)",
+      "duration": 241,
+      "rank": 614053,
+      "isrc": "SE5IB1901680",
+      "artist": {
+        "name": "Victoria Voss"
+      },
+      "album": {
+        "title": "Blinding Lights (Acoustic Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0395001edac75ba51b1d838ab22bb7e3/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1690933457,
+      "title": "Blinding Lights",
+      "duration": 200,
+      "rank": 303631,
+      "isrc": "USUG11904206",
+      "artist": {
+        "name": "The Weeknd"
+      },
+      "album": {
+        "title": "After Hours (Deluxe)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3af7869f1acf0f94c760812888acd01d/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 850197602,
       "title": "Blinding Lights",
       "duration": 190,
-      "rank": 329913,
+      "rank": 326659,
       "isrc": "DEA452000100",
       "artist": {
         "name": "Rising Insane"
       },
       "album": {
-        "title": "Blinding Lights"
+        "title": "Blinding Lights",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/236e876e889abe6b959e931e2de0dff6/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1036873572,
+      "id": 1078622712,
       "title": "Blinding Lights",
-      "duration": 254,
-      "rank": 324611,
-      "isrc": "IT2GN2000044",
+      "duration": 200,
+      "rank": 436421,
+      "isrc": "USUG11904206",
       "artist": {
-        "name": "Addal"
+        "name": "The Weeknd"
       },
       "album": {
-        "title": "Blinding Lights"
+        "title": "Blinding Lights",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/cf22674710be326f668dfb27d5af9576/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2100243327,
+      "title": "Blinding Lights",
+      "duration": 172,
+      "rank": 244067,
+      "isrc": "USA2P2300910",
+      "artist": {
+        "name": "Vancouver Sleep Clinic"
+      },
+      "album": {
+        "title": "Blinding Lights",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4dc6386b5e6e15671e9ff26bf448dcf3/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2177992817,
+      "title": "Blinding Lights",
+      "duration": 204,
+      "rank": 548608,
+      "isrc": "SEBGA2300260",
+      "artist": {
+        "name": "Pablo Cepeda"
+      },
+      "album": {
+        "title": "Bossa Nova Pop Hits",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a05dff553156d1b44b2f9921c2d32833/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1029031612,
+      "title": "Blinding Lights",
+      "duration": 206,
+      "rank": 367008,
+      "isrc": "ARF412000195",
+      "artist": {
+        "name": "Glambeats Corp."
+      },
+      "album": {
+        "title": "Blinding Lights",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/bc9495b6b05b17c3c6f185c279bd2f6d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2075094757,
+      "title": "Blinding Lights",
+      "duration": 183,
+      "rank": 91314,
+      "isrc": "GBUM72107472",
+      "artist": {
+        "name": "Saint Asonia"
+      },
+      "album": {
+        "title": "Introvert",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e2326d2833d2dc5b73016d74cd78c3e5/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2299047285,
+      "title": "Blinding Lights",
+      "duration": 210,
+      "rank": 248471,
+      "isrc": "QZK6J2335388",
+      "artist": {
+        "name": "Skar"
+      },
+      "album": {
+        "title": "Blinding Lights",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5a31bca6a988a30d92393448bf7af8c7/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1225758552,
+      "title": "Blinding Lights",
+      "duration": 201,
+      "rank": 411245,
+      "isrc": "USUG11904206",
+      "artist": {
+        "name": "The Weeknd"
+      },
+      "album": {
+        "title": "The Highlights",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7c5999407b612875c906d7ded6358664/250x250-000000-80-0-0.jpg"
       }
     }
   ]

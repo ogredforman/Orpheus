@@ -10,293 +10,162 @@
         "name": "Luis Fonsi"
       },
       "album": {
-        "title": "VIDA"
+        "title": "VIDA",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7985ef4ccd9e66af2fc3c18d629689aa/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1170356142,
-      "title": "Despacito",
-      "duration": 279,
-      "rank": 530787,
-      "isrc": "SEBGA2001552",
+      "id": 623698182,
+      "title": "Despacito (Remix)",
+      "duration": 229,
+      "rank": 612591,
+      "isrc": "USUM71703825",
       "artist": {
-        "name": "Pablo Cepeda"
+        "name": "Luis Fonsi"
       },
       "album": {
-        "title": "Bossa Nova Covers, Vol. 1"
+        "title": "VIDA",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7985ef4ccd9e66af2fc3c18d629689aa/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 143783500,
+      "title": "Despacito",
+      "duration": 228,
+      "rank": 798015,
+      "isrc": "USUM71607007",
+      "artist": {
+        "name": "Luis Fonsi"
+      },
+      "album": {
+        "title": "Despacito",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/cb64af3614105b409393ebc92fd13f6a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 142342961,
+      "title": "Despacito",
+      "duration": 228,
+      "rank": 516738,
+      "isrc": "USUM71607007",
+      "artist": {
+        "name": "Luis Fonsi"
+      },
+      "album": {
+        "title": "Shut Up Lets Dance",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2acd00fea8d601770b066c1becd2b555/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 369230081,
+      "title": "Despacito (Remix)",
+      "duration": 229,
+      "rank": 367132,
+      "isrc": "USUM71703825",
+      "artist": {
+        "name": "Luis Fonsi"
+      },
+      "album": {
+        "title": "Shape Of Pop",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3b338c787f47ffafbcfb2c6ef2aa574a/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 144389864,
       "title": "Despacito",
       "duration": 228,
-      "rank": 440613,
+      "rank": 493550,
       "isrc": "USUM71700112",
       "artist": {
         "name": "Luis Fonsi"
       },
       "album": {
-        "title": "Despacito (Versión Pop)"
+        "title": "Despacito (Versión Pop)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9fd6d3527f33f1880614af5d65ab4e7e/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 385510601,
       "title": "Despacito",
       "duration": 146,
-      "rank": 417235,
+      "rank": 398755,
       "isrc": "USSM11706159",
       "artist": {
         "name": "2CELLOS"
       },
       "album": {
-        "title": "Despacito"
+        "title": "Despacito",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a5b158f2eac69e645fa2eaec473d0052/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 367264681,
+      "id": 1170356142,
       "title": "Despacito",
-      "duration": 170,
-      "rank": 366963,
-      "isrc": "TCADC1715669",
+      "duration": 279,
+      "rank": 527405,
+      "isrc": "SEBGA2001552",
       "artist": {
-        "name": "Madilyn Bailey"
+        "name": "Pablo Cepeda"
       },
       "album": {
-        "title": "Despacito"
+        "title": "Bossa Nova Covers, Vol. 1",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/80f067b97ac7fd2af08404095e88a217/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 144389810,
       "title": "Despacito (Versión Salsa)",
       "duration": 205,
-      "rank": 364055,
+      "rank": 348493,
       "isrc": "USUM71700713",
       "artist": {
         "name": "Luis Fonsi"
       },
       "album": {
-        "title": "Despacito (Versión Salsa)"
+        "title": "Despacito (Versión Salsa)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6f981b932ee77b6ce347a9094f722ac7/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 388861981,
+      "id": 484061012,
       "title": "Despacito",
-      "duration": 205,
-      "rank": 359746,
-      "isrc": "QZ22B1819166",
+      "duration": 166,
+      "rank": 207684,
+      "isrc": "QM4DW1881713",
       "artist": {
-        "name": "Peter Bence"
+        "name": "Brooklyn Duo"
       },
       "album": {
-        "title": "Despacito"
+        "title": "Brooklyn Sessions VII",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8cfcf000e19d607c1f4b55ad312ee31d/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 539601322,
+      "id": 367264681,
       "title": "Despacito",
-      "duration": 146,
-      "rank": 325230,
-      "isrc": "USSM11706159",
+      "duration": 170,
+      "rank": 375791,
+      "isrc": "TCADC1715669",
       "artist": {
-        "name": "2CELLOS"
+        "name": "Madilyn Bailey"
       },
       "album": {
-        "title": "Let There Be Cello"
+        "title": "Despacito",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6bba7c149cd5f28cc929acdad3ada47e/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 3553744811,
-      "title": "Despacito (Tabata)",
-      "duration": 241,
-      "rank": 353240,
-      "isrc": "TCAEN1984370",
-      "artist": {
-        "name": "Tabata Songs"
-      },
-      "album": {
-        "title": "2010s Tabata Mixtape"
-      }
-    },
-    {
-      "id": 704381462,
+      "id": 144250018,
       "title": "Despacito",
-      "duration": 220,
-      "rank": 352576,
-      "isrc": "QZFYZ1957816",
+      "duration": 275,
+      "rank": 155666,
+      "isrc": "USCGJ1720111",
       "artist": {
-        "name": "Chloé Stafler"
+        "name": "Susan Prieto"
       },
       "album": {
-        "title": "Despacito"
-      }
-    },
-    {
-      "id": 922923382,
-      "title": "Despacito",
-      "duration": 162,
-      "rank": 327316,
-      "isrc": "SEBGA2000260",
-      "artist": {
-        "name": "Beloved Melodies"
-      },
-      "album": {
-        "title": "Beloved Melodies"
-      }
-    },
-    {
-      "id": 483495572,
-      "title": "Despacito",
-      "duration": 194,
-      "rank": 387433,
-      "isrc": "USM951700009",
-      "artist": {
-        "name": "Boyce Avenue"
-      },
-      "album": {
-        "title": "Cover Sessions, Vol. 4"
-      }
-    },
-    {
-      "id": 356041461,
-      "title": "Despacito (Major Lazer \u0026 MOSKA Remix)",
-      "duration": 190,
-      "rank": 345778,
-      "isrc": "USUM71704068",
-      "artist": {
-        "name": "Luis Fonsi"
-      },
-      "album": {
-        "title": "Despacito (Major Lazer \u0026 MOSKA Remix)"
-      }
-    },
-    {
-      "id": 382481091,
-      "title": "Despacito (Versión Portugués)",
-      "duration": 228,
-      "rank": 314938,
-      "isrc": "USUM71705955",
-      "artist": {
-        "name": "Luis Fonsi"
-      },
-      "album": {
-        "title": "Despacito (Versión Portugués)"
-      }
-    },
-    {
-      "id": 356004291,
-      "title": "Despacito (Versión Urbana/Sky)",
-      "duration": 222,
-      "rank": 308077,
-      "isrc": "USUM71702239",
-      "artist": {
-        "name": "Luis Fonsi"
-      },
-      "album": {
-        "title": "Despacito (Versión Urbana/Sky)"
-      }
-    },
-    {
-      "id": 394710802,
-      "title": "Despacito (Portuñol)",
-      "duration": 243,
-      "rank": 309842,
-      "isrc": "BRKQH1700005",
-      "artist": {
-        "name": "Erika Ender"
-      },
-      "album": {
-        "title": "Despacito (Portuñol)"
-      }
-    },
-    {
-      "id": 1130577872,
-      "title": "Despacito \u0026 Échame La Culpa",
-      "duration": 273,
-      "rank": 299744,
-      "isrc": "DEUM72006237",
-      "artist": {
-        "name": "Helene Fischer"
-      },
-      "album": {
-        "title": "Despacito \u0026 Échame La Culpa"
-      }
-    },
-    {
-      "id": 3040509691,
-      "title": "Despacito (David Garrett Edition)",
-      "duration": 198,
-      "rank": 310585,
-      "isrc": "DEUM72405644",
-      "artist": {
-        "name": "David Garrett"
-      },
-      "album": {
-        "title": "Millennium Symphony"
-      }
-    },
-    {
-      "id": 4010288701,
-      "title": "Despacito",
-      "duration": 139,
-      "rank": 284105,
-      "isrc": "QZN882519730",
-      "artist": {
-        "name": "Bongo Cat"
-      },
-      "album": {
-        "title": "Despacito"
-      }
-    },
-    {
-      "id": 4173734202,
-      "title": "DESPACITO (포레스텔라)",
-      "duration": 291,
-      "rank": 310779,
-      "isrc": "QT6FG2686154",
-      "artist": {
-        "name": "itsrealCrystal"
-      },
-      "album": {
-        "title": "DESPACITO (포레스텔라)"
-      }
-    },
-    {
-      "id": 883742812,
-      "title": "Despacito",
-      "duration": 208,
-      "rank": 295845,
-      "isrc": "FRP8H2000100",
-      "artist": {
-        "name": "Ibrahim Maalouf"
-      },
-      "album": {
-        "title": "Une belle équipe (Bande originale du film)"
-      }
-    },
-    {
-      "id": 388922831,
-      "title": "Despacito",
-      "duration": 230,
-      "rank": 273765,
-      "isrc": "HKG291700069",
-      "artist": {
-        "name": "Eldissa"
-      },
-      "album": {
-        "title": "Despacito"
-      }
-    },
-    {
-      "id": 3670736322,
-      "title": "Despacito",
-      "duration": 229,
-      "rank": 304944,
-      "isrc": "ITJ871700281",
-      "artist": {
-        "name": "Don Lore V"
-      },
-      "album": {
-        "title": "Latino Hits Forever"
+        "title": "Despacito",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ec7d68e8008b14a2f71e6e5f19dd361b/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -309,20 +178,176 @@
         "name": "Il Divo"
       },
       "album": {
-        "title": "XX"
+        "title": "XX",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/63cb6166aab4ba904b93893797033921/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 2939784201,
+      "id": 69149227,
       "title": "Despacito",
-      "duration": 233,
-      "rank": 296614,
-      "isrc": "QZHNC2102655",
+      "duration": 137,
+      "rank": 156475,
+      "isrc": "MXF019500537",
       "artist": {
-        "name": "Enzo Buonaurio Sax"
+        "name": "Amalia Mendoza"
       },
       "album": {
-        "title": "Despacito"
+        "title": "Amalia Y Jose Alfredo",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/981ab7df46dc2a2106c1611ceb720798/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3240487841,
+      "title": "Despacito",
+      "duration": 212,
+      "rank": 152013,
+      "isrc": "CLDG21400552",
+      "artist": {
+        "name": "Los Angeles Negros"
+      },
+      "album": {
+        "title": "Despacito",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/fd87045e61b2afa8b2850f967439d69d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 394710802,
+      "title": "Despacito (Portuñol)",
+      "duration": 243,
+      "rank": 289459,
+      "isrc": "BRKQH1700005",
+      "artist": {
+        "name": "Erika Ender"
+      },
+      "album": {
+        "title": "Despacito (Portuñol)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c7251600cef51a8aebf67ba232bdf1fc/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 356004291,
+      "title": "Despacito (Versión Urbana/Sky)",
+      "duration": 222,
+      "rank": 300273,
+      "isrc": "USUM71702239",
+      "artist": {
+        "name": "Luis Fonsi"
+      },
+      "album": {
+        "title": "Despacito (Versión Urbana/Sky)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e378e2a11721927337932563f6bae5cf/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 483495572,
+      "title": "Despacito",
+      "duration": 194,
+      "rank": 388916,
+      "isrc": "USM951700009",
+      "artist": {
+        "name": "Boyce Avenue"
+      },
+      "album": {
+        "title": "Cover Sessions, Vol. 4",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7a772e1dbc5b86f107992aba063632bf/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 374042451,
+      "title": "Despacito",
+      "duration": 134,
+      "rank": 224590,
+      "isrc": "QZ22B1804912",
+      "artist": {
+        "name": "Joseph Vincent"
+      },
+      "album": {
+        "title": "Despacito",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0400c08720e7a2678642ea6b4f21f024/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 922923382,
+      "title": "Despacito",
+      "duration": 162,
+      "rank": 320985,
+      "isrc": "SEBGA2000260",
+      "artist": {
+        "name": "Beloved Melodies"
+      },
+      "album": {
+        "title": "Beloved Melodies",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8ddcf3961c8ef7a90aebdf72a21f253f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3553744811,
+      "title": "Despacito (Tabata)",
+      "duration": 241,
+      "rank": 458408,
+      "isrc": "TCAEN1984370",
+      "artist": {
+        "name": "Tabata Songs"
+      },
+      "album": {
+        "title": "2010s Tabata Mixtape",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e91b16fc9a19102a96334952f06147a3/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 444464252,
+      "title": "Despacito",
+      "duration": 256,
+      "rank": 241999,
+      "isrc": "USEWC1790321",
+      "artist": {
+        "name": "Vitamin String Quartet"
+      },
+      "album": {
+        "title": "VSQ Performs the Hits of 2017 Vol. 2",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5038b7eab991cb405b4d3cd42c5ca6b6/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3589001091,
+      "title": "Despacito (feat. FOLA)",
+      "duration": 218,
+      "rank": 116394,
+      "isrc": "US39N2517907",
+      "artist": {
+        "name": "Blaqbonez"
+      },
+      "album": {
+        "title": "No Excuses",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/fee4e4bd8085ea251a1c5da41268c00d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3115434161,
+      "title": "Despacito",
+      "duration": 264,
+      "rank": 200642,
+      "isrc": "QZW9L2464971",
+      "artist": {
+        "name": "Imad Fares"
+      },
+      "album": {
+        "title": "Despacito",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a8c66ceb9f6f053338d92ef13447739b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 144991372,
+      "title": "Despacito (Bachata Version)",
+      "duration": 203,
+      "rank": 267087,
+      "isrc": "CH9181700134",
+      "artist": {
+        "name": "Grupo Extra"
+      },
+      "album": {
+        "title": "Despacito (Bachata Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/aec5c205dce9d5cce148ee34d7429af9/250x250-000000-80-0-0.jpg"
       }
     }
   ]

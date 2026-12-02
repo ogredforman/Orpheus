@@ -10,7 +10,36 @@
         "name": "Led Zeppelin"
       },
       "album": {
-        "title": "Led Zeppelin IV (Deluxe Edition)"
+        "title": "Led Zeppelin IV (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/460a0edd96f743be03b7405eac38c633/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 111628786,
+      "title": "Stairway to Heaven (Remaster)",
+      "duration": 482,
+      "rank": 630784,
+      "isrc": "USAT21300959",
+      "artist": {
+        "name": "Led Zeppelin"
+      },
+      "album": {
+        "title": "Led Zeppelin IV (Remaster)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2047754dc07232def42ec26a9a854544/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 81473312,
+      "title": "Stairway to Heaven",
+      "duration": 377,
+      "rank": 349492,
+      "isrc": "USSM19914216",
+      "artist": {
+        "name": "The O'Jays"
+      },
+      "album": {
+        "title": "Family Reunion (Expanded Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5c11bd94d80875b8d5f3950e162bb239/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -23,7 +52,64 @@
         "name": "Heart"
       },
       "album": {
-        "title": "Stairway to Heaven (Live At The Kennedy Center Honors)"
+        "title": "Stairway to Heaven (Live At The Kennedy Center Honors)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/175a2b3f203f5f4ea37ad0b2c0cc9ebe/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 82152970,
+      "title": "Stairway to Heaven",
+      "duration": 284,
+      "rank": 193769,
+      "isrc": "IEACJ0400174",
+      "artist": {
+        "name": "Rodrigo y Gabriela"
+      },
+      "album": {
+        "title": "Rodrigo y Gabriela",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8230c1eae9ce1160e207cce4f585707a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4183572,
+      "title": "Stairway To Heaven",
+      "duration": 640,
+      "rank": 396229,
+      "isrc": "NLA509712204",
+      "artist": {
+        "name": "London Philharmonic Orchestra"
+      },
+      "album": {
+        "title": "Kashmir - Symphonic Led Zeppelin",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/de3f3318f14c647b7bebbe5cc28eca00/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 88003875,
+      "title": "Stairway to Heaven (Sunset Sound Mix)",
+      "duration": 483,
+      "rank": 414197,
+      "isrc": "USAT21402413",
+      "artist": {
+        "name": "Led Zeppelin"
+      },
+      "album": {
+        "title": "Led Zeppelin IV (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/460a0edd96f743be03b7405eac38c633/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1538602892,
+      "title": "Stairway To Heaven",
+      "duration": 474,
+      "rank": 475090,
+      "isrc": "NLB932102303",
+      "artist": {
+        "name": "Beth Hart"
+      },
+      "album": {
+        "title": "A Tribute To Led Zeppelin",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/41ec300c1c6ca544593401dcf87a2851/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -36,72 +122,134 @@
         "name": "Led Zeppelin"
       },
       "album": {
-        "title": "The Song Remains the Same (Remaster)"
+        "title": "The Song Remains the Same (Remaster)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/adc0e6d2993d013c9a7d993089d27a91/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1538602892,
+      "id": 1027750,
       "title": "Stairway To Heaven",
-      "duration": 474,
-      "rank": 474918,
-      "isrc": "NLB932102303",
+      "duration": 376,
+      "rank": 142018,
+      "isrc": "USSM17400013",
       "artist": {
-        "name": "Beth Hart"
+        "name": "The O'Jays"
       },
       "album": {
-        "title": "A Tribute To Led Zeppelin"
-      }
-    },
-    {
-      "id": 4183572,
-      "title": "Stairway To Heaven",
-      "duration": 640,
-      "rank": 397225,
-      "isrc": "NLA509712204",
-      "artist": {
-        "name": "London Philharmonic Orchestra"
-      },
-      "album": {
-        "title": "Kashmir - Symphonic Led Zeppelin"
+        "title": "Let Me Make Love To You",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/99fc3e88e78bcd21b44eb546479baef2/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 12793231,
       "title": "Hotel California (Acoustic Version)",
       "duration": 416,
-      "rank": 398889,
+      "rank": 396673,
       "isrc": "GBQRF1101733",
       "artist": {
         "name": "Stairway to Heaven"
       },
       "album": {
-        "title": "Chilled Acoustic Session"
-      }
-    },
-    {
-      "id": 88003875,
-      "title": "Stairway to Heaven (Sunset Sound Mix)",
-      "duration": 483,
-      "rank": 414405,
-      "isrc": "USAT21402413",
-      "artist": {
-        "name": "Led Zeppelin"
-      },
-      "album": {
-        "title": "Led Zeppelin IV (Deluxe Edition)"
+        "title": "Chilled Acoustic Session",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f650a6f4ecd52f98fe71d2fba6a177ba/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 61929653,
       "title": "Stairway to Heaven (Live: O2 Arena, London - December 10, 2007)",
       "duration": 529,
-      "rank": 388752,
+      "rank": 375990,
       "isrc": "USAT21204515",
       "artist": {
         "name": "Led Zeppelin"
       },
       "album": {
-        "title": "Celebration Day"
+        "title": "Celebration Day",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/cbd6548619cb05dcffe949f237cc47d7/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 113125522,
+      "title": "Stairway to Heaven",
+      "duration": 296,
+      "rank": 139704,
+      "isrc": "GBPS81525389",
+      "artist": {
+        "name": "70s Rock Hits"
+      },
+      "album": {
+        "title": "70s \u0026 80s Rock",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/30e2c4a65bbe5de6b13008f9e1f702c9/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 5404562,
+      "title": "Stairway to Heaven",
+      "duration": 238,
+      "rank": 286317,
+      "isrc": "DED168500012",
+      "artist": {
+        "name": "Far Corporation"
+      },
+      "album": {
+        "title": "80s 100 Hits",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/65689ec5162126a39cf7bff42a28ba50/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 110485650,
+      "title": "Stairway to Heaven (Remaster)",
+      "duration": 485,
+      "rank": 351518,
+      "isrc": "USRH11505144",
+      "artist": {
+        "name": "Led Zeppelin"
+      },
+      "album": {
+        "title": "Mothership (Remastered)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9e663c64680899afd85f72af607d549e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1318443,
+      "title": "Stairway to Heaven",
+      "duration": 441,
+      "rank": 391780,
+      "isrc": "USA560627615",
+      "artist": {
+        "name": "Out of Phase"
+      },
+      "album": {
+        "title": "A 2001 Tribute to Led Zeppelin IV",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4fc36079038ba6bfa0ef4014d19365e0/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 605244282,
+      "title": "Stairway To Heaven",
+      "duration": 560,
+      "rank": 243568,
+      "isrc": "USZPE1200607",
+      "artist": {
+        "name": "Frank Zappa"
+      },
+      "album": {
+        "title": "The Best Band You Never Heard In Your Life",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f443ee34aaaa31cef09c6b25421eacb0/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 96461588,
+      "title": "Stairway to Heaven",
+      "duration": 574,
+      "rank": 271661,
+      "isrc": "DED168500013",
+      "artist": {
+        "name": "Far Corporation"
+      },
+      "album": {
+        "title": "Division One",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f719fa59cd26702c0959466a19bc850a/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -114,215 +262,92 @@
         "name": "Led Zeppelin"
       },
       "album": {
-        "title": "How the West Was Won (Remaster)"
+        "title": "How the West Was Won (Remaster)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/87e158f93de3f2709905dd6714818832/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 12793244,
-      "title": "Hey There Delilah",
-      "duration": 232,
-      "rank": 358323,
-      "isrc": "GBQRF0806344",
+      "id": 558728682,
+      "title": "Stairway to Heaven (Remaster)",
+      "duration": 482,
+      "rank": 331858,
+      "isrc": "USAT21300959",
       "artist": {
-        "name": "Stairway to Heaven"
+        "name": "Led Zeppelin"
       },
       "album": {
-        "title": "Chilled Acoustic Session"
+        "title": "Led Zeppelin x Led Zeppelin",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/bf6394fd785568147dc6a0a27ebf1bc3/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1318443,
-      "title": "Stairway to Heaven",
-      "duration": 441,
-      "rank": 350888,
-      "isrc": "USA560627615",
+      "id": 2536746121,
+      "title": "Stairway To Heaven",
+      "duration": 468,
+      "rank": 211409,
+      "isrc": "QZRD92303087",
       "artist": {
-        "name": "Out of Phase"
+        "name": "Dolly Parton"
       },
       "album": {
-        "title": "A 2001 Tribute to Led Zeppelin IV"
-      }
-    },
-    {
-      "id": 12793230,
-      "title": "Livin' On A Prayer (Unplugged)",
-      "duration": 289,
-      "rank": 340078,
-      "isrc": "GBQRF1101637",
-      "artist": {
-        "name": "Stairway to Heaven"
-      },
-      "album": {
-        "title": "Chilled Acoustic Session"
-      }
-    },
-    {
-      "id": 1177429382,
-      "title": "Stairway to Heaven",
-      "duration": 237,
-      "rank": 344032,
-      "isrc": "ARF412000307",
-      "artist": {
-        "name": "Sublime Reggae Kings"
-      },
-      "album": {
-        "title": "Stairway to Heaven"
-      }
-    },
-    {
-      "id": 81473312,
-      "title": "Stairway to Heaven",
-      "duration": 377,
-      "rank": 326739,
-      "isrc": "USSM19914216",
-      "artist": {
-        "name": "The O'Jays"
-      },
-      "album": {
-        "title": "Family Reunion (Expanded Edition)"
-      }
-    },
-    {
-      "id": 7592961,
-      "title": "Stairway to Heaven",
-      "duration": 515,
-      "rank": 310906,
-      "isrc": "GBUGN1000009",
-      "artist": {
-        "name": "Letz Zep"
-      },
-      "album": {
-        "title": "Letz Zep Perform Led Zeppelin, Live at the Cavern Club, Liverpool"
-      }
-    },
-    {
-      "id": 4096756,
-      "title": "Stairway to Heaven",
-      "duration": 238,
-      "rank": 337286,
-      "isrc": "DED168500012",
-      "artist": {
-        "name": "Far Corporation"
-      },
-      "album": {
-        "title": "Produced by: Frank Farian"
+        "title": "Rockstar",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4f15b654dfb0dc6d506cfda53763f772/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 10053336,
       "title": "Stairway To Heaven",
       "duration": 481,
-      "rank": 302212,
+      "rank": 343100,
       "isrc": "GBQRF0814026",
       "artist": {
         "name": "Stairway to Heaven"
       },
       "album": {
-        "title": "Air Guitar Anthems That Will Rock Your Socks Off!"
+        "title": "Air Guitar Anthems That Will Rock Your Socks Off!",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/43a3d8f144120eb6c2eb169b73043b81/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 96461588,
+      "id": 3471562951,
       "title": "Stairway to Heaven",
-      "duration": 574,
-      "rank": 256034,
-      "isrc": "DED168500013",
+      "duration": 153,
+      "rank": 189613,
+      "isrc": "USFW40667402",
       "artist": {
-        "name": "Far Corporation"
+        "name": "Me First and the Gimme Gimmes"
       },
       "album": {
-        "title": "Division One"
+        "title": "Ruin Jonny's Bar Mitzvah",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/fefdb1965e0015fae56fbf125bf64a07/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 679510922,
-      "title": "Stairway to Heaven",
-      "duration": 485,
-      "rank": 264795,
-      "isrc": "USRE11800851",
-      "artist": {
-        "name": "Mastodon"
-      },
-      "album": {
-        "title": "Stairway to Nick John"
-      }
-    },
-    {
-      "id": 2641422672,
-      "title": "Stairway To Heaven (4 Wings Acoustic JazzFM Mix)",
-      "duration": 188,
-      "rank": 251922,
-      "isrc": "ITSPD1700114",
-      "artist": {
-        "name": "Bellanova"
-      },
-      "album": {
-        "title": "Stairway to Heaven"
-      }
-    },
-    {
-      "id": 404203202,
+      "id": 5811603,
       "title": "Stairway To Heaven",
-      "duration": 193,
-      "rank": 255908,
-      "isrc": "GBUM71702525",
+      "duration": 218,
+      "rank": 167146,
+      "isrc": "USA371044572",
       "artist": {
-        "name": "David Garrett"
+        "name": "The O'Jays"
       },
       "album": {
-        "title": "Rock Revolution"
+        "title": "Greatest Hits Live",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/29666717339aeb9c5580115046523412/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 519926922,
-      "title": "Stairway to Heaven",
-      "duration": 206,
-      "rank": 245278,
-      "isrc": "DEA891800051",
-      "artist": {
-        "name": "Vincent Peirani"
-      },
-      "album": {
-        "title": "Living Being II (Night Walker)"
-      }
-    },
-    {
-      "id": 3574732521,
+      "id": 3086515561,
       "title": "Stairway To Heaven",
-      "duration": 495,
-      "rank": 208256,
-      "isrc": "DGA052582373",
+      "duration": 210,
+      "rank": 118127,
+      "isrc": "US64M1202213",
       "artist": {
-        "name": "The Rock Orchestra"
+        "name": "Richard Cheese"
       },
       "album": {
-        "title": "Classics, Vol. 1"
-      }
-    },
-    {
-      "id": 924627102,
-      "title": "Stairway to Heaven",
-      "duration": 391,
-      "rank": 207994,
-      "isrc": "USSH50287144",
-      "artist": {
-        "name": "Dolly Parton"
-      },
-      "album": {
-        "title": "Halos \u0026 Horns"
-      }
-    },
-    {
-      "id": 605244282,
-      "title": "Stairway To Heaven",
-      "duration": 560,
-      "rank": 248162,
-      "isrc": "USZPE1200607",
-      "artist": {
-        "name": "Frank Zappa"
-      },
-      "album": {
-        "title": "The Best Band You Never Heard In Your Life"
+        "title": "Back In Black Tie",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/48c052b996493ebd4eec84027b803868/250x250-000000-80-0-0.jpg"
       }
     }
   ]

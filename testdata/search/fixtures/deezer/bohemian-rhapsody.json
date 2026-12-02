@@ -10,124 +10,22 @@
         "name": "Queen"
       },
       "album": {
-        "title": "A Night At The Opera"
+        "title": "A Night At The Opera",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0b56f4eee05fa1ea753c5654b2cdb70c/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 4092342471,
-      "title": "Bohemian Rhapsody (Live At Wembley Stadium / July 1986)",
-      "duration": 351,
-      "rank": 617130,
-      "isrc": "GBCEE0300050",
+      "id": 4091936671,
+      "title": "Bohemian Rhapsody",
+      "duration": 354,
+      "rank": 702227,
+      "isrc": "GBUM71029604",
       "artist": {
         "name": "Queen"
       },
       "album": {
-        "title": "Live at Wembley Stadium"
-      }
-    },
-    {
-      "id": 4091936771,
-      "title": "Bohemian Rhapsody (Live Aid)",
-      "duration": 148,
-      "rank": 590497,
-      "isrc": "GBUM71805979",
-      "artist": {
-        "name": "Queen"
-      },
-      "album": {
-        "title": "Bohemian Rhapsody (The Original Soundtrack)"
-      }
-    },
-    {
-      "id": 4298783512,
-      "title": "Bohemian Rhapsody",
-      "duration": 148,
-      "rank": 533488,
-      "isrc": "QZFYY2065104",
-      "artist": {
-        "name": "Angelina Jordan"
-      },
-      "album": {
-        "title": "Bohemian Rhapsody"
-      }
-    },
-    {
-      "id": 5617477,
-      "title": "Bohemian Rhapsody",
-      "duration": 238,
-      "rank": 512586,
-      "isrc": "USAT29800451",
-      "artist": {
-        "name": "The Braids"
-      },
-      "album": {
-        "title": "Here We Come"
-      }
-    },
-    {
-      "id": 343545021,
-      "title": "Bohemian Rhapsody",
-      "duration": 355,
-      "rank": 431207,
-      "isrc": "USRC11700356",
-      "artist": {
-        "name": "Pentatonix"
-      },
-      "album": {
-        "title": "PTX Vol. IV - Classics"
-      }
-    },
-    {
-      "id": 107954168,
-      "title": "Bohemian Rhapsody",
-      "duration": 432,
-      "rank": 444544,
-      "isrc": "BRITK0800021",
-      "artist": {
-        "name": "Judson Mancebo"
-      },
-      "album": {
-        "title": "Babies Love Queen"
-      }
-    },
-    {
-      "id": 94973468,
-      "title": "Bohemian Rhapsody (feat. The White Buffalo, Billy Valentine \u0026 Franky Perez) (From Sons of Anarchy)",
-      "duration": 402,
-      "rank": 419591,
-      "isrc": "USQX91401767",
-      "artist": {
-        "name": "The Forest Rangers"
-      },
-      "album": {
-        "title": "Songs of Anarchy, Vol. 4 (Music from Sons of Anarchy)"
-      }
-    },
-    {
-      "id": 4092314011,
-      "title": "Bohemian Rhapsody (Live At Milton Keynes Bowl / June 1982)",
-      "duration": 338,
-      "rank": 446864,
-      "isrc": "GBCEE0400076",
-      "artist": {
-        "name": "Queen"
-      },
-      "album": {
-        "title": "On Fire: Live At The Bowl"
-      }
-    },
-    {
-      "id": 401359152,
-      "title": "Bohemian Rhapsody",
-      "duration": 251,
-      "rank": 408737,
-      "isrc": "US3DF1722026",
-      "artist": {
-        "name": "Randy Coleman"
-      },
-      "album": {
-        "title": "Bohemian Rhapsody"
+        "title": "Bohemian Rhapsody (The Original Soundtrack)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5bbfab8ae2def08b9d58932b5e6121a4/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -140,189 +38,316 @@
         "name": "Panic! At The Disco"
       },
       "album": {
-        "title": "Suicide Squad: The Album"
+        "title": "Suicide Squad: The Album",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/552f4b953a02ecb92268b1c7a80d9b2d/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 4092335271,
-      "title": "Bohemian Rhapsody (Live)",
-      "duration": 328,
-      "rank": 390308,
-      "isrc": "GBCEE0700025",
+      "id": 4091936771,
+      "title": "Bohemian Rhapsody (Live Aid)",
+      "duration": 148,
+      "rank": 590497,
+      "isrc": "GBUM71805979",
       "artist": {
         "name": "Queen"
       },
       "album": {
-        "title": "Queen Rock Montreal"
+        "title": "Bohemian Rhapsody (The Original Soundtrack)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5bbfab8ae2def08b9d58932b5e6121a4/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1372667642,
-      "title": "Bohemian Rhapsody (Live)",
-      "duration": 349,
-      "rank": 379387,
-      "isrc": "USRC12100846",
+      "id": 4298783512,
+      "title": "Bohemian Rhapsody",
+      "duration": 148,
+      "rank": 533488,
+      "isrc": "QZFYY2065104",
       "artist": {
-        "name": "P!nk"
+        "name": "Angelina Jordan"
       },
       "album": {
-        "title": "All I Know So Far: Setlist"
+        "title": "Bohemian Rhapsody",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0640263a305cb286c812ea1bfa2716ad/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 572356962,
-      "title": "Bohemian Rhapsody (Acoustic)",
-      "duration": 173,
-      "rank": 390748,
-      "isrc": "UK42F1800329",
+      "id": 4092342471,
+      "title": "Bohemian Rhapsody (Live At Wembley Stadium / July 1986)",
+      "duration": 351,
+      "rank": 584064,
+      "isrc": "GBCEE0300050",
       "artist": {
-        "name": "John Adams"
+        "name": "Queen"
       },
       "album": {
-        "title": "Bohemian Rhapsody (Acoustic)"
+        "title": "Live at Wembley Stadium",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/bffe9bbf3a5270200d59f9537c5581ed/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 94973468,
+      "title": "Bohemian Rhapsody (feat. The White Buffalo, Billy Valentine \u0026 Franky Perez) (From Sons of Anarchy)",
+      "duration": 402,
+      "rank": 450643,
+      "isrc": "USQX91401767",
+      "artist": {
+        "name": "The Forest Rangers"
+      },
+      "album": {
+        "title": "Songs of Anarchy, Vol. 4 (Music from Sons of Anarchy)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7b7e6baf676627807753dd1f7c984f29/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 10686464,
       "title": "Bohemian Rhapsody (feat. Jonathan Groff)",
       "duration": 356,
-      "rank": 344850,
+      "rank": 311435,
       "isrc": "USQX91000384",
       "artist": {
         "name": "Glee Cast"
       },
       "album": {
-        "title": "Glee: The Music, Journey To Regionals"
+        "title": "Glee: The Music, Journey To Regionals",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ee456eebb41b7bbe91b12d38d2aed95b/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1282734072,
-      "title": "Bohemian Rhapsody (Live at the Casino de Paris)",
-      "duration": 393,
-      "rank": 354193,
-      "isrc": "FR1Q01900015",
+      "id": 4091941621,
+      "title": "Bohemian Rhapsody",
+      "duration": 354,
+      "rank": 460638,
+      "isrc": "GBUM71029604",
       "artist": {
-        "name": "Imany"
+        "name": "Queen"
       },
       "album": {
-        "title": "Live at the Casino de Paris"
+        "title": "A Night At The Opera (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0b56f4eee05fa1ea753c5654b2cdb70c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4092338861,
+      "title": "Bohemian Rhapsody",
+      "duration": 355,
+      "rank": 475358,
+      "isrc": "GBUM71029604",
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Greatest Hits",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3856be3ba91c7009c6e469d9e57c7ea9/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 343545021,
+      "title": "Bohemian Rhapsody",
+      "duration": 355,
+      "rank": 431207,
+      "isrc": "USRC11700356",
+      "artist": {
+        "name": "Pentatonix"
+      },
+      "album": {
+        "title": "PTX Vol. IV - Classics",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b7df9f9e85e93f6d1262fb4764c25cec/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4380770271,
+      "title": "Bohemian Rhapsody (Live in Budapest)",
+      "duration": 330,
+      "rank": 407417,
+      "isrc": "USSM12603639",
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Queen Budapest",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e26e88c6155782c0c18e1327592c3395/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 5617477,
+      "title": "Bohemian Rhapsody",
+      "duration": 238,
+      "rank": 545326,
+      "isrc": "USAT29800451",
+      "artist": {
+        "name": "The Braids"
+      },
+      "album": {
+        "title": "Here We Come",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a66f686d24596a770a5307166846f407/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1372667642,
+      "title": "Bohemian Rhapsody (Live)",
+      "duration": 349,
+      "rank": 360376,
+      "isrc": "USRC12100846",
+      "artist": {
+        "name": "P!nk"
+      },
+      "album": {
+        "title": "All I Know So Far: Setlist",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/75116fed2a7ca9c10bf4718baed8baee/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4092314011,
+      "title": "Bohemian Rhapsody (Live At Milton Keynes Bowl / June 1982)",
+      "duration": 338,
+      "rank": 414440,
+      "isrc": "GBCEE0400076",
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "On Fire: Live At The Bowl",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/365fa3f10e91934609df4b97d66e765a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 438383892,
+      "title": "Bohemian Rhapsody (Live at Amway Center, Orlando, FL, 4/14/2017)",
+      "duration": 424,
+      "rank": 154095,
+      "isrc": "USAT21703893",
+      "artist": {
+        "name": "Panic! At The Disco"
+      },
+      "album": {
+        "title": "All My Friends We're Glorious: Death of a Bachelor Tour Live",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8c901c9e9e743d52a0e11d03bb8f63f4/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4092336041,
+      "title": "Bohemian Rhapsody",
+      "duration": 358,
+      "rank": 494827,
+      "isrc": "GBUM71029604",
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "The Platinum Collection",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7d9ac548995daae90ebad9b694e132c5/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 6757677,
       "title": "Don't Stop Me Now",
       "duration": 212,
-      "rank": 347786,
+      "rank": 344020,
       "isrc": "DEBL61094423",
       "artist": {
         "name": "Bohemian Rhapsody"
       },
       "album": {
-        "title": "Don't Stop Me Now"
+        "title": "Don't Stop Me Now",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/87e4c0897cf676a571a5f0109b4814c7/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 4314193952,
-      "title": "Bohemian Rhapsody (Piano Version)",
-      "duration": 147,
-      "rank": 336877,
-      "isrc": "QZNWR2633866",
-      "artist": {
-        "name": "Antonio Mardini"
-      },
-      "album": {
-        "title": "Bohemian Night at Home (Piano Version)"
-      }
-    },
-    {
-      "id": 1213782542,
-      "title": "Bohemian Rhapsody (Live)",
-      "duration": 335,
-      "rank": 317611,
-      "isrc": "TCAFJ2118021",
-      "artist": {
-        "name": "40 Fingers"
-      },
-      "album": {
-        "title": "Guitar Rhapsody (Live)"
-      }
-    },
-    {
-      "id": 2207842367,
+      "id": 30005081,
       "title": "Bohemian Rhapsody",
-      "duration": 193,
-      "rank": 336437,
-      "isrc": "SEBGA2300998",
+      "duration": 387,
+      "rank": 81098,
+      "isrc": "US6QM1200015",
       "artist": {
-        "name": "Junity"
+        "name": "The Protomen"
       },
       "album": {
-        "title": "Ivory"
-      }
-    },
-    {
-      "id": 681343762,
-      "title": "Bohemian Rhapsody",
-      "duration": 362,
-      "rank": 318416,
-      "isrc": "KRUM71900116",
-      "artist": {
-        "name": "Forestella"
-      },
-      "album": {
-        "title": "Mystique"
-      }
-    },
-    {
-      "id": 3920929171,
-      "title": "Bohemian Rhapsody",
-      "duration": 358,
-      "rank": 307028,
-      "isrc": "QT6622668551",
-      "artist": {
-        "name": "Julien cohen"
-      },
-      "album": {
-        "title": "Bohemian Rhapsody"
-      }
-    },
-    {
-      "id": 4092345051,
-      "title": "Bohemian Rhapsody (Live)",
-      "duration": 330,
-      "rank": 315231,
-      "isrc": "GBUM71205813",
-      "artist": {
-        "name": "Queen"
-      },
-      "album": {
-        "title": "Hungarian Rhapsody (Live In Budapest / 1986)"
-      }
-    },
-    {
-      "id": 1904993287,
-      "title": "Bohemian Rhapsody",
-      "duration": 352,
-      "rank": 291175,
-      "isrc": "BRIMG2206223",
-      "artist": {
-        "name": "Música Para Bebés Exigentes de I’m In Records"
-      },
-      "album": {
-        "title": "Ninar Bebê"
+        "title": "Present: A Night of Queen",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/961e2bf33fae336295da32dd510c2696/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 874192022,
       "title": "Bohemian Rhapsody",
       "duration": 357,
-      "rank": 267310,
+      "rank": 228452,
       "isrc": "QZFZ22087699",
       "artist": {
         "name": "ChuggaBoom"
       },
       "album": {
-        "title": "Bohemian Rhapsody"
+        "title": "Bohemian Rhapsody",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c7d454a7665c441e2480af4c196b6801/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1140885422,
+      "title": "Bohemian Rhapsody (Live At Fire Fight Australia, ANZ Stadium, Sydney, Australia, 2020)",
+      "duration": 143,
+      "rank": 189681,
+      "isrc": "GBUM72004114",
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Live At Fire Fight Australia",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/914621defeacd37a071bcdae31d8c778/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1474084602,
+      "title": "Bohemian Rhapsody",
+      "duration": 349,
+      "rank": 245303,
+      "isrc": "QZES92030113",
+      "artist": {
+        "name": "Halocene"
+      },
+      "album": {
+        "title": "We've Got It Covered: Vol 7",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/859b6626fba363102269303faf1da1b9/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 401359152,
+      "title": "Bohemian Rhapsody",
+      "duration": 251,
+      "rank": 434553,
+      "isrc": "US3DF1722026",
+      "artist": {
+        "name": "Randy Coleman"
+      },
+      "album": {
+        "title": "Bohemian Rhapsody",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/55fbb4d4fcc1e6e6fae8695913a64bad/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4450244701,
+      "title": "Bohemian Rhapsody",
+      "duration": 218,
+      "rank": 100000,
+      "isrc": "QT66F2631415",
+      "artist": {
+        "name": "Bennie Rivens"
+      },
+      "album": {
+        "title": "Bohemian Rhapsody",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/871b7d754a78e02f6795e4a925f56308/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2504963701,
+      "title": "Bohemian Rhapsody (Live at The SSE Arena, Wembley, London, UK, 09.25.2015)",
+      "duration": 353,
+      "rank": 182870,
+      "isrc": "NLRD52346550",
+      "artist": {
+        "name": "Zac Brown Band"
+      },
+      "album": {
+        "title": "From The Road, Vol. 1: Covers",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/11ed1db9f139601db97a9dff289d56d7/250x250-000000-80-0-0.jpg"
       }
     }
   ]

@@ -4,36 +4,26 @@
       "id": 680233632,
       "title": "1,2,3 (Sofia Reyes , Jason Derulo , De La Gheto Reggaeton Version)",
       "duration": 196,
-      "rank": 90433,
+      "rank": 156219,
       "artist": {
         "name": "Alejandra Roggero"
       },
       "album": {
-        "title": "1,2,3 (Reggaeton Sofia Reyes , Jason Derulo , De La Gheto Reggaeton Version)"
+        "title": "1,2,3 (Reggaeton Sofia Reyes , Jason Derulo , De La Gheto Reggaeton Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/737543f180db36b968f959026d7ea5f6/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 523475992,
       "title": "Lento (Kizomba Hit 2016)",
       "duration": 236,
-      "rank": 14356,
+      "rank": 18411,
       "artist": {
         "name": "Alejandra Roggero"
       },
       "album": {
-        "title": "Bambola Compilation"
-      }
-    },
-    {
-      "id": 1358473092,
-      "title": "Felices Los 4",
-      "duration": 240,
-      "rank": 39798,
-      "artist": {
-        "name": "Alejandra Roggero"
-      },
-      "album": {
-        "title": "Felices Los 4"
+        "title": "Bambola Compilation",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/1d85924e229e36f80257baf0fd88b1f1/250x250-000000-80-0-0.jpg"
       }
     }
   ]

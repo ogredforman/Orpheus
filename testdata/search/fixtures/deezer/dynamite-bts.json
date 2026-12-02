@@ -4,325 +4,350 @@
       "id": 1564465082,
       "title": "Dynamite",
       "duration": 199,
-      "rank": 862799,
+      "rank": 830345,
       "isrc": "QM7282022872",
       "artist": {
         "name": "BTS"
       },
       "album": {
-        "title": "Dynamite (NightTime Version)"
+        "title": "Dynamite (NightTime Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a4cd18eed9833c7d10fc7a830573bf23/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1564465172,
-      "title": "Dynamite (Acoustic Remix)",
-      "duration": 197,
-      "rank": 395588,
-      "isrc": "QM7282061097",
+      "id": 1560787612,
+      "title": "Dynamite",
+      "duration": 199,
+      "rank": 615138,
+      "isrc": "QM7282022872",
       "artist": {
         "name": "BTS"
       },
       "album": {
-        "title": "Dynamite (DayTime Version)"
+        "title": "BE",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7218df00a126bf159d852516400a1127/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1564465152,
+      "title": "Dynamite",
+      "duration": 199,
+      "rank": 559786,
+      "isrc": "QM7282022872",
+      "artist": {
+        "name": "BTS"
+      },
+      "album": {
+        "title": "Dynamite (DayTime Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ae906be46c5e8e4d58459e786c148341/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1783253647,
+      "title": "Dynamite",
+      "duration": 199,
+      "rank": 441786,
+      "isrc": "QM7282022872",
+      "artist": {
+        "name": "BTS"
+      },
+      "album": {
+        "title": "Proof",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ff2321f46527178fcbe09b5164450c39/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 1564465242,
       "title": "Dynamite (Holiday Remix)",
       "duration": 213,
-      "rank": 360597,
+      "rank": 436728,
       "isrc": "QMFMF2000457",
       "artist": {
         "name": "BTS"
       },
       "album": {
-        "title": "Dynamite (Holiday Remix)"
-      }
-    },
-    {
-      "id": 1564465092,
-      "title": "Dynamite (Instrumental)",
-      "duration": 198,
-      "rank": 233338,
-      "isrc": "QM7282022882",
-      "artist": {
-        "name": "BTS"
-      },
-      "album": {
-        "title": "Dynamite (NightTime Version)"
-      }
-    },
-    {
-      "id": 1564465192,
-      "title": "Dynamite (Tropical Remix)",
-      "duration": 197,
-      "rank": 224657,
-      "isrc": "QM7282084500",
-      "artist": {
-        "name": "BTS"
-      },
-      "album": {
-        "title": "Dynamite (DayTime Version)"
+        "title": "Dynamite (Holiday Remix)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/030621bd4a6103e598efcd22a2c585bb/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 1564465102,
       "title": "Dynamite (Slow Jam Remix)",
       "duration": 199,
-      "rank": 200659,
+      "rank": 181341,
       "isrc": "QMBZ92016539",
       "artist": {
         "name": "BTS"
       },
       "album": {
-        "title": "Dynamite (NightTime Version)"
+        "title": "Dynamite (NightTime Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a4cd18eed9833c7d10fc7a830573bf23/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1564465182,
-      "title": "Dynamite (EDM Remix)",
+      "id": 1564465172,
+      "title": "Dynamite (Acoustic Remix)",
+      "duration": 197,
+      "rank": 381888,
+      "isrc": "QM7282061097",
+      "artist": {
+        "name": "BTS"
+      },
+      "album": {
+        "title": "Dynamite (DayTime Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ae906be46c5e8e4d58459e786c148341/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1564465092,
+      "title": "Dynamite (Instrumental)",
       "duration": 198,
-      "rank": 167854,
-      "isrc": "QM7282061112",
+      "rank": 203734,
+      "isrc": "QM7282022882",
       "artist": {
         "name": "BTS"
       },
       "album": {
-        "title": "Dynamite (DayTime Version)"
-      }
-    },
-    {
-      "id": 1564465112,
-      "title": "Dynamite (Midnight Remix)",
-      "duration": 196,
-      "rank": 181917,
-      "isrc": "QMBZ92016548",
-      "artist": {
-        "name": "BTS"
-      },
-      "album": {
-        "title": "Dynamite (NightTime Version)"
-      }
-    },
-    {
-      "id": 1564465202,
-      "title": "Dynamite (Poolside Remix)",
-      "duration": 182,
-      "rank": 121847,
-      "isrc": "QM7282084501",
-      "artist": {
-        "name": "BTS"
-      },
-      "album": {
-        "title": "Dynamite (DayTime Version)"
+        "title": "Dynamite (NightTime Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a4cd18eed9833c7d10fc7a830573bf23/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 1564465122,
       "title": "Dynamite (Retro Remix)",
       "duration": 208,
-      "rank": 160742,
+      "rank": 117633,
       "isrc": "QMBZ92016542",
       "artist": {
         "name": "BTS"
       },
       "album": {
-        "title": "Dynamite (NightTime Version)"
+        "title": "Dynamite (NightTime Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a4cd18eed9833c7d10fc7a830573bf23/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1564465202,
+      "title": "Dynamite (Poolside Remix)",
+      "duration": 182,
+      "rank": 126381,
+      "isrc": "QM7282084501",
+      "artist": {
+        "name": "BTS"
+      },
+      "album": {
+        "title": "Dynamite (DayTime Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ae906be46c5e8e4d58459e786c148341/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1564465192,
+      "title": "Dynamite (Tropical Remix)",
+      "duration": 197,
+      "rank": 231171,
+      "isrc": "QM7282084500",
+      "artist": {
+        "name": "BTS"
+      },
+      "album": {
+        "title": "Dynamite (DayTime Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ae906be46c5e8e4d58459e786c148341/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1564465112,
+      "title": "Dynamite (Midnight Remix)",
+      "duration": 196,
+      "rank": 162715,
+      "isrc": "QMBZ92016548",
+      "artist": {
+        "name": "BTS"
+      },
+      "album": {
+        "title": "Dynamite (NightTime Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a4cd18eed9833c7d10fc7a830573bf23/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1564465182,
+      "title": "Dynamite (EDM Remix)",
+      "duration": 198,
+      "rank": 208629,
+      "isrc": "QM7282061112",
+      "artist": {
+        "name": "BTS"
+      },
+      "album": {
+        "title": "Dynamite (DayTime Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ae906be46c5e8e4d58459e786c148341/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 1564465132,
       "title": "Dynamite (Bedroom Remix)",
       "duration": 207,
-      "rank": 158551,
+      "rank": 142675,
       "isrc": "QMBZ92016547",
       "artist": {
         "name": "BTS"
       },
       "album": {
-        "title": "Dynamite (NightTime Version)"
+        "title": "Dynamite (NightTime Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a4cd18eed9833c7d10fc7a830573bf23/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 3474611461,
-      "title": "DYNAMITE",
-      "duration": 177,
-      "rank": 565657,
-      "isrc": "USSM12503269",
+      "id": 1564465162,
+      "title": "Dynamite (Instrumental)",
+      "duration": 198,
+      "rank": 141866,
+      "isrc": "QM7282022882",
       "artist": {
-        "name": "Tyla"
+        "name": "BTS"
       },
       "album": {
-        "title": "WWP"
+        "title": "Dynamite (DayTime Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ae906be46c5e8e4d58459e786c148341/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 3693711052,
-      "title": "Dynamite (Piano rendition of BTS)",
-      "duration": 116,
-      "rank": 409442,
-      "isrc": "FR9W12522588",
-      "artist": {
-        "name": "The Lullabeats"
-      },
-      "album": {
-        "title": "K-Pop for Babies"
-      }
-    },
-    {
-      "id": 4024382931,
-      "title": "Dynamite",
-      "duration": 177,
-      "rank": 352324,
-      "isrc": "DE1QW2627498",
-      "artist": {
-        "name": "ItaloBrothers"
-      },
-      "album": {
-        "title": "Dynamite"
-      }
-    },
-    {
-      "id": 133097758,
-      "title": "Charmed",
-      "duration": 188,
-      "rank": 107232,
-      "isrc": "US37N0430052",
-      "artist": {
-        "name": "Dynamite Boy"
-      },
-      "album": {
-        "title": "Finders Keepers"
-      }
-    },
-    {
-      "id": 672733962,
-      "title": "I Want It That Way",
-      "duration": 211,
-      "rank": 190609,
-      "isrc": "US5260205301",
-      "artist": {
-        "name": "Dynamite Boy"
-      },
-      "album": {
-        "title": "Punk Goes Pop"
-      }
-    },
-    {
-      "id": 1627018682,
-      "title": "Dynamites",
-      "duration": 284,
-      "rank": 120101,
-      "isrc": "USCGH2225125",
-      "artist": {
-        "name": "Glassio"
-      },
-      "album": {
-        "title": "Dynamites"
-      }
-    },
-    {
-      "id": 133097760,
-      "title": "29th And Rio Grande",
-      "duration": 210,
-      "rank": 97776,
-      "isrc": "US37N0430053",
-      "artist": {
-        "name": "Dynamite Boy"
-      },
-      "album": {
-        "title": "Finders Keepers"
-      }
-    },
-    {
-      "id": 133105900,
-      "title": "Satellite",
-      "duration": 226,
-      "rank": 106881,
-      "isrc": "US5260406802",
-      "artist": {
-        "name": "Dynamite Boy"
-      },
-      "album": {
-        "title": "Dynamite Boy"
-      }
-    },
-    {
-      "id": 133105878,
-      "title": "Av99",
+      "id": 3462560601,
+      "title": "Dynamite - Live",
       "duration": 196,
-      "rank": 87149,
-      "isrc": "US37N0430066",
+      "rank": 335316,
+      "isrc": "USA2P2531708",
       "artist": {
-        "name": "Dynamite Boy"
+        "name": "BTS"
       },
       "album": {
-        "title": "Somewhere In America"
+        "title": "PERMISSION TO DANCE ON STAGE - LIVE",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5b56b0750fcd61d0a3c5b0eac461f699/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 133097764,
-      "title": "Trampoline",
-      "duration": 207,
-      "rank": 86166,
-      "isrc": "US37N0430055",
+      "id": 2672175542,
+      "title": "Dynamite (Techno Version)",
+      "duration": 110,
+      "rank": 233864,
+      "isrc": "GX8KD2462215",
       "artist": {
-        "name": "Dynamite Boy"
+        "name": "Lace."
       },
       "album": {
-        "title": "Finders Keepers"
+        "title": "Dynamite (Techno Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0463dd3ceaefed826292708b8bdffd4f/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 133097756,
-      "title": "Julie H",
-      "duration": 165,
-      "rank": 77265,
-      "isrc": "US37N0430051",
-      "artist": {
-        "name": "Dynamite Boy"
-      },
-      "album": {
-        "title": "Finders Keepers"
-      }
-    },
-    {
-      "id": 1139761912,
+      "id": 3185708781,
       "title": "Dynamite",
-      "duration": 127,
-      "rank": 92620,
-      "isrc": "QZKRL2000270",
+      "duration": 114,
+      "rank": 152911,
+      "isrc": "DEPI82500637",
       "artist": {
-        "name": "DJ Pardon The Bts"
+        "name": "BASTL"
       },
       "album": {
-        "title": "Dynamite"
+        "title": "Dynamite",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b826e5bf7ac98ed198f1beb9d5a1473e/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 133105902,
-      "title": "Man Of The Year",
-      "duration": 243,
-      "rank": 70709,
-      "isrc": "US5260406803",
+      "id": 1075911512,
+      "title": "Dynamite",
+      "duration": 131,
+      "rank": 35516,
+      "isrc": "QZK6J2046567",
       "artist": {
-        "name": "Dynamite Boy"
+        "name": "ItsAMoney"
       },
       "album": {
-        "title": "Dynamite Boy"
+        "title": "Dynamite",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/95fac885bf0bd1f47c515a6199a140c7/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 3093639621,
-      "title": "Wir lieben Dart",
-      "duration": 173,
-      "rank": 54772,
-      "isrc": "DEEQ82400138",
+      "id": 583923412,
+      "title": "It's a Long Way Home",
+      "duration": 207,
+      "rank": 26486,
+      "isrc": "SEVKF1600505",
       "artist": {
-        "name": "Rick Arena"
+        "name": "Dynamite"
       },
       "album": {
-        "title": "Wir lieben Dart"
+        "title": "Blackout Station",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d704f7635143f60606f559644973718c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 7616015,
+      "title": "Dynamite",
+      "duration": 217,
+      "rank": 18733,
+      "isrc": "ARG991007458",
+      "artist": {
+        "name": "Bossa 'n Hits Group"
+      },
+      "album": {
+        "title": "Bossa n hits",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ae862f71f7b893977a4c19394cb90c61/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2866164382,
+      "title": "Dynamite BTs Remix Instrument",
+      "duration": 186,
+      "rank": 100000,
+      "isrc": "QZWDW2225036",
+      "artist": {
+        "name": "Katya MuseBeat"
+      },
+      "album": {
+        "title": "Dynamite BTs Remix Instrument",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9a86ab81f46ecfb334aaf9241f4f20df/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2866164422,
+      "title": "Dynamite BTs Remix",
+      "duration": 186,
+      "rank": 100000,
+      "isrc": "QZWDW2225039",
+      "artist": {
+        "name": "Katya MuseBeat"
+      },
+      "album": {
+        "title": "Dynamite BTs Remix",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9a86ab81f46ecfb334aaf9241f4f20df/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1913538847,
+      "title": "Dynamite (Bonus Track)",
+      "duration": 199,
+      "rank": 39657,
+      "isrc": "USEWC2091103",
+      "artist": {
+        "name": "Vitamin String Quartet"
+      },
+      "album": {
+        "title": "VSQ Performs BTS",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/41167eae4a6c31716954c7b6e49a4434/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1471147602,
+      "title": "Dynamite (Music Box)",
+      "duration": 228,
+      "rank": 48665,
+      "isrc": "QZGWX2247636",
+      "artist": {
+        "name": "Traven Luc"
+      },
+      "album": {
+        "title": "BTS Music Box",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e10223b0ba348c27ad6fd2a1fb96841a/250x250-000000-80-0-0.jpg"
       }
     }
   ]

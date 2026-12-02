@@ -4,13 +4,210 @@
       "id": 1078622722,
       "title": "Blinding Lights (Major Lazer Remix)",
       "duration": 198,
-      "rank": 297754,
+      "rank": 313970,
       "isrc": "USUG12001402",
       "artist": {
         "name": "The Weeknd"
       },
       "album": {
-        "title": "Blinding Lights"
+        "title": "Blinding Lights",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/cf22674710be326f668dfb27d5af9576/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 929697402,
+      "title": "Blinding Lights (Major Lazer Remix)",
+      "duration": 198,
+      "rank": 213519,
+      "isrc": "USUG12001402",
+      "artist": {
+        "name": "The Weeknd"
+      },
+      "album": {
+        "title": "Blinding Lights (Major Lazer Remix)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b75aa1dd04af25dcbcbc71cc2f3e6398/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2390291025,
+      "title": "Light It Up (Instrumental)",
+      "duration": 166,
+      "rank": 395518,
+      "isrc": "QMUY42000112",
+      "artist": {
+        "name": "Major Lazer"
+      },
+      "album": {
+        "title": "Essential (Instrumentals)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6dba95d09665736897c7e84f7fdd44d3/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2362275915,
+      "title": "Light It Up (Remix)",
+      "duration": 166,
+      "rank": 280907,
+      "isrc": "QMUY41500182",
+      "artist": {
+        "name": "Major Lazer"
+      },
+      "album": {
+        "title": "Peace Is The Mission (Extended)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b573af3f3ee01060cb486d1f739acd69/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2346860455,
+      "title": "Get Free",
+      "duration": 289,
+      "rank": 345346,
+      "isrc": "US38W1229203",
+      "artist": {
+        "name": "Major Lazer"
+      },
+      "album": {
+        "title": "Get Free",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/60ad1ff32b1b5324b2ab2e65bbcbc3a9/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 142749606,
+      "title": "Shape of You (feat. Nyla \u0026 Kranium) (Major Lazer Remix)",
+      "duration": 192,
+      "rank": 474661,
+      "isrc": "GBAHS1700228",
+      "artist": {
+        "name": "Ed Sheeran"
+      },
+      "album": {
+        "title": "Shape of You (feat. Nyla \u0026 Kranium) (Major Lazer Remix)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/107c2b43f10c249077c1f7618563bb63/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1161752782,
+      "title": "Blinding Lights (Remix)",
+      "duration": 216,
+      "rank": 468293,
+      "isrc": "USUG12004507",
+      "artist": {
+        "name": "The Weeknd"
+      },
+      "album": {
+        "title": "Blinding Lights (Remix)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/555be3736048d8370077be6e4cb6a369/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1488319012,
+      "title": "Don't Go Yet (Major Lazer Remix)",
+      "duration": 171,
+      "rank": 346307,
+      "isrc": "USSM12106928",
+      "artist": {
+        "name": "Camila Cabello"
+      },
+      "album": {
+        "title": "Don't Go Yet (Major Lazer Remix)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d7b5b64a8c18ea1edd6ad0e46327ab53/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 370334421,
+      "title": "Unforgettable (feat. Swae Lee) (Major Lazer Remix)",
+      "duration": 196,
+      "rank": 447340,
+      "isrc": "USSM11704881",
+      "artist": {
+        "name": "French Montana"
+      },
+      "album": {
+        "title": "Unforgettable (feat. Swae Lee) (Major Lazer Remix)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e39116459e499c61985799c4c7f604a7/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2690049002,
+      "title": "Mwaki (Major Lazer Remix)",
+      "duration": 195,
+      "rank": 437953,
+      "isrc": "NLRD52350290",
+      "artist": {
+        "name": "Zerb"
+      },
+      "album": {
+        "title": "MWAKI: REFRESHED",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/390661d30ba314321c3dff83e2919d5e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 450730492,
+      "title": "Afro Trap Pt. 7 (La puissance) (Major Lazer Remix)",
+      "duration": 190,
+      "rank": 450464,
+      "isrc": "FR3IV1800010",
+      "artist": {
+        "name": "MHD"
+      },
+      "album": {
+        "title": "Afro Trap Part. 7 (La puissance) (Major Lazer Remix)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/11bc77808c5a428c530cde3eab2f28b6/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1267006962,
+      "title": "Blinding Lights (Joris Voorn Remix)",
+      "duration": 313,
+      "rank": 326819,
+      "isrc": "NLEW22100004",
+      "artist": {
+        "name": "Alex Kennon"
+      },
+      "album": {
+        "title": "Blinding Lights (Joris Voorn Remix)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/76370fe4ab26058356551778897a315b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 356041461,
+      "title": "Despacito (Major Lazer \u0026 MOSKA Remix)",
+      "duration": 190,
+      "rank": 339323,
+      "isrc": "USUM71704068",
+      "artist": {
+        "name": "Luis Fonsi"
+      },
+      "album": {
+        "title": "Despacito (Major Lazer \u0026 MOSKA Remix)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a4247e66f65e30716d1a858719602378/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 383171221,
+      "title": "Fever (Major Lazer Remix)",
+      "duration": 210,
+      "rank": 300466,
+      "isrc": "JMA271702865",
+      "artist": {
+        "name": "Vybz Kartel"
+      },
+      "album": {
+        "title": "Fever (Major Lazer Remix) - Single",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6ec0bee7e6d5b32b73947188424c7a68/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1078622732,
+      "title": "Blinding Lights (Chromatics Remix)",
+      "duration": 261,
+      "rank": 303581,
+      "isrc": "USUG12001115",
+      "artist": {
+        "name": "The Weeknd"
+      },
+      "album": {
+        "title": "Blinding Lights",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/cf22674710be326f668dfb27d5af9576/250x250-000000-80-0-0.jpg"
       }
     }
   ]

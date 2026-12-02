@@ -10,319 +10,344 @@
         "name": "Rammstein"
       },
       "album": {
-        "title": "Sehnsucht"
+        "title": "Sehnsucht",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e24ae59ad933185bd6689d388eb0f256/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 97411390,
-      "title": "Du Hast - Rammstein",
-      "duration": 234,
-      "rank": 94554,
-      "isrc": "RSA131500401",
-      "artist": {
-        "name": "Viva Vox"
-      },
-      "album": {
-        "title": "Viva Vox"
-      }
-    },
-    {
-      "id": 44278761,
-      "title": "Du hast (Live)",
-      "duration": 267,
-      "rank": 311784,
-      "isrc": "DED579904430",
+      "id": 4422162141,
+      "title": "Zick Zack (Live in Mexico City)",
+      "duration": 250,
+      "rank": 681344,
+      "isrc": "DECE72601928",
       "artist": {
         "name": "Rammstein"
       },
       "album": {
-        "title": "Live aus Berlin"
+        "title": "Live in Mexico City",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9688f2add90cde9ac644889d0ad0ed7a/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 14539458,
-      "title": "Du hast (RMX By Jacob Hellner)",
-      "duration": 403,
-      "rank": 198765,
-      "isrc": "DEUM71103438",
+      "id": 4422162191,
+      "title": "Puppe (Live in Mexico City)",
+      "duration": 359,
+      "rank": 646002,
+      "isrc": "DECE72601948",
       "artist": {
         "name": "Rammstein"
       },
       "album": {
-        "title": "Made In Germany 1995 - 2011 (Special Edition)"
+        "title": "Live in Mexico City",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9688f2add90cde9ac644889d0ad0ed7a/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 3813311982,
-      "title": "Du hast (Remix By Clawfinger)",
-      "duration": 324,
-      "rank": 86831,
-      "isrc": "DED579704410",
+      "id": 4422162151,
+      "title": "Links 2 3 4 (Live in Mexico City)",
+      "duration": 309,
+      "rank": 668748,
+      "isrc": "DECE72601929",
       "artist": {
         "name": "Rammstein"
       },
       "album": {
-        "title": "Du hast"
+        "title": "Live in Mexico City",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9688f2add90cde9ac644889d0ad0ed7a/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 2269937627,
-      "title": "Spiel mit mir (2023 Mix)",
-      "duration": 287,
-      "rank": 369460,
-      "isrc": "DEUM72300140",
+      "id": 4422162131,
+      "title": "Armee der Tristen (Live in Mexico City)",
+      "duration": 289,
+      "rank": 684147,
+      "isrc": "DECE72602568",
       "artist": {
         "name": "Rammstein"
       },
       "album": {
-        "title": "Du hast / Spiel mit mir (2023 Mix)"
+        "title": "Live in Mexico City",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9688f2add90cde9ac644889d0ad0ed7a/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 3454468991,
-      "title": "Rammstein / Mein Teil / Du hast",
-      "duration": 251,
-      "rank": 73631,
-      "isrc": "ATR981346435",
+      "id": 4422162161,
+      "title": "Sehnsucht (Live in Mexico City)",
+      "duration": 270,
+      "rank": 637771,
+      "isrc": "DECE72601930",
       "artist": {
-        "name": "Mandowar"
+        "name": "Rammstein"
       },
       "album": {
-        "title": "Grilling in the Name Of"
+        "title": "Live in Mexico City",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9688f2add90cde9ac644889d0ad0ed7a/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1502487972,
-      "title": "Du Hast (1998) [8-Bit Rammstein Emulation]",
-      "duration": 161,
-      "rank": 57836,
-      "isrc": "AUXN22198256",
+      "id": 4422162201,
+      "title": "Heirate mich (Live in Mexico City)",
+      "duration": 424,
+      "rank": 635943,
+      "isrc": "DECE72601949",
       "artist": {
-        "name": "8-Bit Arcade"
+        "name": "Rammstein"
       },
       "album": {
-        "title": "The Ultimate 90's Rock and Grunge Hits"
+        "title": "Live in Mexico City",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9688f2add90cde9ac644889d0ad0ed7a/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 2031706237,
-      "title": "Du Hast (Rammstein Cover)",
-      "duration": 254,
-      "rank": 32204,
-      "isrc": "DGA062299016",
+      "id": 4422162271,
+      "title": "Sonne (Live in Mexico City)",
+      "duration": 306,
+      "rank": 629250,
+      "isrc": "DECE72601939",
       "artist": {
-        "name": "Banjo Metal Nation"
+        "name": "Rammstein"
       },
       "album": {
-        "title": "Resonator"
+        "title": "Live in Mexico City",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9688f2add90cde9ac644889d0ad0ed7a/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 2270398847,
-      "title": "Du hast",
-      "duration": 133,
-      "rank": 150839,
-      "isrc": "FR9W12319924",
+      "id": 4422162181,
+      "title": "Mein Herz brennt (Live in Mexico City)",
+      "duration": 339,
+      "rank": 668792,
+      "isrc": "DECE72602569",
       "artist": {
-        "name": "ABÉLARD"
+        "name": "Rammstein"
       },
       "album": {
-        "title": "Rammstein on Piano"
+        "title": "Live in Mexico City",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9688f2add90cde9ac644889d0ad0ed7a/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1899046607,
-      "title": "Du hast",
-      "duration": 245,
-      "rank": 73436,
-      "isrc": "USA2P2240237",
+      "id": 4422162341,
+      "title": "Adieu (Live in Mexico City)",
+      "duration": 356,
+      "rank": 541777,
+      "isrc": "DECE72601946",
       "artist": {
-        "name": "Roma Symphony Orchestra"
+        "name": "Rammstein"
       },
       "album": {
-        "title": "RSO Performs Rammstein"
+        "title": "Live in Mexico City",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9688f2add90cde9ac644889d0ad0ed7a/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 64836314,
-      "title": "Du Hast",
-      "duration": 283,
-      "rank": 103375,
-      "isrc": "USI4R0701435",
+      "id": 4422162241,
+      "title": "Radio (Live in Mexico City)",
+      "duration": 328,
+      "rank": 606534,
+      "isrc": "DECE72601936",
       "artist": {
-        "name": "J.P. Melen"
+        "name": "Rammstein"
       },
       "album": {
-        "title": "Battery: A Tribute to Rammstein"
+        "title": "Live in Mexico City",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9688f2add90cde9ac644889d0ad0ed7a/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 118506712,
+      "id": 4422162261,
+      "title": "Du hast (Live in Mexico City)",
+      "duration": 299,
+      "rank": 614182,
+      "isrc": "DECE72601938",
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Live in Mexico City",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9688f2add90cde9ac644889d0ad0ed7a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4422162121,
+      "title": "Intro (Live in Mexico City)",
+      "duration": 103,
+      "rank": 591858,
+      "isrc": "DECE72602567",
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Live in Mexico City",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9688f2add90cde9ac644889d0ad0ed7a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4422162211,
+      "title": "Zeit (Live in Mexico City)",
+      "duration": 320,
+      "rank": 600576,
+      "isrc": "DECE72602570",
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Live in Mexico City",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9688f2add90cde9ac644889d0ad0ed7a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4422162171,
+      "title": "Zeig dich (Live in Mexico City)",
+      "duration": 271,
+      "rank": 657624,
+      "isrc": "DECE72601931",
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Live in Mexico City",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9688f2add90cde9ac644889d0ad0ed7a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4422162291,
+      "title": "Ausländer (Live in Mexico City)",
+      "duration": 360,
+      "rank": 575394,
+      "isrc": "DECE72602572",
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Live in Mexico City",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9688f2add90cde9ac644889d0ad0ed7a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4422162351,
+      "title": "Te quiero puta! (Live in Mexico City)",
+      "duration": 306,
+      "rank": 604637,
+      "isrc": "DECE72601947",
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Live in Mexico City",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9688f2add90cde9ac644889d0ad0ed7a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4422162221,
+      "title": "DJ Set Deutschland (Live in Mexico City)",
+      "duration": 302,
+      "rank": 640799,
+      "isrc": "DECE72601934",
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Live in Mexico City",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9688f2add90cde9ac644889d0ad0ed7a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4422162231,
+      "title": "Deutschland (Live in Mexico City)",
+      "duration": 311,
+      "rank": 658136,
+      "isrc": "DECE72601935",
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Live in Mexico City",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9688f2add90cde9ac644889d0ad0ed7a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4422162311,
+      "title": "Pussy (Live in Mexico City)",
+      "duration": 412,
+      "rank": 563087,
+      "isrc": "DECE72601943",
+      "artist": {
+        "name": "Rammstein"
+      },
+      "album": {
+        "title": "Live in Mexico City",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9688f2add90cde9ac644889d0ad0ed7a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2310229095,
       "title": "Du hast",
       "duration": 235,
-      "rank": 88351,
-      "isrc": "USA2P1611388",
-      "artist": {
-        "name": "Twinkle Twinkle Little Rock Star"
-      },
-      "album": {
-        "title": "Lullaby Versions of Rammstein"
-      }
-    },
-    {
-      "id": 12285337,
-      "title": "Du Hast (English Version) [In the Style of \"Rammstein\"]",
-      "duration": 235,
-      "rank": 118957,
-      "isrc": "USK4W0711767",
-      "artist": {
-        "name": "Stingray Music"
-      },
-      "album": {
-        "title": "Rammstein - Du Hast (English Version) (Reproduction)"
-      }
-    },
-    {
-      "id": 2246075857,
-      "title": "Rammstein-Medley: Mein Herz brennt / Sonne / Du hast / Engel",
-      "duration": 563,
-      "rank": 18795,
-      "isrc": "ATT592300405",
-      "artist": {
-        "name": "IBO - Das Original"
-      },
-      "album": {
-        "title": "Das Beste im Leben"
-      }
-    },
-    {
-      "id": 3813311962,
-      "title": "Bück dich",
-      "duration": 201,
-      "rank": 34105,
-      "isrc": "DED579704020",
+      "rank": 353027,
+      "isrc": "DED579704010",
       "artist": {
         "name": "Rammstein"
       },
       "album": {
-        "title": "Du hast"
+        "title": "Sehnsucht (Remastered 2023)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/040f9ad9afc1a9121e26a82987f5414d/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 118506658,
-      "title": "Du hast",
-      "duration": 234,
-      "rank": 1068,
-      "isrc": "USA2P1611397",
+      "id": 4422162251,
+      "title": "Mein Teil (Live in Mexico City)",
+      "duration": 358,
+      "rank": 599676,
+      "isrc": "DECE72601937",
       "artist": {
-        "name": "Music Box Mania"
+        "name": "Rammstein"
       },
       "album": {
-        "title": "MBM Performs Rammstein"
+        "title": "Live in Mexico City",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9688f2add90cde9ac644889d0ad0ed7a/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 106922814,
-      "title": "Rammstein (8 Bit Version)",
-      "duration": 268,
-      "rank": 21942,
-      "isrc": "USE830971014",
+      "id": 4422162281,
+      "title": "Engel (Live in Mexico City)",
+      "duration": 266,
+      "rank": 581047,
+      "isrc": "DECE72602571",
       "artist": {
-        "name": "Music Legends"
+        "name": "Rammstein"
       },
       "album": {
-        "title": "Du hast (8 bit version)"
+        "title": "Live in Mexico City",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9688f2add90cde9ac644889d0ad0ed7a/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 763898802,
-      "title": "Du Hast (8-Bit Computer Game Version)",
-      "duration": 114,
-      "rank": 15604,
-      "isrc": "AUXN21934959",
+      "id": 4422162321,
+      "title": "Rammstein (Live in Mexico City)",
+      "duration": 248,
+      "rank": 533569,
+      "isrc": "DECE72602574",
       "artist": {
-        "name": "8-Bit Arcade"
+        "name": "Rammstein"
       },
       "album": {
-        "title": "The Ultimate Rammstein"
+        "title": "Live in Mexico City",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9688f2add90cde9ac644889d0ad0ed7a/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 4049350511,
-      "title": "Du Hast",
-      "duration": 277,
-      "rank": 42621,
-      "isrc": "QT3EZ2637020",
+      "id": 4422162331,
+      "title": "Ich will (Live in Mexico City)",
+      "duration": 256,
+      "rank": 550998,
+      "isrc": "DECE72601945",
       "artist": {
-        "name": "Neo Acoustix"
+        "name": "Rammstein"
       },
       "album": {
-        "title": "Acoustix Sessions: RAMMSTEIN"
-      }
-    },
-    {
-      "id": 1850194797,
-      "title": "Du hast",
-      "duration": 173,
-      "rank": 18168,
-      "isrc": "USA2P2234550",
-      "artist": {
-        "name": "8-Bit Misfits"
-      },
-      "album": {
-        "title": "Arcade Versions of Rammstein"
-      }
-    },
-    {
-      "id": 3971925961,
-      "title": "Du Hast (Rammstein cover)",
-      "duration": 109,
-      "rank": 7768,
-      "isrc": "RUAGT2635475",
-      "artist": {
-        "name": "Кирилл Немоляев"
-      },
-      "album": {
-        "title": "Комические куплеты"
-      }
-    },
-    {
-      "id": 104368020,
-      "title": "Du Hast (Karaoke Version) [Originally Performed By Rammstein]",
-      "duration": 116,
-      "rank": 38077,
-      "isrc": "DEKB71443115",
-      "artist": {
-        "name": "Anna Gramm"
-      },
-      "album": {
-        "title": "Anna Gramm - Best Of Rammstein (Karaoke Version)"
-      }
-    },
-    {
-      "id": 2678628402,
-      "title": "Du Hast (Rammstein karaoke)",
-      "duration": 244,
-      "rank": 1457,
-      "isrc": "GBVXC2300046",
-      "artist": {
-        "name": "StudioPop.rocks"
-      },
-      "album": {
-        "title": "Hard Rock Karaoke, Vol. 3"
-      }
-    },
-    {
-      "id": 1455318832,
-      "title": "Du Hast (Rammstein Stylophone Cover)",
-      "duration": 240,
-      "rank": 1070,
-      "isrc": "FRX452102338",
-      "artist": {
-        "name": "maromaro1337"
-      },
-      "album": {
-        "title": "Stylophone Heavy Covers"
+        "title": "Live in Mexico City",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9688f2add90cde9ac644889d0ad0ed7a/250x250-000000-80-0-0.jpg"
       }
     }
   ]

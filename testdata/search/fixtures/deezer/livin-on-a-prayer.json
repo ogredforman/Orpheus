@@ -10,319 +10,344 @@
         "name": "Bon Jovi"
       },
       "album": {
-        "title": "Slippery When Wet"
+        "title": "Slippery When Wet",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/1f0365311a9d03c267f175e0ef79f40c/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1500212622,
-      "title": "Livin' On a Prayer",
-      "duration": 251,
-      "rank": 500788,
-      "isrc": "SEBGA2100622",
+      "id": 407110922,
+      "title": "Livin' On A Prayer",
+      "duration": 249,
+      "rank": 493775,
+      "isrc": "USPR38619998",
       "artist": {
-        "name": "Rio Branco"
+        "name": "Bon Jovi"
       },
       "album": {
-        "title": "Bossa Nova Covers (Vol. 2)"
+        "title": "Tailgate",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c84c9f362c04438d0a5009a8752121ce/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 782720972,
+      "title": "Livin' On A Prayer",
+      "duration": 249,
+      "rank": 441110,
+      "isrc": "USPR38619998",
+      "artist": {
+        "name": "Bon Jovi"
+      },
+      "album": {
+        "title": "Bon Jovi Greatest Hits",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e24400e2151ea1dbbcc0d2970510760f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 577487232,
+      "title": "Livin' On A Prayer",
+      "duration": 249,
+      "rank": 481913,
+      "isrc": "USPR38619998",
+      "artist": {
+        "name": "Bon Jovi"
+      },
+      "album": {
+        "title": "Bon Jovi Greatest Hits - The Ultimate Collection (Deluxe)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/58ca1d20e8d19c1e5f8e821d07412c74/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 538586952,
+      "title": "Livin' On A Prayer",
+      "duration": 249,
+      "rank": 339363,
+      "isrc": "USPR38619998",
+      "artist": {
+        "name": "Bon Jovi"
+      },
+      "album": {
+        "title": "Cross Road",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f513327c13908b0def56f1fa0ca79789/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 537975872,
       "title": "Livin' On A Prayer (Live In Zurich/2000)",
       "duration": 313,
-      "rank": 428411,
+      "rank": 431907,
       "isrc": "USIR20110156",
       "artist": {
         "name": "Bon Jovi"
       },
       "album": {
-        "title": "One Wild Night Live 1985-2001"
-      }
-    },
-    {
-      "id": 2800764582,
-      "title": "Livin' on a Prayer",
-      "duration": 291,
-      "rank": 385327,
-      "isrc": "BRITK1500032",
-      "artist": {
-        "name": "Berceuses de TraxLab"
-      },
-      "album": {
-        "title": "Musique Douce"
-      }
-    },
-    {
-      "id": 3160402141,
-      "title": "Livin' On A Prayer",
-      "duration": 154,
-      "rank": 349723,
-      "isrc": "DEUM72413282",
-      "artist": {
-        "name": "YAMAS"
-      },
-      "album": {
-        "title": "Livin' On A Prayer"
-      }
-    },
-    {
-      "id": 1003990552,
-      "title": "Livin on a Prayer (Tom Hopkins)",
-      "duration": 208,
-      "rank": 372112,
-      "isrc": "BRAEE0400235",
-      "artist": {
-        "name": "Gisele Abramoff"
-      },
-      "album": {
-        "title": "Livin on a Prayer"
-      }
-    },
-    {
-      "id": 12793230,
-      "title": "Livin' On A Prayer (Unplugged)",
-      "duration": 289,
-      "rank": 340078,
-      "isrc": "GBQRF1101637",
-      "artist": {
-        "name": "Stairway to Heaven"
-      },
-      "album": {
-        "title": "Chilled Acoustic Session"
-      }
-    },
-    {
-      "id": 3393629761,
-      "title": "Livin' on a Prayer",
-      "duration": 282,
-      "rank": 334870,
-      "isrc": "FRX282585625",
-      "artist": {
-        "name": "Bad Loverz"
-      },
-      "album": {
-        "title": "Livin' on a Prayer"
-      }
-    },
-    {
-      "id": 3412136891,
-      "title": "Livin' On A Prayer",
-      "duration": 168,
-      "rank": 319028,
-      "isrc": "NLYK92500317",
-      "artist": {
-        "name": "Deep Chills"
-      },
-      "album": {
-        "title": "Livin' On A Prayer"
-      }
-    },
-    {
-      "id": 3015242331,
-      "title": "Livin' on a Prayer",
-      "duration": 187,
-      "rank": 320102,
-      "isrc": "NL8RL2444007",
-      "artist": {
-        "name": "Acoustix"
-      },
-      "album": {
-        "title": "Rock Classics"
-      }
-    },
-    {
-      "id": 2594230212,
-      "title": "Livin' On a Prayer",
-      "duration": 279,
-      "rank": 346024,
-      "isrc": "QZW9M2336357",
-      "artist": {
-        "name": "Liga Joe"
-      },
-      "album": {
-        "title": "Flashbacks, Vol. 1"
-      }
-    },
-    {
-      "id": 3369477361,
-      "title": "Livin' On A Prayer",
-      "duration": 178,
-      "rank": 276879,
-      "isrc": "DECE72501535",
-      "artist": {
-        "name": "Harris \u0026 Ford"
-      },
-      "album": {
-        "title": "Livin' On A Prayer"
-      }
-    },
-    {
-      "id": 3243756031,
-      "title": "Livin' On A Prayer (Thank You Goodnight Mix)",
-      "duration": 299,
-      "rank": 271962,
-      "isrc": "USUM72410648",
-      "artist": {
-        "name": "Bon Jovi"
-      },
-      "album": {
-        "title": "Slippery When Wet (Deluxe Edition)"
-      }
-    },
-    {
-      "id": 2555227832,
-      "title": "Livin On A Prayer",
-      "duration": 132,
-      "rank": 290018,
-      "isrc": "DGA052334101",
-      "artist": {
-        "name": "Snorre Glimbat"
-      },
-      "album": {
-        "title": "Techno Remixes of Popular Songs 2024"
-      }
-    },
-    {
-      "id": 1398985272,
-      "title": "Livin' on a Prayer",
-      "duration": 244,
-      "rank": 238848,
-      "isrc": "QZJD82100013",
-      "artist": {
-        "name": "Jennel Garcia"
-      },
-      "album": {
-        "title": "Livin' on a Prayer"
-      }
-    },
-    {
-      "id": 3920168191,
-      "title": "Livin' on a Prayer",
-      "duration": 152,
-      "rank": 242839,
-      "isrc": "DE1QW2617337",
-      "artist": {
-        "name": "Nic Johnston"
-      },
-      "album": {
-        "title": "Livin' on a Prayer"
-      }
-    },
-    {
-      "id": 2355224725,
-      "title": "Livin' On A Prayer",
-      "duration": 182,
-      "rank": 244737,
-      "isrc": "QZNWR2339495",
-      "artist": {
-        "name": "Thymo"
-      },
-      "album": {
-        "title": "Livin' On A Prayer"
-      }
-    },
-    {
-      "id": 1019953142,
-      "title": "Livin' on a Prayer",
-      "duration": 258,
-      "rank": 247105,
-      "isrc": "QZHNB2015229",
-      "artist": {
-        "name": "Sershen\u0026Zaritskaya"
-      },
-      "album": {
-        "title": "Livin' on a Prayer"
-      }
-    },
-    {
-      "id": 1595002891,
-      "title": "Livin' on a Prayer",
-      "duration": 208,
-      "rank": 227009,
-      "isrc": "QZPJ32127833",
-      "artist": {
-        "name": "Scary Pockets"
-      },
-      "album": {
-        "title": "Livin' on a Prayer"
-      }
-    },
-    {
-      "id": 1529423402,
-      "title": "Livin' on a Prayer (Instrumental Piano)",
-      "duration": 242,
-      "rank": 226454,
-      "isrc": "TCAFW2130740",
-      "artist": {
-        "name": "Marc Ato"
-      },
-      "album": {
-        "title": "Livin' on a Prayer (Instrumental Piano)"
-      }
-    },
-    {
-      "id": 1279659432,
-      "title": "Livin' on a Prayer",
-      "duration": 254,
-      "rank": 229253,
-      "isrc": "USSM12100353",
-      "artist": {
-        "name": "2CELLOS"
-      },
-      "album": {
-        "title": "Livin' on a Prayer"
-      }
-    },
-    {
-      "id": 3643736392,
-      "title": "Livin' on a Prayer",
-      "duration": 145,
-      "rank": 210730,
-      "isrc": "NL1DT2500854",
-      "artist": {
-        "name": "Alphajack"
-      },
-      "album": {
-        "title": "Livin' on a Prayer"
+        "title": "One Wild Night Live 1985-2001",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/50291f0dd8de229543c76b447619fd2e/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 3768616002,
       "title": "Livin' on a Prayer",
       "duration": 211,
-      "rank": 223427,
+      "rank": 231627,
       "isrc": "QM4TW2620852",
       "artist": {
         "name": "Bodybangers"
       },
       "album": {
-        "title": "Livin' on a Prayer"
+        "title": "Livin' on a Prayer",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a5dd6abc227d017b303d5cf9701fab46/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 124672004,
-      "title": "Livin' On a Prayer (Acoustic Mix)",
-      "duration": 203,
-      "rank": 195095,
-      "isrc": "UK42F1300033",
+      "id": 84781941,
+      "title": "Livin’ On A Prayer",
+      "duration": 217,
+      "rank": 259565,
+      "isrc": "GBDMT1400331",
       "artist": {
-        "name": "Matt Johnson"
+        "name": "Postmodern Jukebox"
       },
       "album": {
-        "title": "Acoustic Hits, Vol. 1"
+        "title": "Historical Misappropriation",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/1abfea6ba5c95e4a0771d6fb64ab327f/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 2785010512,
-      "title": "Livin' On A Prayer (Techno)",
-      "duration": 156,
-      "rank": 218324,
-      "isrc": "QZK6G2421698",
+      "id": 3412136891,
+      "title": "Livin' On A Prayer",
+      "duration": 168,
+      "rank": 318843,
+      "isrc": "NLYK92500317",
       "artist": {
-        "name": "Mark Hennson"
+        "name": "Deep Chills"
       },
       "album": {
-        "title": "Livin' On A Prayer (Techno)"
+        "title": "Livin' On A Prayer",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/06fad066c871a8338c8230daf1c370c6/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3160402141,
+      "title": "Livin' On A Prayer",
+      "duration": 154,
+      "rank": 364214,
+      "isrc": "DEUM72413282",
+      "artist": {
+        "name": "YAMAS"
+      },
+      "album": {
+        "title": "Livin' On A Prayer",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/fffb87e4cbc9b499e52f2918151770cb/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4198278542,
+      "title": "Livin on a Prayer",
+      "duration": 261,
+      "rank": 100000,
+      "isrc": "GXLF52600230",
+      "artist": {
+        "name": "Matty2Cold"
+      },
+      "album": {
+        "title": "Distorted Decades 2",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/48f7bf7e954dae350817cc81f58bbf68/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4449389921,
+      "title": "Livin' On A Prayer",
+      "duration": 234,
+      "rank": 100000,
+      "isrc": "QZWFF2594418",
+      "artist": {
+        "name": "Brandon Szabo"
+      },
+      "album": {
+        "title": "1",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c1db97e20f3888efd7a828d55365b0d6/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3369477361,
+      "title": "Livin' On A Prayer",
+      "duration": 178,
+      "rank": 276521,
+      "isrc": "DECE72501535",
+      "artist": {
+        "name": "Harris \u0026 Ford"
+      },
+      "album": {
+        "title": "Livin' On A Prayer",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2e84dfc1078b5f898aa7ab27b183e13d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3243755941,
+      "title": "Livin' On A Prayer",
+      "duration": 249,
+      "rank": 289017,
+      "isrc": "USPR38619998",
+      "artist": {
+        "name": "Bon Jovi"
+      },
+      "album": {
+        "title": "Slippery When Wet (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/91486474e08be18a471c659e2f3e6e55/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3393629761,
+      "title": "Livin' on a Prayer",
+      "duration": 282,
+      "rank": 284207,
+      "isrc": "FRX282585625",
+      "artist": {
+        "name": "Bad Loverz"
+      },
+      "album": {
+        "title": "Livin' on a Prayer",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e83b5b31534af1cfdd746067e27b9806/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1003990552,
+      "title": "Livin on a Prayer (Tom Hopkins)",
+      "duration": 208,
+      "rank": 424799,
+      "isrc": "BRAEE0400235",
+      "artist": {
+        "name": "Gisele Abramoff"
+      },
+      "album": {
+        "title": "Livin on a Prayer",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/89bee93a20255dc1e63bbc2682287748/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1529423402,
+      "title": "Livin' on a Prayer (Instrumental Piano)",
+      "duration": 242,
+      "rank": 223112,
+      "isrc": "TCAFW2130740",
+      "artist": {
+        "name": "Marc Ato"
+      },
+      "album": {
+        "title": "Livin' on a Prayer (Instrumental Piano)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c5a5bc6018b6bb9c5ff3a7e969db6dc3/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1500212622,
+      "title": "Livin' On a Prayer",
+      "duration": 251,
+      "rank": 403945,
+      "isrc": "SEBGA2100622",
+      "artist": {
+        "name": "Rio Branco"
+      },
+      "album": {
+        "title": "Bossa Nova Covers (Vol. 2)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ad98ca531afcd0c5ed274e669744c02b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3243756031,
+      "title": "Livin' On A Prayer (Thank You Goodnight Mix)",
+      "duration": 299,
+      "rank": 281475,
+      "isrc": "USUM72410648",
+      "artist": {
+        "name": "Bon Jovi"
+      },
+      "album": {
+        "title": "Slippery When Wet (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/91486474e08be18a471c659e2f3e6e55/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2594230212,
+      "title": "Livin' On a Prayer",
+      "duration": 279,
+      "rank": 302209,
+      "isrc": "QZW9M2336357",
+      "artist": {
+        "name": "Liga Joe"
+      },
+      "album": {
+        "title": "Flashbacks, Vol. 1",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3ca12278f5d8ecf81b1b088b02712683/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 12793230,
+      "title": "Livin' On A Prayer (Unplugged)",
+      "duration": 289,
+      "rank": 254152,
+      "isrc": "GBQRF1101637",
+      "artist": {
+        "name": "Stairway to Heaven"
+      },
+      "album": {
+        "title": "Chilled Acoustic Session",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f650a6f4ecd52f98fe71d2fba6a177ba/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2607605172,
+      "title": "Livin' On A Prayer (Live At Madison Square Garden / 2008)",
+      "duration": 378,
+      "rank": 286008,
+      "isrc": "USUM71215294",
+      "artist": {
+        "name": "Bon Jovi"
+      },
+      "album": {
+        "title": "Inside Out",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f8f5309ebb2f6d9a9dc73e279aed5f03/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 624729112,
+      "title": "Livin' On A Prayer",
+      "duration": 256,
+      "rank": 194187,
+      "isrc": "QZ22B2057359",
+      "artist": {
+        "name": "Dan Vasc"
+      },
+      "album": {
+        "title": "Cover-Up, Vol. II",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/99b20718ef720745822d6b2f6f98ac0a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3018124591,
+      "title": "Livin' On A Prayer",
+      "duration": 109,
+      "rank": 120318,
+      "isrc": "US64M1703513",
+      "artist": {
+        "name": "Richard Cheese"
+      },
+      "album": {
+        "title": "Licensed To Spill",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7a084293cff67b7b843f4685564b77d1/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2800764582,
+      "title": "Livin' on a Prayer",
+      "duration": 291,
+      "rank": 439482,
+      "isrc": "BRITK1500032",
+      "artist": {
+        "name": "Berceuses de TraxLab"
+      },
+      "album": {
+        "title": "Musique Douce",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/414e421db48ac584466c29e921667ac4/250x250-000000-80-0-0.jpg"
       }
     }
   ]

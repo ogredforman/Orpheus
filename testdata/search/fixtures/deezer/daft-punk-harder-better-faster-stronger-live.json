@@ -1,19 +1,6 @@
 {
   "data": [
     {
-      "id": 3428967,
-      "title": "Harder, Better, Faster, Stronger (Alive Radio Edit 2007)",
-      "duration": 204,
-      "rank": 510995,
-      "isrc": "GBDUW0700015",
-      "artist": {
-        "name": "Daft Punk"
-      },
-      "album": {
-        "title": "Harder, Better, Faster, Stronger (Alive Radio Edit 2007)"
-      }
-    },
-    {
       "id": 3167843,
       "title": "Around the World / Harder, Better, Faster, Stronger",
       "duration": 342,
@@ -23,20 +10,134 @@
         "name": "Daft Punk"
       },
       "album": {
-        "title": "Alive 2007"
+        "title": "Alive 2007",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ad3dda2e1b770ad143d5dbfeb667fa39/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3428967,
+      "title": "Harder, Better, Faster, Stronger (Alive Radio Edit 2007)",
+      "duration": 204,
+      "rank": 550179,
+      "isrc": "GBDUW0700015",
+      "artist": {
+        "name": "Daft Punk"
+      },
+      "album": {
+        "title": "Harder, Better, Faster, Stronger (Alive Radio Edit 2007)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/43a0af617608677263fba3fb4709b706/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 73953389,
+      "title": "Harder, Better, Faster, Stronger (Alive Radio Edit 2007)",
+      "duration": 214,
+      "rank": 249331,
+      "isrc": "GBDUW0700015",
+      "artist": {
+        "name": "Daft Punk"
+      },
+      "album": {
+        "title": "Harder, Better, Faster, Stronger (Live)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/43a0af617608677263fba3fb4709b706/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3135556,
+      "title": "Harder, Better, Faster, Stronger",
+      "duration": 226,
+      "rank": 810329,
+      "isrc": "GBDUW0000059",
+      "artist": {
+        "name": "Daft Punk"
+      },
+      "album": {
+        "title": "Discovery",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5718f7c81c27e0b2417e2a4c45224f8a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 630827242,
+      "title": "Stronger",
+      "duration": 312,
+      "rank": 649848,
+      "isrc": "USUM70741299",
+      "artist": {
+        "name": "Kanye West"
+      },
+      "album": {
+        "title": "Graduation",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8c6578a2099561992fb7544e6826f767/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 120338582,
+      "title": "Stronger",
+      "duration": 313,
+      "rank": 486967,
+      "isrc": "USUM70741329",
+      "artist": {
+        "name": "Kanye West"
+      },
+      "album": {
+        "title": "Graduation",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c3bf0695a63938bcfd486b606dfcddb7/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3138878,
+      "title": "Harder, Better, Faster, Stronger",
+      "duration": 226,
+      "rank": 410796,
+      "isrc": "GBDUW0000059",
+      "artist": {
+        "name": "Daft Punk"
+      },
+      "album": {
+        "title": "Harder, Better, Faster, Stronger",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/91bc52f353e45a3844ddbebfb7d86412/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 73954241,
+      "title": "Harder, Better, Faster, Stronger",
+      "duration": 226,
+      "rank": 310393,
+      "isrc": "GBDUW0000059",
+      "artist": {
+        "name": "Daft Punk"
+      },
+      "album": {
+        "title": "Harder, Better, Faster, Stronger",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/43a0af617608677263fba3fb4709b706/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 14598352,
+      "title": "Harder, Better, Faster, Stronger",
+      "duration": 226,
+      "rank": 356321,
+      "isrc": "GBDUW0000059",
+      "artist": {
+        "name": "Daft Punk"
+      },
+      "album": {
+        "title": "Musique, Vol. 1",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/39e2281a0e9f564e73b4f49dfa06f4ab/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 73953390,
       "title": "Harder, Better, Faster, Stronger (Alive Extended 2007)",
       "duration": 283,
-      "rank": 314221,
+      "rank": 330554,
       "isrc": "GBDUW0700028",
       "artist": {
         "name": "Daft Punk"
       },
       "album": {
-        "title": "Harder, Better, Faster, Stronger (Live)"
+        "title": "Harder, Better, Faster, Stronger (Live)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/43a0af617608677263fba3fb4709b706/250x250-000000-80-0-0.jpg"
       }
     }
   ]

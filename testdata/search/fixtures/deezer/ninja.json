@@ -1,16 +1,171 @@
 {
   "data": [
     {
+      "id": 4305650652,
+      "title": "Going On A Date",
+      "duration": 173,
+      "rank": 357406,
+      "isrc": "NL8RL2635341",
+      "artist": {
+        "name": "Ninja Sex Party"
+      },
+      "album": {
+        "title": "Going On A Date",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/410fbc20cf529faaa904deb70403e7ca/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2915796451,
+      "title": "Dance 'Til You Stop",
+      "duration": 205,
+      "rank": 281536,
+      "isrc": "QZ5AB2481827",
+      "artist": {
+        "name": "Ninja Sex Party"
+      },
+      "album": {
+        "title": "These Nuts",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6d02098466e58b0e1d932ff921f47df6/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1070052562,
+      "title": "The No Pants Dance",
+      "duration": 268,
+      "rank": 246181,
+      "isrc": "CAI371676540",
+      "artist": {
+        "name": "TWRP"
+      },
+      "album": {
+        "title": "Guardians of the Zone",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a69abd7f6ffcbdec09ba8789baa6c1e0/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 657792902,
+      "title": "Ninja Rap",
+      "duration": 226,
+      "rank": 296360,
+      "isrc": "USSB29100054",
+      "artist": {
+        "name": "Vanilla Ice"
+      },
+      "album": {
+        "title": "The Best Of Vanilla Ice",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b769531f97eca2dc4ec2e3acbba822fe/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3805738062,
+      "title": "Ninja",
+      "duration": 271,
+      "rank": 384405,
+      "isrc": "GBCEJ1300270",
+      "artist": {
+        "name": "Skindred"
+      },
+      "album": {
+        "title": "Kill The Power",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9fc747419ef644e0ecccc37c0a9de418/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
       "id": 581222372,
       "title": "Ninja",
       "duration": 185,
-      "rank": 736542,
+      "rank": 732254,
       "isrc": "FRZ041800862",
       "artist": {
         "name": "Soprano"
       },
       "album": {
-        "title": "Phoenix"
+        "title": "Phoenix",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e66ce58bfb763cfd9848c87caf889778/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2915796601,
+      "title": "Danny Don't You Know",
+      "duration": 274,
+      "rank": 291078,
+      "isrc": "USHM91719395",
+      "artist": {
+        "name": "Ninja Sex Party"
+      },
+      "album": {
+        "title": "Cool Patrol",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0e9c931b08e5fdf6b06fb54c479f1ed6/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2915786981,
+      "title": "Everybody Wants to Rule the World",
+      "duration": 253,
+      "rank": 247821,
+      "isrc": "USCGH1621724",
+      "artist": {
+        "name": "Ninja Sex Party"
+      },
+      "album": {
+        "title": "Under the Covers",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e663a4661c4b2ae8f2afc01b62967e6a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2915787531,
+      "title": "Welcome to My Parents' House",
+      "duration": 238,
+      "rank": 292719,
+      "isrc": "USL4Q2077586",
+      "artist": {
+        "name": "Ninja Sex Party"
+      },
+      "album": {
+        "title": "The Prophecy",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/42d1e0bd2a6d7e3e5c20e070027e157b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3573921011,
+      "title": "Ninja",
+      "duration": 230,
+      "rank": 246235,
+      "isrc": "USAT22507306",
+      "artist": {
+        "name": "Young Thug"
+      },
+      "album": {
+        "title": "UY SCUTI",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9135848be3e3b0da133784e77afcd5f1/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2915796631,
+      "title": "First Date",
+      "duration": 164,
+      "rank": 236085,
+      "isrc": "USDY41860955",
+      "artist": {
+        "name": "Ninja Sex Party"
+      },
+      "album": {
+        "title": "Cool Patrol",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0e9c931b08e5fdf6b06fb54c479f1ed6/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1070053132,
+      "title": "Built 4 Love",
+      "duration": 218,
+      "rank": 194223,
+      "isrc": "CAI371679976",
+      "artist": {
+        "name": "TWRP"
+      },
+      "album": {
+        "title": "Ladyworld",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/bd7061b2a6d075290571618e16504613/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -23,306 +178,176 @@
         "name": "ElGrandeToto"
       },
       "album": {
-        "title": "SALGOAT (Vol. 2 - Extension)"
+        "title": "SALGOAT (Vol. 2 - Extension)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8bdeb6f7d55d31259912c6d01a4cf800/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 3805738062,
-      "title": "Ninja",
-      "duration": 271,
-      "rank": 357095,
-      "isrc": "GBCEJ1300270",
+      "id": 2915796591,
+      "title": "Orgy for One",
+      "duration": 203,
+      "rank": 188378,
+      "isrc": "USCGJ1815696",
       "artist": {
-        "name": "Skindred"
+        "name": "Ninja Sex Party"
       },
       "album": {
-        "title": "Kill The Power"
+        "title": "Cool Patrol",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0e9c931b08e5fdf6b06fb54c479f1ed6/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 859044,
-      "title": "Ninja",
-      "duration": 226,
-      "rank": 370811,
-      "isrc": "USSM18600405",
+      "id": 2390688985,
+      "title": "Jinja",
+      "duration": 155,
+      "rank": 293005,
+      "isrc": "USUYG1490757",
       "artist": {
-        "name": "Europe"
+        "name": "Olamide"
       },
       "album": {
-        "title": "The Final Countdown (Expanded Edition)"
+        "title": "Unruly",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/498d4ae81da58e1fcf5e2704a99e0ed8/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 616130232,
-      "title": "Ninja",
-      "duration": 263,
-      "rank": 332412,
-      "isrc": "FRR641900464",
+      "id": 2915785051,
+      "title": "Pour Some Sugar on Me",
+      "duration": 223,
+      "rank": 235847,
+      "isrc": "USHM21773611",
       "artist": {
-        "name": "The George Kaplan Conspiracy"
+        "name": "Ninja Sex Party"
       },
       "album": {
-        "title": "Ninja"
+        "title": "Under the Covers, Vol. II",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/bf46122370d6100af9d0d7c3c117b12e/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 804978652,
       "title": "Ninja",
       "duration": 176,
-      "rank": 295747,
+      "rank": 270963,
       "isrc": "AR6B51900094",
       "artist": {
         "name": "Potra"
       },
       "album": {
-        "title": "Ninja"
+        "title": "Ninja",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/fe006ffba06234f5f92d22adb47d4de2/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 3265894581,
-      "title": "Ninja",
-      "duration": 145,
-      "rank": 309946,
-      "isrc": "DEKF22500377",
+      "id": 2915785091,
+      "title": "You Spin Me Round (Like a Record)",
+      "duration": 245,
+      "rank": 293482,
+      "isrc": "USHM21773615",
       "artist": {
-        "name": "Dante YN"
+        "name": "Ninja Sex Party"
       },
       "album": {
-        "title": "Ninja"
+        "title": "Under the Covers, Vol. II",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/bf46122370d6100af9d0d7c3c117b12e/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 3175958481,
-      "title": "Ninja",
-      "duration": 173,
-      "rank": 269297,
-      "isrc": "QZFZ22511720",
-      "artist": {
-        "name": "THABITI"
-      },
-      "album": {
-        "title": "Ninja"
-      }
-    },
-    {
-      "id": 3211158711,
-      "title": "NINJA",
-      "duration": 147,
-      "rank": 265835,
-      "isrc": "QM4TW2535006",
-      "artist": {
-        "name": "Maria Hein"
-      },
-      "album": {
-        "title": "KATANA"
-      }
-    },
-    {
-      "id": 645846562,
+      "id": 616130232,
       "title": "Ninja",
       "duration": 263,
-      "rank": 264482,
+      "rank": 338770,
       "isrc": "FRR641900464",
       "artist": {
         "name": "The George Kaplan Conspiracy"
       },
       "album": {
-        "title": "Recollected Memories"
+        "title": "Ninja",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ed3d62be2ac37911647f93f01626e700/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1589693262,
-      "title": "La Vie (feat. Ninja)",
-      "duration": 159,
-      "rank": 260379,
-      "isrc": "QZRP52188426",
+      "id": 2915787521,
+      "title": "I Don't Know What We're Talking About (And I Haven't for a While)",
+      "duration": 223,
+      "rank": 198069,
+      "isrc": "USCGJ2095478",
       "artist": {
-        "name": "LIMIT-LESS"
+        "name": "Ninja Sex Party"
       },
       "album": {
-        "title": "La Vie (feat. Ninja)"
+        "title": "The Prophecy",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/42d1e0bd2a6d7e3e5c20e070027e157b/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 3380688601,
-      "title": "NINJA",
-      "duration": 178,
-      "rank": 217491,
-      "isrc": "QZRP52553495",
+      "id": 2915796431,
+      "title": "I Own a Car",
+      "duration": 149,
+      "rank": 202708,
+      "isrc": "TCAGW2306697",
       "artist": {
-        "name": "Vernex"
+        "name": "Ninja Sex Party"
       },
       "album": {
-        "title": "NINJA"
+        "title": "These Nuts",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6d02098466e58b0e1d932ff921f47df6/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 3573921011,
-      "title": "Ninja",
-      "duration": 230,
-      "rank": 214902,
-      "isrc": "USAT22507306",
+      "id": 2915796701,
+      "title": "Mansion Party",
+      "duration": 165,
+      "rank": 214449,
+      "isrc": "USDY41860962",
       "artist": {
-        "name": "Young Thug"
+        "name": "Ninja Sex Party"
       },
       "album": {
-        "title": "UY SCUTI"
+        "title": "Cool Patrol",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0e9c931b08e5fdf6b06fb54c479f1ed6/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 2512790591,
-      "title": "Ninja (Live au Stade de France, 2023)",
-      "duration": 150,
-      "rank": 194954,
-      "isrc": "FRZ042300639",
+      "id": 1575219492,
+      "title": "The LEGO Ninjago Movie The Weekend Whip (Original Soundtrack)",
+      "duration": 212,
+      "rank": 513034,
+      "isrc": "DKTG61600164",
       "artist": {
-        "name": "Soprano"
+        "name": "Ninjago Music"
       },
       "album": {
-        "title": "Un peu plus près du Stade de France (Live au Stade de France, 2023)"
+        "title": "The LEGO Ninjago Movie The Weekend Whip (Original Soundtrack)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4bb10bf085732476430474cbc9fb72da/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 593715152,
-      "title": "Game Time",
-      "duration": 156,
-      "rank": 180697,
-      "isrc": "USUG11802760",
+      "id": 2915786971,
+      "title": "Take On Me",
+      "duration": 238,
+      "rank": 180768,
+      "isrc": "USCGH1621723",
       "artist": {
-        "name": "3LAU"
+        "name": "Ninja Sex Party"
       },
       "album": {
-        "title": "Game Time"
+        "title": "Under the Covers",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e663a4661c4b2ae8f2afc01b62967e6a/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 2159723407,
-      "title": "Ninja",
-      "duration": 296,
-      "rank": 137328,
-      "isrc": "FR9W11909190",
+      "id": 1504712972,
+      "title": "The Hit",
+      "duration": 269,
+      "rank": 238507,
+      "isrc": "QM6N21433918",
       "artist": {
-        "name": "Darktek"
+        "name": "TWRP"
       },
       "album": {
-        "title": "Ninja"
-      }
-    },
-    {
-      "id": 1218046842,
-      "title": "Ninja",
-      "duration": 171,
-      "rank": 166076,
-      "isrc": "NL4VT2100007",
-      "artist": {
-        "name": "Husman"
-      },
-      "album": {
-        "title": "Ninja"
-      }
-    },
-    {
-      "id": 382893111,
-      "title": "Ninja (Live)",
-      "duration": 259,
-      "rank": 162443,
-      "isrc": "DENV61600579",
-      "artist": {
-        "name": "Europe"
-      },
-      "album": {
-        "title": "The Final Countdown 30th Anniversary Show (Live At The Roundhouse)"
-      }
-    },
-    {
-      "id": 2640487262,
-      "title": "Ninja",
-      "duration": 131,
-      "rank": 138505,
-      "isrc": "QZHZ51918554",
-      "artist": {
-        "name": "Yung Buda"
-      },
-      "album": {
-        "title": "True Religion"
-      }
-    },
-    {
-      "id": 2076582837,
-      "title": "Ninja",
-      "duration": 253,
-      "rank": 148381,
-      "isrc": "PLV401700203",
-      "artist": {
-        "name": "Guzior"
-      },
-      "album": {
-        "title": "EVIL_THINGS"
-      }
-    },
-    {
-      "id": 3619756212,
-      "title": "Ninja",
-      "duration": 186,
-      "rank": 160450,
-      "isrc": "CAGOO2035114",
-      "artist": {
-        "name": "Holy Kidd"
-      },
-      "album": {
-        "title": "Akatsu'Kidd"
-      }
-    },
-    {
-      "id": 2180173857,
-      "title": "Ninja",
-      "duration": 157,
-      "rank": 156185,
-      "isrc": "FR9W12308698",
-      "artist": {
-        "name": "Djeiz"
-      },
-      "album": {
-        "title": "Ninja"
-      }
-    },
-    {
-      "id": 1195647932,
-      "title": "Ninja",
-      "duration": 161,
-      "rank": 148793,
-      "isrc": "FR8GV2022860",
-      "artist": {
-        "name": "Moro"
-      },
-      "album": {
-        "title": "Ninja"
-      }
-    },
-    {
-      "id": 2602481512,
-      "title": "Ninja",
-      "duration": 159,
-      "rank": 108726,
-      "isrc": "TWK970100204",
-      "artist": {
-        "name": "Jay Chou"
-      },
-      "album": {
-        "title": "Fantasy"
-      }
-    },
-    {
-      "id": 2101529117,
-      "title": "Ninja",
-      "duration": 222,
-      "rank": 106256,
-      "isrc": "PLF241704739",
-      "artist": {
-        "name": "Rogal DDL"
-      },
-      "album": {
-        "title": "Nielegal 215"
+        "title": "2nite",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/20137d6af1209ae2ccde5510f92d4cc8/250x250-000000-80-0-0.jpg"
       }
     }
   ]

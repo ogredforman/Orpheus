@@ -26,6 +26,7 @@ type weights struct {
 	margin    float64 // a different song within margin*max of the best is not confident
 
 	durationTolerance time.Duration // audio must be within this of the catalog duration
+	exactTolerance    time.Duration // ...or within this when its title and artist match exactly
 	audioMatch        float64       // share of the song name + artist tokens audio title + uploader must match
 }
 
@@ -48,6 +49,7 @@ func defaultWeights() weights {
 		margin:    0.05,
 
 		durationTolerance: 3 * time.Second,
+		exactTolerance:    5 * time.Second, // OneRepublic's "Apologize": Deezer 3:25, YouTube Music 3:29
 		audioMatch:        0.8,
 	}
 }

@@ -4,48 +4,39 @@
       "id": 108733466,
       "title": "Lover, You Should've Come Over",
       "duration": 402,
-      "rank": 812924,
+      "rank": 887155,
       "artist": {
         "name": "Jeff Buckley"
       },
       "album": {
-        "title": "Grace"
+        "title": "Grace",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/57dd4754a69acaaf3a8a82f7fd1b8ad3/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 108733474,
+      "title": "Forget Her",
+      "duration": 313,
+      "rank": 718769,
+      "artist": {
+        "name": "Jeff Buckley"
+      },
+      "album": {
+        "title": "Grace",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/57dd4754a69acaaf3a8a82f7fd1b8ad3/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 733720842,
       "title": "Everybody Here Wants You",
       "duration": 285,
-      "rank": 700555,
+      "rank": 731324,
       "artist": {
         "name": "Jeff Buckley"
       },
       "album": {
-        "title": "Sketches for My Sweetheart The Drunk (Expanded Edition)"
-      }
-    },
-    {
-      "id": 108733456,
-      "title": "Grace",
-      "duration": 322,
-      "rank": 658815,
-      "artist": {
-        "name": "Jeff Buckley"
-      },
-      "album": {
-        "title": "Grace"
-      }
-    },
-    {
-      "id": 108733458,
-      "title": "Last Goodbye",
-      "duration": 276,
-      "rank": 608823,
-      "artist": {
-        "name": "Jeff Buckley"
-      },
-      "album": {
-        "title": "Grace"
+        "title": "Sketches for My Sweetheart The Drunk (Expanded Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/aaaa3d909afea07f06cb1545c3f285ca/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -57,91 +48,112 @@
         "name": "Jeff Buckley"
       },
       "album": {
-        "title": "Grace"
-      }
-    },
-    {
-      "id": 108733474,
-      "title": "Forget Her",
-      "duration": 313,
-      "rank": 687138,
-      "artist": {
-        "name": "Jeff Buckley"
-      },
-      "album": {
-        "title": "Grace"
+        "title": "Grace",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/57dd4754a69acaaf3a8a82f7fd1b8ad3/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 108733462,
       "title": "So Real",
       "duration": 279,
-      "rank": 636722,
+      "rank": 691052,
       "artist": {
         "name": "Jeff Buckley"
       },
       "album": {
-        "title": "Grace"
-      }
-    },
-    {
-      "id": 108733454,
-      "title": "Mojo Pin",
-      "duration": 342,
-      "rank": 558977,
-      "artist": {
-        "name": "Jeff Buckley"
-      },
-      "album": {
-        "title": "Grace"
+        "title": "Grace",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/57dd4754a69acaaf3a8a82f7fd1b8ad3/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 733722102,
       "title": "I Know It's Over",
       "duration": 422,
-      "rank": 605176,
+      "rank": 637544,
       "artist": {
         "name": "Jeff Buckley"
       },
       "album": {
-        "title": "You and I (Expanded Edition)"
+        "title": "You and I (Expanded Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ff677640e534bba997db1f58fb8fba3a/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 733720472,
-      "title": "I Want Someone Badly",
-      "duration": 155,
-      "rank": 520827,
+      "id": 108733456,
+      "title": "Grace",
+      "duration": 322,
+      "rank": 690336,
       "artist": {
         "name": "Jeff Buckley"
       },
       "album": {
-        "title": "Grace (Legacy Edition)"
+        "title": "Grace",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/57dd4754a69acaaf3a8a82f7fd1b8ad3/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 108733470,
-      "title": "Eternal Life",
-      "duration": 292,
-      "rank": 512622,
+      "id": 108733458,
+      "title": "Last Goodbye",
+      "duration": 276,
+      "rank": 639690,
       "artist": {
         "name": "Jeff Buckley"
       },
       "album": {
-        "title": "Grace"
+        "title": "Grace",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/57dd4754a69acaaf3a8a82f7fd1b8ad3/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 733720862,
+      "title": "Nightmares By The Sea",
+      "duration": 231,
+      "rank": 432800,
+      "artist": {
+        "name": "Jeff Buckley"
+      },
+      "album": {
+        "title": "Sketches for My Sweetheart The Drunk (Expanded Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/aaaa3d909afea07f06cb1545c3f285ca/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 108733454,
+      "title": "Mojo Pin",
+      "duration": 342,
+      "rank": 593779,
+      "artist": {
+        "name": "Jeff Buckley"
+      },
+      "album": {
+        "title": "Grace",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/57dd4754a69acaaf3a8a82f7fd1b8ad3/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 108733460,
       "title": "Lilac Wine",
       "duration": 272,
-      "rank": 606689,
+      "rank": 639988,
       "artist": {
         "name": "Jeff Buckley"
       },
       "album": {
-        "title": "Grace"
+        "title": "Grace",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/57dd4754a69acaaf3a8a82f7fd1b8ad3/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 733720472,
+      "title": "I Want Someone Badly",
+      "duration": 155,
+      "rank": 520872,
+      "artist": {
+        "name": "Jeff Buckley"
+      },
+      "album": {
+        "title": "Grace (Legacy Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ce93d7074206c429ecb4eac1d3e34d90/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -153,127 +165,112 @@
         "name": "Jeff Buckley"
       },
       "album": {
-        "title": "Grace"
+        "title": "Grace",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/57dd4754a69acaaf3a8a82f7fd1b8ad3/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 733720432,
-      "title": "Mama, You Been on My Mind (Studio Outtake - 1993)",
-      "duration": 205,
-      "rank": 455780,
+      "id": 108733470,
+      "title": "Eternal Life",
+      "duration": 292,
+      "rank": 508113,
       "artist": {
         "name": "Jeff Buckley"
       },
       "album": {
-        "title": "Grace (Legacy Edition)"
-      }
-    },
-    {
-      "id": 733742172,
-      "title": "Lover, You Should've Come Over (Live At Columbia Records Radio Hour, New York, NY, June 4, 1995)",
-      "duration": 452,
-      "rank": 410038,
-      "artist": {
-        "name": "Jeff Buckley"
-      },
-      "album": {
-        "title": "Live at Columbia Records Radio Hour"
+        "title": "Grace",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/57dd4754a69acaaf3a8a82f7fd1b8ad3/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 733728072,
       "title": "Hallelujah (Radio Edit)",
       "duration": 255,
-      "rank": 605682,
+      "rank": 636589,
       "artist": {
         "name": "Jeff Buckley"
       },
       "album": {
-        "title": "Hallelujah"
+        "title": "Hallelujah",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/37648ee8fd4445183550d87be9ac439e/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 733720882,
-      "title": "Witches' Rave",
-      "duration": 280,
-      "rank": 400681,
+      "id": 733720432,
+      "title": "Mama, You Been on My Mind (Studio Outtake - 1993)",
+      "duration": 205,
+      "rank": 452566,
       "artist": {
         "name": "Jeff Buckley"
       },
       "album": {
-        "title": "Sketches for My Sweetheart The Drunk (Expanded Edition)"
-      }
-    },
-    {
-      "id": 733720862,
-      "title": "Nightmares By The Sea",
-      "duration": 231,
-      "rank": 430521,
-      "artist": {
-        "name": "Jeff Buckley"
-      },
-      "album": {
-        "title": "Sketches for My Sweetheart The Drunk (Expanded Edition)"
-      }
-    },
-    {
-      "id": 3019068,
-      "title": "Lover, You Should've Come Over (Live at Sin-é, New York, NY - July/August 1993)",
-      "duration": 566,
-      "rank": 415295,
-      "artist": {
-        "name": "Jeff Buckley"
-      },
-      "album": {
-        "title": "Live At Sin-é (Legacy Edition)"
-      }
-    },
-    {
-      "id": 733720892,
-      "title": "New Year's Prayer",
-      "duration": 282,
-      "rank": 430295,
-      "artist": {
-        "name": "Jeff Buckley"
-      },
-      "album": {
-        "title": "Sketches for My Sweetheart The Drunk (Expanded Edition)"
-      }
-    },
-    {
-      "id": 733734492,
-      "title": "Lover, You Should've Come Over (Live Acoustic at On Air Azabu Studios, Tokyo, Japan - Jan 1995)",
-      "duration": 438,
-      "rank": 168323,
-      "artist": {
-        "name": "Jeff Buckley"
-      },
-      "album": {
-        "title": "Last Goodbye EP"
+        "title": "Grace (Legacy Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ce93d7074206c429ecb4eac1d3e34d90/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 733720382,
       "title": "Dream Brother",
       "duration": 325,
-      "rank": 506750,
+      "rank": 474506,
       "artist": {
         "name": "Jeff Buckley"
       },
       "album": {
-        "title": "Grace (Legacy Edition)"
+        "title": "Grace (Legacy Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ce93d7074206c429ecb4eac1d3e34d90/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 108733468,
-      "title": "Corpus Christi Carol",
-      "duration": 176,
-      "rank": 457631,
+      "id": 3019068,
+      "title": "Lover, You Should've Come Over (Live at Sin-é, New York, NY - July/August 1993)",
+      "duration": 566,
+      "rank": 449659,
       "artist": {
         "name": "Jeff Buckley"
       },
       "album": {
-        "title": "Grace"
+        "title": "Live At Sin-é (Legacy Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/983b847aec4f392e46afc9eba170d9a6/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 733761952,
+      "title": "That's All I Ask (Live at Prince Patrick Hotel, Melbourne, Australia - Feb 9, 1995)",
+      "duration": 328,
+      "rank": 277322,
+      "artist": {
+        "name": "Jeff Buckley"
+      },
+      "album": {
+        "title": "Mystery White Boy (Expanded Edition) (Live)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/74153aa12d1340330a307a7b13ff1fad/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 733720872,
+      "title": "Yard Of Blonde Girls",
+      "duration": 247,
+      "rank": 387816,
+      "artist": {
+        "name": "Jeff Buckley"
+      },
+      "album": {
+        "title": "Sketches for My Sweetheart The Drunk (Expanded Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/aaaa3d909afea07f06cb1545c3f285ca/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 733720882,
+      "title": "Witches' Rave",
+      "duration": 280,
+      "rank": 405791,
+      "artist": {
+        "name": "Jeff Buckley"
+      },
+      "album": {
+        "title": "Sketches for My Sweetheart The Drunk (Expanded Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/aaaa3d909afea07f06cb1545c3f285ca/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -285,319 +282,372 @@
         "name": "Jeff Buckley"
       },
       "album": {
-        "title": "Grace (Legacy Edition)"
+        "title": "Grace (Legacy Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ce93d7074206c429ecb4eac1d3e34d90/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 733720912,
       "title": "Vancouver",
       "duration": 190,
-      "rank": 431263,
+      "rank": 435101,
       "artist": {
         "name": "Jeff Buckley"
       },
       "album": {
-        "title": "Sketches for My Sweetheart The Drunk (Expanded Edition)"
+        "title": "Sketches for My Sweetheart The Drunk (Expanded Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/aaaa3d909afea07f06cb1545c3f285ca/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 733720852,
       "title": "Opened Once",
       "duration": 209,
-      "rank": 387652,
+      "rank": 388649,
       "artist": {
         "name": "Jeff Buckley"
       },
       "album": {
-        "title": "Sketches for My Sweetheart The Drunk (Expanded Edition)"
+        "title": "Sketches for My Sweetheart The Drunk (Expanded Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/aaaa3d909afea07f06cb1545c3f285ca/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 733747582,
-      "title": "Lover, You Should've Come Over (Live)",
-      "duration": 410,
-      "rank": 264985,
+      "id": 733722062,
+      "title": "Dream of You and I (Extended Version)",
+      "duration": 460,
+      "rank": 221849,
       "artist": {
         "name": "Jeff Buckley"
       },
       "album": {
-        "title": "So Real: Songs from Jeff Buckley (Expanded Edition)"
+        "title": "You and I (Expanded Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ff677640e534bba997db1f58fb8fba3a/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 733720872,
-      "title": "Yard Of Blonde Girls",
-      "duration": 247,
-      "rank": 355214,
+      "id": 733742172,
+      "title": "Lover, You Should've Come Over (Live At Columbia Records Radio Hour, New York, NY, June 4, 1995)",
+      "duration": 452,
+      "rank": 410038,
       "artist": {
         "name": "Jeff Buckley"
       },
       "album": {
-        "title": "Sketches for My Sweetheart The Drunk (Expanded Edition)"
-      }
-    },
-    {
-      "id": 733720482,
-      "title": "Eternal Life (Road Version)",
-      "duration": 287,
-      "rank": 247806,
-      "artist": {
-        "name": "Jeff Buckley"
-      },
-      "album": {
-        "title": "Grace (Legacy Edition)"
-      }
-    },
-    {
-      "id": 733736312,
-      "title": "Lover, You Should've Come Over (Live at Cabaret Metro, Chicago, IL, May 13, 1995)",
-      "duration": 559,
-      "rank": 237552,
-      "artist": {
-        "name": "Jeff Buckley"
-      },
-      "album": {
-        "title": "Cabaret Metro, Chicago, IL, May 13, 1995 (Live)"
-      }
-    },
-    {
-      "id": 733720412,
-      "title": "Lost Highway (Studio Outtake - 1993)",
-      "duration": 262,
-      "rank": 241931,
-      "artist": {
-        "name": "Jeff Buckley"
-      },
-      "album": {
-        "title": "Grace (Legacy Edition)"
-      }
-    },
-    {
-      "id": 2960935401,
-      "title": "Dream Brother",
-      "duration": 298,
-      "rank": 186723,
-      "artist": {
-        "name": "Zedd"
-      },
-      "album": {
-        "title": "Telos"
-      }
-    },
-    {
-      "id": 733720902,
-      "title": "Morning Theft",
-      "duration": 218,
-      "rank": 350789,
-      "artist": {
-        "name": "Jeff Buckley"
-      },
-      "album": {
-        "title": "Sketches for My Sweetheart The Drunk (Expanded Edition)"
-      }
-    },
-    {
-      "id": 733720832,
-      "title": "The Sky Is a Landfill",
-      "duration": 305,
-      "rank": 309409,
-      "artist": {
-        "name": "Jeff Buckley"
-      },
-      "album": {
-        "title": "Sketches for My Sweetheart The Drunk (Expanded Edition)"
-      }
-    },
-    {
-      "id": 3019096,
-      "title": "Je N'en Connais Pas La Fin (Live at Sin-é, New York, NY - July/August 1993)",
-      "duration": 302,
-      "rank": 396989,
-      "artist": {
-        "name": "Jeff Buckley"
-      },
-      "album": {
-        "title": "Live At Sin-é (Legacy Edition)"
-      }
-    },
-    {
-      "id": 733734462,
-      "title": "Last Goodbye",
-      "duration": 276,
-      "rank": 236689,
-      "artist": {
-        "name": "Jeff Buckley"
-      },
-      "album": {
-        "title": "Last Goodbye EP"
-      }
-    },
-    {
-      "id": 733720492,
-      "title": "Kick Out the Jams (Live At Columbia Records Radio Hour, New York, NY, June 4, 1995)",
-      "duration": 183,
-      "rank": 175074,
-      "artist": {
-        "name": "Jeff Buckley"
-      },
-      "album": {
-        "title": "Grace (Legacy Edition)"
-      }
-    },
-    {
-      "id": 733761952,
-      "title": "That's All I Ask (Live at Prince Patrick Hotel, Melbourne, Australia - Feb 9, 1995)",
-      "duration": 328,
-      "rank": 173319,
-      "artist": {
-        "name": "Jeff Buckley"
-      },
-      "album": {
-        "title": "Mystery White Boy (Expanded Edition) (Live)"
-      }
-    },
-    {
-      "id": 733720942,
-      "title": "New Year's Prayer (Original Mix)",
-      "duration": 250,
-      "rank": 230351,
-      "artist": {
-        "name": "Jeff Buckley"
-      },
-      "album": {
-        "title": "Sketches for My Sweetheart The Drunk (Expanded Edition)"
-      }
-    },
-    {
-      "id": 733720422,
-      "title": "Alligator Wine (Studio Outtake - 1993)",
-      "duration": 198,
-      "rank": 215007,
-      "artist": {
-        "name": "Jeff Buckley"
-      },
-      "album": {
-        "title": "Grace (Legacy Edition)"
-      }
-    },
-    {
-      "id": 733720442,
-      "title": "Parchman Farm Blues/ Preachin' Blues (Studio Outtake - 1993)",
-      "duration": 377,
-      "rank": 231378,
-      "artist": {
-        "name": "Jeff Buckley"
-      },
-      "album": {
-        "title": "Grace (Legacy Edition)"
+        "title": "Live at Columbia Records Radio Hour",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3635aeb18d34c5f0fed58f3e475c2265/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 733720372,
       "title": "Eternal Life",
       "duration": 292,
-      "rank": 276644,
+      "rank": 331101,
       "artist": {
         "name": "Jeff Buckley"
       },
       "album": {
-        "title": "Grace (Legacy Edition)"
+        "title": "Grace (Legacy Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ce93d7074206c429ecb4eac1d3e34d90/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 733720402,
-      "title": "Dream Brother (Alternate Take)",
-      "duration": 293,
-      "rank": 346999,
+      "id": 108733468,
+      "title": "Corpus Christi Carol",
+      "duration": 176,
+      "rank": 498454,
       "artist": {
         "name": "Jeff Buckley"
       },
       "album": {
-        "title": "Grace (Legacy Edition)"
+        "title": "Grace",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/57dd4754a69acaaf3a8a82f7fd1b8ad3/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 733721042,
-      "title": "Thousand Fold",
-      "duration": 213,
-      "rank": 179859,
+      "id": 136168648,
+      "title": "Calling You (Extended Version)",
+      "duration": 463,
+      "rank": 209102,
       "artist": {
         "name": "Jeff Buckley"
       },
       "album": {
-        "title": "Sketches for My Sweetheart The Drunk (Expanded Edition)"
+        "title": "You and I (Extended Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ff677640e534bba997db1f58fb8fba3a/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 733720952,
-      "title": "Haven't You Heard",
-      "duration": 246,
-      "rank": 236672,
+      "id": 733720832,
+      "title": "The Sky Is a Landfill",
+      "duration": 305,
+      "rank": 339463,
       "artist": {
         "name": "Jeff Buckley"
       },
       "album": {
-        "title": "Sketches for My Sweetheart The Drunk (Expanded Edition)"
+        "title": "Sketches for My Sweetheart The Drunk (Expanded Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/aaaa3d909afea07f06cb1545c3f285ca/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 733720962,
+      "title": "I Know We Could Be So Happy Baby (If We Wanted To Be)",
+      "duration": 265,
+      "rank": 290158,
+      "artist": {
+        "name": "Jeff Buckley"
+      },
+      "album": {
+        "title": "Sketches for My Sweetheart The Drunk (Expanded Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/aaaa3d909afea07f06cb1545c3f285ca/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 731799722,
+      "title": "Sky Blue Skin (Demo - September 13, 1996)",
+      "duration": 355,
+      "rank": 306875,
+      "artist": {
+        "name": "Jeff Buckley"
+      },
+      "album": {
+        "title": "Sky Blue Skin (Demo - September 13, 1996)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/39ed3b066f146b9f6fd9802bc3690eb2/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 733720892,
+      "title": "New Year's Prayer",
+      "duration": 282,
+      "rank": 432366,
+      "artist": {
+        "name": "Jeff Buckley"
+      },
+      "album": {
+        "title": "Sketches for My Sweetheart The Drunk (Expanded Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/aaaa3d909afea07f06cb1545c3f285ca/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 733747582,
+      "title": "Lover, You Should've Come Over (Live)",
+      "duration": 410,
+      "rank": 212575,
+      "artist": {
+        "name": "Jeff Buckley"
+      },
+      "album": {
+        "title": "So Real: Songs from Jeff Buckley (Expanded Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e312a454530da3adade0274820fedb46/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 733720902,
+      "title": "Morning Theft",
+      "duration": 218,
+      "rank": 366042,
+      "artist": {
+        "name": "Jeff Buckley"
+      },
+      "album": {
+        "title": "Sketches for My Sweetheart The Drunk (Expanded Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/aaaa3d909afea07f06cb1545c3f285ca/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 733720922,
+      "title": "You \u0026 I",
+      "duration": 337,
+      "rank": 304073,
+      "artist": {
+        "name": "Jeff Buckley"
+      },
+      "album": {
+        "title": "Sketches for My Sweetheart The Drunk (Expanded Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/aaaa3d909afea07f06cb1545c3f285ca/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 733721002,
+      "title": "Your Flesh Is So Nice",
+      "duration": 215,
+      "rank": 242035,
+      "artist": {
+        "name": "Jeff Buckley"
+      },
+      "album": {
+        "title": "Sketches for My Sweetheart The Drunk (Expanded Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/aaaa3d909afea07f06cb1545c3f285ca/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 733736312,
+      "title": "Lover, You Should've Come Over (Live at Cabaret Metro, Chicago, IL, May 13, 1995)",
+      "duration": 559,
+      "rank": 198835,
+      "artist": {
+        "name": "Jeff Buckley"
+      },
+      "album": {
+        "title": "Cabaret Metro, Chicago, IL, May 13, 1995 (Live)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/675621529e943f7eb6cfdb65f9fb5f23/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3019073,
+      "title": "Strange Fruit (Live at Sin-é, New York, NY - July/August 1993)",
+      "duration": 463,
+      "rank": 190559,
+      "artist": {
+        "name": "Jeff Buckley"
+      },
+      "album": {
+        "title": "Live At Sin-é (Legacy Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/983b847aec4f392e46afc9eba170d9a6/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 733728092,
+      "title": "Hallelujah (Live at Bearsville Studios, New York - 1993)",
+      "duration": 400,
+      "rank": 384228,
+      "artist": {
+        "name": "Jeff Buckley"
+      },
+      "album": {
+        "title": "Hallelujah",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/37648ee8fd4445183550d87be9ac439e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3680152712,
+      "title": "Just Like a Woman",
+      "duration": 388,
+      "rank": 250790,
+      "artist": {
+        "name": "Jeff Buckley"
+      },
+      "album": {
+        "title": "Jeff Buckley: It's Never Over - Songs From the Film",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/132d8e87d09a2f3a25ee8ef2a1f6ad88/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3019094,
+      "title": "The Way Young Lovers Do (Live at Sin-é, New York, NY - July/August 1993)",
+      "duration": 607,
+      "rank": 162651,
+      "artist": {
+        "name": "Jeff Buckley"
+      },
+      "album": {
+        "title": "Live At Sin-é (Legacy Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/983b847aec4f392e46afc9eba170d9a6/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 733720992,
+      "title": "Demon John",
+      "duration": 311,
+      "rank": 211720,
+      "artist": {
+        "name": "Jeff Buckley"
+      },
+      "album": {
+        "title": "Sketches for My Sweetheart The Drunk (Expanded Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/aaaa3d909afea07f06cb1545c3f285ca/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 733720412,
+      "title": "Lost Highway (Studio Outtake - 1993)",
+      "duration": 262,
+      "rank": 271916,
+      "artist": {
+        "name": "Jeff Buckley"
+      },
+      "album": {
+        "title": "Grace (Legacy Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ce93d7074206c429ecb4eac1d3e34d90/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3019096,
+      "title": "Je N'en Connais Pas La Fin (Live at Sin-é, New York, NY - July/August 1993)",
+      "duration": 302,
+      "rank": 373320,
+      "artist": {
+        "name": "Jeff Buckley"
+      },
+      "album": {
+        "title": "Live At Sin-é (Legacy Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/983b847aec4f392e46afc9eba170d9a6/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 3437903,
       "title": "Lover, You Should Have Come Over (Live at JBTV, Chicago, IL - November 1994)",
       "duration": 478,
-      "rank": 243629,
+      "rank": 283089,
       "artist": {
         "name": "Jeff Buckley"
       },
       "album": {
-        "title": "Grace Around The World"
+        "title": "Grace Around The World",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9ed50d2b5b21dd83660315b0eab717c9/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 733722012,
-      "title": "Just Like a Woman",
-      "duration": 388,
-      "rank": 261911,
+      "id": 3019086,
+      "title": "Yeh Jo Halka Saroor Hae (Live at Sin-é, New York, NY - July/August 1993)",
+      "duration": 369,
+      "rank": 141894,
       "artist": {
         "name": "Jeff Buckley"
       },
       "album": {
-        "title": "You and I (Expanded Edition)"
-      }
-    },
-    {
-      "id": 733722162,
-      "title": "If You Knew",
-      "duration": 215,
-      "rank": 204907,
-      "artist": {
-        "name": "Jeff Buckley"
-      },
-      "album": {
-        "title": "You and I (Expanded Edition)"
+        "title": "Live At Sin-é (Legacy Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/983b847aec4f392e46afc9eba170d9a6/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 733720932,
       "title": "Nightmares By The Sea (Original Mix)",
       "duration": 231,
-      "rank": 232030,
+      "rank": 268849,
       "artist": {
         "name": "Jeff Buckley"
       },
       "album": {
-        "title": "Sketches for My Sweetheart The Drunk (Expanded Edition)"
+        "title": "Sketches for My Sweetheart The Drunk (Expanded Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/aaaa3d909afea07f06cb1545c3f285ca/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 3019100,
-      "title": "Hallelujah (Live at Sin-é, New York, NY - July/August 1993)",
-      "duration": 555,
-      "rank": 239564,
+      "id": 733720492,
+      "title": "Kick Out the Jams (Live At Columbia Records Radio Hour, New York, NY, June 4, 1995)",
+      "duration": 183,
+      "rank": 194959,
       "artist": {
         "name": "Jeff Buckley"
       },
       "album": {
-        "title": "Live At Sin-é (Legacy Edition)"
+        "title": "Grace (Legacy Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ce93d7074206c429ecb4eac1d3e34d90/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 733720422,
+      "title": "Alligator Wine (Studio Outtake - 1993)",
+      "duration": 198,
+      "rank": 278445,
+      "artist": {
+        "name": "Jeff Buckley"
+      },
+      "album": {
+        "title": "Grace (Legacy Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ce93d7074206c429ecb4eac1d3e34d90/250x250-000000-80-0-0.jpg"
       }
     }
   ]

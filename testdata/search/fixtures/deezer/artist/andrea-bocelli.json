@@ -1,0 +1,654 @@
+{
+  "data": [
+    {
+      "id": 3080809421,
+      "title": "White Christmas",
+      "duration": 238,
+      "rank": 618919,
+      "artist": {
+        "name": "Andrea Bocelli"
+      },
+      "album": {
+        "title": "White Christmas",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/1f1aa6c3121c039290b5bb5c21aafc33/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 94107092,
+      "title": "Con Te Partirò",
+      "duration": 249,
+      "rank": 615368,
+      "artist": {
+        "name": "Andrea Bocelli"
+      },
+      "album": {
+        "title": "Bocelli (Remastered)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d9928bc2e3cfa804ed169fa64a91113c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 589994232,
+      "title": "Time To Say Goodbye",
+      "duration": 244,
+      "rank": 339202,
+      "artist": {
+        "name": "Sarah Brightman"
+      },
+      "album": {
+        "title": "The Best of Andrea Bocelli - 'Vivere'",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/068e3892cb23acf64217bb05dc98382d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4076148901,
+      "title": "DNA (More Than A Game)",
+      "duration": 177,
+      "rank": 716198,
+      "artist": {
+        "name": "Andrea Bocelli"
+      },
+      "album": {
+        "title": "DNA (More Than A Game) [FIFA World Cup 2026™]",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/60878feed688ac9f2d596bd66be80b6e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1964233117,
+      "title": "I‘ll Be Home For Christmas",
+      "duration": 189,
+      "rank": 411552,
+      "artist": {
+        "name": "Andrea Bocelli"
+      },
+      "album": {
+        "title": "A Family Christmas",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/67ea35850737e964f42e4e8da58ca003/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1126565372,
+      "title": "The Prayer",
+      "duration": 270,
+      "rank": 500747,
+      "artist": {
+        "name": "Céline Dion"
+      },
+      "album": {
+        "title": "These are Special Times",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a9be60a70f3e7ed1d6f209786505edee/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 907382,
+      "title": "Je Vis Pour Elle",
+      "duration": 263,
+      "rank": 811897,
+      "artist": {
+        "name": "Andrea Bocelli"
+      },
+      "album": {
+        "title": "Coeur De Verre",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7eb092ac98ac0be020e85d0e56e8ce49/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 94107306,
+      "title": "Bésame Mucho",
+      "duration": 241,
+      "rank": 315894,
+      "artist": {
+        "name": "Andrea Bocelli"
+      },
+      "album": {
+        "title": "Amor (Edición Especial En Español)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/794fd410a4be554ed6189815f3a55ef3/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 100732858,
+      "title": "Angels We Have Heard On High",
+      "duration": 233,
+      "rank": 391849,
+      "artist": {
+        "name": "Andrea Bocelli"
+      },
+      "album": {
+        "title": "My Christmas (Remastered)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ee8ad36ddb4b7654d22747bc6f7c6bd8/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3011892911,
+      "title": "Vivo por ella (Spanish Version)",
+      "duration": 263,
+      "rank": 386625,
+      "artist": {
+        "name": "Andrea Bocelli"
+      },
+      "album": {
+        "title": "Los Mejores Años De Nuestra Vida",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/12216d1036ca3806c08a2f87f9fbcf30/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1157031962,
+      "title": "Silent Night (Piano Version)",
+      "duration": 166,
+      "rank": 420460,
+      "artist": {
+        "name": "Andrea Bocelli"
+      },
+      "album": {
+        "title": "Silent Night (Piano Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f15ca3e07adbc7ce0f08b159e129ee04/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 100732874,
+      "title": "Blue Christmas",
+      "duration": 257,
+      "rank": 354058,
+      "artist": {
+        "name": "Andrea Bocelli"
+      },
+      "album": {
+        "title": "My Christmas (Remastered)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ee8ad36ddb4b7654d22747bc6f7c6bd8/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 94107292,
+      "title": "La vie en rose",
+      "duration": 188,
+      "rank": 491089,
+      "artist": {
+        "name": "Andrea Bocelli"
+      },
+      "album": {
+        "title": "Passione (Remastered)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/520eb3f8cae6af051efc70c218d2bd38/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 94107286,
+      "title": "Quizás, Quizás, Quizás",
+      "duration": 198,
+      "rank": 570128,
+      "artist": {
+        "name": "Andrea Bocelli"
+      },
+      "album": {
+        "title": "Passione (Remastered)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/520eb3f8cae6af051efc70c218d2bd38/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 100732882,
+      "title": "God Bless Us Everyone",
+      "duration": 195,
+      "rank": 415984,
+      "artist": {
+        "name": "Andrea Bocelli"
+      },
+      "album": {
+        "title": "My Christmas (Remastered)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ee8ad36ddb4b7654d22747bc6f7c6bd8/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 13784692,
+      "title": "Stranger In Paradise",
+      "duration": 302,
+      "rank": 307039,
+      "artist": {
+        "name": "Tony Bennett"
+      },
+      "album": {
+        "title": "Duets II",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9c8266531a85dc5c1aa295ee17f97436/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4285643722,
+      "title": "One Right Here",
+      "duration": 240,
+      "rank": 431533,
+      "artist": {
+        "name": "Andrea Bocelli"
+      },
+      "album": {
+        "title": "One Right Here",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5e82faa4155193232624ef80a89ac57e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2305584,
+      "title": "La traviata / Act 1 : Verdi: La traviata / Act 1: \"Libiamo ne'lieti calici\" (Brindisi)",
+      "duration": 230,
+      "rank": 537326,
+      "artist": {
+        "name": "Luciano Pavarotti"
+      },
+      "album": {
+        "title": "Pavarotti \u0026 Friends 2",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/de187c954b9529ca09e07b54b882b7fc/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2494527881,
+      "title": "Let It Snow",
+      "duration": 111,
+      "rank": 287651,
+      "artist": {
+        "name": "Andrea Bocelli"
+      },
+      "album": {
+        "title": "Let It Snow",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b694f3c063acc89b045dfc9100f7a4be/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 100732868,
+      "title": "Adeste fidelis",
+      "duration": 213,
+      "rank": 413403,
+      "artist": {
+        "name": "Andrea Bocelli"
+      },
+      "album": {
+        "title": "My Christmas (Remastered)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ee8ad36ddb4b7654d22747bc6f7c6bd8/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 94107080,
+      "title": "Can't Help Falling In Love (Live At Lake Las Vegas / 2005)",
+      "duration": 205,
+      "rank": 439907,
+      "artist": {
+        "name": "Andrea Bocelli"
+      },
+      "album": {
+        "title": "Amore (Remastered)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/cb440182c26c908a37268d6308f3da5c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2526506731,
+      "title": "Do You Hear What I Hear?",
+      "duration": 179,
+      "rank": 407692,
+      "artist": {
+        "name": "Andrea Bocelli"
+      },
+      "album": {
+        "title": "A Family Christmas (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b694f3c063acc89b045dfc9100f7a4be/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 94107324,
+      "title": "Cuando Me Enamoro",
+      "duration": 236,
+      "rank": 419133,
+      "artist": {
+        "name": "Andrea Bocelli"
+      },
+      "album": {
+        "title": "Amor (Edición Especial En Español)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/794fd410a4be554ed6189815f3a55ef3/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 100732870,
+      "title": "O tannenbaum",
+      "duration": 257,
+      "rank": 408914,
+      "artist": {
+        "name": "Andrea Bocelli"
+      },
+      "album": {
+        "title": "My Christmas (Remastered)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ee8ad36ddb4b7654d22747bc6f7c6bd8/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 94107320,
+      "title": "Momentos",
+      "duration": 235,
+      "rank": 338622,
+      "artist": {
+        "name": "Andrea Bocelli"
+      },
+      "album": {
+        "title": "Amor (Edición Especial En Español)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/794fd410a4be554ed6189815f3a55ef3/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3349000641,
+      "title": "Je Vis Pour Elle (Acoustic)",
+      "duration": 266,
+      "rank": 503694,
+      "artist": {
+        "name": "Andrea Bocelli"
+      },
+      "album": {
+        "title": "Je Vis Pour Elle (Acoustic)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/845beff625b2ba79db6050eb218608e2/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 100732856,
+      "title": "White Christmas",
+      "duration": 239,
+      "rank": 418709,
+      "artist": {
+        "name": "Andrea Bocelli"
+      },
+      "album": {
+        "title": "My Christmas (Remastered)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ee8ad36ddb4b7654d22747bc6f7c6bd8/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 100732860,
+      "title": "Santa Claus Is Coming To Town",
+      "duration": 212,
+      "rank": 415753,
+      "artist": {
+        "name": "Andrea Bocelli"
+      },
+      "album": {
+        "title": "My Christmas (Remastered)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ee8ad36ddb4b7654d22747bc6f7c6bd8/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2526506841,
+      "title": "Joy To The World",
+      "duration": 183,
+      "rank": 364312,
+      "artist": {
+        "name": "Andrea Bocelli"
+      },
+      "album": {
+        "title": "A Family Christmas (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b694f3c063acc89b045dfc9100f7a4be/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 598062392,
+      "title": "If Only",
+      "duration": 217,
+      "rank": 325145,
+      "artist": {
+        "name": "Andrea Bocelli"
+      },
+      "album": {
+        "title": "Sì (Deluxe)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/db34534c3ee85ec4636f04cf59bc432b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 94107444,
+      "title": "Noche de paz",
+      "duration": 276,
+      "rank": 317402,
+      "artist": {
+        "name": "Andrea Bocelli"
+      },
+      "album": {
+        "title": "Mi Navidad (Edición Especial En Español)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/29c794bc1fca3548bd08d1a1d1b11a30/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 123860920,
+      "title": "Nelle tue mani (De \"Gladiator\")",
+      "duration": 261,
+      "rank": 221339,
+      "artist": {
+        "name": "Andrea Bocelli"
+      },
+      "album": {
+        "title": "Cinema (Edición Especial En Español)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/672d21927a14d29848e04ef4632bc3fb/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 94107228,
+      "title": "Caruso",
+      "duration": 317,
+      "rank": 547959,
+      "artist": {
+        "name": "Andrea Bocelli"
+      },
+      "album": {
+        "title": "Romanza (Remastered)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/56d67895b8f7f83ec9b258bcdd91186f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1964233007,
+      "title": "Away In A Manger",
+      "duration": 158,
+      "rank": 347301,
+      "artist": {
+        "name": "Andrea Bocelli"
+      },
+      "album": {
+        "title": "A Family Christmas",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/67ea35850737e964f42e4e8da58ca003/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 555638132,
+      "title": "Fall On Me",
+      "duration": 263,
+      "rank": 477351,
+      "artist": {
+        "name": "Andrea Bocelli"
+      },
+      "album": {
+        "title": "Fall On Me",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/16ba362b02f94e38b69b215f05364c6f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2526506801,
+      "title": "Have Yourself a Merry Little Christmas",
+      "duration": 243,
+      "rank": 396816,
+      "artist": {
+        "name": "Andrea Bocelli"
+      },
+      "album": {
+        "title": "A Family Christmas (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b694f3c063acc89b045dfc9100f7a4be/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1045017,
+      "title": "Musica è",
+      "duration": 586,
+      "rank": 234346,
+      "artist": {
+        "name": "Eros Ramazzotti"
+      },
+      "album": {
+        "title": "Eros",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/537cda30c72562aa62c815982e62f7ea/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2526506811,
+      "title": "Over The Rainbow",
+      "duration": 149,
+      "rank": 397648,
+      "artist": {
+        "name": "Andrea Bocelli"
+      },
+      "album": {
+        "title": "A Family Christmas (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b694f3c063acc89b045dfc9100f7a4be/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2526506911,
+      "title": "Silver Bells",
+      "duration": 154,
+      "rank": 354992,
+      "artist": {
+        "name": "Andrea Bocelli"
+      },
+      "album": {
+        "title": "A Family Christmas (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b694f3c063acc89b045dfc9100f7a4be/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2959868521,
+      "title": "Vivo Por Ella",
+      "duration": 264,
+      "rank": 459669,
+      "artist": {
+        "name": "Andrea Bocelli"
+      },
+      "album": {
+        "title": "Vivo Por Ella",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f3434f400c2e78cac5b0bb0e898ece1a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2526506781,
+      "title": "Feliz Navidad",
+      "duration": 120,
+      "rank": 416010,
+      "artist": {
+        "name": "Andrea Bocelli"
+      },
+      "album": {
+        "title": "A Family Christmas (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b694f3c063acc89b045dfc9100f7a4be/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2526506791,
+      "title": "The First Noël",
+      "duration": 243,
+      "rank": 409174,
+      "artist": {
+        "name": "Andrea Bocelli"
+      },
+      "album": {
+        "title": "A Family Christmas (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b694f3c063acc89b045dfc9100f7a4be/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 94107074,
+      "title": "L'appuntamento (Sentado a 'beira do caminho)",
+      "duration": 248,
+      "rank": 455357,
+      "artist": {
+        "name": "Andrea Bocelli"
+      },
+      "album": {
+        "title": "Amore (Remastered)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/cb440182c26c908a37268d6308f3da5c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1588515742,
+      "title": "Hallelujah",
+      "duration": 268,
+      "rank": 414881,
+      "artist": {
+        "name": "Andrea Bocelli"
+      },
+      "album": {
+        "title": "Hallelujah",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/70fd49e2969f46162ae5dff77bd404fc/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 72279151,
+      "title": "Dare to live (with Andrea Bocelli) [Vivere]",
+      "duration": 255,
+      "rank": 107571,
+      "artist": {
+        "name": "Laura Pausini"
+      },
+      "album": {
+        "title": "20 The Greatest Hits",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2e36dbcb88fe0edd0687277587b1b399/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 100732866,
+      "title": "What Child Is This",
+      "duration": 270,
+      "rank": 365595,
+      "artist": {
+        "name": "Andrea Bocelli"
+      },
+      "album": {
+        "title": "My Christmas (Remastered)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ee8ad36ddb4b7654d22747bc6f7c6bd8/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1895024267,
+      "title": "The Greatest Gift",
+      "duration": 242,
+      "rank": 226339,
+      "artist": {
+        "name": "Andrea Bocelli"
+      },
+      "album": {
+        "title": "The Greatest Gift",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/67ea35850737e964f42e4e8da58ca003/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2544863,
+      "title": "Schubert: Ave Maria",
+      "duration": 265,
+      "rank": 376301,
+      "artist": {
+        "name": "Andrea Bocelli"
+      },
+      "album": {
+        "title": "Viaggio Italiano",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/86574bafebbf79e69459550dcb78da51/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 94107318,
+      "title": "Las Hojas Muertas",
+      "duration": 287,
+      "rank": 236994,
+      "artist": {
+        "name": "Andrea Bocelli"
+      },
+      "album": {
+        "title": "Amor (Edición Especial En Español)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/794fd410a4be554ed6189815f3a55ef3/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 94107312,
+      "title": "Somos Novios",
+      "duration": 262,
+      "rank": 383958,
+      "artist": {
+        "name": "Andrea Bocelli"
+      },
+      "album": {
+        "title": "Amor (Edición Especial En Español)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/794fd410a4be554ed6189815f3a55ef3/250x250-000000-80-0-0.jpg"
+      }
+    }
+  ]
+}

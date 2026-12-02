@@ -1,328 +1,311 @@
 {
   "data": [
     {
-      "id": 7512203,
-      "title": "Halo (Live)",
-      "duration": 392,
-      "rank": 347112,
-      "isrc": "USSM11004441",
+      "id": 2485108,
+      "title": "Halo",
+      "duration": 262,
+      "rank": 714502,
+      "isrc": "USSM10804556",
       "artist": {
         "name": "Beyoncé"
       },
       "album": {
-        "title": "I Am...World Tour"
+        "title": "I AM...SASHA FIERCE",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/1f0450a010b5a825194d7ca00b3067ab/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 15593283,
       "title": "Halo (Radio Edit)",
       "duration": 224,
-      "rank": 281125,
+      "rank": 425840,
       "isrc": "USSM10806020",
       "artist": {
         "name": "Beyoncé"
       },
       "album": {
-        "title": "Halo - Single \u0026 Remixes"
+        "title": "Halo - Single \u0026 Remixes",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/dc411e0ec95afbb5eaf6024b06b49095/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 127031771,
-      "title": "Halo (Acoustic)",
-      "duration": 198,
-      "rank": 401224,
-      "isrc": "GBDMT1600160",
+      "id": 72220525,
+      "title": "Halo",
+      "duration": 262,
+      "rank": 184941,
+      "isrc": "USSM10804556",
       "artist": {
-        "name": "Madilyn Bailey"
+        "name": "Beyoncé"
       },
       "album": {
-        "title": "Halo (Originally Performed By Beyonce) (Acoustic)"
+        "title": "I AM...SASHA FIERCE",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e6dc031cdfe7a314af2d48d7f8208e65/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 7512203,
+      "title": "Halo (Live)",
+      "duration": 392,
+      "rank": 348661,
+      "isrc": "USSM11004441",
+      "artist": {
+        "name": "Beyoncé"
+      },
+      "album": {
+        "title": "I Am...World Tour",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8ff649e4d5d0e3dad80debe6881fac63/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 15593284,
       "title": "Halo (Dave Audé Club Remix)",
       "duration": 534,
-      "rank": 50667,
+      "rank": 165039,
       "isrc": "USSM10900874",
       "artist": {
         "name": "Beyoncé"
       },
       "album": {
-        "title": "Halo - Single \u0026 Remixes"
+        "title": "Halo - Single \u0026 Remixes",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/dc411e0ec95afbb5eaf6024b06b49095/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 15593287,
       "title": "Halo (Lost Daze Club Remix)",
       "duration": 482,
-      "rank": 21223,
+      "rank": 111643,
       "isrc": "USSM10900877",
       "artist": {
         "name": "Beyoncé"
       },
       "album": {
-        "title": "Halo - Single \u0026 Remixes"
+        "title": "Halo - Single \u0026 Remixes",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/dc411e0ec95afbb5eaf6024b06b49095/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 15593285,
       "title": "Halo (Gomi Club Remix)",
       "duration": 537,
-      "rank": 2760,
+      "rank": 91609,
       "isrc": "USSM10900875",
       "artist": {
         "name": "Beyoncé"
       },
       "album": {
-        "title": "Halo - Single \u0026 Remixes"
+        "title": "Halo - Single \u0026 Remixes",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/dc411e0ec95afbb5eaf6024b06b49095/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 15593286,
       "title": "Halo (Karmatronic Club Remix)",
       "duration": 433,
-      "rank": 22391,
+      "rank": 64069,
       "isrc": "USSM10900876",
       "artist": {
         "name": "Beyoncé"
       },
       "album": {
-        "title": "Halo - Single \u0026 Remixes"
+        "title": "Halo - Single \u0026 Remixes",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/dc411e0ec95afbb5eaf6024b06b49095/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 2658723742,
-      "title": "TEXAS HOLD 'EM",
-      "duration": 233,
-      "rank": 898042,
-      "isrc": "USSM12401302",
+      "id": 15631758,
+      "title": "Halo (Dave Audé Club Remix)",
+      "duration": 533,
+      "rank": 28722,
+      "isrc": "USSM10900874",
       "artist": {
         "name": "Beyoncé"
       },
       "album": {
-        "title": "TEXAS HOLD 'EM"
+        "title": "Above And Beyoncé Dance Mixes",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a5e493a36fe624e9fb220415c494ab7f/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 90408871,
-      "title": "Haunted",
-      "duration": 369,
-      "rank": 782631,
-      "isrc": "USSM11307799",
+      "id": 2654237,
+      "title": "All I Could Do Was Cry (Album Version)",
+      "duration": 189,
+      "rank": 340095,
+      "isrc": "USSM10804930",
       "artist": {
         "name": "Beyoncé"
       },
       "album": {
-        "title": "BEYONCÉ [Platinum Edition]"
+        "title": "Music From The Motion Picture Cadillac Records",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7ff7e997178e0fd5bb1780d18f6c2dca/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 2485113,
-      "title": "Ave Maria",
-      "duration": 222,
-      "rank": 727507,
-      "isrc": "USSM10804728",
+      "id": 926524902,
+      "title": "Hall of Fame",
+      "duration": 197,
+      "rank": 221334,
+      "isrc": "QZGWW2072686",
       "artist": {
-        "name": "Beyoncé"
+        "name": "Morunas"
       },
       "album": {
-        "title": "I AM...SASHA FIERCE"
+        "title": "Beyond the Mountains",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0351d7331fcaeba6669acfb31720a113/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 715555812,
-      "title": "ALREADY",
-      "duration": 222,
-      "rank": 696042,
-      "isrc": "USSM11904704",
+      "id": 659863542,
+      "title": "Damaged Beyond Repair",
+      "duration": 260,
+      "rank": 134713,
+      "isrc": "DED831300094",
       "artist": {
-        "name": "Beyoncé"
+        "name": "Children Of Bodom"
       },
       "album": {
-        "title": "The Lion King: The Gift"
+        "title": "Halo of Blood",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/44d84e0dd2be15f7b4e6ede537d2afa7/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 4264585882,
-      "title": "CUERPO (TUMBAO) (feat. Maluma)",
-      "duration": 190,
-      "rank": 612174,
-      "isrc": "USSM12604383",
+      "id": 14615104,
+      "title": "Beyond the Doors of the Dark",
+      "duration": 308,
+      "rank": 116229,
+      "isrc": "USAT20000124",
       "artist": {
-        "name": "Beyoncé"
+        "name": "Savatage"
       },
       "album": {
-        "title": "B'DAY (20th ANNIVERSARY DELUXE EDITION)"
+        "title": "Hall Of The Mountain King",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2306c0387946951de0942b607f6d9358/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 439484722,
-      "title": "Walk On Water",
-      "duration": 302,
-      "rank": 534481,
-      "isrc": "USUM71712645",
+      "id": 2820416902,
+      "title": "Beyoncé - Halo - Piano Cover",
+      "duration": 271,
+      "rank": 72468,
+      "isrc": "SE5XG2306238",
       "artist": {
-        "name": "Eminem"
+        "name": "Beyoncé - Piano Covers"
       },
       "album": {
-        "title": "Revival"
+        "title": "Beyonce - Halo - Piano Instrumental",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5c32f981a490ebd0929be20555cc098f/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 90408875,
-      "title": "Blow",
-      "duration": 309,
-      "rank": 451087,
-      "isrc": "USSM11307801",
+      "id": 1643064932,
+      "title": "Halo Main Theme (Instrumental Guitar)",
+      "duration": 136,
+      "rank": 96926,
+      "isrc": "QZPJ32141418",
       "artist": {
-        "name": "Beyoncé"
+        "name": "Beyond The Guitar"
       },
       "album": {
-        "title": "BEYONCÉ [Platinum Edition]"
+        "title": "Halo Main Theme (Instrumental Guitar)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4d1d65f4b2d901311da012e7e7e64a34/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 90408881,
-      "title": "Jealous",
-      "duration": 184,
-      "rank": 418521,
-      "isrc": "USSM11307804",
-      "artist": {
-        "name": "Beyoncé"
-      },
-      "album": {
-        "title": "BEYONCÉ [Platinum Edition]"
-      }
-    },
-    {
-      "id": 2485126,
-      "title": "Hello",
-      "duration": 257,
-      "rank": 425176,
-      "isrc": "USSM10804758",
-      "artist": {
-        "name": "Beyoncé"
-      },
-      "album": {
-        "title": "I AM...SASHA FIERCE"
-      }
-    },
-    {
-      "id": 669486722,
-      "title": "All Night",
-      "duration": 322,
-      "rank": 827823,
-      "isrc": "USSM11603185",
-      "artist": {
-        "name": "Beyoncé"
-      },
-      "album": {
-        "title": "Lemonade"
-      }
-    },
-    {
-      "id": 1842063477,
-      "title": "ALIEN SUPERSTAR",
-      "duration": 215,
-      "rank": 771744,
-      "isrc": "USSM12206231",
-      "artist": {
-        "name": "Beyoncé"
-      },
-      "album": {
-        "title": "RENAISSANCE"
-      }
-    },
-    {
-      "id": 66190255,
-      "title": "Love On Top",
-      "duration": 268,
-      "rank": 767816,
-      "isrc": "USSM11102908",
-      "artist": {
-        "name": "Beyoncé"
-      },
-      "album": {
-        "title": "4"
-      }
-    },
-    {
-      "id": 669486682,
-      "title": "Love Drought",
-      "duration": 237,
-      "rank": 598511,
-      "isrc": "USSM11603181",
-      "artist": {
-        "name": "Beyoncé"
-      },
-      "album": {
-        "title": "Lemonade"
-      }
-    },
-    {
-      "id": 124343500,
-      "title": "Halo (Piano Version) [Originally Performed by Beyoncé]",
+      "id": 671025862,
+      "title": "Halo of the Dark",
       "duration": 261,
-      "rank": 117783,
-      "isrc": "USE831560515",
+      "rank": 197869,
+      "isrc": "DEUM71503994",
       "artist": {
-        "name": "Piano Learning Tracks"
+        "name": "Beyond The Black"
       },
       "album": {
-        "title": "Halo (Piano Version) [Originally Performed by Beyoncé]"
+        "title": "Lost in Forever (Tour Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/1abff6d0f7a45ccf0cd1521233cef87a/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 669486632,
-      "title": "Hold Up",
-      "duration": 221,
-      "rank": 565003,
-      "isrc": "USSM11603176",
+      "id": 4375108761,
+      "title": "The Garden beyond the Wall",
+      "duration": 87,
+      "rank": 76418,
+      "isrc": "ZZA162602063",
       "artist": {
-        "name": "Beyoncé"
+        "name": "Matthew Hale"
       },
       "album": {
-        "title": "Lemonade"
+        "title": "The Dreaming Keep",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e2e94ff457ffad6e5396cdef907dc6a9/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 73428519,
-      "title": "Halo (Originally Performed By Beyoncé) (Karaoke Version)",
-      "duration": 265,
-      "rank": 68637,
-      "isrc": "QMBZ91306336",
+      "id": 1690793517,
+      "title": "Beyond the Fire",
+      "duration": 371,
+      "rank": 118178,
+      "isrc": "QMDA61892442",
       "artist": {
-        "name": "The Backing Tracks "
+        "name": "Dark Moor"
       },
       "album": {
-        "title": "Beyoncé Songs for Solo Singers (Karaoke)"
+        "title": "The Hall of the Olden Dreams",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/861328c5c83ca7c196ae701278343f39/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 124343498,
-      "title": "Halo (Piano Version) [Originally Performed by Beyoncé] [Half Speed]",
-      "duration": 416,
-      "rank": 65610,
-      "isrc": "USE831560516",
+      "id": 83681412,
+      "title": "Hellfire",
+      "duration": 498,
+      "rank": 41089,
+      "isrc": "USCGH0563482",
       "artist": {
-        "name": "Piano Learning Tracks"
+        "name": "Beyond Twilight"
       },
       "album": {
-        "title": "Halo (Piano Version) [Originally Performed by Beyoncé]"
+        "title": "The Devil's Hall Of Fame",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6c324ee5cb6043a97e7dd88c7fd5a33d/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 2416218725,
-      "title": "Halo (Beyoncé Cover)",
-      "duration": 237,
-      "rank": 38819,
-      "isrc": "DGA082321564",
+      "id": 83681416,
+      "title": "Shadowland",
+      "duration": 332,
+      "rank": 88967,
+      "isrc": "USCGH0563484",
       "artist": {
-        "name": "Nohe"
+        "name": "Beyond Twilight"
       },
       "album": {
-        "title": "Halo (Beyoncé Cover)"
+        "title": "The Devil's Hall Of Fame",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6c324ee5cb6043a97e7dd88c7fd5a33d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 83681414,
+      "title": "Godless and Wicked",
+      "duration": 234,
+      "rank": 36852,
+      "isrc": "USCGH0563483",
+      "artist": {
+        "name": "Beyond Twilight"
+      },
+      "album": {
+        "title": "The Devil's Hall Of Fame",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6c324ee5cb6043a97e7dd88c7fd5a33d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 83681420,
+      "title": "Crying",
+      "duration": 439,
+      "rank": 110515,
+      "isrc": "USCGH0563486",
+      "artist": {
+        "name": "Beyond Twilight"
+      },
+      "album": {
+        "title": "The Devil's Hall Of Fame",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6c324ee5cb6043a97e7dd88c7fd5a33d/250x250-000000-80-0-0.jpg"
       }
     }
   ]

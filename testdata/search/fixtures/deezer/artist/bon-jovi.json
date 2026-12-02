@@ -9,43 +9,47 @@
         "name": "Bon Jovi"
       },
       "album": {
-        "title": "Slippery When Wet"
+        "title": "Slippery When Wet",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/1f0365311a9d03c267f175e0ef79f40c/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 577487242,
       "title": "You Give Love A Bad Name",
       "duration": 222,
-      "rank": 884937,
+      "rank": 853028,
       "artist": {
         "name": "Bon Jovi"
       },
       "album": {
-        "title": "Bon Jovi Greatest Hits - The Ultimate Collection (Deluxe)"
+        "title": "Bon Jovi Greatest Hits - The Ultimate Collection (Deluxe)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/58ca1d20e8d19c1e5f8e821d07412c74/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 538586992,
       "title": "Wanted Dead Or Alive",
       "duration": 308,
-      "rank": 708996,
+      "rank": 739071,
       "artist": {
         "name": "Bon Jovi"
       },
       "album": {
-        "title": "Cross Road"
+        "title": "Cross Road",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f513327c13908b0def56f1fa0ca79789/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 577487252,
       "title": "It's My Life",
       "duration": 224,
-      "rank": 876758,
+      "rank": 844602,
       "artist": {
         "name": "Bon Jovi"
       },
       "album": {
-        "title": "Bon Jovi Greatest Hits - The Ultimate Collection (Deluxe)"
+        "title": "Bon Jovi Greatest Hits - The Ultimate Collection (Deluxe)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/58ca1d20e8d19c1e5f8e821d07412c74/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -57,19 +61,21 @@
         "name": "Bon Jovi"
       },
       "album": {
-        "title": "Bon Jovi"
+        "title": "Bon Jovi",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b7667d1cc5f1b97af32c8160f2198547/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 538586982,
       "title": "Always",
       "duration": 352,
-      "rank": 849219,
+      "rank": 818575,
       "artist": {
         "name": "Bon Jovi"
       },
       "album": {
-        "title": "Cross Road"
+        "title": "Cross Road",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f513327c13908b0def56f1fa0ca79789/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -81,19 +87,8 @@
         "name": "Bon Jovi"
       },
       "album": {
-        "title": "Keep The Faith"
-      }
-    },
-    {
-      "id": 79795694,
-      "title": "I'll Be There For You",
-      "duration": 346,
-      "rank": 701489,
-      "artist": {
-        "name": "Bon Jovi"
-      },
-      "album": {
-        "title": "New Jersey (Deluxe Edition)"
+        "title": "Keep The Faith",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4a2821c5cfa61955ddd982c15cc21882/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -105,31 +100,34 @@
         "name": "Bon Jovi"
       },
       "album": {
-        "title": "New Jersey (Deluxe Edition)"
+        "title": "New Jersey (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ae062209da6c897f5670963ae99985f3/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 538660082,
-      "title": "Never Say Goodbye",
-      "duration": 288,
-      "rank": 635497,
+      "id": 79795694,
+      "title": "I'll Be There For You",
+      "duration": 346,
+      "rank": 701489,
       "artist": {
         "name": "Bon Jovi"
       },
       "album": {
-        "title": "Slippery When Wet"
+        "title": "New Jersey (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ae062209da6c897f5670963ae99985f3/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 3057412261,
       "title": "Now Or Never",
       "duration": 148,
-      "rank": 758603,
+      "rank": 769451,
       "artist": {
         "name": "Pitbull"
       },
       "album": {
-        "title": "Now Or Never"
+        "title": "Now Or Never",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7e8067e98f670a6265842f41123e385d/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -141,127 +139,21 @@
         "name": "Bon Jovi"
       },
       "album": {
-        "title": "Cross Road"
+        "title": "Cross Road",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f513327c13908b0def56f1fa0ca79789/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 74628107,
-      "title": "Keep The Faith",
-      "duration": 346,
-      "rank": 619355,
+      "id": 538660082,
+      "title": "Never Say Goodbye",
+      "duration": 288,
+      "rank": 635497,
       "artist": {
         "name": "Bon Jovi"
       },
       "album": {
-        "title": "Keep The Faith"
-      }
-    },
-    {
-      "id": 634475572,
-      "title": "It's My Life (2003 Acoustic Version)",
-      "duration": 222,
-      "rank": 650389,
-      "artist": {
-        "name": "Bon Jovi"
-      },
-      "album": {
-        "title": "It's My Life (2003)"
-      }
-    },
-    {
-      "id": 577487362,
-      "title": "Lay Your Hands On Me",
-      "duration": 229,
-      "rank": 432309,
-      "artist": {
-        "name": "Bon Jovi"
-      },
-      "album": {
-        "title": "Bon Jovi Greatest Hits - The Ultimate Collection (Deluxe)"
-      }
-    },
-    {
-      "id": 538660052,
-      "title": "Raise Your Hands",
-      "duration": 256,
-      "rank": 424703,
-      "artist": {
-        "name": "Bon Jovi"
-      },
-      "album": {
-        "title": "Slippery When Wet"
-      }
-    },
-    {
-      "id": 24983791,
-      "title": "These Days",
-      "duration": 387,
-      "rank": 664781,
-      "artist": {
-        "name": "Bon Jovi"
-      },
-      "album": {
-        "title": "These Days"
-      }
-    },
-    {
-      "id": 89870997,
-      "title": "Thank You For Loving Me",
-      "duration": 308,
-      "rank": 568337,
-      "artist": {
-        "name": "Bon Jovi"
-      },
-      "album": {
-        "title": "Crush"
-      }
-    },
-    {
-      "id": 538660072,
-      "title": "I'd Die For You",
-      "duration": 270,
-      "rank": 387080,
-      "artist": {
-        "name": "Bon Jovi"
-      },
-      "album": {
-        "title": "Slippery When Wet"
-      }
-    },
-    {
-      "id": 60725661,
-      "title": "Who Says You Can't Go Home",
-      "duration": 230,
-      "rank": 248918,
-      "artist": {
-        "name": "Bon Jovi"
-      },
-      "album": {
-        "title": "Have A Nice Day"
-      }
-    },
-    {
-      "id": 538660002,
-      "title": "Let It Rock",
-      "duration": 325,
-      "rank": 376342,
-      "artist": {
-        "name": "Bon Jovi"
-      },
-      "album": {
-        "title": "Slippery When Wet"
-      }
-    },
-    {
-      "id": 538660092,
-      "title": "Wild In The Streets",
-      "duration": 234,
-      "rank": 296744,
-      "artist": {
-        "name": "Bon Jovi"
-      },
-      "album": {
-        "title": "Slippery When Wet"
+        "title": "Slippery When Wet",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/1f0365311a9d03c267f175e0ef79f40c/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -273,67 +165,73 @@
         "name": "Bon Jovi"
       },
       "album": {
-        "title": "Have A Nice Day"
+        "title": "Have A Nice Day",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c224113b06197d7ff5a3317bdc5058da/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 74628107,
+      "title": "Keep The Faith",
+      "duration": 346,
+      "rank": 619355,
+      "artist": {
+        "name": "Bon Jovi"
+      },
+      "album": {
+        "title": "Keep The Faith",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4a2821c5cfa61955ddd982c15cc21882/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 634475572,
+      "title": "It's My Life (2003 Acoustic Version)",
+      "duration": 222,
+      "rank": 673112,
+      "artist": {
+        "name": "Bon Jovi"
+      },
+      "album": {
+        "title": "It's My Life (2003)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f65acba4f8ea3b7584e976c0950dd028/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 60725661,
+      "title": "Who Says You Can't Go Home",
+      "duration": 230,
+      "rank": 241110,
+      "artist": {
+        "name": "Bon Jovi"
+      },
+      "album": {
+        "title": "Have A Nice Day",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c224113b06197d7ff5a3317bdc5058da/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 79795680,
       "title": "Born To Be My Baby",
       "duration": 283,
-      "rank": 564641,
+      "rank": 568929,
       "artist": {
         "name": "Bon Jovi"
       },
       "album": {
-        "title": "New Jersey (Deluxe Edition)"
+        "title": "New Jersey (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ae062209da6c897f5670963ae99985f3/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 577487522,
-      "title": "(You Want To) Make A Memory (Pop Album Version)",
-      "duration": 276,
-      "rank": 250019,
+      "id": 538660052,
+      "title": "Raise Your Hands",
+      "duration": 256,
+      "rank": 460160,
       "artist": {
         "name": "Bon Jovi"
       },
       "album": {
-        "title": "Bon Jovi Greatest Hits - The Ultimate Collection (Deluxe)"
-      }
-    },
-    {
-      "id": 24433421,
-      "title": "Misunderstood",
-      "duration": 210,
-      "rank": 683341,
-      "artist": {
-        "name": "Bon Jovi"
-      },
-      "album": {
-        "title": "Bounce"
-      }
-    },
-    {
-      "id": 538587002,
-      "title": "Lay Your Hands On Me",
-      "duration": 359,
-      "rank": 424434,
-      "artist": {
-        "name": "Bon Jovi"
-      },
-      "album": {
-        "title": "Cross Road"
-      }
-    },
-    {
-      "id": 24433391,
-      "title": "Everyday",
-      "duration": 179,
-      "rank": 442902,
-      "artist": {
-        "name": "Bon Jovi"
-      },
-      "album": {
-        "title": "Bounce"
+        "title": "Slippery When Wet",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/1f0365311a9d03c267f175e0ef79f40c/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -345,259 +243,411 @@
         "name": "Bon Jovi"
       },
       "album": {
-        "title": "These Days"
+        "title": "These Days",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f62f9e5464282d2cc30bfe2c38a53e13/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 74628077,
-      "title": "She Don't Know Me",
-      "duration": 242,
-      "rank": 366024,
+      "id": 803153442,
+      "title": "Back Door Santa",
+      "duration": 233,
+      "rank": 321248,
       "artist": {
         "name": "Bon Jovi"
       },
       "album": {
-        "title": "Bon Jovi"
+        "title": "A Very Special Christmas",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/658d26b5d37cb2495d05b37702ae3021/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 74628109,
-      "title": "In These Arms",
-      "duration": 319,
-      "rank": 588391,
+      "id": 538660072,
+      "title": "I'd Die For You",
+      "duration": 270,
+      "rank": 418485,
       "artist": {
         "name": "Bon Jovi"
       },
       "album": {
-        "title": "Keep The Faith"
+        "title": "Slippery When Wet",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/1f0365311a9d03c267f175e0ef79f40c/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 577487542,
-      "title": "This Is Love This Is Life",
-      "duration": 203,
-      "rank": 319992,
+      "id": 79595670,
+      "title": "Blood On Blood",
+      "duration": 376,
+      "rank": 416038,
       "artist": {
         "name": "Bon Jovi"
       },
       "album": {
-        "title": "Bon Jovi Greatest Hits - The Ultimate Collection (Deluxe)"
+        "title": "New Jersey",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ac17b11a9a3dff3f13afb6816894b2e2/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 538660032,
-      "title": "Social Disease",
-      "duration": 258,
-      "rank": 333010,
+      "id": 538587002,
+      "title": "Lay Your Hands On Me",
+      "duration": 359,
+      "rank": 424434,
       "artist": {
         "name": "Bon Jovi"
       },
       "album": {
-        "title": "Slippery When Wet"
+        "title": "Cross Road",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f513327c13908b0def56f1fa0ca79789/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 538660062,
-      "title": "Without Love",
+      "id": 24983761,
+      "title": "Hey God",
+      "duration": 370,
+      "rank": 416751,
+      "artist": {
+        "name": "Bon Jovi"
+      },
+      "album": {
+        "title": "These Days",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f62f9e5464282d2cc30bfe2c38a53e13/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 24433421,
+      "title": "Misunderstood",
       "duration": 210,
-      "rank": 359573,
+      "rank": 683341,
       "artist": {
         "name": "Bon Jovi"
       },
       "album": {
-        "title": "Slippery When Wet"
+        "title": "Bounce",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0bd002ffa186341f906b3176732531a7/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 577487362,
+      "title": "Lay Your Hands On Me",
+      "duration": 229,
+      "rank": 432309,
+      "artist": {
+        "name": "Bon Jovi"
+      },
+      "album": {
+        "title": "Bon Jovi Greatest Hits - The Ultimate Collection (Deluxe)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/58ca1d20e8d19c1e5f8e821d07412c74/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 538586972,
       "title": "Someday I'll Be Saturday Night",
       "duration": 278,
-      "rank": 572719,
+      "rank": 566517,
       "artist": {
         "name": "Bon Jovi"
       },
       "album": {
-        "title": "Cross Road"
+        "title": "Cross Road",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f513327c13908b0def56f1fa0ca79789/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 462915402,
-      "title": "Roller Coaster",
-      "duration": 219,
-      "rank": 202435,
+      "id": 74628108,
+      "title": "I'll Sleep When I'm Dead",
+      "duration": 283,
+      "rank": 388087,
       "artist": {
         "name": "Bon Jovi"
       },
       "album": {
-        "title": "This House Is Not For Sale"
+        "title": "Keep The Faith",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4a2821c5cfa61955ddd982c15cc21882/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 79595668,
-      "title": "Living In Sin",
-      "duration": 279,
-      "rank": 379945,
+      "id": 2536848421,
+      "title": "Christmas Isn’t Christmas",
+      "duration": 218,
+      "rank": 656262,
       "artist": {
         "name": "Bon Jovi"
       },
       "album": {
-        "title": "New Jersey"
+        "title": "Christmas Isn’t Christmas",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/52e7588ebf4475ec7c6cbaa15fa87bac/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 2792944072,
-      "title": "Living Proof",
-      "duration": 219,
-      "rank": 312999,
+      "id": 538660002,
+      "title": "Let It Rock",
+      "duration": 325,
+      "rank": 403181,
       "artist": {
         "name": "Bon Jovi"
       },
       "album": {
-        "title": "Living Proof"
+        "title": "Slippery When Wet",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/1f0365311a9d03c267f175e0ef79f40c/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 89871015,
-      "title": "One Wild Night",
-      "duration": 282,
-      "rank": 351892,
+      "id": 74628109,
+      "title": "In These Arms",
+      "duration": 319,
+      "rank": 590571,
       "artist": {
         "name": "Bon Jovi"
       },
       "album": {
-        "title": "Crush"
+        "title": "Keep The Faith",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4a2821c5cfa61955ddd982c15cc21882/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 74628076,
-      "title": "Roulette",
-      "duration": 281,
-      "rank": 292782,
+      "id": 89870997,
+      "title": "Thank You For Loving Me",
+      "duration": 308,
+      "rank": 568337,
       "artist": {
         "name": "Bon Jovi"
       },
       "album": {
-        "title": "Bon Jovi"
-      }
-    },
-    {
-      "id": 24983841,
-      "title": "Hearts Breaking Even (Album Version)",
-      "duration": 306,
-      "rank": 390435,
-      "artist": {
-        "name": "Bon Jovi"
-      },
-      "album": {
-        "title": "These Days"
-      }
-    },
-    {
-      "id": 60725660,
-      "title": "Story Of My Life",
-      "duration": 248,
-      "rank": 306393,
-      "artist": {
-        "name": "Bon Jovi"
-      },
-      "album": {
-        "title": "Have A Nice Day"
-      }
-    },
-    {
-      "id": 577487392,
-      "title": "What Do You Got?",
-      "duration": 226,
-      "rank": 389147,
-      "artist": {
-        "name": "Bon Jovi"
-      },
-      "album": {
-        "title": "Bon Jovi Greatest Hits - The Ultimate Collection (Deluxe)"
-      }
-    },
-    {
-      "id": 537975872,
-      "title": "Livin' On A Prayer (Live In Zurich/2000)",
-      "duration": 313,
-      "rank": 428411,
-      "artist": {
-        "name": "Bon Jovi"
-      },
-      "album": {
-        "title": "One Wild Night Live 1985-2001"
-      }
-    },
-    {
-      "id": 89871003,
-      "title": "Just Older",
-      "duration": 268,
-      "rank": 320667,
-      "artist": {
-        "name": "Bon Jovi"
-      },
-      "album": {
-        "title": "Crush"
-      }
-    },
-    {
-      "id": 60725652,
-      "title": "Who Says You Can't Go Home",
-      "duration": 280,
-      "rank": 235163,
-      "artist": {
-        "name": "Bon Jovi"
-      },
-      "album": {
-        "title": "Have A Nice Day"
-      }
-    },
-    {
-      "id": 4586630,
-      "title": "We Weren't Born To Follow",
-      "duration": 243,
-      "rank": 295255,
-      "artist": {
-        "name": "Bon Jovi"
-      },
-      "album": {
-        "title": "The Circle"
-      }
-    },
-    {
-      "id": 3520023631,
-      "title": "Red, White and Jersey",
-      "duration": 216,
-      "rank": 369320,
-      "artist": {
-        "name": "Bon Jovi"
-      },
-      "album": {
-        "title": "Red, White and Jersey / Hollow Man (with Bruce Springsteen)"
+        "title": "Crush",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/08a906bd35e5707ef08ceed3e36db1c7/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 2694338942,
       "title": "Legendary",
       "duration": 245,
-      "rank": 434598,
+      "rank": 407466,
       "artist": {
         "name": "Bon Jovi"
       },
       "album": {
-        "title": "Legendary"
+        "title": "Legendary",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9d6c91af9c6a71f82b6d3226b59752e1/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 24983801,
+      "title": "Lie To Me",
+      "duration": 334,
+      "rank": 510473,
+      "artist": {
+        "name": "Bon Jovi"
+      },
+      "album": {
+        "title": "These Days",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f62f9e5464282d2cc30bfe2c38a53e13/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 577487342,
+      "title": "Who Says You Can't Go Home",
+      "duration": 280,
+      "rank": 395445,
+      "artist": {
+        "name": "Bon Jovi"
+      },
+      "album": {
+        "title": "Bon Jovi Greatest Hits - The Ultimate Collection (Deluxe)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/58ca1d20e8d19c1e5f8e821d07412c74/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1151009,
+      "title": "(You Want To) Make A Memory (Pop Album Version)",
+      "duration": 276,
+      "rank": 446453,
+      "artist": {
+        "name": "Bon Jovi"
+      },
+      "album": {
+        "title": "Lost Highway",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/afc00fb2e621d8c454e7f2d73ea64695/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 24983851,
+      "title": "Something To Believe In (Album Version)",
+      "duration": 325,
+      "rank": 363204,
+      "artist": {
+        "name": "Bon Jovi"
+      },
+      "album": {
+        "title": "These Days",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f62f9e5464282d2cc30bfe2c38a53e13/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 74628077,
+      "title": "She Don't Know Me",
+      "duration": 242,
+      "rank": 396799,
+      "artist": {
+        "name": "Bon Jovi"
+      },
+      "album": {
+        "title": "Bon Jovi",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b7667d1cc5f1b97af32c8160f2198547/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 577487392,
+      "title": "What Do You Got?",
+      "duration": 226,
+      "rank": 395765,
+      "artist": {
+        "name": "Bon Jovi"
+      },
+      "album": {
+        "title": "Bon Jovi Greatest Hits - The Ultimate Collection (Deluxe)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/58ca1d20e8d19c1e5f8e821d07412c74/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 74628112,
+      "title": "Dry County",
+      "duration": 592,
+      "rank": 501450,
+      "artist": {
+        "name": "Bon Jovi"
+      },
+      "album": {
+        "title": "Keep The Faith",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4a2821c5cfa61955ddd982c15cc21882/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 79595674,
+      "title": "Wild Is The Wind",
+      "duration": 308,
+      "rank": 255368,
+      "artist": {
+        "name": "Bon Jovi"
+      },
+      "album": {
+        "title": "New Jersey",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ac17b11a9a3dff3f13afb6816894b2e2/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 462915352,
       "title": "This House Is Not For Sale",
       "duration": 216,
-      "rank": 401135,
+      "rank": 397285,
       "artist": {
         "name": "Bon Jovi"
       },
       "album": {
-        "title": "This House Is Not For Sale"
+        "title": "This House Is Not For Sale",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4181d9b7831a88a5d4872920b884cb54/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3241799601,
+      "title": "Keep The Faith",
+      "duration": 193,
+      "rank": 426791,
+      "artist": {
+        "name": "Armin van Buuren"
+      },
+      "album": {
+        "title": "Keep The Faith",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0634157b793357c65e4cd42cf58b8325/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 24983821,
+      "title": "My Guitar Lies Bleeding In My Arms (Album Version)",
+      "duration": 341,
+      "rank": 406206,
+      "artist": {
+        "name": "Bon Jovi"
+      },
+      "album": {
+        "title": "These Days",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f62f9e5464282d2cc30bfe2c38a53e13/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 623716542,
+      "title": "In And Out Of Love",
+      "duration": 266,
+      "rank": 197677,
+      "artist": {
+        "name": "Bon Jovi"
+      },
+      "album": {
+        "title": "7800 Fahrenheit",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ceeaf9dec341a26c00c27d5527c45e8d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 79595668,
+      "title": "Living In Sin",
+      "duration": 279,
+      "rank": 372879,
+      "artist": {
+        "name": "Bon Jovi"
+      },
+      "album": {
+        "title": "New Jersey",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ac17b11a9a3dff3f13afb6816894b2e2/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 60725660,
+      "title": "Story Of My Life",
+      "duration": 248,
+      "rank": 303558,
+      "artist": {
+        "name": "Bon Jovi"
+      },
+      "album": {
+        "title": "Have A Nice Day",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c224113b06197d7ff5a3317bdc5058da/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 782721032,
+      "title": "We Weren't Born To Follow",
+      "duration": 243,
+      "rank": 456420,
+      "artist": {
+        "name": "Bon Jovi"
+      },
+      "album": {
+        "title": "Bon Jovi Greatest Hits",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e24400e2151ea1dbbcc0d2970510760f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 538660092,
+      "title": "Wild In The Streets",
+      "duration": 234,
+      "rank": 318759,
+      "artist": {
+        "name": "Bon Jovi"
+      },
+      "album": {
+        "title": "Slippery When Wet",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/1f0365311a9d03c267f175e0ef79f40c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 24983791,
+      "title": "These Days",
+      "duration": 387,
+      "rank": 664781,
+      "artist": {
+        "name": "Bon Jovi"
+      },
+      "album": {
+        "title": "These Days",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f62f9e5464282d2cc30bfe2c38a53e13/250x250-000000-80-0-0.jpg"
       }
     }
   ]

@@ -1,0 +1,654 @@
+{
+  "data": [
+    {
+      "id": 13183903,
+      "title": "Love Train",
+      "duration": 178,
+      "rank": 603659,
+      "artist": {
+        "name": "The O'Jays"
+      },
+      "album": {
+        "title": "Back Stabbers",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ed3703f61b7dfebe9123e6d822b1ef45/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 81473312,
+      "title": "Stairway to Heaven",
+      "duration": 377,
+      "rank": 349492,
+      "artist": {
+        "name": "The O'Jays"
+      },
+      "album": {
+        "title": "Family Reunion (Expanded Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5c11bd94d80875b8d5f3950e162bb239/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 15625999,
+      "title": "Forever Mine",
+      "duration": 366,
+      "rank": 293905,
+      "artist": {
+        "name": "The O'Jays"
+      },
+      "album": {
+        "title": "The Essential O'Jays",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9b689c8aca33fe57141b4a74e410b72e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 13183927,
+      "title": "Back Stabbers",
+      "duration": 186,
+      "rank": 485736,
+      "artist": {
+        "name": "The O'Jays"
+      },
+      "album": {
+        "title": "Back Stabbers",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ed3703f61b7dfebe9123e6d822b1ef45/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 609005,
+      "title": "For the Love of Money",
+      "duration": 440,
+      "rank": 425563,
+      "artist": {
+        "name": "The O'Jays"
+      },
+      "album": {
+        "title": "Ship Ahoy (Expanded Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/44182ff9e06c588acd289f8f191c2dfa/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 15625994,
+      "title": "Darlin' Darlin' Baby (Sweet, Tender, Love)",
+      "duration": 251,
+      "rank": 291901,
+      "artist": {
+        "name": "The O'Jays"
+      },
+      "album": {
+        "title": "The Essential O'Jays",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9b689c8aca33fe57141b4a74e410b72e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 81473304,
+      "title": "Family Reunion",
+      "duration": 415,
+      "rank": 231924,
+      "artist": {
+        "name": "The O'Jays"
+      },
+      "album": {
+        "title": "Family Reunion (Expanded Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5c11bd94d80875b8d5f3950e162bb239/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3245751,
+      "title": "I Can Hardly Wait 'Til Christmas",
+      "duration": 280,
+      "rank": 206806,
+      "artist": {
+        "name": "The O'Jays"
+      },
+      "album": {
+        "title": "Home For Christmas",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/958083cd970f29e553335ea5224d473f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 15625996,
+      "title": "Use ta Be My Girl (Single Version)",
+      "duration": 198,
+      "rank": 325838,
+      "artist": {
+        "name": "The O'Jays"
+      },
+      "album": {
+        "title": "The Essential O'Jays",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9b689c8aca33fe57141b4a74e410b72e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 15625988,
+      "title": "I Love Music",
+      "duration": 411,
+      "rank": 344174,
+      "artist": {
+        "name": "The O'Jays"
+      },
+      "album": {
+        "title": "The Essential O'Jays",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9b689c8aca33fe57141b4a74e410b72e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 609003,
+      "title": "You Got Your Hooks in Me",
+      "duration": 333,
+      "rank": 196292,
+      "artist": {
+        "name": "The O'Jays"
+      },
+      "album": {
+        "title": "Ship Ahoy (Expanded Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/44182ff9e06c588acd289f8f191c2dfa/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 15478638,
+      "title": "I Want You Here With Me",
+      "duration": 328,
+      "rank": 199278,
+      "artist": {
+        "name": "The O'Jays"
+      },
+      "album": {
+        "title": "Identify Yourself",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/38396c08186aa36232c5a6ac464da361/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 15476903,
+      "title": "Cry Together",
+      "duration": 335,
+      "rank": 256509,
+      "artist": {
+        "name": "The O'Jays"
+      },
+      "album": {
+        "title": "So Full Of Love",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/725a34e5ea4deba9a8530a4dba875686/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 85756676,
+      "title": "Cause I Want You Back Again",
+      "duration": 286,
+      "rank": 283261,
+      "artist": {
+        "name": "The O'Jays"
+      },
+      "album": {
+        "title": "Let Me Touch You",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/52ef6144584a9c1ab4ca368335586efb/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 15626001,
+      "title": "Lovin' You",
+      "duration": 320,
+      "rank": 222555,
+      "artist": {
+        "name": "The O'Jays"
+      },
+      "album": {
+        "title": "The Essential O'Jays",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9b689c8aca33fe57141b4a74e410b72e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 85756668,
+      "title": "Let Me Touch You",
+      "duration": 292,
+      "rank": 267006,
+      "artist": {
+        "name": "The O'Jays"
+      },
+      "album": {
+        "title": "Let Me Touch You",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/52ef6144584a9c1ab4ca368335586efb/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 15476913,
+      "title": "Brandy",
+      "duration": 254,
+      "rank": 203332,
+      "artist": {
+        "name": "The O'Jays"
+      },
+      "album": {
+        "title": "So Full Of Love",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/725a34e5ea4deba9a8530a4dba875686/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 15476896,
+      "title": "Use Ta Be My Girl",
+      "duration": 241,
+      "rank": 259736,
+      "artist": {
+        "name": "The O'Jays"
+      },
+      "album": {
+        "title": "So Full Of Love",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/725a34e5ea4deba9a8530a4dba875686/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 609006,
+      "title": "Now That We Found Love",
+      "duration": 281,
+      "rank": 362803,
+      "artist": {
+        "name": "The O'Jays"
+      },
+      "album": {
+        "title": "Ship Ahoy (Expanded Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/44182ff9e06c588acd289f8f191c2dfa/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 81473310,
+      "title": "Livin' for the Weekend",
+      "duration": 395,
+      "rank": 156471,
+      "artist": {
+        "name": "The O'Jays"
+      },
+      "album": {
+        "title": "Family Reunion (Expanded Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5c11bd94d80875b8d5f3950e162bb239/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3245753,
+      "title": "White Christmas",
+      "duration": 236,
+      "rank": 294227,
+      "artist": {
+        "name": "The O'Jays"
+      },
+      "album": {
+        "title": "Home For Christmas",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/958083cd970f29e553335ea5224d473f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1578551062,
+      "title": "Christmas Ain't Christmas, New Years Ain't New Years Without The One You Love (Single Version)",
+      "duration": 120,
+      "rank": 161431,
+      "artist": {
+        "name": "The O'Jays"
+      },
+      "album": {
+        "title": "Christmas Ain't Christmas, New Years Ain't New Years Without The One You Love",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/317ed90d773e3d429a5ce9bb7745d29e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 15625987,
+      "title": "Let Me Make Love to You",
+      "duration": 218,
+      "rank": 122534,
+      "artist": {
+        "name": "The O'Jays"
+      },
+      "album": {
+        "title": "The Essential O'Jays",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9b689c8aca33fe57141b4a74e410b72e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 84118557,
+      "title": "Your Body's Here with Me (But Your Mind's on the Other Side of Town)",
+      "duration": 290,
+      "rank": 200258,
+      "artist": {
+        "name": "The O'Jays"
+      },
+      "album": {
+        "title": "My Favorite Person",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e308af0be6a1b83e3e418a887d236997/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 81473306,
+      "title": "You and Me",
+      "duration": 340,
+      "rank": 142006,
+      "artist": {
+        "name": "The O'Jays"
+      },
+      "album": {
+        "title": "Family Reunion (Expanded Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5c11bd94d80875b8d5f3950e162bb239/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 13183900,
+      "title": "Sunshine",
+      "duration": 222,
+      "rank": 221371,
+      "artist": {
+        "name": "The O'Jays"
+      },
+      "album": {
+        "title": "Back Stabbers",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ed3703f61b7dfebe9123e6d822b1ef45/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 84118555,
+      "title": "I Just Want to Satisfy You",
+      "duration": 248,
+      "rank": 135700,
+      "artist": {
+        "name": "The O'Jays"
+      },
+      "album": {
+        "title": "My Favorite Person",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e308af0be6a1b83e3e418a887d236997/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 15476891,
+      "title": "Sing My Heart Out",
+      "duration": 255,
+      "rank": 87617,
+      "artist": {
+        "name": "The O'Jays"
+      },
+      "album": {
+        "title": "So Full Of Love",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/725a34e5ea4deba9a8530a4dba875686/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 608996,
+      "title": "Put Your Hands Together",
+      "duration": 247,
+      "rank": 184087,
+      "artist": {
+        "name": "The O'Jays"
+      },
+      "album": {
+        "title": "Ship Ahoy (Expanded Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/44182ff9e06c588acd289f8f191c2dfa/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 84118363,
+      "title": "Put Our Heads Together",
+      "duration": 342,
+      "rank": 366874,
+      "artist": {
+        "name": "The O'Jays"
+      },
+      "album": {
+        "title": "When Will I See You Again",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/33a9129ebfcc432f1c9d03a79005f57d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 15476920,
+      "title": "Help (Somebody Please)",
+      "duration": 295,
+      "rank": 183973,
+      "artist": {
+        "name": "The O'Jays"
+      },
+      "album": {
+        "title": "So Full Of Love",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/725a34e5ea4deba9a8530a4dba875686/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 5811598,
+      "title": "Give The People What They Want",
+      "duration": 240,
+      "rank": 140073,
+      "artist": {
+        "name": "The O'Jays"
+      },
+      "album": {
+        "title": "Greatest Hits Live",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/29666717339aeb9c5580115046523412/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 608998,
+      "title": "Ship Ahoy",
+      "duration": 577,
+      "rank": 185119,
+      "artist": {
+        "name": "The O'Jays"
+      },
+      "album": {
+        "title": "Ship Ahoy (Expanded Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/44182ff9e06c588acd289f8f191c2dfa/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 81473308,
+      "title": "She's Only a Woman",
+      "duration": 343,
+      "rank": 77372,
+      "artist": {
+        "name": "The O'Jays"
+      },
+      "album": {
+        "title": "Family Reunion (Expanded Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5c11bd94d80875b8d5f3950e162bb239/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 15478634,
+      "title": "Hurry Up \u0026 Come Back",
+      "duration": 309,
+      "rank": 123083,
+      "artist": {
+        "name": "The O'Jays"
+      },
+      "album": {
+        "title": "Identify Yourself",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/38396c08186aa36232c5a6ac464da361/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 424981452,
+      "title": "Love Train (Extended Version)",
+      "duration": 375,
+      "rank": 228307,
+      "artist": {
+        "name": "The O'Jays"
+      },
+      "album": {
+        "title": "Back Stabbers (Expanded Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d01fa65e126aad01b8eff674f41d5089/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 81473302,
+      "title": "Unity",
+      "duration": 299,
+      "rank": 105524,
+      "artist": {
+        "name": "The O'Jays"
+      },
+      "album": {
+        "title": "Family Reunion (Expanded Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5c11bd94d80875b8d5f3950e162bb239/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 855891,
+      "title": "Give the People What They Want",
+      "duration": 251,
+      "rank": 273968,
+      "artist": {
+        "name": "The O'Jays"
+      },
+      "album": {
+        "title": "Survival",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/110ace0ccc8c7a5ed5fa25cff24c2ba9/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 10024298,
+      "title": "Backstabbers (Re-recorded / Remastered)",
+      "duration": 206,
+      "rank": 166659,
+      "artist": {
+        "name": "The O'Jays"
+      },
+      "album": {
+        "title": "The Best Of",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/bee169c240d5f0f393b858fc72e39c20/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3245729,
+      "title": "Emotionally Yours",
+      "duration": 315,
+      "rank": 171816,
+      "artist": {
+        "name": "The O'Jays"
+      },
+      "album": {
+        "title": "Emotionally Yours",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/28f909f55e89f90050e93fb756d1c804/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 13183904,
+      "title": "992 Arguments",
+      "duration": 366,
+      "rank": 134194,
+      "artist": {
+        "name": "The O'Jays"
+      },
+      "album": {
+        "title": "Back Stabbers",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ed3703f61b7dfebe9123e6d822b1ef45/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 15476869,
+      "title": "A Prayer",
+      "duration": 390,
+      "rank": 161265,
+      "artist": {
+        "name": "The O'Jays"
+      },
+      "album": {
+        "title": "Message In The Music",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9c66c50474bb086c3c8cb73572f185a8/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 88274037,
+      "title": "The Big Gangster",
+      "duration": 198,
+      "rank": 225037,
+      "artist": {
+        "name": "The O'Jays"
+      },
+      "album": {
+        "title": "Let's Clean Up the Ghetto",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5cc67277d0fb765c5ffd652218597c04/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 852413,
+      "title": "Survival",
+      "duration": 222,
+      "rank": 92213,
+      "artist": {
+        "name": "The O'Jays"
+      },
+      "album": {
+        "title": "Survival",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/110ace0ccc8c7a5ed5fa25cff24c2ba9/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 13183908,
+      "title": "Who Am I",
+      "duration": 311,
+      "rank": 216625,
+      "artist": {
+        "name": "The O'Jays"
+      },
+      "album": {
+        "title": "Back Stabbers",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ed3703f61b7dfebe9123e6d822b1ef45/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 5811603,
+      "title": "Stairway To Heaven",
+      "duration": 218,
+      "rank": 167146,
+      "artist": {
+        "name": "The O'Jays"
+      },
+      "album": {
+        "title": "Greatest Hits Live",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/29666717339aeb9c5580115046523412/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 15476844,
+      "title": "Extraordinary Girl",
+      "duration": 310,
+      "rank": 109576,
+      "artist": {
+        "name": "The O'Jays"
+      },
+      "album": {
+        "title": "Love And More",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d0a6c5dd52ebb8a4c5d6000aca77f05e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 84118559,
+      "title": "My Favorite Person",
+      "duration": 258,
+      "rank": 131465,
+      "artist": {
+        "name": "The O'Jays"
+      },
+      "album": {
+        "title": "My Favorite Person",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e308af0be6a1b83e3e418a887d236997/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 424981442,
+      "title": "992 Arguments (Single Version)",
+      "duration": 141,
+      "rank": 83963,
+      "artist": {
+        "name": "The O'Jays"
+      },
+      "album": {
+        "title": "Back Stabbers (Expanded Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d01fa65e126aad01b8eff674f41d5089/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 15478619,
+      "title": "Sing A Happy Song",
+      "duration": 303,
+      "rank": 263489,
+      "artist": {
+        "name": "The O'Jays"
+      },
+      "album": {
+        "title": "Identify Yourself",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/38396c08186aa36232c5a6ac464da361/250x250-000000-80-0-0.jpg"
+      }
+    }
+  ]
+}

@@ -9,7 +9,8 @@
         "name": "Billie Eilish"
       },
       "album": {
-        "title": "HIT ME HARD AND SOFT"
+        "title": "HIT ME HARD AND SOFT",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5d284b31cb9ddeb1a0c79aede5a94e1c/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -21,7 +22,8 @@
         "name": "Billie Eilish"
       },
       "album": {
-        "title": "HIT ME HARD AND SOFT"
+        "title": "HIT ME HARD AND SOFT",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5d284b31cb9ddeb1a0c79aede5a94e1c/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -33,7 +35,34 @@
         "name": "Billie Eilish"
       },
       "album": {
-        "title": "HIT ME HARD AND SOFT"
+        "title": "HIT ME HARD AND SOFT",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5d284b31cb9ddeb1a0c79aede5a94e1c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 486928932,
+      "title": "lovely",
+      "duration": 199,
+      "rank": 954643,
+      "artist": {
+        "name": "Billie Eilish"
+      },
+      "album": {
+        "title": "lovely",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/910033ba5cd64291a921061c8e8ba85a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 655095962,
+      "title": "when the party's over",
+      "duration": 199,
+      "rank": 921476,
+      "artist": {
+        "name": "Billie Eilish"
+      },
+      "album": {
+        "title": "WHEN WE ALL FALL ASLEEP, WHERE DO WE GO?",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6630083f454d48eadb6a9b53f035d734/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -45,43 +74,8 @@
         "name": "Billie Eilish"
       },
       "album": {
-        "title": "HIT ME HARD AND SOFT"
-      }
-    },
-    {
-      "id": 655095962,
-      "title": "when the party's over",
-      "duration": 199,
-      "rank": 951544,
-      "artist": {
-        "name": "Billie Eilish"
-      },
-      "album": {
-        "title": "WHEN WE ALL FALL ASLEEP, WHERE DO WE GO?"
-      }
-    },
-    {
-      "id": 2929354381,
-      "title": "Guess featuring billie eilish",
-      "duration": 143,
-      "rank": 796801,
-      "artist": {
-        "name": "Charli xcx"
-      },
-      "album": {
-        "title": "Guess featuring billie eilish"
-      }
-    },
-    {
-      "id": 1449740592,
-      "title": "Happier Than Ever",
-      "duration": 298,
-      "rank": 862253,
-      "artist": {
-        "name": "Billie Eilish"
-      },
-      "album": {
-        "title": "Happier Than Ever"
+        "title": "HIT ME HARD AND SOFT",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5d284b31cb9ddeb1a0c79aede5a94e1c/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -93,43 +87,21 @@
         "name": "Billie Eilish"
       },
       "album": {
-        "title": "everything i wanted"
+        "title": "everything i wanted",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0da7f3792b522921eb9aa5a44f0a4ce7/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 2801558112,
-      "title": "BLUE",
-      "duration": 343,
-      "rank": 859497,
+      "id": 1449740592,
+      "title": "Happier Than Ever",
+      "duration": 298,
+      "rank": 862253,
       "artist": {
         "name": "Billie Eilish"
       },
       "album": {
-        "title": "HIT ME HARD AND SOFT"
-      }
-    },
-    {
-      "id": 655095932,
-      "title": "you should see me in a crown",
-      "duration": 180,
-      "rank": 797582,
-      "artist": {
-        "name": "Billie Eilish"
-      },
-      "album": {
-        "title": "WHEN WE ALL FALL ASLEEP, WHERE DO WE GO?"
-      }
-    },
-    {
-      "id": 655095992,
-      "title": "bury a friend",
-      "duration": 193,
-      "rank": 848767,
-      "artist": {
-        "name": "Billie Eilish"
-      },
-      "album": {
-        "title": "WHEN WE ALL FALL ASLEEP, WHERE DO WE GO?"
+        "title": "Happier Than Ever",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/bb2880548dd3bc71fb97def2eedec130/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -141,19 +113,8 @@
         "name": "Billie Eilish"
       },
       "album": {
-        "title": "What Was I Made For? [From The Motion Picture \"Barbie\"]"
-      }
-    },
-    {
-      "id": 2801558082,
-      "title": "L’AMOUR DE MA VIE",
-      "duration": 334,
-      "rank": 817672,
-      "artist": {
-        "name": "Billie Eilish"
-      },
-      "album": {
-        "title": "HIT ME HARD AND SOFT"
+        "title": "What Was I Made For? [From The Motion Picture \"Barbie\"]",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2562b8d68b75635bb2d4b92dc7ed9ab5/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -165,103 +126,86 @@
         "name": "Billie Eilish"
       },
       "album": {
-        "title": "HIT ME HARD AND SOFT"
+        "title": "HIT ME HARD AND SOFT",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5d284b31cb9ddeb1a0c79aede5a94e1c/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 2801558022,
-      "title": "SKINNY",
-      "duration": 220,
-      "rank": 791652,
+      "id": 2929354381,
+      "title": "Guess featuring billie eilish",
+      "duration": 143,
+      "rank": 796801,
+      "artist": {
+        "name": "Charli xcx"
+      },
+      "album": {
+        "title": "Guess featuring billie eilish",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a6a00854b95f19a50772e50bdd2c4a0e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 655095992,
+      "title": "bury a friend",
+      "duration": 193,
+      "rank": 773938,
       "artist": {
         "name": "Billie Eilish"
       },
       "album": {
-        "title": "HIT ME HARD AND SOFT"
+        "title": "WHEN WE ALL FALL ASLEEP, WHERE DO WE GO?",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6630083f454d48eadb6a9b53f035d734/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 655095982,
-      "title": "my strange addiction",
+      "id": 2801558112,
+      "title": "BLUE",
+      "duration": 343,
+      "rank": 857417,
+      "artist": {
+        "name": "Billie Eilish"
+      },
+      "album": {
+        "title": "HIT ME HARD AND SOFT",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5d284b31cb9ddeb1a0c79aede5a94e1c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 655095932,
+      "title": "you should see me in a crown",
       "duration": 180,
-      "rank": 725518,
+      "rank": 764091,
       "artist": {
         "name": "Billie Eilish"
       },
       "album": {
-        "title": "WHEN WE ALL FALL ASLEEP, WHERE DO WE GO?"
+        "title": "WHEN WE ALL FALL ASLEEP, WHERE DO WE GO?",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6630083f454d48eadb6a9b53f035d734/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 1833875727,
       "title": "TV",
       "duration": 281,
-      "rank": 849102,
+      "rank": 816299,
       "artist": {
         "name": "Billie Eilish"
       },
       "album": {
-        "title": "Guitar Songs"
+        "title": "Guitar Songs",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4cc57080cf8a5ce157adf50a85acebf5/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 2801558092,
-      "title": "THE DINER",
-      "duration": 186,
-      "rank": 752207,
+      "id": 2801558082,
+      "title": "L’AMOUR DE MA VIE",
+      "duration": 334,
+      "rank": 817672,
       "artist": {
         "name": "Billie Eilish"
       },
       "album": {
-        "title": "HIT ME HARD AND SOFT"
-      }
-    },
-    {
-      "id": 655095942,
-      "title": "all the good girls go to hell",
-      "duration": 168,
-      "rank": 783576,
-      "artist": {
-        "name": "Billie Eilish"
-      },
-      "album": {
-        "title": "WHEN WE ALL FALL ASLEEP, WHERE DO WE GO?"
-      }
-    },
-    {
-      "id": 142752898,
-      "title": "bellyache",
-      "duration": 179,
-      "rank": 779446,
-      "artist": {
-        "name": "Billie Eilish"
-      },
-      "album": {
-        "title": "Bellyache"
-      }
-    },
-    {
-      "id": 2801558102,
-      "title": "BITTERSUITE",
-      "duration": 298,
-      "rank": 737772,
-      "artist": {
-        "name": "Billie Eilish"
-      },
-      "album": {
-        "title": "HIT ME HARD AND SOFT"
-      }
-    },
-    {
-      "id": 441178812,
-      "title": "idontwannabeyouanymore",
-      "duration": 203,
-      "rank": 822683,
-      "artist": {
-        "name": "Billie Eilish"
-      },
-      "album": {
-        "title": "dont smile at me"
+        "title": "HIT ME HARD AND SOFT",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5d284b31cb9ddeb1a0c79aede5a94e1c/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -273,67 +217,125 @@
         "name": "Billie Eilish"
       },
       "album": {
-        "title": "Therefore I Am"
+        "title": "Therefore I Am",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7eda1db4ecbc9cd5edb3c02a80d0fb3c/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 655095922,
-      "title": "xanny",
-      "duration": 243,
-      "rank": 702489,
+      "id": 655095942,
+      "title": "all the good girls go to hell",
+      "duration": 168,
+      "rank": 712279,
       "artist": {
         "name": "Billie Eilish"
       },
       "album": {
-        "title": "WHEN WE ALL FALL ASLEEP, WHERE DO WE GO?"
+        "title": "WHEN WE ALL FALL ASLEEP, WHERE DO WE GO?",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6630083f454d48eadb6a9b53f035d734/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 655095952,
-      "title": "wish you were gay",
-      "duration": 221,
-      "rank": 720650,
+      "id": 142752898,
+      "title": "bellyache",
+      "duration": 179,
+      "rank": 779446,
       "artist": {
         "name": "Billie Eilish"
       },
       "album": {
-        "title": "WHEN WE ALL FALL ASLEEP, WHERE DO WE GO?"
+        "title": "Bellyache",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/29f4f9396754914bf312110698cfebbc/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1833875737,
-      "title": "The 30th",
-      "duration": 216,
-      "rank": 757067,
-      "artist": {
-        "name": "Billie Eilish"
-      },
-      "album": {
-        "title": "Guitar Songs"
-      }
-    },
-    {
-      "id": 441178802,
-      "title": "COPYCAT",
-      "duration": 194,
-      "rank": 699294,
-      "artist": {
-        "name": "Billie Eilish"
-      },
-      "album": {
-        "title": "dont smile at me"
-      }
-    },
-    {
-      "id": 1449727452,
+      "id": 1449740512,
       "title": "Halley's Comet",
       "duration": 234,
-      "rank": 537974,
+      "rank": 723762,
       "artist": {
         "name": "Billie Eilish"
       },
       "album": {
-        "title": "Happier Than Ever"
+        "title": "Happier Than Ever",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/bb2880548dd3bc71fb97def2eedec130/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 441178812,
+      "title": "idontwannabeyouanymore",
+      "duration": 203,
+      "rank": 822683,
+      "artist": {
+        "name": "Billie Eilish"
+      },
+      "album": {
+        "title": "dont smile at me",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c6e5ffd676146c447a4a81819c5d29ae/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2801558022,
+      "title": "SKINNY",
+      "duration": 220,
+      "rank": 791652,
+      "artist": {
+        "name": "Billie Eilish"
+      },
+      "album": {
+        "title": "HIT ME HARD AND SOFT",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5d284b31cb9ddeb1a0c79aede5a94e1c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1449727402,
+      "title": "Billie Bossa Nova",
+      "duration": 196,
+      "rank": 720518,
+      "artist": {
+        "name": "Billie Eilish"
+      },
+      "album": {
+        "title": "Happier Than Ever",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9955047483278bd0f93420951226ac44/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2801558092,
+      "title": "THE DINER",
+      "duration": 186,
+      "rank": 752207,
+      "artist": {
+        "name": "Billie Eilish"
+      },
+      "album": {
+        "title": "HIT ME HARD AND SOFT",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5d284b31cb9ddeb1a0c79aede5a94e1c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 655095982,
+      "title": "my strange addiction",
+      "duration": 180,
+      "rank": 686270,
+      "artist": {
+        "name": "Billie Eilish"
+      },
+      "album": {
+        "title": "WHEN WE ALL FALL ASLEEP, WHERE DO WE GO?",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6630083f454d48eadb6a9b53f035d734/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 877873612,
+      "title": "No Time To Die",
+      "duration": 242,
+      "rank": 857902,
+      "artist": {
+        "name": "Billie Eilish"
+      },
+      "album": {
+        "title": "No Time To Die",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5c8b9fe62c67cb0257ea76bcdf4ee06f/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -345,43 +347,47 @@
         "name": "Billie Eilish"
       },
       "album": {
-        "title": "dont smile at me"
+        "title": "dont smile at me",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c6e5ffd676146c447a4a81819c5d29ae/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1449727532,
-      "title": "Male Fantasy",
-      "duration": 194,
-      "rank": 672450,
+      "id": 2801558102,
+      "title": "BITTERSUITE",
+      "duration": 298,
+      "rank": 736998,
       "artist": {
         "name": "Billie Eilish"
       },
       "album": {
-        "title": "Happier Than Ever"
+        "title": "HIT ME HARD AND SOFT",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5d284b31cb9ddeb1a0c79aede5a94e1c/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1449740562,
-      "title": "Your Power",
-      "duration": 245,
-      "rank": 756036,
+      "id": 477338062,
+      "title": "bitches broken hearts",
+      "duration": 176,
+      "rank": 674640,
       "artist": {
         "name": "Billie Eilish"
       },
       "album": {
-        "title": "Happier Than Ever"
+        "title": "bitches broken hearts",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4c83a625e42b1bbdba5dd2a71c1d1b11/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 655096002,
-      "title": "ilomilo",
-      "duration": 156,
-      "rank": 769196,
+      "id": 1833875737,
+      "title": "The 30th",
+      "duration": 216,
+      "rank": 787189,
       "artist": {
         "name": "Billie Eilish"
       },
       "album": {
-        "title": "WHEN WE ALL FALL ASLEEP, WHERE DO WE GO?"
+        "title": "Guitar Songs",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4cc57080cf8a5ce157adf50a85acebf5/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -393,91 +399,60 @@
         "name": "Billie Eilish"
       },
       "album": {
-        "title": "Happier Than Ever"
-      }
-    },
-    {
-      "id": 711031072,
-      "title": "bad guy (with Justin Bieber)",
-      "duration": 194,
-      "rank": 744742,
-      "artist": {
-        "name": "Billie Eilish"
-      },
-      "album": {
-        "title": "bad guy (with Justin Bieber)"
+        "title": "Happier Than Ever",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/bb2880548dd3bc71fb97def2eedec130/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 1449727422,
       "title": "Oxytocin",
       "duration": 210,
-      "rank": 658502,
+      "rank": 623811,
       "artist": {
         "name": "Billie Eilish"
       },
       "album": {
-        "title": "Happier Than Ever"
+        "title": "Happier Than Ever",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9955047483278bd0f93420951226ac44/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 441178822,
-      "title": "my boy",
-      "duration": 170,
-      "rank": 680520,
+      "id": 655096002,
+      "title": "ilomilo",
+      "duration": 156,
+      "rank": 766718,
       "artist": {
         "name": "Billie Eilish"
       },
       "album": {
-        "title": "dont smile at me"
+        "title": "WHEN WE ALL FALL ASLEEP, WHERE DO WE GO?",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6630083f454d48eadb6a9b53f035d734/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 145343466,
-      "title": "Bored",
-      "duration": 180,
-      "rank": 752500,
+      "id": 590067732,
+      "title": "come out and play",
+      "duration": 210,
+      "rank": 733433,
       "artist": {
         "name": "Billie Eilish"
       },
       "album": {
-        "title": "13 Reasons Why (A Netflix Original Series Soundtrack)"
+        "title": "come out and play",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/23f0c58f1f2e07e48fe01ce77fe4b9a5/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 477338062,
-      "title": "bitches broken hearts",
-      "duration": 176,
-      "rank": 662873,
+      "id": 655095952,
+      "title": "wish you were gay",
+      "duration": 221,
+      "rank": 687148,
       "artist": {
         "name": "Billie Eilish"
       },
       "album": {
-        "title": "bitches broken hearts"
-      }
-    },
-    {
-      "id": 1449727402,
-      "title": "Billie Bossa Nova",
-      "duration": 196,
-      "rank": 750156,
-      "artist": {
-        "name": "Billie Eilish"
-      },
-      "album": {
-        "title": "Happier Than Ever"
-      }
-    },
-    {
-      "id": 1449727382,
-      "title": "Getting Older",
-      "duration": 244,
-      "rank": 690387,
-      "artist": {
-        "name": "Billie Eilish"
-      },
-      "album": {
-        "title": "Happier Than Ever"
+        "title": "WHEN WE ALL FALL ASLEEP, WHERE DO WE GO?",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6630083f454d48eadb6a9b53f035d734/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -489,91 +464,21 @@
         "name": "Billie Eilish"
       },
       "album": {
-        "title": "dont smile at me"
+        "title": "dont smile at me",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c6e5ffd676146c447a4a81819c5d29ae/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1449740452,
-      "title": "I Didn't Change My Number",
-      "duration": 158,
-      "rank": 626818,
+      "id": 711031072,
+      "title": "bad guy (with Justin Bieber)",
+      "duration": 194,
+      "rank": 744742,
       "artist": {
         "name": "Billie Eilish"
       },
       "album": {
-        "title": "Happier Than Ever"
-      }
-    },
-    {
-      "id": 136246804,
-      "title": "Six Feet Under",
-      "duration": 189,
-      "rank": 728814,
-      "artist": {
-        "name": "Billie Eilish"
-      },
-      "album": {
-        "title": "Six Feet Under"
-      }
-    },
-    {
-      "id": 655095972,
-      "title": "8",
-      "duration": 173,
-      "rank": 653795,
-      "artist": {
-        "name": "Billie Eilish"
-      },
-      "album": {
-        "title": "WHEN WE ALL FALL ASLEEP, WHERE DO WE GO?"
-      }
-    },
-    {
-      "id": 590067732,
-      "title": "come out and play",
-      "duration": 210,
-      "rank": 619944,
-      "artist": {
-        "name": "Billie Eilish"
-      },
-      "album": {
-        "title": "come out and play"
-      }
-    },
-    {
-      "id": 1449740502,
-      "title": "Lost Cause",
-      "duration": 212,
-      "rank": 642112,
-      "artist": {
-        "name": "Billie Eilish"
-      },
-      "album": {
-        "title": "Happier Than Ever"
-      }
-    },
-    {
-      "id": 1449727432,
-      "title": "GOLDWING",
-      "duration": 151,
-      "rank": 606732,
-      "artist": {
-        "name": "Billie Eilish"
-      },
-      "album": {
-        "title": "Happier Than Ever"
-      }
-    },
-    {
-      "id": 2813431572,
-      "title": "L’AMOUR DE MA VIE [OVER NOW EXTENDED EDIT]",
-      "duration": 272,
-      "rank": 678000,
-      "artist": {
-        "name": "Billie Eilish"
-      },
-      "album": {
-        "title": "L’AMOUR DE MA VIE [OVER NOW EXTENDED EDIT]"
+        "title": "bad guy (with Justin Bieber)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c61dbf18d17f0fc143b6379fe90b6071/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -585,19 +490,164 @@
         "name": "Billie Eilish"
       },
       "album": {
-        "title": "Happier Than Ever (Edit)"
+        "title": "Happier Than Ever (Edit)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/bb2880548dd3bc71fb97def2eedec130/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 140119845,
-      "title": "Ocean Eyes (Blackbear Remix)",
-      "duration": 195,
-      "rank": 557579,
+      "id": 655096012,
+      "title": "listen before i go",
+      "duration": 242,
+      "rank": 730652,
       "artist": {
         "name": "Billie Eilish"
       },
       "album": {
-        "title": "Ocean Eyes (The Remixes)"
+        "title": "WHEN WE ALL FALL ASLEEP, WHERE DO WE GO?",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6630083f454d48eadb6a9b53f035d734/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 136246804,
+      "title": "Six Feet Under",
+      "duration": 189,
+      "rank": 728814,
+      "artist": {
+        "name": "Billie Eilish"
+      },
+      "album": {
+        "title": "Six Feet Under",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7ebaaa20955a7584a2a7181127edd522/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 441178802,
+      "title": "COPYCAT",
+      "duration": 194,
+      "rank": 699294,
+      "artist": {
+        "name": "Billie Eilish"
+      },
+      "album": {
+        "title": "dont smile at me",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c6e5ffd676146c447a4a81819c5d29ae/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 145343466,
+      "title": "Bored",
+      "duration": 180,
+      "rank": 715711,
+      "artist": {
+        "name": "Billie Eilish"
+      },
+      "album": {
+        "title": "13 Reasons Why (A Netflix Original Series Soundtrack)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8ccbeb82306d380e3b17c19741bdc4e4/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 441178822,
+      "title": "my boy",
+      "duration": 170,
+      "rank": 712116,
+      "artist": {
+        "name": "Billie Eilish"
+      },
+      "album": {
+        "title": "dont smile at me",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c6e5ffd676146c447a4a81819c5d29ae/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2813431572,
+      "title": "L’AMOUR DE MA VIE [OVER NOW EXTENDED EDIT]",
+      "duration": 272,
+      "rank": 678000,
+      "artist": {
+        "name": "Billie Eilish"
+      },
+      "album": {
+        "title": "L’AMOUR DE MA VIE [OVER NOW EXTENDED EDIT]",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/202b62d37389733c5817179d647c18fa/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1449740562,
+      "title": "Your Power",
+      "duration": 245,
+      "rank": 756036,
+      "artist": {
+        "name": "Billie Eilish"
+      },
+      "album": {
+        "title": "Happier Than Ever",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/bb2880548dd3bc71fb97def2eedec130/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1449727382,
+      "title": "Getting Older",
+      "duration": 244,
+      "rank": 690387,
+      "artist": {
+        "name": "Billie Eilish"
+      },
+      "album": {
+        "title": "Happier Than Ever",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9955047483278bd0f93420951226ac44/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 655095922,
+      "title": "xanny",
+      "duration": 243,
+      "rank": 663942,
+      "artist": {
+        "name": "Billie Eilish"
+      },
+      "album": {
+        "title": "WHEN WE ALL FALL ASLEEP, WHERE DO WE GO?",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6630083f454d48eadb6a9b53f035d734/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 612132022,
+      "title": "WHEN I WAS OLDER (Music Inspired By The Film ROMA)",
+      "duration": 270,
+      "rank": 597007,
+      "artist": {
+        "name": "Billie Eilish"
+      },
+      "album": {
+        "title": "WHEN I WAS OLDER (Music Inspired By The Film ROMA)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6224ef3689ea4de19617d1e5e21b4061/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1449740502,
+      "title": "Lost Cause",
+      "duration": 212,
+      "rank": 672889,
+      "artist": {
+        "name": "Billie Eilish"
+      },
+      "album": {
+        "title": "Happier Than Ever",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/bb2880548dd3bc71fb97def2eedec130/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1449740452,
+      "title": "I Didn't Change My Number",
+      "duration": 158,
+      "rank": 626818,
+      "artist": {
+        "name": "Billie Eilish"
+      },
+      "album": {
+        "title": "Happier Than Ever",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/bb2880548dd3bc71fb97def2eedec130/250x250-000000-80-0-0.jpg"
       }
     }
   ]

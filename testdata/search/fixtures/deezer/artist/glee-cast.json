@@ -1,75 +1,42 @@
 {
   "data": [
     {
-      "id": 105083310,
-      "title": "Creep (Cover of Radiohead)",
-      "duration": 236,
-      "rank": 516274,
+      "id": 571386802,
+      "title": "Baby, It's Cold Outside (feat. Darren Criss)",
+      "duration": 166,
+      "rank": 562830,
       "artist": {
         "name": "Glee Cast"
       },
       "album": {
-        "title": "Glee: The Music, The Complete Season Four"
+        "title": "Christmas Hits",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/606f180b6b239c79978e024775825c6e/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 105198962,
-      "title": "Singing In The Rain / Umbrella (feat. Gwyneth Paltrow)",
-      "duration": 183,
-      "rank": 443783,
+      "id": 62470888,
+      "title": "Jingle Bell Rock (Cover of Bobby Helms)",
+      "duration": 152,
+      "rank": 751624,
       "artist": {
         "name": "Glee Cast"
       },
       "album": {
-        "title": "Glee: The Music, The Complete Season Two"
+        "title": "Glee: The Music, The Christmas Album Vol. 3",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/420a6a579b225ad75812e39adbe41cbd/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 2844147332,
-      "title": "The Boy Is Mine (Glee Cast Version)",
-      "duration": 292,
-      "rank": 26475,
+      "id": 61489081,
+      "title": "Beauty School Drop Out (Glee Cast Version)",
+      "duration": 239,
+      "rank": 379973,
       "artist": {
         "name": "Glee Cast"
       },
       "album": {
-        "title": "Glee Workout"
-      }
-    },
-    {
-      "id": 6648196,
-      "title": "Don't Rain On My Parade (Cover of Barbra Streisand)",
-      "duration": 167,
-      "rank": 526530,
-      "artist": {
-        "name": "Glee Cast"
-      },
-      "album": {
-        "title": "Glee: The Music, Volume 2"
-      }
-    },
-    {
-      "id": 60031591,
-      "title": "Cough Syrup",
-      "duration": 250,
-      "rank": 490526,
-      "artist": {
-        "name": "Glee Cast"
-      },
-      "album": {
-        "title": "Glee: The Music, The Complete Season Three"
-      }
-    },
-    {
-      "id": 105199118,
-      "title": "I'm Not Gonna Teach Your Boyfriend How To Dance With You",
-      "duration": 220,
-      "rank": 412431,
-      "artist": {
-        "name": "Glee Cast"
-      },
-      "album": {
-        "title": "Glee: The Music, The Complete Season Two"
+        "title": "Glee: The Music presents Glease",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/762018a2651b48497b45659812534205/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -81,7 +48,21 @@
         "name": "Glee Cast"
       },
       "album": {
-        "title": "Glee: The Music, The Complete Season Three"
+        "title": "Glee: The Music, The Complete Season Three",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/fc4343618c51bd582763df39d8b4d00b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 15038831,
+      "title": "We Need A Little Christmas (Cover of Johnny Mathis)",
+      "duration": 164,
+      "rank": 443115,
+      "artist": {
+        "name": "Glee Cast"
+      },
+      "album": {
+        "title": "Glee: The Music, The Christmas Album",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9832307e580106d0aa3878a2ccafe0af/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -93,127 +74,86 @@
         "name": "Glee Cast"
       },
       "album": {
-        "title": "Glee: The Music presents The Warblers"
+        "title": "Glee: The Music presents The Warblers",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d2d7c3b2779d6e3d6c890d9fbaa2f39d/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 13377609,
-      "title": "Toxic",
-      "duration": 204,
-      "rank": 381730,
+      "id": 105198962,
+      "title": "Singing In The Rain / Umbrella (feat. Gwyneth Paltrow)",
+      "duration": 183,
+      "rank": 442921,
       "artist": {
         "name": "Glee Cast"
       },
       "album": {
-        "title": "Glee: The Music, Volume 4"
+        "title": "Glee: The Music, The Complete Season Two",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/90f3d634044f36544f28aaf8b6ae316c/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 60030891,
-      "title": "Smooth Criminal (feat. 2CELLOS) (Cover of Michael Jackson)",
-      "duration": 213,
-      "rank": 525395,
+      "id": 15547213,
+      "title": "Bills, Bills, Bills (feat. Darren Criss)",
+      "duration": 180,
+      "rank": 345911,
       "artist": {
         "name": "Glee Cast"
       },
       "album": {
-        "title": "Glee: The Music, The Complete Season Three"
+        "title": "Glee: The Music presents The Warblers",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d2d7c3b2779d6e3d6c890d9fbaa2f39d/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 2939291241,
-      "title": "Thriller / Heads Will Roll (Cover of Michael Jackson and Yeah Yeah Yeahs)",
-      "duration": 216,
-      "rank": 93535,
+      "id": 60031591,
+      "title": "Cough Syrup",
+      "duration": 250,
+      "rank": 477364,
       "artist": {
         "name": "Glee Cast"
       },
       "album": {
-        "title": "Glee Throwbacks"
+        "title": "Glee: The Music, The Complete Season Three",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/fc4343618c51bd582763df39d8b4d00b/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 7225572,
-      "title": "Total Eclipse Of The Heart (feat. Jonathan Groff) (Cover of Bonnie Tyler)",
-      "duration": 264,
-      "rank": 521162,
+      "id": 15038837,
+      "title": "God Rest Ye Merry Gentlemen",
+      "duration": 189,
+      "rank": 393641,
       "artist": {
         "name": "Glee Cast"
       },
       "album": {
-        "title": "Glee: The Music, Volume 3 Showstoppers"
+        "title": "Glee: The Music, The Christmas Album",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9832307e580106d0aa3878a2ccafe0af/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 60028831,
-      "title": "Ding Dong The Witch Is Dead",
-      "duration": 119,
-      "rank": 493905,
+      "id": 15038836,
+      "title": "Last Christmas (Cover of Wham!)",
+      "duration": 218,
+      "rank": 427615,
       "artist": {
         "name": "Glee Cast"
       },
       "album": {
-        "title": "Glee: The Music, The Complete Season Three"
+        "title": "Glee: The Music, The Christmas Album",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9832307e580106d0aa3878a2ccafe0af/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 2939291081,
-      "title": "Love You Like A Love Song (Cover of Selena Gomez)",
-      "duration": 186,
-      "rank": 115929,
+      "id": 2005338217,
+      "title": "Jingle Bells",
+      "duration": 175,
+      "rank": 395478,
       "artist": {
         "name": "Glee Cast"
       },
       "album": {
-        "title": "Glee Throwbacks"
-      }
-    },
-    {
-      "id": 571386802,
-      "title": "Baby, It's Cold Outside (feat. Darren Criss)",
-      "duration": 166,
-      "rank": 387453,
-      "artist": {
-        "name": "Glee Cast"
-      },
-      "album": {
-        "title": "Christmas Hits"
-      }
-    },
-    {
-      "id": 60032731,
-      "title": "Shake It Out (Glee Cast Version)",
-      "duration": 249,
-      "rank": 446618,
-      "artist": {
-        "name": "Glee Cast"
-      },
-      "album": {
-        "title": "Glee: The Music, The Complete Season Three"
-      }
-    },
-    {
-      "id": 15041941,
-      "title": "Landslide (feat. Gwyneth Paltrow) (Cover of Fleetwood Mac)",
-      "duration": 226,
-      "rank": 368601,
-      "artist": {
-        "name": "Glee Cast"
-      },
-      "album": {
-        "title": "Glee: The Music, Volume 5"
-      }
-    },
-    {
-      "id": 2704287012,
-      "title": "The Scientist",
-      "duration": 254,
-      "rank": 215714,
-      "artist": {
-        "name": "Glee Cast"
-      },
-      "album": {
-        "title": "Glee Sad Songs"
+        "title": "Glee Christmas Songs",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0c8ea794bc2c81f4f31cbf40be529aef/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -225,79 +165,47 @@
         "name": "Glee Cast"
       },
       "album": {
-        "title": "Glee: The Music, Volume 1"
+        "title": "Glee: The Music, Volume 1",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/bc71e3eceea113db40a4a70034191e74/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 6580686,
-      "title": "Maybe This Time (Glee Cast Version) (feat. Kristin Chenoweth)",
-      "duration": 179,
-      "rank": 415655,
+      "id": 60030891,
+      "title": "Smooth Criminal (feat. 2CELLOS) (Cover of Michael Jackson)",
+      "duration": 213,
+      "rank": 493913,
       "artist": {
         "name": "Glee Cast"
       },
       "album": {
-        "title": "Glee: The Music, Volume 1"
+        "title": "Glee: The Music, The Complete Season Three",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/fc4343618c51bd582763df39d8b4d00b/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 105198906,
-      "title": "The Only Exception",
-      "duration": 266,
-      "rank": 193653,
+      "id": 105083310,
+      "title": "Creep (Cover of Radiohead)",
+      "duration": 236,
+      "rank": 509734,
       "artist": {
         "name": "Glee Cast"
       },
       "album": {
-        "title": "Glee: The Music, The Complete Season Two"
+        "title": "Glee: The Music, The Complete Season Four",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a3c35cdf8c30ee27deaf1b0f65b0724d/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 60031931,
-      "title": "Somebody That I Used To Know (Cover of Gotye feat. Kimbra)",
-      "duration": 244,
-      "rank": 436851,
+      "id": 13377621,
+      "title": "Valerie (Cover of Mark Ronson feat. Amy Winehouse)",
+      "duration": 215,
+      "rank": 520228,
       "artist": {
         "name": "Glee Cast"
       },
       "album": {
-        "title": "Glee: The Music, The Complete Season Three"
-      }
-    },
-    {
-      "id": 105198888,
-      "title": "Telephone (Cover of Lady Gaga feat Beyoncé)",
-      "duration": 223,
-      "rank": 525483,
-      "artist": {
-        "name": "Glee Cast"
-      },
-      "album": {
-        "title": "Glee: The Music, The Complete Season Two"
-      }
-    },
-    {
-      "id": 14835108,
-      "title": "Rumour Has It / Someone Like You (Cover of Adele)",
-      "duration": 207,
-      "rank": 530389,
-      "artist": {
-        "name": "Glee Cast"
-      },
-      "album": {
-        "title": "Glee: The Music, Volume 7"
-      }
-    },
-    {
-      "id": 13377613,
-      "title": "River Deep, Mountain High (Cover of Ike \u0026 Tina Turner)",
-      "duration": 212,
-      "rank": 464008,
-      "artist": {
-        "name": "Glee Cast"
-      },
-      "album": {
-        "title": "Glee: The Music, Volume 4"
+        "title": "Glee: The Music, Volume 4",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9b9ed20cbb11a614c8bae36b226dfb7c/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -309,55 +217,216 @@
         "name": "Glee Cast"
       },
       "album": {
-        "title": "Glee: The Music, Volume 5"
+        "title": "Glee: The Music, Volume 5",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/fa7467cf95eba2dba14d303870d45764/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 14877078,
-      "title": "Time Warp",
-      "duration": 193,
-      "rank": 411663,
+      "id": 2005338177,
+      "title": "Do They Know It's Christmas?",
+      "duration": 205,
+      "rank": 444107,
       "artist": {
         "name": "Glee Cast"
       },
       "album": {
-        "title": "Glee: The Music, The Rocky Horror Glee Show"
+        "title": "Glee Christmas Songs",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0c8ea794bc2c81f4f31cbf40be529aef/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 71304807,
-      "title": "If I Die Young (Cover of The Band Perry)",
-      "duration": 220,
-      "rank": 531498,
+      "id": 15038832,
+      "title": "Deck The Rooftop",
+      "duration": 149,
+      "rank": 336075,
       "artist": {
         "name": "Glee Cast"
       },
       "album": {
-        "title": "The Quarterback"
+        "title": "Glee: The Music, The Christmas Album",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9832307e580106d0aa3878a2ccafe0af/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 105199042,
-      "title": "Blame It (On The Alcohol) (Glee Cast Version)",
-      "duration": 199,
-      "rank": 370312,
+      "id": 13128749,
+      "title": "My Man",
+      "duration": 135,
+      "rank": 406507,
       "artist": {
         "name": "Glee Cast"
       },
       "album": {
-        "title": "Glee: The Music, The Complete Season Two"
+        "title": "Glee: The Music, Volume 6",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/22b526d3523d0be5c917630c22716c22/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 6580667,
-      "title": "Don't Stop Believin' (Cover of Journey)",
-      "duration": 232,
-      "rank": 584969,
+      "id": 14835108,
+      "title": "Rumour Has It / Someone Like You (Cover of Adele)",
+      "duration": 207,
+      "rank": 488510,
       "artist": {
         "name": "Glee Cast"
       },
       "album": {
-        "title": "Glee: The Music, Volume 1"
+        "title": "Glee: The Music, Volume 7",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/85285f7844e421660c0dc2bc3b79ffe6/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 13377618,
+      "title": "Marry You (Cover of Bruno Mars)",
+      "duration": 226,
+      "rank": 418933,
+      "artist": {
+        "name": "Glee Cast"
+      },
+      "album": {
+        "title": "Glee: The Music, Volume 4",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9b9ed20cbb11a614c8bae36b226dfb7c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 6648196,
+      "title": "Don't Rain On My Parade (Cover of Barbra Streisand)",
+      "duration": 167,
+      "rank": 526530,
+      "artist": {
+        "name": "Glee Cast"
+      },
+      "album": {
+        "title": "Glee: The Music, Volume 2",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/75d892946b6f19a80caabae33766e458/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 13377613,
+      "title": "River Deep, Mountain High (Cover of Ike \u0026 Tina Turner)",
+      "duration": 212,
+      "rank": 469982,
+      "artist": {
+        "name": "Glee Cast"
+      },
+      "album": {
+        "title": "Glee: The Music, Volume 4",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9b9ed20cbb11a614c8bae36b226dfb7c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2005338267,
+      "title": "O Christmas Tree",
+      "duration": 179,
+      "rank": 524874,
+      "artist": {
+        "name": "Glee Cast"
+      },
+      "album": {
+        "title": "Glee Christmas Songs",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0c8ea794bc2c81f4f31cbf40be529aef/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 105199116,
+      "title": "Jar Of Hearts",
+      "duration": 246,
+      "rank": 365695,
+      "artist": {
+        "name": "Glee Cast"
+      },
+      "album": {
+        "title": "Glee: The Music, The Complete Season Two",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/90f3d634044f36544f28aaf8b6ae316c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 13377609,
+      "title": "Toxic",
+      "duration": 204,
+      "rank": 376320,
+      "artist": {
+        "name": "Glee Cast"
+      },
+      "album": {
+        "title": "Glee: The Music, Volume 4",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9b9ed20cbb11a614c8bae36b226dfb7c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 105198906,
+      "title": "The Only Exception",
+      "duration": 266,
+      "rank": 222231,
+      "artist": {
+        "name": "Glee Cast"
+      },
+      "album": {
+        "title": "Glee: The Music, The Complete Season Two",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/90f3d634044f36544f28aaf8b6ae316c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 15562320,
+      "title": "Halo / Walking On Sunshine",
+      "duration": 125,
+      "rank": 447932,
+      "artist": {
+        "name": "Glee Cast"
+      },
+      "album": {
+        "title": "Glee: The Music, The Complete Season One",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e73fe384fa0feb434cab2484aae65b23/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 15041941,
+      "title": "Landslide (feat. Gwyneth Paltrow) (Cover of Fleetwood Mac)",
+      "duration": 226,
+      "rank": 409715,
+      "artist": {
+        "name": "Glee Cast"
+      },
+      "album": {
+        "title": "Glee: The Music, Volume 5",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/fa7467cf95eba2dba14d303870d45764/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2005338247,
+      "title": "Feliz Navidad",
+      "duration": 170,
+      "rank": 394109,
+      "artist": {
+        "name": "Glee Cast"
+      },
+      "album": {
+        "title": "Glee Christmas Songs",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0c8ea794bc2c81f4f31cbf40be529aef/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 6648198,
+      "title": "My Life Would Suck Without You",
+      "duration": 211,
+      "rank": 447134,
+      "artist": {
+        "name": "Glee Cast"
+      },
+      "album": {
+        "title": "Glee: The Music, Volume 2",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/75d892946b6f19a80caabae33766e458/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 15038835,
+      "title": "The Most Wonderful Day of the Year",
+      "duration": 120,
+      "rank": 376340,
+      "artist": {
+        "name": "Glee Cast"
+      },
+      "album": {
+        "title": "Glee: The Music, The Christmas Album",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9832307e580106d0aa3878a2ccafe0af/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -369,235 +438,216 @@
         "name": "Glee Cast"
       },
       "album": {
-        "title": "Glee: The Music, Volume 1"
-      }
-    },
-    {
-      "id": 13128749,
-      "title": "My Man",
-      "duration": 135,
-      "rank": 409501,
-      "artist": {
-        "name": "Glee Cast"
-      },
-      "album": {
-        "title": "Glee: The Music, Volume 6"
-      }
-    },
-    {
-      "id": 6648203,
-      "title": "4 Minutes (Cover of Madonna feat Justin Timberlake \u0026 Timbaland)",
-      "duration": 189,
-      "rank": 479188,
-      "artist": {
-        "name": "Glee Cast"
-      },
-      "album": {
-        "title": "Glee: The Music, The Power Of Madonna"
-      }
-    },
-    {
-      "id": 60031431,
-      "title": "Stereo Hearts (Cover of Gym Class Heros feat. Adam Levine)",
-      "duration": 212,
-      "rank": 484072,
-      "artist": {
-        "name": "Glee Cast"
-      },
-      "album": {
-        "title": "Glee: The Music, The Complete Season Three"
-      }
-    },
-    {
-      "id": 105083182,
-      "title": "Teenage Dream (Cover of Katy Perry)",
-      "duration": 225,
-      "rank": 417020,
-      "artist": {
-        "name": "Glee Cast"
-      },
-      "album": {
-        "title": "Glee: The Music, The Complete Season Four"
+        "title": "Glee: The Music, Volume 1",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/bc71e3eceea113db40a4a70034191e74/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 105083240,
       "title": "Let Me Love You (Until You Learn To Love Yourself) (Cover of Ne-Yo)",
       "duration": 218,
-      "rank": 438691,
+      "rank": 424558,
       "artist": {
         "name": "Glee Cast"
       },
       "album": {
-        "title": "Glee: The Music, The Complete Season Four"
+        "title": "Glee: The Music, The Complete Season Four",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a3c35cdf8c30ee27deaf1b0f65b0724d/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 13128737,
-      "title": "Turning Tables (feat. Gwyneth Paltrow)",
-      "duration": 246,
-      "rank": 403000,
+      "id": 60031911,
+      "title": "Fighter (Glee Cast Version)",
+      "duration": 249,
+      "rank": 346132,
       "artist": {
         "name": "Glee Cast"
       },
       "album": {
-        "title": "Glee: The Music, Volume 6"
+        "title": "Glee: The Music, The Complete Season Three",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/fc4343618c51bd582763df39d8b4d00b/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 13377606,
-      "title": "Billionaire",
-      "duration": 212,
-      "rank": 418072,
+      "id": 7225549,
+      "title": "Total Eclipse Of The Heart (feat. Jonathan Groff) (Cover of Bonnie Tyler)",
+      "duration": 264,
+      "rank": 327682,
       "artist": {
         "name": "Glee Cast"
       },
       "album": {
-        "title": "Glee: The Music, Volume 4"
+        "title": "Glee: The Music, Volume 3 Showstoppers",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ff9266986fa17a0984a0fa38b5b62dc4/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 13128738,
+      "title": "I Feel Pretty / Unpretty (Cover of 'West Side Story' and TLC)",
+      "duration": 240,
+      "rank": 393626,
+      "artist": {
+        "name": "Glee Cast"
+      },
+      "album": {
+        "title": "Glee: The Music, Volume 6",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/22b526d3523d0be5c917630c22716c22/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 6580667,
+      "title": "Don't Stop Believin' (Cover of Journey)",
+      "duration": 232,
+      "rank": 584969,
+      "artist": {
+        "name": "Glee Cast"
+      },
+      "album": {
+        "title": "Glee: The Music, Volume 1",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/bc71e3eceea113db40a4a70034191e74/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 60031931,
+      "title": "Somebody That I Used To Know (Cover of Gotye feat. Kimbra)",
+      "duration": 244,
+      "rank": 449221,
+      "artist": {
+        "name": "Glee Cast"
+      },
+      "album": {
+        "title": "Glee: The Music, The Complete Season Three",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/fc4343618c51bd582763df39d8b4d00b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 61489074,
+      "title": "Hopelessly Devoted To You (Cover from 'Grease')",
+      "duration": 181,
+      "rank": 489179,
+      "artist": {
+        "name": "Glee Cast"
+      },
+      "album": {
+        "title": "Glee: The Music presents Glease",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/762018a2651b48497b45659812534205/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 105198952,
+      "title": "Start Me Up / Livin' On A Prayer",
+      "duration": 170,
+      "rank": 392668,
+      "artist": {
+        "name": "Glee Cast"
+      },
+      "album": {
+        "title": "Glee: The Music, The Complete Season Two",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/90f3d634044f36544f28aaf8b6ae316c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 14348179,
+      "title": "All I Want For Christmas Is You",
+      "duration": 243,
+      "rank": 441079,
+      "artist": {
+        "name": "Glee Cast"
+      },
+      "album": {
+        "title": "Glee: The Music, The Christmas Album Volume 2",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a522f1190a173647c80ed2c8c7c19c5e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 105198916,
+      "title": "Losing My Religion",
+      "duration": 214,
+      "rank": 417216,
+      "artist": {
+        "name": "Glee Cast"
+      },
+      "album": {
+        "title": "Glee: The Music, The Complete Season Two",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/90f3d634044f36544f28aaf8b6ae316c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 60032071,
+      "title": "Boogie Shoes (Glee Cast Version)",
+      "duration": 125,
+      "rank": 383093,
+      "artist": {
+        "name": "Glee Cast"
+      },
+      "album": {
+        "title": "Glee: The Music, The Complete Season Three",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/fc4343618c51bd582763df39d8b4d00b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 15041928,
+      "title": "Thriller / Heads Will Roll (Cover of Michael Jackson and Yeah Yeah Yeahs)",
+      "duration": 216,
+      "rank": 465158,
+      "artist": {
+        "name": "Glee Cast"
+      },
+      "album": {
+        "title": "Glee: The Music, Volume 5",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/fa7467cf95eba2dba14d303870d45764/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 62270040,
+      "title": "The Scientist",
+      "duration": 254,
+      "rank": 444383,
+      "artist": {
+        "name": "Glee Cast"
+      },
+      "album": {
+        "title": "Glee: The Music, Season 4 Volume 1",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d07c6df242af763c77f66f5d2e880e65/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 71304804,
       "title": "Seasons Of Love (Cover of 'Rent')",
       "duration": 183,
-      "rank": 401924,
+      "rank": 401578,
       "artist": {
         "name": "Glee Cast"
       },
       "album": {
-        "title": "The Quarterback"
+        "title": "The Quarterback",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8aee278e832a78469dd00cac59280908/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 13128745,
-      "title": "Rolling In The Deep (feat. Jonathan Groff)",
-      "duration": 204,
-      "rank": 413775,
+      "id": 15038842,
+      "title": "O Holy Night",
+      "duration": 301,
+      "rank": 383361,
       "artist": {
         "name": "Glee Cast"
       },
       "album": {
-        "title": "Glee: The Music, Volume 6"
+        "title": "Glee: The Music, The Christmas Album",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9832307e580106d0aa3878a2ccafe0af/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 13377617,
-      "title": "Forget You (feat. Gwyneth Paltrow) (Cover of CeeLo Green)",
-      "duration": 222,
-      "rank": 516602,
+      "id": 105083182,
+      "title": "Teenage Dream (Cover of Katy Perry)",
+      "duration": 225,
+      "rank": 399356,
       "artist": {
         "name": "Glee Cast"
       },
       "album": {
-        "title": "Glee: The Music, Volume 4"
-      }
-    },
-    {
-      "id": 13377621,
-      "title": "Valerie (Cover of Mark Ronson feat. Amy Winehouse)",
-      "duration": 215,
-      "rank": 508958,
-      "artist": {
-        "name": "Glee Cast"
-      },
-      "album": {
-        "title": "Glee: The Music, Volume 4"
-      }
-    },
-    {
-      "id": 27542511,
-      "title": "We Are Young (Cover of fun. Feat. Janelle Monáe)",
-      "duration": 251,
-      "rank": 460192,
-      "artist": {
-        "name": "Glee Cast"
-      },
-      "album": {
-        "title": "Glee: The Music, The Graduation Album"
-      }
-    },
-    {
-      "id": 105198930,
-      "title": "Lucky (Cover of Jason Mraz feat. Colbie Caillat)",
-      "duration": 187,
-      "rank": 164820,
-      "artist": {
-        "name": "Glee Cast"
-      },
-      "album": {
-        "title": "Glee: The Music, The Complete Season Two"
-      }
-    },
-    {
-      "id": 27542971,
-      "title": "Edge Of Glory (Glee Cast Version)",
-      "duration": 262,
-      "rank": 396364,
-      "artist": {
-        "name": "Glee Cast"
-      },
-      "album": {
-        "title": "Glee: The Music, The Graduation Album"
-      }
-    },
-    {
-      "id": 13128740,
-      "title": "Born This Way",
-      "duration": 246,
-      "rank": 411032,
-      "artist": {
-        "name": "Glee Cast"
-      },
-      "album": {
-        "title": "Glee: The Music, Volume 6"
-      }
-    },
-    {
-      "id": 62470888,
-      "title": "Jingle Bell Rock (Cover of Bobby Helms)",
-      "duration": 152,
-      "rank": 586865,
-      "artist": {
-        "name": "Glee Cast"
-      },
-      "album": {
-        "title": "Glee: The Music, The Christmas Album Vol. 3"
-      }
-    },
-    {
-      "id": 105083292,
-      "title": "Cold Hearted (Glee Cast Version)",
-      "duration": 215,
-      "rank": 353469,
-      "artist": {
-        "name": "Glee Cast"
-      },
-      "album": {
-        "title": "Glee: The Music, The Complete Season Four"
-      }
-    },
-    {
-      "id": 105199116,
-      "title": "Jar Of Hearts",
-      "duration": 246,
-      "rank": 401993,
-      "artist": {
-        "name": "Glee Cast"
-      },
-      "album": {
-        "title": "Glee: The Music, The Complete Season Two"
-      }
-    },
-    {
-      "id": 6580689,
-      "title": "No Air (Glee Cast Version)",
-      "duration": 262,
-      "rank": 409346,
-      "artist": {
-        "name": "Glee Cast"
-      },
-      "album": {
-        "title": "Glee: The Music, Volume 1"
+        "title": "Glee: The Music, The Complete Season Four",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a3c35cdf8c30ee27deaf1b0f65b0724d/250x250-000000-80-0-0.jpg"
       }
     }
   ]

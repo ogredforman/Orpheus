@@ -10,7 +10,22 @@
         "name": "Johnny Cash"
       },
       "album": {
-        "title": "American IV: The Man Comes Around"
+        "title": "American IV: The Man Comes Around",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3ee70b0cf1729759dbe18934ea34c8c1/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3063200,
+      "title": "Hurt",
+      "duration": 216,
+      "rank": 415633,
+      "isrc": "USDJ20200650",
+      "artist": {
+        "name": "Johnny Cash"
+      },
+      "album": {
+        "title": "Unearthed",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4c8ee374aabdf4439db67cbb2198f0d8/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -23,293 +38,22 @@
         "name": "Choo:New"
       },
       "album": {
-        "title": "Choo:New - IC"
-      }
-    },
-    {
-      "id": 2371377,
-      "title": "Hurt (Dedicated To Johnny Cash) (Live)",
-      "duration": 247,
-      "rank": 241268,
-      "isrc": "USTV10400059",
-      "artist": {
-        "name": "Sevendust"
-      },
-      "album": {
-        "title": "Southside Double-Wide Acoustic Live"
-      }
-    },
-    {
-      "id": 2239923047,
-      "title": "Hurt (Acoustic)",
-      "duration": 232,
-      "rank": 180899,
-      "isrc": "TCAHA2310486",
-      "artist": {
-        "name": "The Ghost of Johnny Cash"
-      },
-      "album": {
-        "title": "Hurt (Acoustic)"
-      }
-    },
-    {
-      "id": 1488328662,
-      "title": "Hurt",
-      "duration": 232,
-      "rank": 178566,
-      "isrc": "TCAFT2144383",
-      "artist": {
-        "name": "The Ghost of Johnny Cash"
-      },
-      "album": {
-        "title": "Hurt"
-      }
-    },
-    {
-      "id": 5398277,
-      "title": "I Don't Hurt Anymore (Album Version)",
-      "duration": 165,
-      "rank": 184626,
-      "isrc": "USUM70923952",
-      "artist": {
-        "name": "Johnny Cash"
-      },
-      "album": {
-        "title": "American VI: Ain't No Grave"
-      }
-    },
-    {
-      "id": 4123332341,
-      "title": "Johnny cash hurt type beat",
-      "duration": 159,
-      "rank": 166876,
-      "isrc": "UKQNV2300066",
-      "artist": {
-        "name": "Dean Blunt"
-      },
-      "album": {
-        "title": "Smile Please"
+        "title": "Choo:New - IC",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/70940dbe6fc03069a3ee901d5cbf8508/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 14990882,
       "title": "Hurt",
       "duration": 267,
-      "rank": 167890,
+      "rank": 91825,
       "isrc": "ATR981126347",
       "artist": {
         "name": "Johnny Crash"
       },
       "album": {
-        "title": "Beyond the Highway to Hell"
-      }
-    },
-    {
-      "id": 75388828,
-      "title": "Hurt so Bad",
-      "duration": 152,
-      "rank": 134388,
-      "isrc": "USSM19902013",
-      "artist": {
-        "name": "Johnny Cash"
-      },
-      "album": {
-        "title": "I Would Like to See You Again"
-      }
-    },
-    {
-      "id": 2256046587,
-      "title": "Hurt",
-      "duration": 236,
-      "rank": 68354,
-      "isrc": "TCAHB2302425",
-      "artist": {
-        "name": "The Ghost of Johnny Cash"
-      },
-      "album": {
-        "title": "Hurt"
-      }
-    },
-    {
-      "id": 62936534,
-      "title": "Hurt (As Made Famous By Nine Inch Nails and Johnny Cash)",
-      "duration": 198,
-      "rank": 105055,
-      "isrc": "GB8XC1058656",
-      "artist": {
-        "name": "Simon James"
-      },
-      "album": {
-        "title": "Unplugged - 50 Acoustic Favourites"
-      }
-    },
-    {
-      "id": 75962803,
-      "title": "A Certain Kinda Hurtin'",
-      "duration": 122,
-      "rank": 61770,
-      "isrc": "USG4X1200050",
-      "artist": {
-        "name": "Johnny Cash"
-      },
-      "album": {
-        "title": "Singles Plus"
-      }
-    },
-    {
-      "id": 448821152,
-      "title": "Hurt",
-      "duration": 255,
-      "rank": 21641,
-      "isrc": "DK7U61600119",
-      "artist": {
-        "name": "I Am Johnny Cash"
-      },
-      "album": {
-        "title": "I Am Johnny Cash"
-      }
-    },
-    {
-      "id": 2831161502,
-      "title": "Hurt (Karaoke Version Originally Performed by Johnny Cash)",
-      "duration": 218,
-      "rank": 25404,
-      "isrc": "AUXN22462371",
-      "artist": {
-        "name": "Singer's Best"
-      },
-      "album": {
-        "title": "Hurt (Karaoke Version Originally Performed by Johnny Cash)"
-      }
-    },
-    {
-      "id": 3897358851,
-      "title": "Wanna Be Big Bad Johnny Cash",
-      "duration": 201,
-      "rank": 250056,
-      "isrc": "NLB932400005",
-      "artist": {
-        "name": "Beth Hart"
-      },
-      "album": {
-        "title": "You Still Got Me (Deluxe)"
-      }
-    },
-    {
-      "id": 3897359091,
-      "title": "Wanna Be Big Bad Johnny Cash (Extended version)",
-      "duration": 218,
-      "rank": 200742,
-      "isrc": "NLB932400020",
-      "artist": {
-        "name": "Beth Hart"
-      },
-      "album": {
-        "title": "You Still Got Me (Deluxe)"
-      }
-    },
-    {
-      "id": 372538491,
-      "title": "Johnny Cash",
-      "duration": 240,
-      "rank": 54181,
-      "isrc": "GBCFB1700093",
-      "artist": {
-        "name": "RAC"
-      },
-      "album": {
-        "title": "EGO"
-      }
-    },
-    {
-      "id": 1762337977,
-      "title": "Doin' My Time (Album Version)",
-      "duration": 205,
-      "rank": 96050,
-      "isrc": "USMC19238262",
-      "artist": {
-        "name": "Johnny Cash"
-      },
-      "album": {
-        "title": "This One's Gonna Hurt You"
-      }
-    },
-    {
-      "id": 123813686,
-      "title": "The Man Comes Around",
-      "duration": 267,
-      "rank": 72365,
-      "isrc": "US3M50345017",
-      "artist": {
-        "name": "Johnny Cash"
-      },
-      "album": {
-        "title": "The Hunted (Music From The Motion Picture)"
-      }
-    },
-    {
-      "id": 108784144,
-      "title": "Hurt",
-      "duration": 233,
-      "rank": 133120,
-      "isrc": "GBDMT1300933",
-      "artist": {
-        "name": "Runaground"
-      },
-      "album": {
-        "title": "Hurt (originally by Nine Inch Nails and then Johnny Cash)"
-      }
-    },
-    {
-      "id": 998833072,
-      "title": "Birth Of Rock And Roll",
-      "duration": 261,
-      "rank": 340110,
-      "isrc": "USPR39401513",
-      "artist": {
-        "name": "Carl Perkins"
-      },
-      "album": {
-        "title": "Complete Mercury Albums 1986-1991"
-      }
-    },
-    {
-      "id": 2804945522,
-      "title": "Redemption",
-      "duration": 498,
-      "rank": 172741,
-      "isrc": "SEWAT0800108",
-      "artist": {
-        "name": "Ebbot Lundberg"
-      },
-      "album": {
-        "title": "Hurt – En mässa med sånger av Johnny Cash"
-      }
-    },
-    {
-      "id": 4645111,
-      "title": "Johnny Cash",
-      "duration": 177,
-      "rank": 75492,
-      "isrc": "GBCEL0300387",
-      "artist": {
-        "name": "Sons and Daughters"
-      },
-      "album": {
-        "title": "Johnny Cash / Hunt"
-      }
-    },
-    {
-      "id": 105823034,
-      "title": "Hurt",
-      "duration": 220,
-      "rank": 95883,
-      "isrc": "TCACH1583047",
-      "artist": {
-        "name": "United Guitar Players"
-      },
-      "album": {
-        "title": "Instrumental Acoustic Guitar Renditions of Johnny Cash Songs"
+        "title": "Beyond the Highway to Hell",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b5ff760528d12f655b456d07c569e150/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -322,7 +66,288 @@
         "name": "Aiden Yoo"
       },
       "album": {
-        "title": "Neck Lsu"
+        "title": "Neck Lsu",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b552f0ef1338e317a802524ba02a7cd0/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2801140832,
+      "title": "Hurt Johnny Cash",
+      "duration": 89,
+      "rank": 19070,
+      "isrc": "FRX762488864",
+      "artist": {
+        "name": "Lee Sang Gul"
+      },
+      "album": {
+        "title": "Neck Lsu",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/32920a025f538e362e5decbddaab5ce5/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2828335092,
+      "title": "Hurt Johnny Cash",
+      "duration": 117,
+      "rank": 5674,
+      "isrc": "DGA052400092",
+      "artist": {
+        "name": "Lee Sang Gul"
+      },
+      "album": {
+        "title": "Director Krennic",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9da017c6c85dfe6c908e3d37df69e78e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2764696971,
+      "title": "Hurt Johnny Cash Reaction",
+      "duration": 89,
+      "rank": 17965,
+      "isrc": "FRX452461377",
+      "artist": {
+        "name": "Lee Sang Gul"
+      },
+      "album": {
+        "title": "Bottle Dance",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7408a91434d3e30d626941472b4fab65/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1762337977,
+      "title": "Doin' My Time (Album Version)",
+      "duration": 205,
+      "rank": 33618,
+      "isrc": "USMC19238262",
+      "artist": {
+        "name": "Johnny Cash"
+      },
+      "album": {
+        "title": "This One's Gonna Hurt You",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e86186174d1d2ceb3b2c77cc3153056f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4645112,
+      "title": "Hunt",
+      "duration": 188,
+      "rank": 33221,
+      "isrc": "GBCEL0300388",
+      "artist": {
+        "name": "Sons and Daughters"
+      },
+      "album": {
+        "title": "Johnny Cash / Hunt",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/084e2a81ff019a161bb45464499048ff/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 70781289,
+      "title": "Hurt",
+      "duration": 222,
+      "rank": 6883,
+      "isrc": "GBQRF0835950",
+      "artist": {
+        "name": "King of the Road"
+      },
+      "album": {
+        "title": "Folsom Prison Blues: Tribute to Johnny Cash",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9562ebf42f5aff4622216aa62455877d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1454776632,
+      "title": "Hurt (From \"Colombiana\")",
+      "duration": 217,
+      "rank": 7061,
+      "isrc": "AUDD31502612",
+      "artist": {
+        "name": "Country AllStar Band"
+      },
+      "album": {
+        "title": "Johnny Cash at the Movies",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/771f607d73cc8c7f0e96d035b374da34/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1040456162,
+      "title": "Hurt",
+      "duration": 216,
+      "rank": 26668,
+      "isrc": "ATR981211603",
+      "artist": {
+        "name": "KRV"
+      },
+      "album": {
+        "title": "A Tribute To Johnny Cash",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0232aaa0f00efd984e020277bd6de316/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 65076047,
+      "title": "Hurt (Originally Performed By Johnny Cash) [Full Vocal Version]",
+      "duration": 218,
+      "rank": 1620,
+      "isrc": "GBLS40106499",
+      "artist": {
+        "name": "Paris Music"
+      },
+      "album": {
+        "title": "Karaoke Hits 2005, Vol. 12",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d78b13508f5d357411ed4bae9346bad2/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1483838192,
+      "title": "Hurt",
+      "duration": 218,
+      "rank": 25287,
+      "isrc": "ARA822103546",
+      "artist": {
+        "name": "Sweet Little Band"
+      },
+      "album": {
+        "title": "Babies Go Johnny Cash",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4286cd64d91a7720de56a6b5cbc15569/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2797897912,
+      "title": "hurt by johnny cash",
+      "duration": 160,
+      "rank": 18683,
+      "isrc": "QZMEM2417656",
+      "artist": {
+        "name": "J80"
+      },
+      "album": {
+        "title": "WAV",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b036451687449ccb58233a5f2ba807bc/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1878931587,
+      "title": "Hurt (In the Style of Johnny Cash)",
+      "duration": 226,
+      "rank": 2229,
+      "isrc": "USK4W0712853",
+      "artist": {
+        "name": "Stingray"
+      },
+      "album": {
+        "title": "00's Country Pop Jamboree",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2617c23bf074ce73c0c3a05afaddb6f2/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2804945532,
+      "title": "I Won't Back Down",
+      "duration": 221,
+      "rank": 42521,
+      "isrc": "SEWAT0800109",
+      "artist": {
+        "name": "Ebbot Lundberg"
+      },
+      "album": {
+        "title": "Hurt – En mässa med sånger av Johnny Cash",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/20735fd71bafd228703668fed2ca5090/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2804945452,
+      "title": "Folsom Prison Blues",
+      "duration": 209,
+      "rank": 9013,
+      "isrc": "SEWAT0800101",
+      "artist": {
+        "name": "Ebbot Lundberg"
+      },
+      "album": {
+        "title": "Hurt – En mässa med sånger av Johnny Cash",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/20735fd71bafd228703668fed2ca5090/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 85605484,
+      "title": "Hurt (Karaoke Version) [Originally Performed By Johnny Cash]",
+      "duration": 213,
+      "rank": 26757,
+      "isrc": "GBG7W1471697",
+      "artist": {
+        "name": "Zoom Karaoke"
+      },
+      "album": {
+        "title": "Zoom Karaoke Party, Vol. 285",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5c63e294b65997c2a5ac465c4077db28/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1541453962,
+      "title": "Hurt No Mo",
+      "duration": 165,
+      "rank": 11868,
+      "isrc": "QZNMZ2164113",
+      "artist": {
+        "name": "Kampaign Gold"
+      },
+      "album": {
+        "title": "Johnny Cash Files",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/041710ea8bf0826cab82c80421f3002f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2804945522,
+      "title": "Redemption",
+      "duration": 498,
+      "rank": 39110,
+      "isrc": "SEWAT0800108",
+      "artist": {
+        "name": "Ebbot Lundberg"
+      },
+      "album": {
+        "title": "Hurt – En mässa med sånger av Johnny Cash",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/20735fd71bafd228703668fed2ca5090/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 95412392,
+      "title": "Hurt",
+      "duration": 217,
+      "rank": 18598,
+      "isrc": "ES8571465309",
+      "artist": {
+        "name": "Biel Alimanya"
+      },
+      "album": {
+        "title": "Ridin´ to Johnny Cash",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/134921db3139e12f84df9d99dd93192a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 72949351,
+      "title": "Hurt (In the Style of Johnny Cash) [Karaoke Version]",
+      "duration": 222,
+      "rank": 25755,
+      "isrc": "QMDA61384481",
+      "artist": {
+        "name": "Karaoke - Ameritz"
+      },
+      "album": {
+        "title": "Karaoke Hits from the 2000's, Vol. 11",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/1d9452fb143229b6e0da1792be76569b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 855379262,
+      "title": "Hurt",
+      "duration": 251,
+      "rank": 1034,
+      "isrc": "USCGH2026647",
+      "artist": {
+        "name": "Counterfeit Cash"
+      },
+      "album": {
+        "title": "A Tribute to Johnny Cash: A Night in the \"Sun\"",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/96c27afa3217576a5f85be9c1ae3a8ef/250x250-000000-80-0-0.jpg"
       }
     }
   ]

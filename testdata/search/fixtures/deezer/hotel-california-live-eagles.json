@@ -1,146 +1,143 @@
 {
   "data": [
     {
-      "id": 642692332,
-      "title": "Hotel California (Live On MTV, 1994)",
-      "duration": 432,
-      "rank": 721743,
-      "isrc": "USWWW0202466",
-      "artist": {
-        "name": "Eagles"
-      },
-      "album": {
-        "title": "Hell Freezes Over (Remaster 2018)"
-      }
-    },
-    {
       "id": 426703852,
       "title": "Hotel California (Live at The Forum, Los Angeles, CA, 10/20-22/1976)",
       "duration": 409,
-      "rank": 580916,
+      "rank": 581262,
       "isrc": "USRH11703166",
       "artist": {
         "name": "Eagles"
       },
       "album": {
-        "title": "Hotel California (40th Anniversary Expanded Edition)"
+        "title": "Hotel California (40th Anniversary Expanded Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7a6c7b49cfdaf4ee233f66c3070d2f40/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 14611326,
       "title": "Hotel California (Live; 1999 Remaster)",
       "duration": 420,
-      "rank": 484815,
+      "rank": 496213,
       "isrc": "USEE19900349",
       "artist": {
         "name": "Eagles"
       },
       "album": {
-        "title": "Eagles Live"
+        "title": "Eagles Live",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/df5398db59acf98c1e7ccc3792cb3643/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1107316982,
-      "title": "Hotel California (Live From The Forum, Inglewood, CA, 9/12, 14, 15/2018)",
-      "duration": 507,
-      "rank": 389187,
-      "isrc": "USRH12000102",
+      "id": 2647645992,
+      "title": "Hotel California (Live at The Forum, Los Angeles, CA, 10/20-22/1976)",
+      "duration": 409,
+      "rank": 188926,
+      "isrc": "USRH11703166",
       "artist": {
         "name": "Eagles"
       },
       "album": {
-        "title": "Live From The Forum MMXVIII"
-      }
-    },
-    {
-      "id": 68097792,
-      "title": "Victim of Love (2013 Remaster)",
-      "duration": 250,
-      "rank": 382391,
-      "isrc": "USEE11300358",
-      "artist": {
-        "name": "Eagles"
-      },
-      "album": {
-        "title": "Hotel California (2013 Remaster)"
+        "title": "To the Limit: The Essential Collection",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6df60217f052a8d5cf5aaa57a21df27f/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 68097794,
       "title": "Try and Love Again (2013 Remaster)",
       "duration": 311,
-      "rank": 482430,
+      "rank": 514026,
       "isrc": "USEE11300360",
       "artist": {
         "name": "Eagles"
       },
       "album": {
-        "title": "Hotel California (2013 Remaster)"
-      }
-    },
-    {
-      "id": 73485610,
-      "title": "Hotel California (Live at the Millennium Concert, Staples Center, Los Angeles, CA, 12/31/1999; 2013 Remaster)",
-      "duration": 416,
-      "rank": 211313,
-      "isrc": "USEE11300799",
-      "artist": {
-        "name": "Eagles"
-      },
-      "album": {
-        "title": "Selected Works 1972-1999"
+        "title": "Hotel California (2013 Remaster)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ef02459f8e72f33acef71617a97d3999/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 68097789,
       "title": "Life in the Fast Lane (2013 Remaster)",
       "duration": 286,
-      "rank": 444948,
+      "rank": 462826,
       "isrc": "USEE11300355",
       "artist": {
         "name": "Eagles"
       },
       "album": {
-        "title": "Hotel California (2013 Remaster)"
+        "title": "Hotel California (2013 Remaster)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ef02459f8e72f33acef71617a97d3999/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 426703772,
-      "title": "Take It Easy (Live at The Forum, Los Angeles, CA, 10/20-22/1976)",
-      "duration": 287,
-      "rank": 391841,
-      "isrc": "USRH11703165",
+      "id": 1107316982,
+      "title": "Hotel California (Live From The Forum, Inglewood, CA, 9/12, 14, 15/2018)",
+      "duration": 507,
+      "rank": 379355,
+      "isrc": "USRH12000102",
       "artist": {
         "name": "Eagles"
       },
       "album": {
-        "title": "Hotel California (40th Anniversary Expanded Edition)"
+        "title": "Live From The Forum MMXVIII",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0100411e022c073847fd0c66e8435023/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1014218592,
+      "title": "Hotel California (Live From The Forum, Inglewood, CA, 9/12, 14, 15/2018)",
+      "duration": 507,
+      "rank": 221292,
+      "isrc": "USRH12000102",
+      "artist": {
+        "name": "Eagles"
+      },
+      "album": {
+        "title": "Hotel California (Live From The Forum, Inglewood, CA, 9/12, 14, 15/2018)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0f0755a28123a991c6d025c24a8c0619/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 73485610,
+      "title": "Hotel California (Live at the Millennium Concert, Staples Center, Los Angeles, CA, 12/31/1999; 2013 Remaster)",
+      "duration": 416,
+      "rank": 231577,
+      "isrc": "USEE11300799",
+      "artist": {
+        "name": "Eagles"
+      },
+      "album": {
+        "title": "Selected Works 1972-1999",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f2857453c7a3bc8938dc122473e482be/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 642692332,
+      "title": "Hotel California (Live On MTV, 1994)",
+      "duration": 432,
+      "rank": 752501,
+      "isrc": "USWWW0202466",
+      "artist": {
+        "name": "Eagles"
+      },
+      "album": {
+        "title": "Hell Freezes Over (Remaster 2018)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2d8ad0dfdf16395cf21cb153f806b094/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 426703862,
       "title": "Already Gone (Live at The Forum, Los Angeles, CA, 10/20-22/1976)",
       "duration": 315,
-      "rank": 286767,
+      "rank": 242574,
       "isrc": "USRH11703162",
       "artist": {
         "name": "Eagles"
       },
       "album": {
-        "title": "Hotel California (40th Anniversary Expanded Edition)"
-      }
-    },
-    {
-      "id": 426703822,
-      "title": "Witchy Woman (Live at The Forum, Los Angeles, CA, 10/20-22/1976)",
-      "duration": 260,
-      "rank": 309971,
-      "isrc": "USRH11703163",
-      "artist": {
-        "name": "Eagles"
-      },
-      "album": {
-        "title": "Hotel California (40th Anniversary Expanded Edition)"
+        "title": "Hotel California (40th Anniversary Expanded Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7a6c7b49cfdaf4ee233f66c3070d2f40/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -153,33 +150,204 @@
         "name": "Eagles"
       },
       "album": {
-        "title": "Hotel California (40th Anniversary Expanded Edition)"
-      }
-    },
-    {
-      "id": 426703842,
-      "title": "One of These Nights (Live at The Forum, Los Angeles, CA, 10/20-22/1976)",
-      "duration": 232,
-      "rank": 329123,
-      "isrc": "USRH11703174",
-      "artist": {
-        "name": "Eagles"
-      },
-      "album": {
-        "title": "Hotel California (40th Anniversary Expanded Edition)"
+        "title": "Hotel California (40th Anniversary Expanded Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7a6c7b49cfdaf4ee233f66c3070d2f40/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 426703802,
       "title": "James Dean (Live at The Forum, Los Angeles, CA, 10/20-22/1976)",
       "duration": 229,
-      "rank": 289466,
+      "rank": 272996,
       "isrc": "USRH11703170",
       "artist": {
         "name": "Eagles"
       },
       "album": {
-        "title": "Hotel California (40th Anniversary Expanded Edition)"
+        "title": "Hotel California (40th Anniversary Expanded Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7a6c7b49cfdaf4ee233f66c3070d2f40/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 426703822,
+      "title": "Witchy Woman (Live at The Forum, Los Angeles, CA, 10/20-22/1976)",
+      "duration": 260,
+      "rank": 279771,
+      "isrc": "USRH11703163",
+      "artist": {
+        "name": "Eagles"
+      },
+      "album": {
+        "title": "Hotel California (40th Anniversary Expanded Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7a6c7b49cfdaf4ee233f66c3070d2f40/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 702763392,
+      "title": "Hotel California",
+      "duration": 494,
+      "rank": 46966,
+      "isrc": "DEA891900403",
+      "artist": {
+        "name": "kalle kalima"
+      },
+      "album": {
+        "title": "Flying Like Eagles",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/731ee136784fffab16d7dec905735e81/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 426703772,
+      "title": "Take It Easy (Live at The Forum, Los Angeles, CA, 10/20-22/1976)",
+      "duration": 287,
+      "rank": 354068,
+      "isrc": "USRH11703165",
+      "artist": {
+        "name": "Eagles"
+      },
+      "album": {
+        "title": "Hotel California (40th Anniversary Expanded Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7a6c7b49cfdaf4ee233f66c3070d2f40/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 642692422,
+      "title": "Desperado (Live On MTV, 1994)",
+      "duration": 257,
+      "rank": 295972,
+      "isrc": "USWWW0202474",
+      "artist": {
+        "name": "Eagles"
+      },
+      "album": {
+        "title": "Hell Freezes Over (Remaster 2018)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2d8ad0dfdf16395cf21cb153f806b094/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 426703842,
+      "title": "One of These Nights (Live at The Forum, Los Angeles, CA, 10/20-22/1976)",
+      "duration": 232,
+      "rank": 337106,
+      "isrc": "USRH11703174",
+      "artist": {
+        "name": "Eagles"
+      },
+      "album": {
+        "title": "Hotel California (40th Anniversary Expanded Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7a6c7b49cfdaf4ee233f66c3070d2f40/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 642692372,
+      "title": "New York Minute (Live On MTV, 1994)",
+      "duration": 397,
+      "rank": 343858,
+      "isrc": "USWWW0202461",
+      "artist": {
+        "name": "Eagles"
+      },
+      "album": {
+        "title": "Hell Freezes Over (Remaster 2018)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2d8ad0dfdf16395cf21cb153f806b094/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 642692412,
+      "title": "Life In The Fast Lane (Live On MTV, 1994)",
+      "duration": 361,
+      "rank": 367940,
+      "isrc": "USWWW0202473",
+      "artist": {
+        "name": "Eagles"
+      },
+      "album": {
+        "title": "Hell Freezes Over (Remaster 2018)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2d8ad0dfdf16395cf21cb153f806b094/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 642692322,
+      "title": "Tequila Sunrise (Live On MTV, 1994)",
+      "duration": 207,
+      "rank": 343635,
+      "isrc": "USWWW0202465",
+      "artist": {
+        "name": "Eagles"
+      },
+      "album": {
+        "title": "Hell Freezes Over (Remaster 2018)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2d8ad0dfdf16395cf21cb153f806b094/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 642692342,
+      "title": "Wasted Time (Live On MTV, 1994)",
+      "duration": 319,
+      "rank": 313705,
+      "isrc": "USWWW0202467",
+      "artist": {
+        "name": "Eagles"
+      },
+      "album": {
+        "title": "Hell Freezes Over (Remaster 2018)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2d8ad0dfdf16395cf21cb153f806b094/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 426703782,
+      "title": "Take It to the Limit (Live at The Forum, Los Angeles, CA, 10/20-22/1976)",
+      "duration": 318,
+      "rank": 292127,
+      "isrc": "USRH11703173",
+      "artist": {
+        "name": "Eagles"
+      },
+      "album": {
+        "title": "Hotel California (40th Anniversary Expanded Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7a6c7b49cfdaf4ee233f66c3070d2f40/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 642692382,
+      "title": "The Last Resort (Live On MTV, 1994)",
+      "duration": 444,
+      "rank": 326486,
+      "isrc": "USWWW0202470",
+      "artist": {
+        "name": "Eagles"
+      },
+      "album": {
+        "title": "Hell Freezes Over (Remaster 2018)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2d8ad0dfdf16395cf21cb153f806b094/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 642692402,
+      "title": "In The City (Live On MTV, 1994)",
+      "duration": 245,
+      "rank": 265789,
+      "isrc": "USWWW0202472",
+      "artist": {
+        "name": "Eagles"
+      },
+      "album": {
+        "title": "Hell Freezes Over (Remaster 2018)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2d8ad0dfdf16395cf21cb153f806b094/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 642692392,
+      "title": "Take It Easy (Live On MTV, 1994)",
+      "duration": 276,
+      "rank": 326308,
+      "isrc": "USWWW0202471",
+      "artist": {
+        "name": "Eagles"
+      },
+      "album": {
+        "title": "Hell Freezes Over (Remaster 2018)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2d8ad0dfdf16395cf21cb153f806b094/250x250-000000-80-0-0.jpg"
       }
     }
   ]

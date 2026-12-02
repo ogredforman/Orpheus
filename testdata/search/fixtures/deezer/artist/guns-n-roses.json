@@ -9,7 +9,8 @@
         "name": "Guns N' Roses"
       },
       "album": {
-        "title": "Appetite For Destruction (Super Deluxe Edition)"
+        "title": "Appetite For Destruction (Super Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8bfe7b3b0985d9ff0751090fb2b6f73f/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -21,19 +22,21 @@
         "name": "Guns N' Roses"
       },
       "album": {
-        "title": "Appetite For Destruction (Super Deluxe Edition)"
+        "title": "Appetite For Destruction (Super Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8bfe7b3b0985d9ff0751090fb2b6f73f/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 505510232,
-      "title": "Knockin' On Heaven's Door",
-      "duration": 336,
-      "rank": 945107,
+      "id": 1169683,
+      "title": "November Rain",
+      "duration": 537,
+      "rank": 918299,
       "artist": {
         "name": "Guns N' Roses"
       },
       "album": {
-        "title": "Use Your Illusion II"
+        "title": "Use Your Illusion I",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/546fe1eca5d3bf48c6a48fb3c0ddac63/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -45,7 +48,21 @@
         "name": "Guns N' Roses"
       },
       "album": {
-        "title": "Appetite For Destruction (Super Deluxe Edition)"
+        "title": "Appetite For Destruction (Super Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8bfe7b3b0985d9ff0751090fb2b6f73f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 505510232,
+      "title": "Knockin' On Heaven's Door",
+      "duration": 336,
+      "rank": 945107,
+      "artist": {
+        "name": "Guns N' Roses"
+      },
+      "album": {
+        "title": "Use Your Illusion II",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c32f893b8670d5a3d9b1e70078bbc8fa/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -57,19 +74,8 @@
         "name": "Guns N' Roses"
       },
       "album": {
-        "title": "Use Your Illusion I"
-      }
-    },
-    {
-      "id": 505510312,
-      "title": "You Could Be Mine",
-      "duration": 343,
-      "rank": 732800,
-      "artist": {
-        "name": "Guns N' Roses"
-      },
-      "album": {
-        "title": "Use Your Illusion II"
+        "title": "Use Your Illusion I",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/546fe1eca5d3bf48c6a48fb3c0ddac63/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -81,7 +87,8 @@
         "name": "Guns N' Roses"
       },
       "album": {
-        "title": "Greatest Hits"
+        "title": "Greatest Hits",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e4598a2fe01c6f65b0a2520aec20656e/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -93,7 +100,21 @@
         "name": "Guns N' Roses"
       },
       "album": {
-        "title": "Use Your Illusion I"
+        "title": "Use Your Illusion I",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/546fe1eca5d3bf48c6a48fb3c0ddac63/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 505510312,
+      "title": "You Could Be Mine",
+      "duration": 343,
+      "rank": 733766,
+      "artist": {
+        "name": "Guns N' Roses"
+      },
+      "album": {
+        "title": "Use Your Illusion II",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c32f893b8670d5a3d9b1e70078bbc8fa/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -105,7 +126,34 @@
         "name": "Guns N' Roses"
       },
       "album": {
-        "title": "Use Your Illusion II"
+        "title": "Use Your Illusion II",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c32f893b8670d5a3d9b1e70078bbc8fa/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 518458112,
+      "title": "Nightrain",
+      "duration": 266,
+      "rank": 605938,
+      "artist": {
+        "name": "Guns N' Roses"
+      },
+      "album": {
+        "title": "Appetite For Destruction (Super Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8bfe7b3b0985d9ff0751090fb2b6f73f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 518457262,
+      "title": "It's So Easy",
+      "duration": 201,
+      "rank": 576539,
+      "artist": {
+        "name": "Guns N' Roses"
+      },
+      "album": {
+        "title": "Appetite For Destruction",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/75c0f08e23dca1c8e25b298ee67a41d1/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -117,7 +165,21 @@
         "name": "Guns N' Roses"
       },
       "album": {
-        "title": "Use Your Illusion I (Deluxe Edition)"
+        "title": "Use Your Illusion I (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a09f568b4a445d9605b1e19959d00e77/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 119519238,
+      "title": "Down On The Farm",
+      "duration": 207,
+      "rank": 436062,
+      "artist": {
+        "name": "Guns N' Roses"
+      },
+      "album": {
+        "title": "The Spaghetti Incident?",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7d2814d6c110b68afb3efd5573624666/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -129,175 +191,34 @@
         "name": "Guns N' Roses"
       },
       "album": {
-        "title": "Appetite For Destruction (Super Deluxe Edition)"
-      }
-    },
-    {
-      "id": 518458112,
-      "title": "Nightrain",
-      "duration": 266,
-      "rank": 611852,
-      "artist": {
-        "name": "Guns N' Roses"
-      },
-      "album": {
-        "title": "Appetite For Destruction (Super Deluxe Edition)"
-      }
-    },
-    {
-      "id": 505510302,
-      "title": "Estranged",
-      "duration": 560,
-      "rank": 696892,
-      "artist": {
-        "name": "Guns N' Roses"
-      },
-      "album": {
-        "title": "Use Your Illusion II"
-      }
-    },
-    {
-      "id": 119519234,
-      "title": "Since I Don't Have You",
-      "duration": 258,
-      "rank": 636057,
-      "artist": {
-        "name": "Guns N' Roses"
-      },
-      "album": {
-        "title": "The Spaghetti Incident?"
-      }
-    },
-    {
-      "id": 518458152,
-      "title": "My Michelle",
-      "duration": 219,
-      "rank": 566301,
-      "artist": {
-        "name": "Guns N' Roses"
-      },
-      "album": {
-        "title": "Appetite For Destruction (Super Deluxe Edition)"
-      }
-    },
-    {
-      "id": 518457262,
-      "title": "It's So Easy",
-      "duration": 201,
-      "rank": 540429,
-      "artist": {
-        "name": "Guns N' Roses"
-      },
-      "album": {
-        "title": "Appetite For Destruction"
+        "title": "Appetite For Destruction (Super Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8bfe7b3b0985d9ff0751090fb2b6f73f/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 1091041642,
       "title": "Sympathy For The Devil",
       "duration": 455,
-      "rank": 636709,
+      "rank": 602631,
       "artist": {
         "name": "Guns N' Roses"
       },
       "album": {
-        "title": "Greatest Hits"
+        "title": "Greatest Hits",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e4598a2fe01c6f65b0a2520aec20656e/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 518458202,
-      "title": "Rocket Queen",
-      "duration": 373,
-      "rank": 560039,
+      "id": 4437616081,
+      "title": "Estranged",
+      "duration": 561,
+      "rank": 697444,
       "artist": {
         "name": "Guns N' Roses"
       },
       "album": {
-        "title": "Appetite For Destruction (Super Deluxe Edition)"
-      }
-    },
-    {
-      "id": 120513046,
-      "title": "Better",
-      "duration": 297,
-      "rank": 511228,
-      "artist": {
-        "name": "Guns N' Roses"
-      },
-      "album": {
-        "title": "Chinese Democracy"
-      }
-    },
-    {
-      "id": 505510272,
-      "title": "Pretty Tied Up (The Perils Of Rock N' Roll Decadence)",
-      "duration": 286,
-      "rank": 422576,
-      "artist": {
-        "name": "Guns N' Roses"
-      },
-      "album": {
-        "title": "Use Your Illusion II"
-      }
-    },
-    {
-      "id": 518457282,
-      "title": "Out Ta Get Me",
-      "duration": 260,
-      "rank": 515794,
-      "artist": {
-        "name": "Guns N' Roses"
-      },
-      "album": {
-        "title": "Appetite For Destruction"
-      }
-    },
-    {
-      "id": 1169689,
-      "title": "Coma",
-      "duration": 616,
-      "rank": 516824,
-      "artist": {
-        "name": "Guns N' Roses"
-      },
-      "album": {
-        "title": "Use Your Illusion I"
-      }
-    },
-    {
-      "id": 505510222,
-      "title": "Yesterdays",
-      "duration": 193,
-      "rank": 592568,
-      "artist": {
-        "name": "Guns N' Roses"
-      },
-      "album": {
-        "title": "Use Your Illusion II"
-      }
-    },
-    {
-      "id": 1152028,
-      "title": "Welcome To The Jungle (Live In Argentina / 1992)",
-      "duration": 308,
-      "rank": 589471,
-      "artist": {
-        "name": "Guns N' Roses"
-      },
-      "album": {
-        "title": "Live Era '87-'93"
-      }
-    },
-    {
-      "id": 1091041522,
-      "title": "Shadow Of Your Love",
-      "duration": 185,
-      "rank": 469793,
-      "artist": {
-        "name": "Guns N' Roses"
-      },
-      "album": {
-        "title": "Greatest Hits"
+        "title": "GNR: The Epics",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/48ea30541ba2fd91a762002378ddf5bb/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -309,163 +230,60 @@
         "name": "Guns N' Roses"
       },
       "album": {
-        "title": "G N' R Lies"
+        "title": "G N' R Lies",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3859af303ac402533e784e17e3ecb13a/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1089950,
-      "title": "One In A Million (Album Version)",
-      "duration": 368,
-      "rank": 456544,
+      "id": 518458152,
+      "title": "My Michelle",
+      "duration": 219,
+      "rank": 535865,
       "artist": {
         "name": "Guns N' Roses"
       },
       "album": {
-        "title": "G N' R Lies"
+        "title": "Appetite For Destruction (Super Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8bfe7b3b0985d9ff0751090fb2b6f73f/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 505510262,
-      "title": "Breakdown",
-      "duration": 418,
-      "rank": 438151,
+      "id": 119519234,
+      "title": "Since I Don't Have You",
+      "duration": 258,
+      "rank": 636057,
       "artist": {
         "name": "Guns N' Roses"
       },
       "album": {
-        "title": "Use Your Illusion II"
+        "title": "The Spaghetti Incident?",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7d2814d6c110b68afb3efd5573624666/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 505510212,
-      "title": "14 Years",
-      "duration": 261,
-      "rank": 523538,
+      "id": 518458202,
+      "title": "Rocket Queen",
+      "duration": 373,
+      "rank": 560039,
       "artist": {
         "name": "Guns N' Roses"
       },
       "album": {
-        "title": "Use Your Illusion II"
+        "title": "Appetite For Destruction (Super Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8bfe7b3b0985d9ff0751090fb2b6f73f/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 505510282,
-      "title": "Locomotive (Complicity)",
-      "duration": 522,
-      "rank": 464750,
+      "id": 518458572,
+      "title": "November Rain (Acoustic Version / 1986 Sound City Session)",
+      "duration": 300,
+      "rank": 662397,
       "artist": {
         "name": "Guns N' Roses"
       },
       "album": {
-        "title": "Use Your Illusion II"
-      }
-    },
-    {
-      "id": 518457342,
-      "title": "You're Crazy",
-      "duration": 197,
-      "rank": 453284,
-      "artist": {
-        "name": "Guns N' Roses"
-      },
-      "album": {
-        "title": "Appetite For Destruction"
-      }
-    },
-    {
-      "id": 120513066,
-      "title": "This I Love",
-      "duration": 334,
-      "rank": 629558,
-      "artist": {
-        "name": "Guns N' Roses"
-      },
-      "album": {
-        "title": "Chinese Democracy"
-      }
-    },
-    {
-      "id": 518457322,
-      "title": "Think About You",
-      "duration": 230,
-      "rank": 491693,
-      "artist": {
-        "name": "Guns N' Roses"
-      },
-      "album": {
-        "title": "Appetite For Destruction"
-      }
-    },
-    {
-      "id": 518457352,
-      "title": "Anything Goes",
-      "duration": 205,
-      "rank": 430407,
-      "artist": {
-        "name": "Guns N' Roses"
-      },
-      "album": {
-        "title": "Appetite For Destruction"
-      }
-    },
-    {
-      "id": 1091041622,
-      "title": "Ain't It Fun",
-      "duration": 307,
-      "rank": 494377,
-      "artist": {
-        "name": "Guns N' Roses"
-      },
-      "album": {
-        "title": "Greatest Hits"
-      }
-    },
-    {
-      "id": 119519238,
-      "title": "Down On The Farm",
-      "duration": 207,
-      "rank": 371511,
-      "artist": {
-        "name": "Guns N' Roses"
-      },
-      "album": {
-        "title": "The Spaghetti Incident?"
-      }
-    },
-    {
-      "id": 1169680,
-      "title": "Bad Obsession",
-      "duration": 326,
-      "rank": 428845,
-      "artist": {
-        "name": "Guns N' Roses"
-      },
-      "album": {
-        "title": "Use Your Illusion I"
-      }
-    },
-    {
-      "id": 518458282,
-      "title": "Used To Love Her",
-      "duration": 190,
-      "rank": 292098,
-      "artist": {
-        "name": "Guns N' Roses"
-      },
-      "album": {
-        "title": "Appetite For Destruction (Super Deluxe Edition)"
-      }
-    },
-    {
-      "id": 1169684,
-      "title": "The Garden",
-      "duration": 322,
-      "rank": 412829,
-      "artist": {
-        "name": "Guns N' Roses"
-      },
-      "album": {
-        "title": "Use Your Illusion I"
+        "title": "Appetite For Destruction (Super Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8bfe7b3b0985d9ff0751090fb2b6f73f/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -477,43 +295,177 @@
         "name": "Guns N' Roses"
       },
       "album": {
-        "title": "Use Your Illusion II"
+        "title": "Use Your Illusion II",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c32f893b8670d5a3d9b1e70078bbc8fa/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 505510242,
-      "title": "Get In The Ring",
-      "duration": 341,
-      "rank": 476789,
+      "id": 120513066,
+      "title": "This I Love",
+      "duration": 334,
+      "rank": 644103,
       "artist": {
         "name": "Guns N' Roses"
       },
       "album": {
-        "title": "Use Your Illusion II"
+        "title": "Chinese Democracy",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/fe0e410c4205a0fc4ba6271414fb065f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1152028,
+      "title": "Welcome To The Jungle (Live In Argentina / 1992)",
+      "duration": 308,
+      "rank": 546676,
+      "artist": {
+        "name": "Guns N' Roses"
+      },
+      "album": {
+        "title": "Live Era '87-'93",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ddc369e14ca9dba4cdaad175a7f7b1df/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 518457342,
+      "title": "You're Crazy",
+      "duration": 197,
+      "rank": 453284,
+      "artist": {
+        "name": "Guns N' Roses"
+      },
+      "album": {
+        "title": "Appetite For Destruction",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/75c0f08e23dca1c8e25b298ee67a41d1/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 3695029912,
       "title": "Nothin'",
       "duration": 263,
-      "rank": 507639,
+      "rank": 508070,
       "artist": {
         "name": "Guns N' Roses"
       },
       "album": {
-        "title": "Nothin'"
+        "title": "Nothin'",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/1bbdfb236d10f82d9d67507e73808ee7/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1152043,
-      "title": "Knockin' On Heaven's Door (Live In London / 1992)",
-      "duration": 447,
-      "rank": 449815,
+      "id": 1999233387,
+      "title": "Yesterdays (2022 Remaster)",
+      "duration": 193,
+      "rank": 295904,
       "artist": {
         "name": "Guns N' Roses"
       },
       "album": {
-        "title": "Live Era '87-'93"
+        "title": "Use Your Illusion II (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/68ef6582be8af87fb79d0d0d344e0219/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 518457322,
+      "title": "Think About You",
+      "duration": 230,
+      "rank": 491693,
+      "artist": {
+        "name": "Guns N' Roses"
+      },
+      "album": {
+        "title": "Appetite For Destruction",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/75c0f08e23dca1c8e25b298ee67a41d1/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 120513042,
+      "title": "Chinese Democracy",
+      "duration": 283,
+      "rank": 461989,
+      "artist": {
+        "name": "Guns N' Roses"
+      },
+      "album": {
+        "title": "Chinese Democracy",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/fe0e410c4205a0fc4ba6271414fb065f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1089950,
+      "title": "One In A Million (Album Version)",
+      "duration": 368,
+      "rank": 456544,
+      "artist": {
+        "name": "Guns N' Roses"
+      },
+      "album": {
+        "title": "G N' R Lies",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3859af303ac402533e784e17e3ecb13a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 518457282,
+      "title": "Out Ta Get Me",
+      "duration": 260,
+      "rank": 512365,
+      "artist": {
+        "name": "Guns N' Roses"
+      },
+      "album": {
+        "title": "Appetite For Destruction",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/75c0f08e23dca1c8e25b298ee67a41d1/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 518458282,
+      "title": "Used To Love Her",
+      "duration": 190,
+      "rank": 332914,
+      "artist": {
+        "name": "Guns N' Roses"
+      },
+      "album": {
+        "title": "Appetite For Destruction (Super Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8bfe7b3b0985d9ff0751090fb2b6f73f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 508375702,
+      "title": "Welcome To The Jungle (1986 Sound City Session)",
+      "duration": 298,
+      "rank": 382737,
+      "artist": {
+        "name": "Guns N' Roses"
+      },
+      "album": {
+        "title": "Welcome To The Jungle (1986 Sound City Session)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c2139991dbfdbd934f296fdf512286f6/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1999224027,
+      "title": "Don't Damn Me (2022 Remaster)",
+      "duration": 315,
+      "rank": 234437,
+      "artist": {
+        "name": "Guns N' Roses"
+      },
+      "album": {
+        "title": "Use Your Illusion I (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a09f568b4a445d9605b1e19959d00e77/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1169680,
+      "title": "Bad Obsession",
+      "duration": 326,
+      "rank": 436643,
+      "artist": {
+        "name": "Guns N' Roses"
+      },
+      "album": {
+        "title": "Use Your Illusion I",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/546fe1eca5d3bf48c6a48fb3c0ddac63/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -525,79 +477,177 @@
         "name": "Guns N' Roses"
       },
       "album": {
-        "title": "Hard Skool"
+        "title": "Hard Skool",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/94fcbf648d19d2b53141539f534bb805/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1169685,
-      "title": "Garden Of Eden",
-      "duration": 161,
-      "rank": 375137,
+      "id": 1999224057,
+      "title": "Coma (2022 Remaster)",
+      "duration": 614,
+      "rank": 255979,
       "artist": {
         "name": "Guns N' Roses"
       },
       "album": {
-        "title": "Use Your Illusion I"
-      }
-    },
-    {
-      "id": 120513068,
-      "title": "Prostitute",
-      "duration": 375,
-      "rank": 279801,
-      "artist": {
-        "name": "Guns N' Roses"
-      },
-      "album": {
-        "title": "Chinese Democracy"
-      }
-    },
-    {
-      "id": 1169681,
-      "title": "Back Off Bitch",
-      "duration": 301,
-      "rank": 405875,
-      "artist": {
-        "name": "Guns N' Roses"
-      },
-      "album": {
-        "title": "Use Your Illusion I"
-      }
-    },
-    {
-      "id": 1169675,
-      "title": "Dust N' Bones",
-      "duration": 298,
-      "rank": 450804,
-      "artist": {
-        "name": "Guns N' Roses"
-      },
-      "album": {
-        "title": "Use Your Illusion I"
-      }
-    },
-    {
-      "id": 120513042,
-      "title": "Chinese Democracy",
-      "duration": 283,
-      "rank": 460764,
-      "artist": {
-        "name": "Guns N' Roses"
-      },
-      "album": {
-        "title": "Chinese Democracy"
+        "title": "Use Your Illusion I (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a09f568b4a445d9605b1e19959d00e77/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 1169674,
       "title": "Right Next Door To Hell",
       "duration": 182,
-      "rank": 426521,
+      "rank": 461004,
       "artist": {
         "name": "Guns N' Roses"
       },
       "album": {
-        "title": "Use Your Illusion I"
+        "title": "Use Your Illusion I",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/546fe1eca5d3bf48c6a48fb3c0ddac63/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1999233377,
+      "title": "14 Years (2022 Remaster)",
+      "duration": 262,
+      "rank": 295417,
+      "artist": {
+        "name": "Guns N' Roses"
+      },
+      "album": {
+        "title": "Use Your Illusion II (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/68ef6582be8af87fb79d0d0d344e0219/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1169675,
+      "title": "Dust N' Bones",
+      "duration": 298,
+      "rank": 414331,
+      "artist": {
+        "name": "Guns N' Roses"
+      },
+      "album": {
+        "title": "Use Your Illusion I",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/546fe1eca5d3bf48c6a48fb3c0ddac63/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 120513046,
+      "title": "Better",
+      "duration": 297,
+      "rank": 511228,
+      "artist": {
+        "name": "Guns N' Roses"
+      },
+      "album": {
+        "title": "Chinese Democracy",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/fe0e410c4205a0fc4ba6271414fb065f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1152025,
+      "title": "Nightrain (Live In Las Vegas / 1992)",
+      "duration": 318,
+      "rank": 405755,
+      "artist": {
+        "name": "Guns N' Roses"
+      },
+      "album": {
+        "title": "Live Era '87-'93",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ddc369e14ca9dba4cdaad175a7f7b1df/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 518457352,
+      "title": "Anything Goes",
+      "duration": 205,
+      "rank": 436522,
+      "artist": {
+        "name": "Guns N' Roses"
+      },
+      "album": {
+        "title": "Appetite For Destruction",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/75c0f08e23dca1c8e25b298ee67a41d1/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1999233407,
+      "title": "Get In The Ring (2022 Remaster)",
+      "duration": 339,
+      "rank": 282940,
+      "artist": {
+        "name": "Guns N' Roses"
+      },
+      "album": {
+        "title": "Use Your Illusion II (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/68ef6582be8af87fb79d0d0d344e0219/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1169681,
+      "title": "Back Off Bitch",
+      "duration": 301,
+      "rank": 408339,
+      "artist": {
+        "name": "Guns N' Roses"
+      },
+      "album": {
+        "title": "Use Your Illusion I",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/546fe1eca5d3bf48c6a48fb3c0ddac63/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1169679,
+      "title": "You Ain't The First",
+      "duration": 156,
+      "rank": 389786,
+      "artist": {
+        "name": "Guns N' Roses"
+      },
+      "album": {
+        "title": "Use Your Illusion I",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/546fe1eca5d3bf48c6a48fb3c0ddac63/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1999233437,
+      "title": "Pretty Tied Up (The Perils Of Rock N' Roll Decadence) (2022 Remaster)",
+      "duration": 286,
+      "rank": 260881,
+      "artist": {
+        "name": "Guns N' Roses"
+      },
+      "album": {
+        "title": "Use Your Illusion II (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/68ef6582be8af87fb79d0d0d344e0219/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1169688,
+      "title": "Dead Horse",
+      "duration": 257,
+      "rank": 400708,
+      "artist": {
+        "name": "Guns N' Roses"
+      },
+      "album": {
+        "title": "Use Your Illusion I",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/546fe1eca5d3bf48c6a48fb3c0ddac63/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1089943,
+      "title": "Reckless Life (Live)",
+      "duration": 200,
+      "rank": 334565,
+      "artist": {
+        "name": "Guns N' Roses"
+      },
+      "album": {
+        "title": "G N' R Lies",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3859af303ac402533e784e17e3ecb13a/250x250-000000-80-0-0.jpg"
       }
     }
   ]

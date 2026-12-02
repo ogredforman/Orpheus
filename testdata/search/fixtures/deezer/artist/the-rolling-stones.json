@@ -1,51 +1,16 @@
 {
   "data": [
     {
-      "id": 9956063,
-      "title": "Sympathy For The Devil",
-      "duration": 377,
-      "rank": 844749,
+      "id": 7818900,
+      "title": "Paint It, Black",
+      "duration": 202,
+      "rank": 884065,
       "artist": {
         "name": "The Rolling Stones"
       },
       "album": {
-        "title": "Beggars Banquet"
-      }
-    },
-    {
-      "id": 7677778,
-      "title": "(I Can't Get No) Satisfaction (Mono)",
-      "duration": 224,
-      "rank": 824477,
-      "artist": {
-        "name": "The Rolling Stones"
-      },
-      "album": {
-        "title": "Singles 1965-1967"
-      }
-    },
-    {
-      "id": 14458095,
-      "title": "Beast Of Burden (Remastered 1994)",
-      "duration": 265,
-      "rank": 725266,
-      "artist": {
-        "name": "The Rolling Stones"
-      },
-      "album": {
-        "title": "Some Girls (Deluxe Version)"
-      }
-    },
-    {
-      "id": 100914862,
-      "title": "Wild Horses (2009 Mix)",
-      "duration": 340,
-      "rank": 767862,
-      "artist": {
-        "name": "The Rolling Stones"
-      },
-      "album": {
-        "title": "Sticky Fingers (Super Deluxe)"
+        "title": "Big Hits (High Tide and Green Grass)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3aed94e2a791cd0f1a3ec5c306f65e9e/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -57,43 +22,60 @@
         "name": "The Rolling Stones"
       },
       "album": {
-        "title": "Tattoo You (2009 Re-Mastered)"
+        "title": "Tattoo You (2009 Re-Mastered)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b30759c8c8163d3f25aa10e27d873607/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 9914842,
-      "title": "You Can't Always Get What You Want",
-      "duration": 449,
-      "rank": 735127,
+      "id": 14458095,
+      "title": "Beast Of Burden (Remastered 1994)",
+      "duration": 265,
+      "rank": 725266,
       "artist": {
         "name": "The Rolling Stones"
       },
       "album": {
-        "title": "Let It Bleed"
+        "title": "Some Girls (Deluxe Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4daeaee9a15329dc861f62976d0cbb7c/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 4124706,
-      "title": "Anybody Seen My Baby? (Remastered 2009)",
+      "id": 9956063,
+      "title": "Sympathy For The Devil",
+      "duration": 377,
+      "rank": 819728,
+      "artist": {
+        "name": "The Rolling Stones"
+      },
+      "album": {
+        "title": "Beggars Banquet",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/007ca308040f3efeff845f2fb4e87a2a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 9914834,
+      "title": "Gimme Shelter",
       "duration": 271,
-      "rank": 667143,
+      "rank": 743006,
       "artist": {
         "name": "The Rolling Stones"
       },
       "album": {
-        "title": "Bridges To Babylon (Remastered)"
+        "title": "Let It Bleed",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/966fa939bd79e15d413abf0764f8a3b5/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 7677799,
-      "title": "She's A Rainbow (Original Single Mono Version)",
-      "duration": 251,
-      "rank": 738291,
+      "id": 7677778,
+      "title": "(I Can't Get No) Satisfaction (Mono)",
+      "duration": 224,
+      "rank": 788370,
       "artist": {
         "name": "The Rolling Stones"
       },
       "album": {
-        "title": "Singles 1965-1967"
+        "title": "Singles 1965-1967",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0d3be6936cd5a5e81db72f04ed75e4fb/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -105,19 +87,73 @@
         "name": "The Rolling Stones"
       },
       "album": {
-        "title": "Some Girls (Deluxe Version)"
+        "title": "Some Girls (Deluxe Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4daeaee9a15329dc861f62976d0cbb7c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4427280111,
+      "title": "Where There's A Will",
+      "duration": 288,
+      "rank": 793195,
+      "artist": {
+        "name": "The Rolling Stones"
+      },
+      "album": {
+        "title": "Foreign Tongues, Loose Lips",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/be058d50116446585da675866d80a88a/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 4125582,
       "title": "Brown Sugar (Remastered 2009)",
       "duration": 229,
-      "rank": 708286,
+      "rank": 710706,
       "artist": {
         "name": "The Rolling Stones"
       },
       "album": {
-        "title": "Sticky Fingers (Remastered)"
+        "title": "Sticky Fingers (Remastered)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/cf61e42ee4036325e8d151489e6f38f7/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 100914862,
+      "title": "Wild Horses (2009 Mix)",
+      "duration": 340,
+      "rank": 767862,
+      "artist": {
+        "name": "The Rolling Stones"
+      },
+      "album": {
+        "title": "Sticky Fingers (Super Deluxe)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/963a30f74c05a9fe130b3ba0b6765c43/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 9964351,
+      "title": "Paint It, Black",
+      "duration": 224,
+      "rank": 570319,
+      "artist": {
+        "name": "The Rolling Stones"
+      },
+      "album": {
+        "title": "The Rolling Stones Singles Collection: The London Years",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/71567bceda924566505e92fab0eee035/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 9914842,
+      "title": "You Can't Always Get What You Want",
+      "duration": 449,
+      "rank": 735127,
+      "artist": {
+        "name": "The Rolling Stones"
+      },
+      "album": {
+        "title": "Let It Bleed",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/966fa939bd79e15d413abf0764f8a3b5/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -129,67 +165,21 @@
         "name": "The Rolling Stones"
       },
       "album": {
-        "title": "Sticky Fingers (Remastered)"
+        "title": "Sticky Fingers (Remastered)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/cf61e42ee4036325e8d151489e6f38f7/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 16702525,
-      "title": "Honky Tonk Women (Mono Version)",
-      "duration": 179,
-      "rank": 592979,
+      "id": 7677799,
+      "title": "She's A Rainbow (Original Single Mono Version)",
+      "duration": 251,
+      "rank": 738291,
       "artist": {
         "name": "The Rolling Stones"
       },
       "album": {
-        "title": "Hot Rocks 1964-1971"
-      }
-    },
-    {
-      "id": 4124752,
-      "title": "Emotional Rescue (Remastered 2009)",
-      "duration": 340,
-      "rank": 645792,
-      "artist": {
-        "name": "The Rolling Stones"
-      },
-      "album": {
-        "title": "Emotional Rescue (2009 Re-Mastered)"
-      }
-    },
-    {
-      "id": 16702522,
-      "title": "Jumpin' Jack Flash (Mono Version)",
-      "duration": 218,
-      "rank": 702408,
-      "artist": {
-        "name": "The Rolling Stones"
-      },
-      "album": {
-        "title": "Hot Rocks 1964-1971"
-      }
-    },
-    {
-      "id": 5968645,
-      "title": "Tumbling Dice",
-      "duration": 225,
-      "rank": 494857,
-      "artist": {
-        "name": "The Rolling Stones"
-      },
-      "album": {
-        "title": "Exile On Main Street (2010 Re-Mastered)"
-      }
-    },
-    {
-      "id": 9938452,
-      "title": "Ruby Tuesday",
-      "duration": 193,
-      "rank": 470535,
-      "artist": {
-        "name": "The Rolling Stones"
-      },
-      "album": {
-        "title": "Between The Buttons"
+        "title": "Singles 1965-1967",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0d3be6936cd5a5e81db72f04ed75e4fb/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -201,103 +191,125 @@
         "name": "The Rolling Stones"
       },
       "album": {
-        "title": "Tattoo You (2009 Re-Mastered)"
+        "title": "Tattoo You (2009 Re-Mastered)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b30759c8c8163d3f25aa10e27d873607/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 4123087,
-      "title": "It's Only Rock'n'Roll (But I Like It) (Remastered 2009)",
-      "duration": 307,
-      "rank": 541840,
+      "id": 4427280131,
+      "title": "Human Tide",
+      "duration": 248,
+      "rank": 707586,
       "artist": {
         "name": "The Rolling Stones"
       },
       "album": {
-        "title": "It's Only Rock 'N' Roll (2009 Re-Mastered)"
+        "title": "Foreign Tongues, Loose Lips",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/be058d50116446585da675866d80a88a/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 97972922,
-      "title": "Wild Horses (Acoustic Version)",
-      "duration": 347,
-      "rank": 501565,
+      "id": 16702519,
+      "title": "Under My Thumb",
+      "duration": 221,
+      "rank": 632982,
       "artist": {
         "name": "The Rolling Stones"
       },
       "album": {
-        "title": "Wild Horses (Acoustic Version)"
+        "title": "Hot Rocks 1964-1971",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/eae6c5d63a8bb21228925ae8fbd9d1e0/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 4125590,
-      "title": "Dead Flowers (2009 Mix)",
-      "duration": 243,
-      "rank": 478946,
+      "id": 4124706,
+      "title": "Anybody Seen My Baby? (Remastered 2009)",
+      "duration": 271,
+      "rank": 667143,
       "artist": {
         "name": "The Rolling Stones"
       },
       "album": {
-        "title": "Sticky Fingers (Remastered)"
+        "title": "Bridges To Babylon (Remastered)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d6fddd107e02cbd483f9ccd13d95c6ca/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 4337464042,
-      "title": "Who You Callin' Crazy",
-      "duration": 249,
-      "rank": 722649,
+      "id": 5968641,
+      "title": "Rocks Off",
+      "duration": 271,
+      "rank": 424552,
       "artist": {
         "name": "The Rolling Stones"
       },
       "album": {
-        "title": "Who You Callin' Crazy"
+        "title": "Exile On Main Street (2010 Re-Mastered)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/28e5ea6c9e305a2cb85a589b1260a88a/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 133104824,
-      "title": "Paint It, Black (Mono)",
-      "duration": 204,
-      "rank": 544642,
+      "id": 16702525,
+      "title": "Honky Tonk Women (Mono Version)",
+      "duration": 179,
+      "rank": 592802,
       "artist": {
         "name": "The Rolling Stones"
       },
       "album": {
-        "title": "The Rolling Stones In Mono (Remastered 2016)"
+        "title": "Hot Rocks 1964-1971",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/eae6c5d63a8bb21228925ae8fbd9d1e0/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 9914841,
-      "title": "Monkey Man",
-      "duration": 251,
-      "rank": 459258,
+      "id": 5968645,
+      "title": "Tumbling Dice",
+      "duration": 225,
+      "rank": 494857,
       "artist": {
         "name": "The Rolling Stones"
       },
       "album": {
-        "title": "Let It Bleed"
+        "title": "Exile On Main Street (2010 Re-Mastered)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/28e5ea6c9e305a2cb85a589b1260a88a/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 16702514,
-      "title": "As Tears Go By (Mono Version)",
-      "duration": 166,
-      "rank": 559425,
+      "id": 16702522,
+      "title": "Jumpin' Jack Flash (Mono Version)",
+      "duration": 218,
+      "rank": 702408,
       "artist": {
         "name": "The Rolling Stones"
       },
       "album": {
-        "title": "Hot Rocks 1964-1971"
+        "title": "Hot Rocks 1964-1971",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/eae6c5d63a8bb21228925ae8fbd9d1e0/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 4123089,
-      "title": "Time Waits For No One (Remastered)",
-      "duration": 397,
-      "rank": 617715,
+      "id": 4132758351,
+      "title": "Mr Charm",
+      "duration": 274,
+      "rank": 687216,
       "artist": {
         "name": "The Rolling Stones"
       },
       "album": {
-        "title": "It's Only Rock 'N' Roll (2009 Re-Mastered)"
+        "title": "Foreign Tongues",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c5300099d7716120f3fb0ca3234f89b6/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4124752,
+      "title": "Emotional Rescue (Remastered 2009)",
+      "duration": 340,
+      "rank": 645792,
+      "artist": {
+        "name": "The Rolling Stones"
+      },
+      "album": {
+        "title": "Emotional Rescue (2009 Re-Mastered)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/36b8168a6f0d5e6b8198598bbecac293/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -309,247 +321,34 @@
         "name": "The Rolling Stones"
       },
       "album": {
-        "title": "Sticky Fingers (Remastered)"
-      }
-    },
-    {
-      "id": 2124848,
-      "title": "Beast Of Burden (Remastered 2005)",
-      "duration": 206,
-      "rank": 448276,
-      "artist": {
-        "name": "The Rolling Stones"
-      },
-      "album": {
-        "title": "Sucking In The Seventies (Digitally Remastered 2005)"
-      }
-    },
-    {
-      "id": 4124753,
-      "title": "She's So Cold (Remastered 2009)",
-      "duration": 253,
-      "rank": 456932,
-      "artist": {
-        "name": "The Rolling Stones"
-      },
-      "album": {
-        "title": "Emotional Rescue (2009 Re-Mastered)"
-      }
-    },
-    {
-      "id": 4124758,
-      "title": "Doo Doo Doo Doo Doo (Heartbreaker)",
-      "duration": 206,
-      "rank": 480002,
-      "artist": {
-        "name": "The Rolling Stones"
-      },
-      "album": {
-        "title": "Goats Head Soup (Remastered 2009)"
-      }
-    },
-    {
-      "id": 4124703,
-      "title": "Fool To Cry (Remastered 2009)",
-      "duration": 305,
-      "rank": 587890,
-      "artist": {
-        "name": "The Rolling Stones"
-      },
-      "album": {
-        "title": "Black And Blue (Remastered 2009)"
-      }
-    },
-    {
-      "id": 16702512,
-      "title": "Play With Fire (Mono)",
-      "duration": 133,
-      "rank": 571031,
-      "artist": {
-        "name": "The Rolling Stones"
-      },
-      "album": {
-        "title": "Hot Rocks 1964-1971"
-      }
-    },
-    {
-      "id": 5968646,
-      "title": "Sweet Virginia",
-      "duration": 265,
-      "rank": 549366,
-      "artist": {
-        "name": "The Rolling Stones"
-      },
-      "album": {
-        "title": "Exile On Main Street (2010 Re-Mastered)"
-      }
-    },
-    {
-      "id": 4123746,
-      "title": "Love Is Strong (Remastered 2009)",
-      "duration": 228,
-      "rank": 540566,
-      "artist": {
-        "name": "The Rolling Stones"
-      },
-      "album": {
-        "title": "Voodoo Lounge (Remastered 2009)"
-      }
-    },
-    {
-      "id": 2503446951,
-      "title": "Angry",
-      "duration": 227,
-      "rank": 632951,
-      "artist": {
-        "name": "The Rolling Stones"
-      },
-      "album": {
-        "title": "Hackney Diamonds"
-      }
-    },
-    {
-      "id": 3653300512,
-      "title": "Satisfaction Skank",
-      "duration": 199,
-      "rank": 615374,
-      "artist": {
-        "name": "Fatboy Slim"
-      },
-      "album": {
-        "title": "Satisfaction Skank"
-      }
-    },
-    {
-      "id": 5094200,
-      "title": "You Can't Always Get What You Want (Original Single Mono Version)",
-      "duration": 289,
-      "rank": 575896,
-      "artist": {
-        "name": "The Rolling Stones"
-      },
-      "album": {
-        "title": "Singles 1968-1971"
-      }
-    },
-    {
-      "id": 9956068,
-      "title": "Street Fighting Man",
-      "duration": 195,
-      "rank": 486214,
-      "artist": {
-        "name": "The Rolling Stones"
-      },
-      "album": {
-        "title": "Beggars Banquet"
-      }
-    },
-    {
-      "id": 2472547811,
-      "title": "Sweet Sounds Of Heaven",
-      "duration": 443,
-      "rank": 534509,
-      "artist": {
-        "name": "The Rolling Stones"
-      },
-      "album": {
-        "title": "Sweet Sounds Of Heaven"
-      }
-    },
-    {
-      "id": 5968641,
-      "title": "Rocks Off",
-      "duration": 271,
-      "rank": 404586,
-      "artist": {
-        "name": "The Rolling Stones"
-      },
-      "album": {
-        "title": "Exile On Main Street (2010 Re-Mastered)"
+        "title": "Sticky Fingers (Remastered)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/cf61e42ee4036325e8d151489e6f38f7/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 4132758331,
       "title": "In The Stars",
       "duration": 253,
-      "rank": 580655,
+      "rank": 695295,
       "artist": {
         "name": "The Rolling Stones"
       },
       "album": {
-        "title": "Foreign Tongues"
+        "title": "Foreign Tongues",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c5300099d7716120f3fb0ca3234f89b6/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 4125587,
-      "title": "Bitch (2009 Mix)",
-      "duration": 217,
-      "rank": 455843,
+      "id": 4125590,
+      "title": "Dead Flowers (2009 Mix)",
+      "duration": 243,
+      "rank": 478946,
       "artist": {
         "name": "The Rolling Stones"
       },
       "album": {
-        "title": "Sticky Fingers (Remastered)"
-      }
-    },
-    {
-      "id": 9956008,
-      "title": "Get Off Of My Cloud (Mono Version)",
-      "duration": 174,
-      "rank": 447097,
-      "artist": {
-        "name": "The Rolling Stones"
-      },
-      "album": {
-        "title": "December’s Children (And Everybody’s)"
-      }
-    },
-    {
-      "id": 4132758351,
-      "title": "Mr Charm",
-      "duration": 274,
-      "rank": 622052,
-      "artist": {
-        "name": "The Rolling Stones"
-      },
-      "album": {
-        "title": "Foreign Tongues"
-      }
-    },
-    {
-      "id": 137203496,
-      "title": "Hoo Doo Blues",
-      "duration": 157,
-      "rank": 562219,
-      "artist": {
-        "name": "The Rolling Stones"
-      },
-      "album": {
-        "title": "Blue \u0026 Lonesome"
-      }
-    },
-    {
-      "id": 9956070,
-      "title": "Stray Cat Blues",
-      "duration": 277,
-      "rank": 379766,
-      "artist": {
-        "name": "The Rolling Stones"
-      },
-      "album": {
-        "title": "Beggars Banquet"
-      }
-    },
-    {
-      "id": 4619152,
-      "title": "Like A Rolling Stone (Live / Remastered 2009)",
-      "duration": 339,
-      "rank": 553794,
-      "artist": {
-        "name": "The Rolling Stones"
-      },
-      "album": {
-        "title": "Stripped (2009 Re-Mastered Digital Version)"
+        "title": "Sticky Fingers (Remastered)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/cf61e42ee4036325e8d151489e6f38f7/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -561,43 +360,294 @@
         "name": "The Rolling Stones"
       },
       "album": {
-        "title": "Foreign Tongues"
+        "title": "Foreign Tongues",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c5300099d7716120f3fb0ca3234f89b6/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 939812772,
-      "title": "Doom And Gloom",
-      "duration": 238,
-      "rank": 484031,
+      "id": 133104824,
+      "title": "Paint It, Black (Mono)",
+      "duration": 204,
+      "rank": 543427,
       "artist": {
         "name": "The Rolling Stones"
       },
       "album": {
-        "title": "Honk (Deluxe)"
+        "title": "The Rolling Stones In Mono (Remastered 2016)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5b73c5922e112670faf4044149269175/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 429944792,
-      "title": "Roll Over Beethoven (Saturday Club / 1963)",
-      "duration": 139,
-      "rank": 505227,
+      "id": 4123087,
+      "title": "It's Only Rock'n'Roll (But I Like It) (Remastered 2009)",
+      "duration": 307,
+      "rank": 541840,
       "artist": {
         "name": "The Rolling Stones"
       },
       "album": {
-        "title": "Roll Over Beethoven (Saturday Club / 1963)"
+        "title": "It's Only Rock 'N' Roll (2009 Re-Mastered)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/10972c6706d6ca0ab344bb67548a4070/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 4126044,
-      "title": "Mixed Emotions (Remastered 2009)",
-      "duration": 278,
-      "rank": 401931,
+      "id": 5968657,
+      "title": "Shine A Light",
+      "duration": 254,
+      "rank": 398266,
       "artist": {
         "name": "The Rolling Stones"
       },
       "album": {
-        "title": "Steel Wheels (Remastered 2009)"
+        "title": "Exile On Main Street (2010 Re-Mastered)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/28e5ea6c9e305a2cb85a589b1260a88a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4427280151,
+      "title": "She Still Comes Around",
+      "duration": 153,
+      "rank": 683981,
+      "artist": {
+        "name": "The Rolling Stones"
+      },
+      "album": {
+        "title": "Foreign Tongues, Loose Lips",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/be058d50116446585da675866d80a88a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4132758341,
+      "title": "Jealous Lover",
+      "duration": 230,
+      "rank": 663133,
+      "artist": {
+        "name": "The Rolling Stones"
+      },
+      "album": {
+        "title": "Foreign Tongues",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c5300099d7716120f3fb0ca3234f89b6/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3653300512,
+      "title": "Satisfaction Skank",
+      "duration": 199,
+      "rank": 615374,
+      "artist": {
+        "name": "Fatboy Slim"
+      },
+      "album": {
+        "title": "Satisfaction Skank",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d59c812f6ea86613050fd59b9e3307e8/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4132758431,
+      "title": "Side Effects",
+      "duration": 275,
+      "rank": 521248,
+      "artist": {
+        "name": "The Rolling Stones"
+      },
+      "album": {
+        "title": "Foreign Tongues",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c5300099d7716120f3fb0ca3234f89b6/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4124736,
+      "title": "Harlem Shuffle (Remastered 2009)",
+      "duration": 203,
+      "rank": 619483,
+      "artist": {
+        "name": "The Rolling Stones"
+      },
+      "album": {
+        "title": "Dirty Work (Remastered 2009)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5bcc3ca942ccc879a6f5efe0f8a4df30/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 9914841,
+      "title": "Monkey Man",
+      "duration": 251,
+      "rank": 484348,
+      "artist": {
+        "name": "The Rolling Stones"
+      },
+      "album": {
+        "title": "Let It Bleed",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/966fa939bd79e15d413abf0764f8a3b5/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 9956068,
+      "title": "Street Fighting Man",
+      "duration": 195,
+      "rank": 486214,
+      "artist": {
+        "name": "The Rolling Stones"
+      },
+      "album": {
+        "title": "Beggars Banquet",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/007ca308040f3efeff845f2fb4e87a2a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 9938452,
+      "title": "Ruby Tuesday",
+      "duration": 193,
+      "rank": 503648,
+      "artist": {
+        "name": "The Rolling Stones"
+      },
+      "album": {
+        "title": "Between The Buttons",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/075a4b46ccfb884d37cf0bfdcfadaf70/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4124703,
+      "title": "Fool To Cry (Remastered 2009)",
+      "duration": 305,
+      "rank": 587890,
+      "artist": {
+        "name": "The Rolling Stones"
+      },
+      "album": {
+        "title": "Black And Blue (Remastered 2009)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9a2b0fcf841b7eb6980f5969c274b4d1/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4427280121,
+      "title": "Who You Callin' Crazy",
+      "duration": 249,
+      "rank": 650841,
+      "artist": {
+        "name": "The Rolling Stones"
+      },
+      "album": {
+        "title": "Foreign Tongues, Loose Lips",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/be058d50116446585da675866d80a88a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 9956059,
+      "title": "Mother's Little Helper",
+      "duration": 167,
+      "rank": 255631,
+      "artist": {
+        "name": "The Rolling Stones"
+      },
+      "album": {
+        "title": "Flowers",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b1a5e7b00cc5a975e99cfe8533db00e1/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 16702512,
+      "title": "Play With Fire (Mono)",
+      "duration": 133,
+      "rank": 571031,
+      "artist": {
+        "name": "The Rolling Stones"
+      },
+      "album": {
+        "title": "Hot Rocks 1964-1971",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/eae6c5d63a8bb21228925ae8fbd9d1e0/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4125587,
+      "title": "Bitch (2009 Mix)",
+      "duration": 217,
+      "rank": 455843,
+      "artist": {
+        "name": "The Rolling Stones"
+      },
+      "album": {
+        "title": "Sticky Fingers (Remastered)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/cf61e42ee4036325e8d151489e6f38f7/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4123746,
+      "title": "Love Is Strong (Remastered 2009)",
+      "duration": 228,
+      "rank": 540566,
+      "artist": {
+        "name": "The Rolling Stones"
+      },
+      "album": {
+        "title": "Voodoo Lounge (Remastered 2009)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/35d233ebb91450f37e2f77fb72fb9aaf/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 432902582,
+      "title": "(I Can't Get No) Satisfaction (Saturday Club / 1965)",
+      "duration": 227,
+      "rank": 573317,
+      "artist": {
+        "name": "The Rolling Stones"
+      },
+      "album": {
+        "title": "On Air (Deluxe)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/53b4517a913a861031c3583196d9fc4a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2503446951,
+      "title": "Angry",
+      "duration": 227,
+      "rank": 632951,
+      "artist": {
+        "name": "The Rolling Stones"
+      },
+      "album": {
+        "title": "Hackney Diamonds",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9fc7a7726c21ff3e1b9316de2f8f8255/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4124753,
+      "title": "She's So Cold (Remastered 2009)",
+      "duration": 253,
+      "rank": 458421,
+      "artist": {
+        "name": "The Rolling Stones"
+      },
+      "album": {
+        "title": "Emotional Rescue (2009 Re-Mastered)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/36b8168a6f0d5e6b8198598bbecac293/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4132758421,
+      "title": "Covered In You",
+      "duration": 272,
+      "rank": 528481,
+      "artist": {
+        "name": "The Rolling Stones"
+      },
+      "album": {
+        "title": "Foreign Tongues",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c5300099d7716120f3fb0ca3234f89b6/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4427280141,
+      "title": "Bad Luck Hideaway",
+      "duration": 230,
+      "rank": 631548,
+      "artist": {
+        "name": "The Rolling Stones"
+      },
+      "album": {
+        "title": "Foreign Tongues, Loose Lips",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/be058d50116446585da675866d80a88a/250x250-000000-80-0-0.jpg"
       }
     }
   ]

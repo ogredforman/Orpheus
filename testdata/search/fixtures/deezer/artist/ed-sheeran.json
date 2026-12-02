@@ -1,18 +1,6 @@
 {
   "data": [
     {
-      "id": 79875064,
-      "title": "Thinking out Loud",
-      "duration": 281,
-      "rank": 878396,
-      "artist": {
-        "name": "Ed Sheeran"
-      },
-      "album": {
-        "title": "x (Deluxe Edition)"
-      }
-    },
-    {
       "id": 142986206,
       "title": "Perfect",
       "duration": 263,
@@ -21,19 +9,47 @@
         "name": "Ed Sheeran"
       },
       "album": {
-        "title": "÷ (Deluxe)"
+        "title": "÷ (Deluxe)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/000a9228cecfcc7c2093d9cd7bb66447/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 79875064,
+      "title": "Thinking out Loud",
+      "duration": 281,
+      "rank": 878396,
+      "artist": {
+        "name": "Ed Sheeran"
+      },
+      "album": {
+        "title": "x (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b1d763da698c38bde6a526c8220ca0ea/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 79875054,
       "title": "Photograph",
-      "duration": 258,
+      "duration": 259,
       "rank": 884456,
       "artist": {
         "name": "Ed Sheeran"
       },
       "album": {
-        "title": "x (Deluxe Edition)"
+        "title": "x (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b1d763da698c38bde6a526c8220ca0ea/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1568002692,
+      "title": "Merry Christmas",
+      "duration": 208,
+      "rank": 988453,
+      "artist": {
+        "name": "Ed Sheeran"
+      },
+      "album": {
+        "title": "Merry Christmas",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/dfa891eb4f7c64820806e9469c505d96/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -45,163 +61,8 @@
         "name": "Ed Sheeran"
       },
       "album": {
-        "title": "Shape of You"
-      }
-    },
-    {
-      "id": 1666673152,
-      "title": "Bam Bam (feat. Ed Sheeran)",
-      "duration": 205,
-      "rank": 864920,
-      "artist": {
-        "name": "Camila Cabello"
-      },
-      "album": {
-        "title": "Bam Bam (feat. Ed Sheeran)"
-      }
-    },
-    {
-      "id": 1529509452,
-      "title": "Shivers",
-      "duration": 207,
-      "rank": 825114,
-      "artist": {
-        "name": "Ed Sheeran"
-      },
-      "album": {
-        "title": "="
-      }
-    },
-    {
-      "id": 13651702,
-      "title": "The A Team",
-      "duration": 258,
-      "rank": 767238,
-      "artist": {
-        "name": "Ed Sheeran"
-      },
-      "album": {
-        "title": "+"
-      }
-    },
-    {
-      "id": 1409072752,
-      "title": "Bad Habits",
-      "duration": 230,
-      "rank": 888377,
-      "artist": {
-        "name": "Ed Sheeran"
-      },
-      "album": {
-        "title": "Bad Habits"
-      }
-    },
-    {
-      "id": 678017492,
-      "title": "I Don't Care",
-      "duration": 219,
-      "rank": 809840,
-      "artist": {
-        "name": "Ed Sheeran"
-      },
-      "album": {
-        "title": "I Don't Care"
-      }
-    },
-    {
-      "id": 2196044807,
-      "title": "Eyes Closed",
-      "duration": 194,
-      "rank": 796028,
-      "artist": {
-        "name": "Ed Sheeran"
-      },
-      "album": {
-        "title": "Eyes Closed"
-      }
-    },
-    {
-      "id": 79875050,
-      "title": "Don't",
-      "duration": 219,
-      "rank": 705398,
-      "artist": {
-        "name": "Ed Sheeran"
-      },
-      "album": {
-        "title": "x (Deluxe Edition)"
-      }
-    },
-    {
-      "id": 3303979891,
-      "title": "Azizam",
-      "duration": 162,
-      "rank": 929489,
-      "artist": {
-        "name": "Ed Sheeran"
-      },
-      "album": {
-        "title": "Azizam"
-      }
-    },
-    {
-      "id": 79875048,
-      "title": "Sing",
-      "duration": 235,
-      "rank": 761801,
-      "artist": {
-        "name": "Ed Sheeran"
-      },
-      "album": {
-        "title": "x (Deluxe Edition)"
-      }
-    },
-    {
-      "id": 3989395981,
-      "title": "Repeat It",
-      "duration": 191,
-      "rank": 818232,
-      "artist": {
-        "name": "Martin Garrix"
-      },
-      "album": {
-        "title": "Repeat It"
-      }
-    },
-    {
-      "id": 3663852612,
-      "title": "Hips Don't Lie",
-      "duration": 209,
-      "rank": 832532,
-      "artist": {
-        "name": "Shakira"
-      },
-      "album": {
-        "title": "Anniversary | Oral Fixation (20th) and Pies Descalzos (30th) LIVE"
-      }
-    },
-    {
-      "id": 710164312,
-      "title": "South of the Border (feat. Camila Cabello \u0026 Cardi B)",
-      "duration": 204,
-      "rank": 680099,
-      "artist": {
-        "name": "Ed Sheeran"
-      },
-      "album": {
-        "title": "No.6 Collaborations Project"
-      }
-    },
-    {
-      "id": 142986200,
-      "title": "Castle on the Hill",
-      "duration": 261,
-      "rank": 808605,
-      "artist": {
-        "name": "Ed Sheeran"
-      },
-      "album": {
-        "title": "÷ (Deluxe)"
+        "title": "Shape of You",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/107c2b43f10c249077c1f7618563bb63/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -213,91 +74,86 @@
         "name": "Ed Sheeran"
       },
       "album": {
-        "title": "÷ (Deluxe)"
+        "title": "÷ (Deluxe)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/000a9228cecfcc7c2093d9cd7bb66447/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 647297732,
-      "title": "I See Fire",
-      "duration": 300,
-      "rank": 750894,
+      "id": 142986200,
+      "title": "Castle on the Hill",
+      "duration": 261,
+      "rank": 808605,
       "artist": {
         "name": "Ed Sheeran"
       },
       "album": {
-        "title": "The Hobbit: The Desolation of Smaug (Original Motion Picture Soundtrack) (Special Edition)"
+        "title": "÷ (Deluxe)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/000a9228cecfcc7c2093d9cd7bb66447/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1653237582,
-      "title": "Bad Habits (feat. Bring Me The Horizon)",
-      "duration": 250,
-      "rank": 649951,
+      "id": 79875050,
+      "title": "Don't",
+      "duration": 219,
+      "rank": 705398,
       "artist": {
         "name": "Ed Sheeran"
       },
       "album": {
-        "title": "Bad Habits (feat. Bring Me The Horizon)"
+        "title": "x (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b1d763da698c38bde6a526c8220ca0ea/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 424036432,
-      "title": "Perfect (Acoustic)",
-      "duration": 260,
-      "rank": 851821,
+      "id": 1529509452,
+      "title": "Shivers",
+      "duration": 207,
+      "rank": 825114,
       "artist": {
         "name": "Ed Sheeran"
       },
       "album": {
-        "title": "Perfect (Acoustic)"
+        "title": "=",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/82f1bc61739e54407f05674256747ae4/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1592733101,
-      "title": "Peru",
-      "duration": 187,
-      "rank": 705548,
-      "artist": {
-        "name": "Fireboy DML"
-      },
-      "album": {
-        "title": "Peru"
-      }
-    },
-    {
-      "id": 707207482,
-      "title": "BLOW",
-      "duration": 209,
-      "rank": 627070,
+      "id": 1409072752,
+      "title": "Bad Habits",
+      "duration": 230,
+      "rank": 888377,
       "artist": {
         "name": "Ed Sheeran"
       },
       "album": {
-        "title": "BLOW"
+        "title": "Bad Habits",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/63af28b4e046c59293eaf313be13f8f7/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 13651713,
-      "title": "Give Me Love",
-      "duration": 526,
-      "rank": 652254,
+      "id": 678017492,
+      "title": "I Don't Care",
+      "duration": 219,
+      "rank": 809840,
       "artist": {
         "name": "Ed Sheeran"
       },
       "album": {
-        "title": "+"
+        "title": "I Don't Care",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/45a1c033dabe1e25689db3f8c9624042/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 142986202,
-      "title": "Dive",
-      "duration": 238,
-      "rank": 664644,
+      "id": 13651702,
+      "title": "The A Team",
+      "duration": 258,
+      "rank": 767238,
       "artist": {
         "name": "Ed Sheeran"
       },
       "album": {
-        "title": "÷ (Deluxe)"
+        "title": "+",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b9dc81301e73f9fe31362858febcef03/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -309,7 +165,177 @@
         "name": "Ed Sheeran"
       },
       "album": {
-        "title": "÷ (Deluxe)"
+        "title": "÷ (Deluxe)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/000a9228cecfcc7c2093d9cd7bb66447/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1666673152,
+      "title": "Bam Bam (feat. Ed Sheeran)",
+      "duration": 205,
+      "rank": 832247,
+      "artist": {
+        "name": "Camila Cabello"
+      },
+      "album": {
+        "title": "Bam Bam (feat. Ed Sheeran)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/28cb1aaa68fe58feccb15f023ef2e5d1/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3303979891,
+      "title": "Azizam",
+      "duration": 162,
+      "rank": 929489,
+      "artist": {
+        "name": "Ed Sheeran"
+      },
+      "album": {
+        "title": "Azizam",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5cead25b9f21b10393427a0c463ae170/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 710164312,
+      "title": "South of the Border (feat. Camila Cabello \u0026 Cardi B)",
+      "duration": 204,
+      "rank": 709153,
+      "artist": {
+        "name": "Ed Sheeran"
+      },
+      "album": {
+        "title": "No.6 Collaborations Project",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/1d809f545fb9ecea849cf45fc8bcc681/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2196044807,
+      "title": "Eyes Closed",
+      "duration": 194,
+      "rank": 796028,
+      "artist": {
+        "name": "Ed Sheeran"
+      },
+      "album": {
+        "title": "Eyes Closed",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/84254ff83cd57208458a37187dc3cf17/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 79875048,
+      "title": "Sing",
+      "duration": 235,
+      "rank": 761801,
+      "artist": {
+        "name": "Ed Sheeran"
+      },
+      "album": {
+        "title": "x (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b1d763da698c38bde6a526c8220ca0ea/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 142986202,
+      "title": "Dive",
+      "duration": 238,
+      "rank": 664644,
+      "artist": {
+        "name": "Ed Sheeran"
+      },
+      "album": {
+        "title": "÷ (Deluxe)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/000a9228cecfcc7c2093d9cd7bb66447/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3989395981,
+      "title": "Repeat It",
+      "duration": 191,
+      "rank": 785066,
+      "artist": {
+        "name": "Martin Garrix"
+      },
+      "album": {
+        "title": "Repeat It",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/47ef4963bb2745ad46e4c049e50c0ca9/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3663852612,
+      "title": "Hips Don't Lie",
+      "duration": 209,
+      "rank": 830542,
+      "artist": {
+        "name": "Shakira"
+      },
+      "album": {
+        "title": "Anniversary | Oral Fixation (20th) and Pies Descalzos (30th) LIVE",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b570890728621ec68d5c5558164c3945/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3104733101,
+      "title": "Under the Tree (from “That Christmas”)",
+      "duration": 242,
+      "rank": 783881,
+      "artist": {
+        "name": "Ed Sheeran"
+      },
+      "album": {
+        "title": "Under the Tree (from “That Christmas”)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0e6f047ff8740cecd0a7c9f3b17eff91/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 647297732,
+      "title": "I See Fire",
+      "duration": 300,
+      "rank": 750894,
+      "artist": {
+        "name": "Ed Sheeran"
+      },
+      "album": {
+        "title": "The Hobbit: The Desolation of Smaug (Original Motion Picture Soundtrack) (Special Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9c820c446ce09f461ec99f34aef7c8a2/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1592733101,
+      "title": "Peru",
+      "duration": 187,
+      "rank": 705548,
+      "artist": {
+        "name": "Fireboy DML"
+      },
+      "album": {
+        "title": "Peru",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8aad871a69151cfd7c45139cb7215831/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 710165992,
+      "title": "Remember The Name (feat. Eminem \u0026 50 Cent)",
+      "duration": 207,
+      "rank": 411271,
+      "artist": {
+        "name": "Ed Sheeran"
+      },
+      "album": {
+        "title": "No.6 Collaborations Project",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/1d809f545fb9ecea849cf45fc8bcc681/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1653237582,
+      "title": "Bad Habits (feat. Bring Me The Horizon)",
+      "duration": 250,
+      "rank": 619347,
+      "artist": {
+        "name": "Ed Sheeran"
+      },
+      "album": {
+        "title": "Bad Habits (feat. Bring Me The Horizon)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/92e6cfa59e6d58e2956b3a0f35d00ccd/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -321,19 +347,21 @@
         "name": "Ed Sheeran"
       },
       "album": {
-        "title": "Sapphire"
+        "title": "Sapphire",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0b7deb42c32cec244694b3d1608bea47/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 710164362,
-      "title": "Antisocial",
-      "duration": 161,
-      "rank": 520321,
+      "id": 1645259512,
+      "title": "The Joker And The Queen (feat. Taylor Swift)",
+      "duration": 185,
+      "rank": 586033,
       "artist": {
         "name": "Ed Sheeran"
       },
       "album": {
-        "title": "No.6 Collaborations Project"
+        "title": "The Joker And The Queen (feat. Taylor Swift)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3497a0cbe870d0581b15b2abefad46b3/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -345,55 +373,8 @@
         "name": "Ed Sheeran"
       },
       "album": {
-        "title": "Celestial"
-      }
-    },
-    {
-      "id": 141827557,
-      "title": "Shape of You (Acoustic)",
-      "duration": 223,
-      "rank": 825389,
-      "artist": {
-        "name": "Ed Sheeran"
-      },
-      "album": {
-        "title": "Shape of You (Acoustic)"
-      }
-    },
-    {
-      "id": 79875056,
-      "title": "Bloodstream",
-      "duration": 300,
-      "rank": 591603,
-      "artist": {
-        "name": "Ed Sheeran"
-      },
-      "album": {
-        "title": "x (Deluxe Edition)"
-      }
-    },
-    {
-      "id": 1568002692,
-      "title": "Merry Christmas",
-      "duration": 208,
-      "rank": 783488,
-      "artist": {
-        "name": "Ed Sheeran"
-      },
-      "album": {
-        "title": "Merry Christmas"
-      }
-    },
-    {
-      "id": 3491085941,
-      "title": "A Little More",
-      "duration": 192,
-      "rank": 616416,
-      "artist": {
-        "name": "Ed Sheeran"
-      },
-      "album": {
-        "title": "A Little More"
+        "title": "Celestial",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/071d98c499ef37a3fd97deccec955e79/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -405,19 +386,21 @@
         "name": "Ed Sheeran"
       },
       "album": {
-        "title": "+"
+        "title": "+",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b9dc81301e73f9fe31362858febcef03/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 3537311601,
-      "title": "Old Phone",
-      "duration": 221,
-      "rank": 604594,
+      "id": 424036432,
+      "title": "Perfect (Acoustic)",
+      "duration": 260,
+      "rank": 715322,
       "artist": {
         "name": "Ed Sheeran"
       },
       "album": {
-        "title": "Play"
+        "title": "Perfect (Acoustic)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/007b5e41dae0dd99ade00f509db734d4/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -429,151 +412,21 @@
         "name": "Ed Sheeran"
       },
       "album": {
-        "title": "Drive (From F1® The Movie)"
+        "title": "Drive (From F1® The Movie)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8571235171c187db5d3fd2d8718c2ee7/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 3537311621,
-      "title": "Camera",
-      "duration": 215,
-      "rank": 757863,
+      "id": 710164362,
+      "title": "Antisocial",
+      "duration": 161,
+      "rank": 530241,
       "artist": {
         "name": "Ed Sheeran"
       },
       "album": {
-        "title": "Play"
-      }
-    },
-    {
-      "id": 1462929832,
-      "title": "Visiting Hours",
-      "duration": 215,
-      "rank": 572154,
-      "artist": {
-        "name": "Ed Sheeran"
-      },
-      "album": {
-        "title": "Visiting Hours"
-      }
-    },
-    {
-      "id": 142986220,
-      "title": "Supermarket Flowers",
-      "duration": 221,
-      "rank": 697791,
-      "artist": {
-        "name": "Ed Sheeran"
-      },
-      "album": {
-        "title": "÷ (Deluxe)"
-      }
-    },
-    {
-      "id": 1185987322,
-      "title": "Afterglow",
-      "duration": 185,
-      "rank": 680098,
-      "artist": {
-        "name": "Ed Sheeran"
-      },
-      "album": {
-        "title": "Afterglow"
-      }
-    },
-    {
-      "id": 707207472,
-      "title": "Best Part of Me (feat. YEBBA)",
-      "duration": 243,
-      "rank": 383070,
-      "artist": {
-        "name": "Ed Sheeran"
-      },
-      "album": {
-        "title": "Best Part of Me (feat. YEBBA)"
-      }
-    },
-    {
-      "id": 710164392,
-      "title": "Put It All on Me (feat. Ella Mai)",
-      "duration": 197,
-      "rank": 400492,
-      "artist": {
-        "name": "Ed Sheeran"
-      },
-      "album": {
-        "title": "No.6 Collaborations Project"
-      }
-    },
-    {
-      "id": 142986226,
-      "title": "Nancy Mulligan",
-      "duration": 179,
-      "rank": 635797,
-      "artist": {
-        "name": "Ed Sheeran"
-      },
-      "album": {
-        "title": "÷ (Deluxe)"
-      }
-    },
-    {
-      "id": 1529509522,
-      "title": "2step",
-      "duration": 153,
-      "rank": 564156,
-      "artist": {
-        "name": "Ed Sheeran"
-      },
-      "album": {
-        "title": "="
-      }
-    },
-    {
-      "id": 1503525962,
-      "title": "Shivers (Acoustic Version)",
-      "duration": 206,
-      "rank": 686384,
-      "artist": {
-        "name": "Ed Sheeran"
-      },
-      "album": {
-        "title": "Shivers (Acoustic Version)"
-      }
-    },
-    {
-      "id": 13651714,
-      "title": "Autumn Leaves (Deluxe Edition)",
-      "duration": 200,
-      "rank": 487413,
-      "artist": {
-        "name": "Ed Sheeran"
-      },
-      "album": {
-        "title": "+"
-      }
-    },
-    {
-      "id": 1555231712,
-      "title": "Shivers (Recorded at the Centre Pompidou, Paris)",
-      "duration": 198,
-      "rank": 678614,
-      "artist": {
-        "name": "Ed Sheeran"
-      },
-      "album": {
-        "title": "Deezer Sessions"
-      }
-    },
-    {
-      "id": 710165992,
-      "title": "Remember The Name (feat. Eminem \u0026 50 Cent)",
-      "duration": 207,
-      "rank": 398540,
-      "artist": {
-        "name": "Ed Sheeran"
-      },
-      "album": {
-        "title": "No.6 Collaborations Project"
+        "title": "No.6 Collaborations Project",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/1d809f545fb9ecea849cf45fc8bcc681/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -585,19 +438,216 @@
         "name": "Ed Sheeran"
       },
       "album": {
-        "title": "Perfect Symphony (with Andrea Bocelli)"
+        "title": "Perfect Symphony (with Andrea Bocelli)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/22765c3f6103f3c2f8916ce890a104fe/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 2256073467,
-      "title": "Life Goes On",
-      "duration": 210,
-      "rank": 550101,
+      "id": 707207482,
+      "title": "BLOW",
+      "duration": 209,
+      "rank": 627070,
       "artist": {
         "name": "Ed Sheeran"
       },
       "album": {
-        "title": "- (Deluxe)"
+        "title": "BLOW",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/faf828874a2e23083e30f7d0fecc36e7/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 142986226,
+      "title": "Nancy Mulligan",
+      "duration": 179,
+      "rank": 635797,
+      "artist": {
+        "name": "Ed Sheeran"
+      },
+      "album": {
+        "title": "÷ (Deluxe)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/000a9228cecfcc7c2093d9cd7bb66447/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 142986220,
+      "title": "Supermarket Flowers",
+      "duration": 221,
+      "rank": 697791,
+      "artist": {
+        "name": "Ed Sheeran"
+      },
+      "album": {
+        "title": "÷ (Deluxe)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/000a9228cecfcc7c2093d9cd7bb66447/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3537311621,
+      "title": "Camera",
+      "duration": 215,
+      "rank": 757863,
+      "artist": {
+        "name": "Ed Sheeran"
+      },
+      "album": {
+        "title": "Play",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/09f34007fcf245de7ef8f67d2173ee6e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 79875066,
+      "title": "Afire Love",
+      "duration": 314,
+      "rank": 505479,
+      "artist": {
+        "name": "Ed Sheeran"
+      },
+      "album": {
+        "title": "x (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b1d763da698c38bde6a526c8220ca0ea/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 79875056,
+      "title": "Bloodstream",
+      "duration": 300,
+      "rank": 591603,
+      "artist": {
+        "name": "Ed Sheeran"
+      },
+      "album": {
+        "title": "x (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b1d763da698c38bde6a526c8220ca0ea/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 684267022,
+      "title": "Cross Me (feat. Chance the Rapper \u0026 PnB Rock)",
+      "duration": 206,
+      "rank": 533218,
+      "artist": {
+        "name": "Ed Sheeran"
+      },
+      "album": {
+        "title": "Cross Me (feat. Chance the Rapper \u0026 PnB Rock)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/53c94ac88c0ef5b16eff89d5096250b9/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1529509482,
+      "title": "Overpass Graffiti",
+      "duration": 236,
+      "rank": 635380,
+      "artist": {
+        "name": "Ed Sheeran"
+      },
+      "album": {
+        "title": "=",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/82f1bc61739e54407f05674256747ae4/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 142986216,
+      "title": "What Do I Know?",
+      "duration": 237,
+      "rank": 572049,
+      "artist": {
+        "name": "Ed Sheeran"
+      },
+      "album": {
+        "title": "÷ (Deluxe)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/000a9228cecfcc7c2093d9cd7bb66447/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 13651713,
+      "title": "Give Me Love",
+      "duration": 526,
+      "rank": 652254,
+      "artist": {
+        "name": "Ed Sheeran"
+      },
+      "album": {
+        "title": "+",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b9dc81301e73f9fe31362858febcef03/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3537311611,
+      "title": "Symmetry",
+      "duration": 168,
+      "rank": 578337,
+      "artist": {
+        "name": "Ed Sheeran"
+      },
+      "album": {
+        "title": "Play",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/09f34007fcf245de7ef8f67d2173ee6e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3491085941,
+      "title": "A Little More",
+      "duration": 192,
+      "rank": 647480,
+      "artist": {
+        "name": "Ed Sheeran"
+      },
+      "album": {
+        "title": "A Little More",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/dd276018501bc861e7cbad7972b29839/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 141827557,
+      "title": "Shape of You (Acoustic)",
+      "duration": 223,
+      "rank": 732817,
+      "artist": {
+        "name": "Ed Sheeran"
+      },
+      "album": {
+        "title": "Shape of You (Acoustic)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/107c2b43f10c249077c1f7618563bb63/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 142986218,
+      "title": "How Would You Feel (Paean)",
+      "duration": 280,
+      "rank": 577028,
+      "artist": {
+        "name": "Ed Sheeran"
+      },
+      "album": {
+        "title": "÷ (Deluxe)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/000a9228cecfcc7c2093d9cd7bb66447/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 13651712,
+      "title": "Kiss Me",
+      "duration": 280,
+      "rank": 598168,
+      "artist": {
+        "name": "Ed Sheeran"
+      },
+      "album": {
+        "title": "+",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b9dc81301e73f9fe31362858febcef03/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1443683392,
+      "title": "Bad Habits (MEDUZA Remix)",
+      "duration": 194,
+      "rank": 533708,
+      "artist": {
+        "name": "Ed Sheeran"
+      },
+      "album": {
+        "title": "Bad Habits (MEDUZA Remix)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/acb0b08c4fa1d1ddbbe347b6816b49bf/250x250-000000-80-0-0.jpg"
       }
     }
   ]

@@ -9,7 +9,8 @@
         "name": "Childish Gambino"
       },
       "album": {
-        "title": "\"Awaken, My Love!\""
+        "title": "\"Awaken, My Love!\"",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/57ae3715e73c0486616bab8c2d6c6159/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -21,31 +22,8 @@
         "name": "Childish Gambino"
       },
       "album": {
-        "title": "Camp"
-      }
-    },
-    {
-      "id": 496157642,
-      "title": "This Is America",
-      "duration": 225,
-      "rank": 670171,
-      "artist": {
-        "name": "Childish Gambino"
-      },
-      "album": {
-        "title": "This Is America"
-      }
-    },
-    {
-      "id": 3025966401,
-      "title": "Me and Your Mama",
-      "duration": 379,
-      "rank": 732931,
-      "artist": {
-        "name": "Childish Gambino"
-      },
-      "album": {
-        "title": "\"Awaken, My Love!\""
+        "title": "Camp",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/206697ef5a060454db2e107360543189/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -57,7 +35,21 @@
         "name": "Childish Gambino"
       },
       "album": {
-        "title": "Because the Internet"
+        "title": "Because the Internet",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a07c38caadefae99abe4047dbcb0c778/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3025966401,
+      "title": "Me and Your Mama",
+      "duration": 379,
+      "rank": 732931,
+      "artist": {
+        "name": "Childish Gambino"
+      },
+      "album": {
+        "title": "\"Awaken, My Love!\"",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/57ae3715e73c0486616bab8c2d6c6159/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -69,31 +61,47 @@
         "name": "Childish Gambino"
       },
       "album": {
-        "title": "Camp"
+        "title": "Camp",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/206697ef5a060454db2e107360543189/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 3025964291,
-      "title": "IV. Sweatpants",
-      "duration": 180,
-      "rank": 449205,
+      "id": 496157642,
+      "title": "This Is America",
+      "duration": 225,
+      "rank": 670171,
       "artist": {
         "name": "Childish Gambino"
       },
       "album": {
-        "title": "Because the Internet"
+        "title": "This Is America",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d63f17afedc4ecba92eacedbfd7dab93/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 526591392,
       "title": "Feels Like Summer",
       "duration": 297,
-      "rank": 721416,
+      "rank": 687436,
       "artist": {
         "name": "Childish Gambino"
       },
       "album": {
-        "title": "Summer Pack"
+        "title": "Summer Pack",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e4775889d78cbfa92cb2fd757c89a023/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3025696031,
+      "title": "Letter Home",
+      "duration": 104,
+      "rank": 720200,
+      "artist": {
+        "name": "Childish Gambino"
+      },
+      "album": {
+        "title": "Camp",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/206697ef5a060454db2e107360543189/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -105,31 +113,47 @@
         "name": "Childish Gambino"
       },
       "album": {
-        "title": "Camp"
+        "title": "Camp",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/206697ef5a060454db2e107360543189/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 3025696031,
-      "title": "Letter Home",
-      "duration": 104,
-      "rank": 725044,
+      "id": 3025964291,
+      "title": "IV. Sweatpants",
+      "duration": 180,
+      "rank": 448556,
       "artist": {
         "name": "Childish Gambino"
       },
       "album": {
-        "title": "Camp"
+        "title": "Because the Internet",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a07c38caadefae99abe4047dbcb0c778/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 3025964281,
       "title": "III. Telegraph Ave. (\"Oakland\" by Lloyd)",
       "duration": 210,
-      "rank": 553457,
+      "rank": 519825,
       "artist": {
         "name": "Childish Gambino"
       },
       "album": {
-        "title": "Because the Internet"
+        "title": "Because the Internet",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a07c38caadefae99abe4047dbcb0c778/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 526591382,
+      "title": "Summertime Magic",
+      "duration": 213,
+      "rank": 535325,
+      "artist": {
+        "name": "Childish Gambino"
+      },
+      "album": {
+        "title": "Summer Pack",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e4775889d78cbfa92cb2fd757c89a023/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -141,127 +165,47 @@
         "name": "Childish Gambino"
       },
       "album": {
-        "title": "Lithonia"
+        "title": "Lithonia",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7207a0bc6ced0ebb635e6035c7173ec1/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 2794458162,
       "title": "Psilocybae (Millennial Love) (feat. 21 Savage, Ink \u0026 Kadhja Bonet)",
       "duration": 392,
-      "rank": 429424,
+      "rank": 402831,
       "artist": {
         "name": "Childish Gambino"
       },
       "album": {
-        "title": "Atavista"
-      }
-    },
-    {
-      "id": 2830790702,
-      "title": "Witchy (feat. Childish Gambino)",
-      "duration": 227,
-      "rank": 530832,
-      "artist": {
-        "name": "KAYTRANADA"
-      },
-      "album": {
-        "title": "TIMELESS"
+        "title": "Atavista",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e93e23b2e0b2b028b30f3e81c32a768d/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 3025888151,
       "title": "Sober",
       "duration": 252,
-      "rank": 519835,
+      "rank": 503439,
       "artist": {
         "name": "Childish Gambino"
       },
       "album": {
-        "title": "Kauai"
-      }
-    },
-    {
-      "id": 3025966491,
-      "title": "Baby Boy",
-      "duration": 382,
-      "rank": 547647,
-      "artist": {
-        "name": "Childish Gambino"
-      },
-      "album": {
-        "title": "\"Awaken, My Love!\""
+        "title": "Kauai",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7377ae0bd7967e6ddb7bf192460a95c2/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 449058622,
       "title": "Freaks And Geeks",
       "duration": 217,
-      "rank": 294015,
+      "rank": 307099,
       "artist": {
         "name": "Childish Gambino"
       },
       "album": {
-        "title": "EP (2011 Re-Release)"
-      }
-    },
-    {
-      "id": 3025966471,
-      "title": "Terrified",
-      "duration": 255,
-      "rank": 495315,
-      "artist": {
-        "name": "Childish Gambino"
-      },
-      "album": {
-        "title": "\"Awaken, My Love!\""
-      }
-    },
-    {
-      "id": 526591382,
-      "title": "Summertime Magic",
-      "duration": 213,
-      "rank": 544884,
-      "artist": {
-        "name": "Childish Gambino"
-      },
-      "album": {
-        "title": "Summer Pack"
-      }
-    },
-    {
-      "id": 3025966511,
-      "title": "Stand Tall",
-      "duration": 370,
-      "rank": 417872,
-      "artist": {
-        "name": "Childish Gambino"
-      },
-      "album": {
-        "title": "\"Awaken, My Love!\""
-      }
-    },
-    {
-      "id": 2893102971,
-      "title": "No Excuses (feat. Ludwig Göransson \u0026 Kamasi Washington)",
-      "duration": 443,
-      "rank": 404430,
-      "artist": {
-        "name": "Childish Gambino"
-      },
-      "album": {
-        "title": "Bando Stone and The New World"
-      }
-    },
-    {
-      "id": 2893102941,
-      "title": "In The Night (feat. Jorja Smith \u0026 Amaarae)",
-      "duration": 230,
-      "rank": 516266,
-      "artist": {
-        "name": "Childish Gambino"
-      },
-      "album": {
-        "title": "Bando Stone and The New World"
+        "title": "EP (2011 Re-Release)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/efa064c921359215645e14ceef347fbf/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -273,55 +217,73 @@
         "name": "Childish Gambino"
       },
       "album": {
-        "title": "Bando Stone and The New World"
+        "title": "Bando Stone and The New World",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7207a0bc6ced0ebb635e6035c7173ec1/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 2893102951,
-      "title": "Yoshinoya",
-      "duration": 202,
-      "rank": 328664,
+      "id": 3025966491,
+      "title": "Baby Boy",
+      "duration": 382,
+      "rank": 547647,
       "artist": {
         "name": "Childish Gambino"
       },
       "album": {
-        "title": "Bando Stone and The New World"
+        "title": "\"Awaken, My Love!\"",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/57ae3715e73c0486616bab8c2d6c6159/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2893102941,
+      "title": "In The Night (feat. Jorja Smith \u0026 Amaarae)",
+      "duration": 230,
+      "rank": 480248,
+      "artist": {
+        "name": "Childish Gambino"
+      },
+      "album": {
+        "title": "Bando Stone and The New World",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7207a0bc6ced0ebb635e6035c7173ec1/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 2794458172,
       "title": "To Be Hunted",
       "duration": 254,
-      "rank": 350419,
+      "rank": 348692,
       "artist": {
         "name": "Childish Gambino"
       },
       "album": {
-        "title": "Atavista"
-      }
-    },
-    {
-      "id": 3025964271,
-      "title": "II. Shadows",
-      "duration": 231,
-      "rank": 256532,
-      "artist": {
-        "name": "Childish Gambino"
-      },
-      "album": {
-        "title": "Because the Internet"
+        "title": "Atavista",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e93e23b2e0b2b028b30f3e81c32a768d/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 3025964141,
       "title": "I. Flight of the Navigator",
       "duration": 344,
-      "rank": 464244,
+      "rank": 454849,
       "artist": {
         "name": "Childish Gambino"
       },
       "album": {
-        "title": "Because the Internet"
+        "title": "Because the Internet",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a07c38caadefae99abe4047dbcb0c778/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3025964171,
+      "title": "I. Pink Toes",
+      "duration": 207,
+      "rank": 450139,
+      "artist": {
+        "name": "Childish Gambino"
+      },
+      "album": {
+        "title": "Because the Internet",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a07c38caadefae99abe4047dbcb0c778/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -333,271 +295,359 @@
         "name": "Childish Gambino"
       },
       "album": {
-        "title": "\"Awaken, My Love!\""
+        "title": "\"Awaken, My Love!\"",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/57ae3715e73c0486616bab8c2d6c6159/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 2893102891,
-      "title": "Survive (feat. Chlöe)",
-      "duration": 247,
-      "rank": 329577,
+      "id": 3025964261,
+      "title": "I. The Worst Guys",
+      "duration": 219,
+      "rank": 313315,
       "artist": {
         "name": "Childish Gambino"
       },
       "album": {
-        "title": "Bando Stone and The New World"
-      }
-    },
-    {
-      "id": 3025966441,
-      "title": "Riot",
-      "duration": 125,
-      "rank": 521032,
-      "artist": {
-        "name": "Childish Gambino"
-      },
-      "album": {
-        "title": "\"Awaken, My Love!\""
-      }
-    },
-    {
-      "id": 2794458232,
-      "title": "Final Church",
-      "duration": 226,
-      "rank": 333676,
-      "artist": {
-        "name": "Childish Gambino"
-      },
-      "album": {
-        "title": "Atavista"
+        "title": "Because the Internet",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a07c38caadefae99abe4047dbcb0c778/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 2893102911,
       "title": "Talk My Shit (feat. Amaarae \u0026 Flo Milli)",
       "duration": 225,
-      "rank": 354377,
+      "rank": 331655,
       "artist": {
         "name": "Childish Gambino"
       },
       "album": {
-        "title": "Bando Stone and The New World"
+        "title": "Bando Stone and The New World",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7207a0bc6ced0ebb635e6035c7173ec1/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 2794458192,
-      "title": "Little Foot Big Foot (feat. Young Nudy)",
+      "id": 3025867721,
+      "title": "What Kind of Love",
+      "duration": 242,
+      "rank": 372036,
+      "artist": {
+        "name": "Childish Gambino"
+      },
+      "album": {
+        "title": "What Kind of Love",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/eae42009fe1e105f5bff288d3673bca5/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2794458232,
+      "title": "Final Church",
       "duration": 226,
-      "rank": 351557,
+      "rank": 367087,
       "artist": {
         "name": "Childish Gambino"
       },
       "album": {
-        "title": "Atavista"
+        "title": "Atavista",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e93e23b2e0b2b028b30f3e81c32a768d/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 2794458142,
-      "title": "Algorhythm",
-      "duration": 214,
-      "rank": 296112,
+      "id": 3025964271,
+      "title": "II. Shadows",
+      "duration": 231,
+      "rank": 265791,
       "artist": {
         "name": "Childish Gambino"
       },
       "album": {
-        "title": "Atavista"
+        "title": "Because the Internet",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a07c38caadefae99abe4047dbcb0c778/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1851950627,
-      "title": "I Love You More Than You Know (feat. Childish Gambino)",
-      "duration": 263,
-      "rank": 333287,
+      "id": 3025966471,
+      "title": "Terrified",
+      "duration": 255,
+      "rank": 501340,
       "artist": {
-        "name": "bLAck pARty"
+        "name": "Childish Gambino"
       },
       "album": {
-        "title": "I Love You More Than You Know (feat. Childish Gambino)"
+        "title": "\"Awaken, My Love!\"",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/57ae3715e73c0486616bab8c2d6c6159/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 3262816671,
       "title": "Damn Right",
       "duration": 230,
-      "rank": 539191,
+      "rank": 525430,
       "artist": {
         "name": "JENNIE"
       },
       "album": {
-        "title": "Ruby"
+        "title": "Ruby",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/81865df2933eeeb054a317ab161e637a/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 3025964051,
-      "title": "I. The Worst Guys",
-      "duration": 219,
-      "rank": 378471,
+      "id": 3025888161,
+      "title": "Pop Thieves (Make It Feel Good)",
+      "duration": 309,
+      "rank": 296946,
       "artist": {
         "name": "Childish Gambino"
       },
       "album": {
-        "title": "Because the Internet"
+        "title": "Kauai",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7377ae0bd7967e6ddb7bf192460a95c2/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 3025964171,
-      "title": "I. Pink Toes",
-      "duration": 207,
-      "rank": 419882,
+      "id": 3025966441,
+      "title": "Riot",
+      "duration": 125,
+      "rank": 520231,
       "artist": {
         "name": "Childish Gambino"
       },
       "album": {
-        "title": "Because the Internet"
+        "title": "\"Awaken, My Love!\"",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/57ae3715e73c0486616bab8c2d6c6159/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 2893102931,
-      "title": "Real Love",
-      "duration": 137,
-      "rank": 345425,
+      "id": 2794458192,
+      "title": "Little Foot Big Foot (feat. Young Nudy)",
+      "duration": 226,
+      "rank": 364298,
       "artist": {
         "name": "Childish Gambino"
       },
       "album": {
-        "title": "Bando Stone and The New World"
+        "title": "Atavista",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e93e23b2e0b2b028b30f3e81c32a768d/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 2794458182,
-      "title": "Sweet Thang (feat. Summer Walker)",
-      "duration": 425,
-      "rank": 269773,
+      "id": 2893102951,
+      "title": "Yoshinoya",
+      "duration": 202,
+      "rank": 326221,
       "artist": {
         "name": "Childish Gambino"
       },
       "album": {
-        "title": "Atavista"
-      }
-    },
-    {
-      "id": 4085240861,
-      "title": "Running",
-      "duration": 252,
-      "rank": 363809,
-      "artist": {
-        "name": "Dahi"
-      },
-      "album": {
-        "title": "Running"
-      }
-    },
-    {
-      "id": 715555742,
-      "title": "MOOD 4 EVA (feat. Oumou Sangaré)",
-      "duration": 272,
-      "rank": 398475,
-      "artist": {
-        "name": "Beyoncé"
-      },
-      "album": {
-        "title": "The Lion King: The Gift"
+        "title": "Bando Stone and The New World",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7207a0bc6ced0ebb635e6035c7173ec1/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 3025964511,
       "title": "Retro (Rough)",
       "duration": 202,
-      "rank": 368017,
+      "rank": 379272,
       "artist": {
         "name": "Childish Gambino"
       },
       "album": {
-        "title": "Kauai"
-      }
-    },
-    {
-      "id": 2893102921,
-      "title": "Got To Be",
-      "duration": 176,
-      "rank": 305111,
-      "artist": {
-        "name": "Childish Gambino"
-      },
-      "album": {
-        "title": "Bando Stone and The New World"
-      }
-    },
-    {
-      "id": 3025696081,
-      "title": "Kids",
-      "duration": 297,
-      "rank": 266325,
-      "artist": {
-        "name": "Childish Gambino"
-      },
-      "album": {
-        "title": "Camp"
-      }
-    },
-    {
-      "id": 2191746447,
-      "title": "Sticky (feat. Childish Gambino \u0026 KIRBY)",
-      "duration": 171,
-      "rank": 276394,
-      "artist": {
-        "name": "Ni'jah"
-      },
-      "album": {
-        "title": "Swarm"
-      }
-    },
-    {
-      "id": 2893103011,
-      "title": "Dadvocate",
-      "duration": 160,
-      "rank": 354798,
-      "artist": {
-        "name": "Childish Gambino"
-      },
-      "album": {
-        "title": "Bando Stone and The New World"
-      }
-    },
-    {
-      "id": 2794458222,
-      "title": "The Violence",
-      "duration": 363,
-      "rank": 319669,
-      "artist": {
-        "name": "Childish Gambino"
-      },
-      "album": {
-        "title": "Atavista"
-      }
-    },
-    {
-      "id": 2794458212,
-      "title": "Human Sacrifice",
-      "duration": 352,
-      "rank": 272436,
-      "artist": {
-        "name": "Childish Gambino"
-      },
-      "album": {
-        "title": "Atavista"
+        "title": "Kauai",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7377ae0bd7967e6ddb7bf192460a95c2/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 2794458132,
       "title": "Atavista",
       "duration": 181,
-      "rank": 342715,
+      "rank": 336044,
       "artist": {
         "name": "Childish Gambino"
       },
       "album": {
-        "title": "Atavista"
+        "title": "Atavista",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e93e23b2e0b2b028b30f3e81c32a768d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1851950627,
+      "title": "I Love You More Than You Know (feat. Childish Gambino)",
+      "duration": 263,
+      "rank": 327090,
+      "artist": {
+        "name": "bLAck pARty"
+      },
+      "album": {
+        "title": "I Love You More Than You Know (feat. Childish Gambino)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b7e2a0ddf5e36511820ec69ad90b03ea/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3025966511,
+      "title": "Stand Tall",
+      "duration": 370,
+      "rank": 417872,
+      "artist": {
+        "name": "Childish Gambino"
+      },
+      "album": {
+        "title": "\"Awaken, My Love!\"",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/57ae3715e73c0486616bab8c2d6c6159/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3025966411,
+      "title": "Have Some Love",
+      "duration": 224,
+      "rank": 422730,
+      "artist": {
+        "name": "Childish Gambino"
+      },
+      "album": {
+        "title": "\"Awaken, My Love!\"",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/57ae3715e73c0486616bab8c2d6c6159/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2893102891,
+      "title": "Survive (feat. Chlöe)",
+      "duration": 247,
+      "rank": 321187,
+      "artist": {
+        "name": "Childish Gambino"
+      },
+      "album": {
+        "title": "Bando Stone and The New World",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7207a0bc6ced0ebb635e6035c7173ec1/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2893103031,
+      "title": "A Place Where Love Goes",
+      "duration": 163,
+      "rank": 327580,
+      "artist": {
+        "name": "Childish Gambino"
+      },
+      "album": {
+        "title": "Bando Stone and The New World",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7207a0bc6ced0ebb635e6035c7173ec1/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2893102931,
+      "title": "Real Love",
+      "duration": 137,
+      "rank": 328326,
+      "artist": {
+        "name": "Childish Gambino"
+      },
+      "album": {
+        "title": "Bando Stone and The New World",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7207a0bc6ced0ebb635e6035c7173ec1/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3025888181,
+      "title": "The Palisades",
+      "duration": 190,
+      "rank": 290860,
+      "artist": {
+        "name": "Childish Gambino"
+      },
+      "album": {
+        "title": "Kauai",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7377ae0bd7967e6ddb7bf192460a95c2/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2893103021,
+      "title": "Happy Survival",
+      "duration": 203,
+      "rank": 326868,
+      "artist": {
+        "name": "Childish Gambino"
+      },
+      "album": {
+        "title": "Bando Stone and The New World",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7207a0bc6ced0ebb635e6035c7173ec1/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4109011031,
+      "title": "Running",
+      "duration": 252,
+      "rank": 434790,
+      "artist": {
+        "name": "Dahi"
+      },
+      "album": {
+        "title": "Black Boy (Alternative)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6b5d0279530cb448d723fc84ed8e215b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2893102971,
+      "title": "No Excuses (feat. Ludwig Göransson \u0026 Kamasi Washington)",
+      "duration": 443,
+      "rank": 404430,
+      "artist": {
+        "name": "Childish Gambino"
+      },
+      "album": {
+        "title": "Bando Stone and The New World",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7207a0bc6ced0ebb635e6035c7173ec1/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2794458222,
+      "title": "The Violence",
+      "duration": 363,
+      "rank": 301711,
+      "artist": {
+        "name": "Childish Gambino"
+      },
+      "album": {
+        "title": "Atavista",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e93e23b2e0b2b028b30f3e81c32a768d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2191746447,
+      "title": "Sticky (feat. Childish Gambino \u0026 KIRBY)",
+      "duration": 171,
+      "rank": 242338,
+      "artist": {
+        "name": "Ni'jah"
+      },
+      "album": {
+        "title": "Swarm",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/407cdc359480037fcfb99b74a69b3556/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 449058642,
+      "title": "Lights Turned On",
+      "duration": 233,
+      "rank": 212235,
+      "artist": {
+        "name": "Childish Gambino"
+      },
+      "album": {
+        "title": "EP (2011 Re-Release)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/efa064c921359215645e14ceef347fbf/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 449058652,
+      "title": "Not Going Back",
+      "duration": 280,
+      "rank": 209759,
+      "artist": {
+        "name": "Childish Gambino"
+      },
+      "album": {
+        "title": "EP (2011 Re-Release)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/efa064c921359215645e14ceef347fbf/250x250-000000-80-0-0.jpg"
       }
     }
   ]

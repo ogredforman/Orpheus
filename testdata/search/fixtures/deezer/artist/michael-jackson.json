@@ -9,7 +9,8 @@
         "name": "Michael Jackson"
       },
       "album": {
-        "title": "Michael Jackson's This Is It"
+        "title": "Michael Jackson's This Is It",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a0ad67d1beb761f2cb9f8b60e5bcf07a/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -21,31 +22,8 @@
         "name": "Michael Jackson"
       },
       "album": {
-        "title": "Michael Jackson's This Is It"
-      }
-    },
-    {
-      "id": 555639,
-      "title": "Thriller",
-      "duration": 358,
-      "rank": 975901,
-      "artist": {
-        "name": "Michael Jackson"
-      },
-      "album": {
-        "title": "Thriller 25 Super Deluxe Edition"
-      }
-    },
-    {
-      "id": 15586286,
-      "title": "Rock with You (Single Version)",
-      "duration": 219,
-      "rank": 825404,
-      "artist": {
-        "name": "Michael Jackson"
-      },
-      "album": {
-        "title": "Off the Wall"
+        "title": "Michael Jackson's This Is It",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a0ad67d1beb761f2cb9f8b60e5bcf07a/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -57,31 +35,34 @@
         "name": "Michael Jackson"
       },
       "album": {
-        "title": "XSCAPE"
+        "title": "XSCAPE",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8d0164d7161ac43452ec58201e56e3a4/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 15593563,
-      "title": "Remember the Time",
-      "duration": 240,
-      "rank": 850942,
+      "id": 555639,
+      "title": "Thriller",
+      "duration": 358,
+      "rank": 945784,
       "artist": {
         "name": "Michael Jackson"
       },
       "album": {
-        "title": "Dangerous"
+        "title": "Thriller 25 Super Deluxe Edition",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/92a024220a9532489c75c9d994835697/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 4603400,
-      "title": "Smooth Criminal (Remastered Radio Edit)",
-      "duration": 251,
-      "rank": 981768,
+      "id": 831196,
+      "title": "Human Nature",
+      "duration": 245,
+      "rank": 914163,
       "artist": {
         "name": "Michael Jackson"
       },
       "album": {
-        "title": "Michael Jackson's This Is It"
+        "title": "Thriller",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f01e09ceb8ad1e96707c1b4aadb5911b/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -93,7 +74,60 @@
         "name": "Michael Jackson"
       },
       "album": {
-        "title": "Off the Wall"
+        "title": "Off the Wall",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9a1084ee1062fd9cd8dbeb1a8978351d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4603400,
+      "title": "Smooth Criminal (Remastered Radio Edit)",
+      "duration": 251,
+      "rank": 950613,
+      "artist": {
+        "name": "Michael Jackson"
+      },
+      "album": {
+        "title": "Michael Jackson's This Is It",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a0ad67d1beb761f2cb9f8b60e5bcf07a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 15593563,
+      "title": "Remember the Time",
+      "duration": 240,
+      "rank": 850942,
+      "artist": {
+        "name": "Michael Jackson"
+      },
+      "album": {
+        "title": "Dangerous",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d61de6d2173124f6cc53328a4668a3de/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 15176731,
+      "title": "Heaven Can Wait",
+      "duration": 289,
+      "rank": 769902,
+      "artist": {
+        "name": "Michael Jackson"
+      },
+      "album": {
+        "title": "Invincible",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4e98a7af653c67d1030a763a20976c57/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 15586286,
+      "title": "Rock with You (Single Version)",
+      "duration": 219,
+      "rank": 876610,
+      "artist": {
+        "name": "Michael Jackson"
+      },
+      "album": {
+        "title": "Off the Wall",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9a1084ee1062fd9cd8dbeb1a8978351d/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -105,115 +139,21 @@
         "name": "Michael Jackson"
       },
       "album": {
-        "title": "Michael Jackson's This Is It"
+        "title": "Michael Jackson's This Is It",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a0ad67d1beb761f2cb9f8b60e5bcf07a/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 831319,
-      "title": "Thriller",
-      "duration": 358,
-      "rank": 927235,
+      "id": 540195782,
+      "title": "Little Christmas Tree",
+      "duration": 213,
+      "rank": 652412,
       "artist": {
         "name": "Michael Jackson"
       },
       "album": {
-        "title": "Thriller"
-      }
-    },
-    {
-      "id": 831196,
-      "title": "Human Nature",
-      "duration": 245,
-      "rank": 915016,
-      "artist": {
-        "name": "Michael Jackson"
-      },
-      "album": {
-        "title": "Thriller"
-      }
-    },
-    {
-      "id": 59509541,
-      "title": "The Way You Make Me Feel (2012 Remaster)",
-      "duration": 298,
-      "rank": 814533,
-      "artist": {
-        "name": "Michael Jackson"
-      },
-      "album": {
-        "title": "Bad 25th Anniversary"
-      }
-    },
-    {
-      "id": 59509611,
-      "title": "Dirty Diana (2012 Remaster)",
-      "duration": 281,
-      "rank": 936950,
-      "artist": {
-        "name": "Michael Jackson"
-      },
-      "album": {
-        "title": "Bad 25th Anniversary"
-      }
-    },
-    {
-      "id": 555643,
-      "title": "P.Y.T. (Pretty Young Thing)",
-      "duration": 239,
-      "rank": 700625,
-      "artist": {
-        "name": "Michael Jackson"
-      },
-      "album": {
-        "title": "Thriller 25 Super Deluxe Edition"
-      }
-    },
-    {
-      "id": 15176731,
-      "title": "Heaven Can Wait",
-      "duration": 289,
-      "rank": 800304,
-      "artist": {
-        "name": "Michael Jackson"
-      },
-      "album": {
-        "title": "Invincible"
-      }
-    },
-    {
-      "id": 4603411,
-      "title": "Man in the Mirror (Remastered Version)",
-      "duration": 319,
-      "rank": 842795,
-      "artist": {
-        "name": "Michael Jackson"
-      },
-      "album": {
-        "title": "Michael Jackson's This Is It"
-      }
-    },
-    {
-      "id": 59509531,
-      "title": "Bad (2012 Remaster)",
-      "duration": 247,
-      "rank": 907253,
-      "artist": {
-        "name": "Michael Jackson"
-      },
-      "album": {
-        "title": "Bad 25th Anniversary"
-      }
-    },
-    {
-      "id": 831216,
-      "title": "Wanna Be Startin' Somethin'",
-      "duration": 363,
-      "rank": 839020,
-      "artist": {
-        "name": "Michael Jackson"
-      },
-      "album": {
-        "title": "Thriller"
+        "title": "A Motown Christmas",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/eedfbf4eaf55a0e26635baad6b5d6b8d/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -225,7 +165,47 @@
         "name": "Michael Jackson"
       },
       "album": {
-        "title": "Off the Wall"
+        "title": "Off the Wall",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9a1084ee1062fd9cd8dbeb1a8978351d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 555643,
+      "title": "P.Y.T. (Pretty Young Thing)",
+      "duration": 239,
+      "rank": 669086,
+      "artist": {
+        "name": "Michael Jackson"
+      },
+      "album": {
+        "title": "Thriller 25 Super Deluxe Edition",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/92a024220a9532489c75c9d994835697/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 59509611,
+      "title": "Dirty Diana (2012 Remaster)",
+      "duration": 281,
+      "rank": 936950,
+      "artist": {
+        "name": "Michael Jackson"
+      },
+      "album": {
+        "title": "Bad 25th Anniversary",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/fb0a49a91ab8137ec9d028c4dbb04021/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4603411,
+      "title": "Man in the Mirror (Remastered Version)",
+      "duration": 319,
+      "rank": 842795,
+      "artist": {
+        "name": "Michael Jackson"
+      },
+      "album": {
+        "title": "Michael Jackson's This Is It",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a0ad67d1beb761f2cb9f8b60e5bcf07a/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -237,67 +217,60 @@
         "name": "Michael Jackson"
       },
       "album": {
-        "title": "Thriller"
+        "title": "Thriller",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f01e09ceb8ad1e96707c1b4aadb5911b/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 13129211,
-      "title": "You Rock My World (Radio Edit)",
-      "duration": 265,
-      "rank": 906456,
+      "id": 59509541,
+      "title": "The Way You Make Me Feel (2012 Remaster)",
+      "duration": 298,
+      "rank": 814533,
       "artist": {
         "name": "Michael Jackson"
       },
       "album": {
-        "title": "Number Ones"
+        "title": "Bad 25th Anniversary",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/fb0a49a91ab8137ec9d028c4dbb04021/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 831289,
-      "title": "Baby Be Mine",
-      "duration": 260,
-      "rank": 779006,
+      "id": 59509531,
+      "title": "Bad (2012 Remaster)",
+      "duration": 247,
+      "rank": 907253,
       "artist": {
         "name": "Michael Jackson"
       },
       "album": {
-        "title": "Thriller"
+        "title": "Bad 25th Anniversary",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/fb0a49a91ab8137ec9d028c4dbb04021/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 8164649,
-      "title": "You Are Not Alone",
-      "duration": 361,
-      "rank": 812446,
+      "id": 831216,
+      "title": "Wanna Be Startin' Somethin'",
+      "duration": 363,
+      "rank": 853282,
       "artist": {
         "name": "Michael Jackson"
       },
       "album": {
-        "title": "HIStory - PAST, PRESENT AND FUTURE - BOOK I"
+        "title": "Thriller",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f01e09ceb8ad1e96707c1b4aadb5911b/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 13129197,
-      "title": "Don't Stop 'Til You Get Enough (2003 Edit)",
-      "duration": 235,
-      "rank": 794844,
+      "id": 15593566,
+      "title": "Black or White",
+      "duration": 256,
+      "rank": 853524,
       "artist": {
         "name": "Michael Jackson"
       },
       "album": {
-        "title": "Number Ones"
-      }
-    },
-    {
-      "id": 15176732,
-      "title": "Butterflies",
-      "duration": 279,
-      "rank": 581618,
-      "artist": {
-        "name": "Michael Jackson"
-      },
-      "album": {
-        "title": "Invincible"
+        "title": "Dangerous",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d61de6d2173124f6cc53328a4668a3de/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -309,175 +282,47 @@
         "name": "Michael Jackson"
       },
       "album": {
-        "title": "The Essential Michael Jackson"
+        "title": "The Essential Michael Jackson",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/041e3b8fc5ed298264b6e374b825b24f/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 15593566,
-      "title": "Black or White",
-      "duration": 256,
-      "rank": 884510,
+      "id": 13129211,
+      "title": "You Rock My World (Radio Edit)",
+      "duration": 265,
+      "rank": 906456,
       "artist": {
         "name": "Michael Jackson"
       },
       "album": {
-        "title": "Dangerous"
+        "title": "Number Ones",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d602fda192ef89e16da0768448dfe4a3/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 14874867,
-      "title": "Thriller (Single Version)",
-      "duration": 312,
-      "rank": 595081,
+      "id": 8164649,
+      "title": "You Are Not Alone",
+      "duration": 361,
+      "rank": 812446,
       "artist": {
         "name": "Michael Jackson"
       },
       "album": {
-        "title": "The Essential Michael Jackson"
+        "title": "HIStory - PAST, PRESENT AND FUTURE - BOOK I",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/fbed9a8cfcdd8a5e48cebbea8d8078ea/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 920114,
-      "title": "Rockin' Robin",
-      "duration": 151,
-      "rank": 627196,
+      "id": 15176732,
+      "title": "Butterflies",
+      "duration": 279,
+      "rank": 581618,
       "artist": {
         "name": "Michael Jackson"
       },
       "album": {
-        "title": "The Ultimate Collection: Jackson 5"
-      }
-    },
-    {
-      "id": 533609402,
-      "title": "Don’t Matter To Me",
-      "duration": 246,
-      "rank": 794139,
-      "artist": {
-        "name": "Drake"
-      },
-      "album": {
-        "title": "Scorpion"
-      }
-    },
-    {
-      "id": 15586310,
-      "title": "Workin' Day and Night",
-      "duration": 312,
-      "rank": 653196,
-      "artist": {
-        "name": "Michael Jackson"
-      },
-      "album": {
-        "title": "Off the Wall"
-      }
-    },
-    {
-      "id": 59509561,
-      "title": "Liberian Girl (2012 Remastered Version)",
-      "duration": 233,
-      "rank": 835154,
-      "artist": {
-        "name": "Michael Jackson"
-      },
-      "album": {
-        "title": "Bad 25th Anniversary"
-      }
-    },
-    {
-      "id": 59509521,
-      "title": "Leave Me Alone (2012 Remaster)",
-      "duration": 280,
-      "rank": 692381,
-      "artist": {
-        "name": "Michael Jackson"
-      },
-      "album": {
-        "title": "Bad (Remastered)"
-      }
-    },
-    {
-      "id": 78213535,
-      "title": "Slave to the Rhythm",
-      "duration": 254,
-      "rank": 567080,
-      "artist": {
-        "name": "Michael Jackson"
-      },
-      "album": {
-        "title": "XSCAPE"
-      }
-    },
-    {
-      "id": 5664764,
-      "title": "Say Say Say",
-      "duration": 234,
-      "rank": 775200,
-      "artist": {
-        "name": "Paul McCartney"
-      },
-      "album": {
-        "title": "All The Best (UK Version)"
-      }
-    },
-    {
-      "id": 78213551,
-      "title": "Love Never Felt So Good",
-      "duration": 246,
-      "rank": 772469,
-      "artist": {
-        "name": "Michael Jackson"
-      },
-      "album": {
-        "title": "XSCAPE"
-      }
-    },
-    {
-      "id": 13129208,
-      "title": "Black or White (Single Version)",
-      "duration": 203,
-      "rank": 759608,
-      "artist": {
-        "name": "Michael Jackson"
-      },
-      "album": {
-        "title": "Number Ones"
-      }
-    },
-    {
-      "id": 411982872,
-      "title": "Thriller (Steve Aoki Midnight Hour Remix)",
-      "duration": 300,
-      "rank": 575670,
-      "artist": {
-        "name": "Michael Jackson"
-      },
-      "album": {
-        "title": "Thriller (Steve Aoki Midnight Hour Remix)"
-      }
-    },
-    {
-      "id": 8164643,
-      "title": "Stranger in Moscow",
-      "duration": 322,
-      "rank": 681263,
-      "artist": {
-        "name": "Michael Jackson"
-      },
-      "album": {
-        "title": "HIStory - PAST, PRESENT AND FUTURE - BOOK I"
-      }
-    },
-    {
-      "id": 15593561,
-      "title": "In the Closet",
-      "duration": 392,
-      "rank": 685116,
-      "artist": {
-        "name": "Michael Jackson"
-      },
-      "album": {
-        "title": "Dangerous"
+        "title": "Invincible",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4e98a7af653c67d1030a763a20976c57/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -489,19 +334,112 @@
         "name": "Michael Jackson"
       },
       "album": {
-        "title": "Invincible"
+        "title": "Invincible",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4e98a7af653c67d1030a763a20976c57/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 831319,
+      "title": "Thriller",
+      "duration": 358,
+      "rank": 810550,
+      "artist": {
+        "name": "Michael Jackson"
+      },
+      "album": {
+        "title": "Thriller",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f01e09ceb8ad1e96707c1b4aadb5911b/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 831190,
       "title": "The Lady in My Life",
       "duration": 298,
-      "rank": 738724,
+      "rank": 700438,
       "artist": {
         "name": "Michael Jackson"
       },
       "album": {
-        "title": "Thriller"
+        "title": "Thriller",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f01e09ceb8ad1e96707c1b4aadb5911b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 8164645,
+      "title": "Earth Song",
+      "duration": 406,
+      "rank": 820217,
+      "artist": {
+        "name": "Michael Jackson"
+      },
+      "album": {
+        "title": "HIStory - PAST, PRESENT AND FUTURE - BOOK I",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/fbed9a8cfcdd8a5e48cebbea8d8078ea/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 59509561,
+      "title": "Liberian Girl (2012 Remastered Version)",
+      "duration": 233,
+      "rank": 835154,
+      "artist": {
+        "name": "Michael Jackson"
+      },
+      "album": {
+        "title": "Bad 25th Anniversary",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/fb0a49a91ab8137ec9d028c4dbb04021/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 831289,
+      "title": "Baby Be Mine",
+      "duration": 260,
+      "rank": 744726,
+      "artist": {
+        "name": "Michael Jackson"
+      },
+      "album": {
+        "title": "Thriller",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f01e09ceb8ad1e96707c1b4aadb5911b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 78213537,
+      "title": "Blue Gangsta",
+      "duration": 255,
+      "rank": 575251,
+      "artist": {
+        "name": "Michael Jackson"
+      },
+      "album": {
+        "title": "XSCAPE",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8d0164d7161ac43452ec58201e56e3a4/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 15586302,
+      "title": "I Can't Help It",
+      "duration": 269,
+      "rank": 606768,
+      "artist": {
+        "name": "Michael Jackson"
+      },
+      "album": {
+        "title": "Off the Wall",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9a1084ee1062fd9cd8dbeb1a8978351d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 13129208,
+      "title": "Black or White (Single Version)",
+      "duration": 203,
+      "rank": 759608,
+      "artist": {
+        "name": "Michael Jackson"
+      },
+      "album": {
+        "title": "Number Ones",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d602fda192ef89e16da0768448dfe4a3/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -513,19 +451,8 @@
         "name": "Michael Jackson"
       },
       "album": {
-        "title": "HIStory - PAST, PRESENT AND FUTURE - BOOK I"
-      }
-    },
-    {
-      "id": 15177547,
-      "title": "Break of Dawn",
-      "duration": 332,
-      "rank": 603118,
-      "artist": {
-        "name": "Michael Jackson"
-      },
-      "album": {
-        "title": "Invincible"
+        "title": "HIStory - PAST, PRESENT AND FUTURE - BOOK I",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/fbed9a8cfcdd8a5e48cebbea8d8078ea/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -537,67 +464,190 @@
         "name": "Michael Jackson"
       },
       "album": {
-        "title": "Dangerous"
+        "title": "Dangerous",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d61de6d2173124f6cc53328a4668a3de/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 15586310,
+      "title": "Workin' Day and Night",
+      "duration": 312,
+      "rank": 691762,
+      "artist": {
+        "name": "Michael Jackson"
+      },
+      "album": {
+        "title": "Off the Wall",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9a1084ee1062fd9cd8dbeb1a8978351d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 78213551,
+      "title": "Love Never Felt So Good",
+      "duration": 246,
+      "rank": 772469,
+      "artist": {
+        "name": "Michael Jackson"
+      },
+      "album": {
+        "title": "XSCAPE",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8d0164d7161ac43452ec58201e56e3a4/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 13129197,
+      "title": "Don't Stop 'Til You Get Enough (2003 Edit)",
+      "duration": 235,
+      "rank": 819290,
+      "artist": {
+        "name": "Michael Jackson"
+      },
+      "album": {
+        "title": "Number Ones",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d602fda192ef89e16da0768448dfe4a3/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 78213535,
+      "title": "Slave to the Rhythm",
+      "duration": 254,
+      "rank": 567080,
+      "artist": {
+        "name": "Michael Jackson"
+      },
+      "album": {
+        "title": "XSCAPE",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8d0164d7161ac43452ec58201e56e3a4/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 59509521,
+      "title": "Leave Me Alone (2012 Remaster)",
+      "duration": 280,
+      "rank": 692381,
+      "artist": {
+        "name": "Michael Jackson"
+      },
+      "album": {
+        "title": "Bad (Remastered)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/cad261eafd0c6c15811200d5039b5b50/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 15593567,
+      "title": "Who Is It",
+      "duration": 395,
+      "rank": 744848,
+      "artist": {
+        "name": "Michael Jackson"
+      },
+      "album": {
+        "title": "Dangerous",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d61de6d2173124f6cc53328a4668a3de/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 5664764,
+      "title": "Say Say Say",
+      "duration": 234,
+      "rank": 775200,
+      "artist": {
+        "name": "Paul McCartney"
+      },
+      "album": {
+        "title": "All The Best (UK Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e55b667aeba377649885320b499f6113/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 15586313,
+      "title": "Get on the Floor",
+      "duration": 278,
+      "rank": 606252,
+      "artist": {
+        "name": "Michael Jackson"
+      },
+      "album": {
+        "title": "Off the Wall",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9a1084ee1062fd9cd8dbeb1a8978351d/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 13144756,
       "title": "Ghosts",
       "duration": 312,
-      "rank": 688930,
+      "rank": 655553,
       "artist": {
         "name": "Michael Jackson"
       },
       "album": {
-        "title": "BLOOD ON THE DANCE FLOOR/ HIStory In The Mix"
-      }
-    },
-    {
-      "id": 15177419,
-      "title": "Unbreakable",
-      "duration": 386,
-      "rank": 586148,
-      "artist": {
-        "name": "Michael Jackson"
-      },
-      "album": {
-        "title": "Invincible"
+        "title": "BLOOD ON THE DANCE FLOOR/ HIStory In The Mix",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6ea8c01673dae0ed0ec81168a288a56d/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 13144805,
       "title": "Blood on the Dance Floor",
       "duration": 254,
-      "rank": 713155,
+      "rank": 680547,
       "artist": {
         "name": "Michael Jackson"
       },
       "album": {
-        "title": "BLOOD ON THE DANCE FLOOR/ HIStory In The Mix"
+        "title": "BLOOD ON THE DANCE FLOOR/ HIStory In The Mix",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6ea8c01673dae0ed0ec81168a288a56d/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 15586302,
-      "title": "I Can't Help It",
-      "duration": 269,
-      "rank": 639215,
+      "id": 15176050,
+      "title": "Whatever Happens",
+      "duration": 296,
+      "rank": 648363,
       "artist": {
         "name": "Michael Jackson"
       },
       "album": {
-        "title": "Off the Wall"
+        "title": "Invincible",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4e98a7af653c67d1030a763a20976c57/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 59509471,
-      "title": "Another Part of Me (2012 Remaster)",
-      "duration": 234,
-      "rank": 630353,
+      "id": 533609402,
+      "title": "Don’t Matter To Me",
+      "duration": 246,
+      "rank": 824835,
+      "artist": {
+        "name": "Drake"
+      },
+      "album": {
+        "title": "Scorpion",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b69d3bcbd130ad4cc9259de543889e30/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 8164643,
+      "title": "Stranger in Moscow",
+      "duration": 322,
+      "rank": 712442,
       "artist": {
         "name": "Michael Jackson"
       },
       "album": {
-        "title": "Bad (Remastered)"
+        "title": "HIStory - PAST, PRESENT AND FUTURE - BOOK I",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/fbed9a8cfcdd8a5e48cebbea8d8078ea/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 59509491,
+      "title": "I Just Can't Stop Loving You (feat. Siedah Garrett) (2012 Remaster)",
+      "duration": 253,
+      "rank": 576309,
+      "artist": {
+        "name": "Michael Jackson"
+      },
+      "album": {
+        "title": "Bad (Remastered)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/cad261eafd0c6c15811200d5039b5b50/250x250-000000-80-0-0.jpg"
       }
     }
   ]

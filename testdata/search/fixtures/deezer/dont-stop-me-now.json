@@ -10,7 +10,8 @@
         "name": "Queen"
       },
       "album": {
-        "title": "Jazz"
+        "title": "Jazz",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4b8ab9c1f112b63c07e3983b98e98006/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -23,306 +24,330 @@
         "name": "Queen"
       },
       "album": {
-        "title": "Bohemian Rhapsody (The Original Soundtrack)"
+        "title": "Bohemian Rhapsody (The Original Soundtrack)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5bbfab8ae2def08b9d58932b5e6121a4/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 2471997771,
-      "title": "Don't Stop Me Now",
-      "duration": 301,
-      "rank": 681136,
-      "isrc": "SEBGA2304228",
-      "artist": {
-        "name": "Rio Branco"
-      },
-      "album": {
-        "title": "Bossa Nova Covers (Vol. 4)"
-      }
-    },
-    {
-      "id": 6757677,
+      "id": 4092338921,
       "title": "Don't Stop Me Now",
       "duration": 212,
-      "rank": 347786,
-      "isrc": "DEBL61094423",
-      "artist": {
-        "name": "Bohemian Rhapsody"
-      },
-      "album": {
-        "title": "Don't Stop Me Now"
-      }
-    },
-    {
-      "id": 139379983,
-      "title": "Don't Stop Me Now",
-      "duration": 240,
-      "rank": 310555,
-      "isrc": "GBDMT1600255",
-      "artist": {
-        "name": "Postmodern Jukebox"
-      },
-      "album": {
-        "title": "33 Resolutions Per Minute"
-      }
-    },
-    {
-      "id": 4092340181,
-      "title": "Don't Stop Me Now (Live, European Tour / 1979)",
-      "duration": 268,
-      "rank": 301086,
-      "isrc": "GBCEG0100033",
+      "rank": 517601,
+      "isrc": "GBUM71029610",
       "artist": {
         "name": "Queen"
       },
       "album": {
-        "title": "Live Killers"
+        "title": "Greatest Hits",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3856be3ba91c7009c6e469d9e57c7ea9/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 353796521,
+      "id": 4092336101,
       "title": "Don't Stop Me Now",
-      "duration": 227,
-      "rank": 263953,
-      "isrc": "QZ22B1788394",
+      "duration": 212,
+      "rank": 522818,
+      "isrc": "GBUM71029610",
       "artist": {
-        "name": "Peter Bence"
+        "name": "Queen"
       },
       "album": {
-        "title": "Don't Stop Me Now"
+        "title": "The Platinum Collection",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7d9ac548995daae90ebad9b694e132c5/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1317220,
+      "id": 126368389,
       "title": "Don't Stop Me Now",
-      "duration": 171,
-      "rank": 223144,
-      "isrc": "USKFR0400385",
+      "duration": 222,
+      "rank": 186184,
+      "isrc": "GBGRH1500046",
       "artist": {
-        "name": "The Vandals"
+        "name": "Royal Philharmonic Orchestra"
       },
       "album": {
-        "title": "Hollywood Potato Chip"
-      }
-    },
-    {
-      "id": 1080588,
-      "title": "Don't Stop Me Now",
-      "duration": 185,
-      "rank": 234085,
-      "isrc": "USSM19932499",
-      "artist": {
-        "name": "Toto"
-      },
-      "album": {
-        "title": "Fahrenheit"
-      }
-    },
-    {
-      "id": 98219404,
-      "title": "Don't Stop Me Now",
-      "duration": 166,
-      "rank": 262682,
-      "isrc": "FR99U1500006",
-      "artist": {
-        "name": "Micky Green"
-      },
-      "album": {
-        "title": "Don't Stop Me Now - Single"
+        "title": "Symphonic Queen - The Greatest Hits",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c3146246fcd8fe3faf048e6a8dba0cfd/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 4161978312,
       "title": "Don't Stop Me Now",
       "duration": 203,
-      "rank": 192988,
+      "rank": 213235,
       "isrc": "QZNWW2657338",
       "artist": {
         "name": "bassvictim"
       },
       "album": {
-        "title": "?"
+        "title": "?",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5d0b8094b9dc9639edc4bdb604966533/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 3495027501,
+      "id": 1317220,
       "title": "Don't Stop Me Now",
-      "duration": 155,
-      "rank": 188886,
-      "isrc": "NLH8M2500101",
+      "duration": 171,
+      "rank": 287013,
+      "isrc": "USKFR0400385",
       "artist": {
-        "name": "Ruthless"
+        "name": "The Vandals"
       },
       "album": {
-        "title": "Don't Stop Me Now"
+        "title": "Hollywood Potato Chip",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0210581694da7ea0e80b9931f9b2b952/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 3087871041,
+      "id": 1080588,
       "title": "Don't Stop Me Now",
-      "duration": 344,
-      "rank": 167926,
-      "isrc": "DEXO12464531",
-      "artist": {
-        "name": "Oliver Koletzki"
-      },
-      "album": {
-        "title": "Don't Stop Me Now"
-      }
-    },
-    {
-      "id": 94964426,
-      "title": "Don't Stop Me Now",
-      "duration": 235,
-      "rank": 178364,
-      "isrc": "GBPS81500384",
-      "artist": {
-        "name": "Classic Rock"
-      },
-      "album": {
-        "title": "Rock Classics"
-      }
-    },
-    {
-      "id": 2482728,
-      "title": "Don't Stop Me Now (Live)",
-      "duration": 155,
-      "rank": 136933,
-      "isrc": "USSM19303281",
+      "duration": 185,
+      "rank": 225826,
+      "isrc": "USSM19932499",
       "artist": {
         "name": "Toto"
       },
       "album": {
-        "title": "Absolutely Live"
+        "title": "Fahrenheit",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/386de9b358775a552385047836c667f8/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1850496617,
+      "id": 2471997771,
       "title": "Don't Stop Me Now",
-      "duration": 280,
-      "rank": 169381,
-      "isrc": "GBUEB1800034",
+      "duration": 301,
+      "rank": 603207,
+      "isrc": "SEBGA2304228",
       "artist": {
-        "name": "The Mariachis"
+        "name": "Rio Branco"
       },
       "album": {
-        "title": "Mexipop"
+        "title": "Bossa Nova Covers (Vol. 4)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0cb32ab551613a31c0b8ea61532dfa42/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1760465037,
+      "id": 4092329241,
       "title": "Don't Stop Me Now",
-      "duration": 182,
-      "rank": 163779,
-      "isrc": "DEEP81303505",
+      "duration": 212,
+      "rank": 266758,
+      "isrc": "GBUM71029610",
       "artist": {
-        "name": "JPT"
+        "name": "Queen"
       },
       "album": {
-        "title": "Zomg'schwoasst"
+        "title": "Jazz (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4b8ab9c1f112b63c07e3983b98e98006/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 3378860181,
+      "id": 6757677,
       "title": "Don't Stop Me Now",
-      "duration": 190,
-      "rank": 153034,
-      "isrc": "BCQG42400035",
+      "duration": 212,
+      "rank": 344020,
+      "isrc": "DEBL61094423",
       "artist": {
-        "name": "CINTIA FERSI"
+        "name": "Bohemian Rhapsody"
       },
       "album": {
-        "title": "Acústico, Rock , Pop \u0026 Flashback - Só as Melhores"
+        "title": "Don't Stop Me Now",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/87e4c0897cf676a571a5f0109b4814c7/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 3806248622,
-      "title": "Don't Stop Me Now (Original Mix)",
-      "duration": 137,
-      "rank": 170340,
-      "isrc": "UKEX32328015",
-      "artist": {
-        "name": "Max Steeler"
-      },
-      "album": {
-        "title": "Nirvana"
-      }
-    },
-    {
-      "id": 2883296632,
+      "id": 4277033112,
       "title": "Don't Stop Me Now",
-      "duration": 179,
-      "rank": 167750,
-      "isrc": "QM4TX2246111",
+      "duration": 212,
+      "rank": 327403,
+      "isrc": "GBUM71029610",
       "artist": {
-        "name": "Bomel"
+        "name": "Queen"
       },
       "album": {
-        "title": "Don't Stop Me Now"
-      }
-    },
-    {
-      "id": 2374647065,
-      "title": "DON'T STOP ME NOW",
-      "duration": 189,
-      "rank": 146330,
-      "isrc": "TCAHE2393294",
-      "artist": {
-        "name": "Les Incognitos"
-      },
-      "album": {
-        "title": "AHI NA MA"
+        "title": "Don't Stop Me Now / In Only Seven Days",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/282ce74d03d62fe2f8dd9c7cd5580abf/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 611209892,
       "title": "Don't Stop Me Now",
       "duration": 200,
-      "rank": 160820,
+      "rank": 194837,
       "isrc": "USWB11803387",
       "artist": {
         "name": "The Regrettes"
       },
       "album": {
-        "title": "Don't Stop Me Now"
+        "title": "Don't Stop Me Now",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9eb3ef3bf87fcf387148a8bdf1027fbc/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1649199202,
+      "id": 4343926142,
       "title": "Don't Stop Me Now",
-      "duration": 238,
-      "rank": 152903,
-      "isrc": "QZPJ32142996",
+      "duration": 230,
+      "rank": 15273,
+      "isrc": "ITP521900129",
       "artist": {
-        "name": "Sheet Music Boss"
+        "name": "Giuliano Ligabue"
       },
       "album": {
-        "title": "Piano Hits of Queen"
+        "title": "Ci Può Stare",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a97378d11861d6d75246812630ebef9a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4450247031,
+      "title": "Don't Stop Me Now",
+      "duration": 276,
+      "rank": 100000,
+      "isrc": "QT66F2631375",
+      "artist": {
+        "name": "Bennie Rivens"
+      },
+      "album": {
+        "title": "Don't Stop Me Now",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5d295b5c26c54a4a33c594d796fb4b81/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4092340181,
+      "title": "Don't Stop Me Now (Live, European Tour / 1979)",
+      "duration": 268,
+      "rank": 301076,
+      "isrc": "GBCEG0100033",
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Live Killers",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/43f44e680dbe28480fda2f8c0666c834/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 736045642,
+      "title": "Don't Stop Me Now",
+      "duration": 223,
+      "rank": 43982,
+      "isrc": "TCAEJ1989298",
+      "artist": {
+        "name": "Jukebox The Ghost"
+      },
+      "album": {
+        "title": "Don't Stop Me Now",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7f63ac7724fbc8c8608228b116fafa24/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 139379983,
+      "title": "Don't Stop Me Now",
+      "duration": 240,
+      "rank": 331782,
+      "isrc": "GBDMT1600255",
+      "artist": {
+        "name": "Postmodern Jukebox"
+      },
+      "album": {
+        "title": "33 Resolutions Per Minute",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/16d3e9bc5d9f593d74dcbe3b5501d28e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 94964426,
+      "title": "Don't Stop Me Now",
+      "duration": 235,
+      "rank": 142988,
+      "isrc": "GBPS81500384",
+      "artist": {
+        "name": "Classic Rock"
+      },
+      "album": {
+        "title": "Rock Classics",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c04bb27e786e851ab9c8f20cfdadd446/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 487413042,
+      "title": "Don't Stop Me Now",
+      "duration": 233,
+      "rank": 155793,
+      "isrc": "QZ22B1921798",
+      "artist": {
+        "name": "Francesco Parrino"
+      },
+      "album": {
+        "title": "Piano Covers, Pt. 3",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4ad75dabb7aaf28e1b98e720246add0f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 74167909,
+      "title": "Don't Stop Me Now",
+      "duration": 184,
+      "rank": 73293,
+      "isrc": "USCGJ1073896",
+      "artist": {
+        "name": "The Wolfe Tones"
+      },
+      "album": {
+        "title": "Let The People Sing",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c50c335606914f6925fa63489b27e75c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 353796521,
+      "title": "Don't Stop Me Now",
+      "duration": 227,
+      "rank": 275708,
+      "isrc": "QZ22B1788394",
+      "artist": {
+        "name": "Peter Bence"
+      },
+      "album": {
+        "title": "Don't Stop Me Now",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/72410c12d714c31db0fc6444f88e61ee/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3495027501,
+      "title": "Don't Stop Me Now",
+      "duration": 155,
+      "rank": 151007,
+      "isrc": "NLH8M2500101",
+      "artist": {
+        "name": "Ruthless"
+      },
+      "album": {
+        "title": "Don't Stop Me Now",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ce83e494478b5a0dfa21efd76f81223f/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 4115385791,
       "title": "Don't Stop Me Now",
       "duration": 218,
-      "rank": 137950,
+      "rank": 179559,
       "isrc": "QZAAS1800005",
       "artist": {
         "name": "Marc Martel"
       },
       "album": {
-        "title": "Thunderbolt and Lightning"
+        "title": "Thunderbolt and Lightning",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/471885af0abee27515a34382ce4f8c3a/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1344186992,
-      "title": "Don't Stop Me Now",
-      "duration": 93,
-      "rank": 111702,
-      "isrc": "USA2P2114201",
+      "id": 105083248,
+      "title": "Don't Stop Me Now (Glee Cast Version)",
+      "duration": 194,
+      "rank": 188203,
+      "isrc": "USQX91300115",
       "artist": {
-        "name": "Cast of Zoey’s Extraordinary Playlist"
+        "name": "Glee Cast"
       },
       "album": {
-        "title": "Zoey's Extraordinary Playlist: Season 2, Episode 11 (Music From the Original TV Series)"
+        "title": "Glee: The Music, The Complete Season Four",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a3c35cdf8c30ee27deaf1b0f65b0724d/250x250-000000-80-0-0.jpg"
       }
     }
   ]

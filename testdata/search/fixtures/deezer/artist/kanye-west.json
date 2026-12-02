@@ -1,0 +1,654 @@
+{
+  "data": [
+    {
+      "id": 4440022731,
+      "title": "OUT OF MY MIND",
+      "duration": 106,
+      "rank": 850678,
+      "artist": {
+        "name": "Kanye West"
+      },
+      "album": {
+        "title": "OUT OF MY MIND",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ca9882f051307fb1e6a77c71b9136171/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 630827302,
+      "title": "Flashing Lights",
+      "duration": 237,
+      "rank": 891802,
+      "artist": {
+        "name": "Kanye West"
+      },
+      "album": {
+        "title": "Graduation",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8c6578a2099561992fb7544e6826f767/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 630827272,
+      "title": "Can't Tell Me Nothing",
+      "duration": 274,
+      "rank": 841255,
+      "artist": {
+        "name": "Kanye West"
+      },
+      "album": {
+        "title": "Graduation",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8c6578a2099561992fb7544e6826f767/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 7667065,
+      "title": "Runaway",
+      "duration": 548,
+      "rank": 870128,
+      "artist": {
+        "name": "Kanye West"
+      },
+      "album": {
+        "title": "My Beautiful Dark Twisted Fantasy",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/742aba8510ba803bea51d304cf2ca786/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 130412300,
+      "title": "Heartless",
+      "duration": 210,
+      "rank": 794094,
+      "artist": {
+        "name": "Kanye West"
+      },
+      "album": {
+        "title": "808s \u0026 Heartbreak",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2877c6bf4fad750c54dd212fb50a366b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1184309,
+      "title": "Gold Digger",
+      "duration": 208,
+      "rank": 806171,
+      "artist": {
+        "name": "Kanye West"
+      },
+      "album": {
+        "title": "Late Registration",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7cbfc94084895e59b5a313a98ab1bd9a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 589730632,
+      "title": "Ni**as in Paris",
+      "duration": 219,
+      "rank": 860851,
+      "artist": {
+        "name": "JAŸ-Z"
+      },
+      "album": {
+        "title": "Once Upon a Time in 2011",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/89f4347a47338cecb4ebd849d4d3ce9c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4302194,
+      "title": "Forever (Explicit Version)",
+      "duration": 357,
+      "rank": 742441,
+      "artist": {
+        "name": "Drake"
+      },
+      "album": {
+        "title": "Forever",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e1e3e58f8f395010769d435ae3f14bb4/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 95965912,
+      "title": "FourFiveSeconds",
+      "duration": 188,
+      "rank": 837121,
+      "artist": {
+        "name": "Rihanna"
+      },
+      "album": {
+        "title": "FourFiveSeconds",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ebe39c7db49fedcc2c0e8b28daf6bf31/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 68350113,
+      "title": "Bound 2",
+      "duration": 229,
+      "rank": 777130,
+      "artist": {
+        "name": "Kanye West"
+      },
+      "album": {
+        "title": "Yeezus",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5a56530f7906bd9786fa47bd0be421b3/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 630827252,
+      "title": "I Wonder",
+      "duration": 243,
+      "rank": 763200,
+      "artist": {
+        "name": "Kanye West"
+      },
+      "album": {
+        "title": "Graduation",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8c6578a2099561992fb7544e6826f767/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 630827242,
+      "title": "Stronger",
+      "duration": 312,
+      "rank": 649848,
+      "artist": {
+        "name": "Kanye West"
+      },
+      "album": {
+        "title": "Graduation",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8c6578a2099561992fb7544e6826f767/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 7667061,
+      "title": "All Of The Lights",
+      "duration": 300,
+      "rank": 785143,
+      "artist": {
+        "name": "Kanye West"
+      },
+      "album": {
+        "title": "My Beautiful Dark Twisted Fantasy",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/742aba8510ba803bea51d304cf2ca786/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 630827332,
+      "title": "Homecoming",
+      "duration": 203,
+      "rank": 812669,
+      "artist": {
+        "name": "Kanye West"
+      },
+      "album": {
+        "title": "Graduation",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8c6578a2099561992fb7544e6826f767/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 7667059,
+      "title": "POWER",
+      "duration": 292,
+      "rank": 788761,
+      "artist": {
+        "name": "Kanye West"
+      },
+      "album": {
+        "title": "My Beautiful Dark Twisted Fantasy",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/742aba8510ba803bea51d304cf2ca786/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 528869461,
+      "title": "All Falls Down",
+      "duration": 223,
+      "rank": 724583,
+      "artist": {
+        "name": "Kanye West"
+      },
+      "album": {
+        "title": "The College Dropout",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/069a5dba671436da9301aad36fc9a983/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 581609132,
+      "title": "Ghost Town",
+      "duration": 272,
+      "rank": 696130,
+      "artist": {
+        "name": "Kanye West"
+      },
+      "album": {
+        "title": "ye",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/71d34b7f041d43ea821a9afaeab73666/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 17919329,
+      "title": "Mercy",
+      "duration": 332,
+      "rank": 678253,
+      "artist": {
+        "name": "Kanye West"
+      },
+      "album": {
+        "title": "Mercy",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/be5842f0ebd1693c7bb5ffead7ddd534/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 126772731,
+      "title": "Father Stretch My Hands Pt. 1",
+      "duration": 135,
+      "rank": 734388,
+      "artist": {
+        "name": "Kanye West"
+      },
+      "album": {
+        "title": "The Life Of Pablo",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e055ecc8d01680cda0460017087728be/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 630827262,
+      "title": "Good Life",
+      "duration": 207,
+      "rank": 608136,
+      "artist": {
+        "name": "Kanye West"
+      },
+      "album": {
+        "title": "Graduation",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8c6578a2099561992fb7544e6826f767/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 581609142,
+      "title": "Violent Crimes",
+      "duration": 215,
+      "rank": 744487,
+      "artist": {
+        "name": "Kanye West"
+      },
+      "album": {
+        "title": "ye",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/71d34b7f041d43ea821a9afaeab73666/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 7667062,
+      "title": "Monster",
+      "duration": 380,
+      "rank": 648216,
+      "artist": {
+        "name": "Kanye West"
+      },
+      "album": {
+        "title": "My Beautiful Dark Twisted Fantasy",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/742aba8510ba803bea51d304cf2ca786/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 7667064,
+      "title": "Devil In A New Dress",
+      "duration": 352,
+      "rank": 701059,
+      "artist": {
+        "name": "Kanye West"
+      },
+      "album": {
+        "title": "My Beautiful Dark Twisted Fantasy",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/742aba8510ba803bea51d304cf2ca786/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 528869491,
+      "title": "Jesus Walks",
+      "duration": 193,
+      "rank": 576470,
+      "artist": {
+        "name": "Kanye West"
+      },
+      "album": {
+        "title": "The College Dropout",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/069a5dba671436da9301aad36fc9a983/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 528869541,
+      "title": "Slow Jamz",
+      "duration": 316,
+      "rank": 576178,
+      "artist": {
+        "name": "Twista"
+      },
+      "album": {
+        "title": "The College Dropout",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/069a5dba671436da9301aad36fc9a983/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 528869611,
+      "title": "Through The Wire",
+      "duration": 221,
+      "rank": 657906,
+      "artist": {
+        "name": "Kanye West"
+      },
+      "album": {
+        "title": "The College Dropout",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/069a5dba671436da9301aad36fc9a983/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 126587209,
+      "title": "Champions",
+      "duration": 333,
+      "rank": 586874,
+      "artist": {
+        "name": "Kanye West"
+      },
+      "album": {
+        "title": "Champions",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9c5deee90276300083dc87d93e048ee7/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2932385561,
+      "title": "CARNIVAL",
+      "duration": 264,
+      "rank": 729220,
+      "artist": {
+        "name": "¥$"
+      },
+      "album": {
+        "title": "VULTURES 1",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/cf8eacd91f5484666db893aa01c55f6b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 630827312,
+      "title": "Everything I Am",
+      "duration": 227,
+      "rank": 600844,
+      "artist": {
+        "name": "Kanye West"
+      },
+      "album": {
+        "title": "Graduation",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8c6578a2099561992fb7544e6826f767/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 551577722,
+      "title": "I Love It",
+      "duration": 127,
+      "rank": 675316,
+      "artist": {
+        "name": "Kanye West"
+      },
+      "album": {
+        "title": "I Love It",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/24d6fb5732c5203ca991f4415e732fc3/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 126772765,
+      "title": "Fade",
+      "duration": 193,
+      "rank": 567315,
+      "artist": {
+        "name": "Kanye West"
+      },
+      "album": {
+        "title": "The Life Of Pablo",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e055ecc8d01680cda0460017087728be/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 630827232,
+      "title": "Champion",
+      "duration": 167,
+      "rank": 573102,
+      "artist": {
+        "name": "Kanye West"
+      },
+      "album": {
+        "title": "Graduation",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8c6578a2099561992fb7544e6826f767/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1766880137,
+      "title": "True Love",
+      "duration": 148,
+      "rank": 687965,
+      "artist": {
+        "name": "Kanye West"
+      },
+      "album": {
+        "title": "True Love",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/dc64fd5bee2049429ac5a383ab2e6e00/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1184307,
+      "title": "Heard 'Em Say",
+      "duration": 204,
+      "rank": 500808,
+      "artist": {
+        "name": "Kanye West"
+      },
+      "album": {
+        "title": "Late Registration",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7cbfc94084895e59b5a313a98ab1bd9a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1506150372,
+      "title": "Praise God",
+      "duration": 226,
+      "rank": 670642,
+      "artist": {
+        "name": "Kanye West"
+      },
+      "album": {
+        "title": "Donda",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/330da8bf0a57b47c2078db2d3761dc5e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3926892721,
+      "title": "ALL THE LOVE (feat. Andre Troutman)",
+      "duration": 229,
+      "rank": 632982,
+      "artist": {
+        "name": "Kanye West"
+      },
+      "album": {
+        "title": "BULLY",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e6c8292811aac14c1c4d25d768b863ee/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1506150352,
+      "title": "Off The Grid",
+      "duration": 339,
+      "rank": 540376,
+      "artist": {
+        "name": "Kanye West"
+      },
+      "album": {
+        "title": "Donda",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/330da8bf0a57b47c2078db2d3761dc5e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 68350105,
+      "title": "Black Skinhead",
+      "duration": 188,
+      "rank": 664153,
+      "artist": {
+        "name": "Kanye West"
+      },
+      "album": {
+        "title": "Yeezus",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5a56530f7906bd9786fa47bd0be421b3/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 630827222,
+      "title": "Good Morning",
+      "duration": 195,
+      "rank": 680738,
+      "artist": {
+        "name": "Kanye West"
+      },
+      "album": {
+        "title": "Graduation",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8c6578a2099561992fb7544e6826f767/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1184308,
+      "title": "Touch The Sky",
+      "duration": 236,
+      "rank": 701735,
+      "artist": {
+        "name": "Kanye West"
+      },
+      "album": {
+        "title": "Late Registration",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7cbfc94084895e59b5a313a98ab1bd9a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 130412304,
+      "title": "Love Lockdown (Album Version)",
+      "duration": 270,
+      "rank": 589241,
+      "artist": {
+        "name": "Kanye West"
+      },
+      "album": {
+        "title": "808s \u0026 Heartbreak",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2877c6bf4fad750c54dd212fb50a366b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1503357492,
+      "title": "Hurricane",
+      "duration": 238,
+      "rank": 629646,
+      "artist": {
+        "name": "Kanye West"
+      },
+      "album": {
+        "title": "Hurricane",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/330da8bf0a57b47c2078db2d3761dc5e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 126772767,
+      "title": "Saint Pablo",
+      "duration": 372,
+      "rank": 605576,
+      "artist": {
+        "name": "Kanye West"
+      },
+      "album": {
+        "title": "The Life Of Pablo",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e055ecc8d01680cda0460017087728be/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 528869501,
+      "title": "Never Let Me Down",
+      "duration": 324,
+      "rank": 513387,
+      "artist": {
+        "name": "Kanye West"
+      },
+      "album": {
+        "title": "The College Dropout",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/069a5dba671436da9301aad36fc9a983/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 528869481,
+      "title": "Spaceship",
+      "duration": 324,
+      "rank": 495558,
+      "artist": {
+        "name": "Kanye West"
+      },
+      "album": {
+        "title": "The College Dropout",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/069a5dba671436da9301aad36fc9a983/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3926892711,
+      "title": "FATHER (feat. Travis Scott)",
+      "duration": 169,
+      "rank": 569169,
+      "artist": {
+        "name": "Kanye West"
+      },
+      "album": {
+        "title": "BULLY",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e6c8292811aac14c1c4d25d768b863ee/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 126772735,
+      "title": "Famous",
+      "duration": 192,
+      "rank": 668260,
+      "artist": {
+        "name": "Kanye West"
+      },
+      "album": {
+        "title": "The Life Of Pablo",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e055ecc8d01680cda0460017087728be/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 7667057,
+      "title": "Dark Fantasy",
+      "duration": 281,
+      "rank": 626768,
+      "artist": {
+        "name": "Kanye West"
+      },
+      "album": {
+        "title": "My Beautiful Dark Twisted Fantasy",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/742aba8510ba803bea51d304cf2ca786/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 785411522,
+      "title": "God Is",
+      "duration": 203,
+      "rank": 723267,
+      "artist": {
+        "name": "Kanye West"
+      },
+      "album": {
+        "title": "JESUS IS KING",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/57e636dd1b26e8edce941a8450c10477/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 126772747,
+      "title": "Waves",
+      "duration": 181,
+      "rank": 517096,
+      "artist": {
+        "name": "Kanye West"
+      },
+      "album": {
+        "title": "The Life Of Pablo",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e055ecc8d01680cda0460017087728be/250x250-000000-80-0-0.jpg"
+      }
+    }
+  ]
+}

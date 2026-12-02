@@ -10,7 +10,64 @@
         "name": "The White Stripes"
       },
       "album": {
-        "title": "The White Stripes Greatest Hits"
+        "title": "The White Stripes Greatest Hits",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ed0929a4c44d77c4dc524a10748fc2f6/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3852206111,
+      "title": "Drag Path",
+      "duration": 224,
+      "rank": 858000,
+      "isrc": "USAT22506957",
+      "artist": {
+        "name": "Twenty One Pilots"
+      },
+      "album": {
+        "title": "Drag Path",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2e04300c8834f8ca4096220f88ac1d53/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1092293262,
+      "title": "Seven Nation Army",
+      "duration": 231,
+      "rank": 774400,
+      "isrc": "USVT10300001",
+      "artist": {
+        "name": "The White Stripes"
+      },
+      "album": {
+        "title": "Elephant",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/370483b6b448fafeeff053a1556467da/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2210446237,
+      "title": "Seven Nation Army",
+      "duration": 231,
+      "rank": 533537,
+      "isrc": "USVT10300001",
+      "artist": {
+        "name": "The White Stripes"
+      },
+      "album": {
+        "title": "Elephant (Deluxe)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/370483b6b448fafeeff053a1556467da/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1349398472,
+      "title": "Seven Nation Army (The Glitch Mob Remix)",
+      "duration": 257,
+      "rank": 517849,
+      "isrc": "US3JJ1900534",
+      "artist": {
+        "name": "The White Stripes"
+      },
+      "album": {
+        "title": "Seven Nation Army (The Glitch Mob Remix)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3eaed5cc3b8bad424fa0654fc7b85891/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -23,20 +80,8 @@
         "name": "Gaullin"
       },
       "album": {
-        "title": "Seven Nation Army"
-      }
-    },
-    {
-      "id": 3356107321,
-      "title": "Seven Nation Army",
-      "duration": 205,
-      "rank": 707350,
-      "isrc": "SEBGA2500548",
-      "artist": {
-        "name": "Laza Bossa"
-      },
-      "album": {
-        "title": "Seven Nation Army"
+        "title": "Seven Nation Army",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3fedb197fd3ef5c74863611356503ffd/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -49,7 +94,64 @@
         "name": "Dance Fruits Music"
       },
       "album": {
-        "title": "Seven Nation Army (feat. KOYSINA)"
+        "title": "Seven Nation Army (feat. KOYSINA)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/842adec0af7632bfc71c7dfe08d68f72/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1198730822,
+      "title": "Seven Nation Army",
+      "duration": 156,
+      "rank": 438007,
+      "isrc": "FRR642001715",
+      "artist": {
+        "name": "DJ Fluke"
+      },
+      "album": {
+        "title": "Seven Nation Army",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/86cca6bd7c7a297b84aa73134283a289/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 104909406,
+      "title": "Seven Nation Army",
+      "duration": 246,
+      "rank": 496044,
+      "isrc": "GBDMT1500242",
+      "artist": {
+        "name": "Postmodern Jukebox"
+      },
+      "album": {
+        "title": "Swipe Right For Vintage",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/536c7e8092d20836fc6a787234fa703c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1532227792,
+      "title": "Seven Nation Army (Remasterisée)",
+      "duration": 179,
+      "rank": 342479,
+      "isrc": "FRUM70903150",
+      "artist": {
+        "name": "Ben L'Oncle Soul"
+      },
+      "album": {
+        "title": "Ben L'Oncle Soul",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/642165df081354a0025d43da63c5ddb3/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 755352592,
+      "title": "Seven Nation Army",
+      "duration": 243,
+      "rank": 360305,
+      "isrc": "FRUM71901158",
+      "artist": {
+        "name": "SKÁLD"
+      },
+      "album": {
+        "title": "Vikings Chant (Alfar Fagrahvél Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/1318db157c9b957150be0cba765b46f3/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -62,267 +164,190 @@
         "name": "Zella Day"
       },
       "album": {
-        "title": "Seven Nation Army"
-      }
-    },
-    {
-      "id": 1349398472,
-      "title": "Seven Nation Army (The Glitch Mob Remix)",
-      "duration": 257,
-      "rank": 479055,
-      "isrc": "US3JJ1900534",
-      "artist": {
-        "name": "The White Stripes"
-      },
-      "album": {
-        "title": "Seven Nation Army (The Glitch Mob Remix)"
-      }
-    },
-    {
-      "id": 104909406,
-      "title": "Seven Nation Army",
-      "duration": 246,
-      "rank": 492344,
-      "isrc": "GBDMT1500242",
-      "artist": {
-        "name": "Postmodern Jukebox"
-      },
-      "album": {
-        "title": "Swipe Right For Vintage"
-      }
-    },
-    {
-      "id": 4071634531,
-      "title": "Seven Nation Army",
-      "duration": 135,
-      "rank": 432953,
-      "isrc": "NLT2H2602471",
-      "artist": {
-        "name": "ILYAA"
-      },
-      "album": {
-        "title": "Seven Nation Army"
-      }
-    },
-    {
-      "id": 3638228622,
-      "title": "Seven Nation Army",
-      "duration": 128,
-      "rank": 464181,
-      "isrc": "FXQ892500417",
-      "artist": {
-        "name": "FRENCHGRL"
-      },
-      "album": {
-        "title": "Seven Nation Army"
-      }
-    },
-    {
-      "id": 1198730822,
-      "title": "Seven Nation Army",
-      "duration": 156,
-      "rank": 431567,
-      "isrc": "FRR642001715",
-      "artist": {
-        "name": "DJ Fluke"
-      },
-      "album": {
-        "title": "Seven Nation Army"
-      }
-    },
-    {
-      "id": 2876386142,
-      "title": "Seven Nation Army",
-      "duration": 157,
-      "rank": 436993,
-      "isrc": "NLZ542400518",
-      "artist": {
-        "name": "Tungevaag"
-      },
-      "album": {
-        "title": "Seven Nation Army"
-      }
-    },
-    {
-      "id": 3408415231,
-      "title": "Seven Nation Army",
-      "duration": 175,
-      "rank": 398522,
-      "isrc": "DEPI82559508",
-      "artist": {
-        "name": "Nic Johnston"
-      },
-      "album": {
-        "title": "Borderline Effect"
+        "title": "Seven Nation Army",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2cf3b8bb658abf4350277d1261f0ac2d/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 2533498771,
       "title": "Seven Nation Army",
       "duration": 199,
-      "rank": 411712,
+      "rank": 407473,
       "isrc": "QZTBE2325714",
       "artist": {
         "name": "Stevie Howie"
       },
       "album": {
-        "title": "Seven Nation Army"
-      }
-    },
-    {
-      "id": 1241729662,
-      "title": "Seven Nation Army (Live)",
-      "duration": 452,
-      "rank": 397262,
-      "isrc": "GBBKS0900501",
-      "artist": {
-        "name": "The White Stripes"
-      },
-      "album": {
-        "title": "Under Great White Northern Lights (Live)"
-      }
-    },
-    {
-      "id": 1782577787,
-      "title": "Seven Nation Army",
-      "duration": 215,
-      "rank": 388146,
-      "isrc": "GBRKQ2231471",
-      "artist": {
-        "name": "THYPONYX"
-      },
-      "album": {
-        "title": "Seven Nation Army"
-      }
-    },
-    {
-      "id": 4298769682,
-      "title": "Seven Nation Army",
-      "duration": 135,
-      "rank": 400972,
-      "isrc": "DEXN82064983",
-      "artist": {
-        "name": "The FifthGuys"
-      },
-      "album": {
-        "title": "Seven Nation Army"
+        "title": "Seven Nation Army",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/1e1945d3ef9b2f78f36d6dce5f0db565/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 2826355522,
       "title": "Seven Nation Army",
       "duration": 157,
-      "rank": 358867,
+      "rank": 445466,
       "isrc": "DEUM72406344",
       "artist": {
         "name": "LIZOT"
       },
       "album": {
-        "title": "Seven Nation Army"
+        "title": "Seven Nation Army",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a4f7b139a2b0e9ca140f6be49ac96109/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 140856037,
+      "id": 3552749651,
+      "title": "SEVEN NATiON ARMY",
+      "duration": 200,
+      "rank": 214175,
+      "isrc": "USZXT2557806",
+      "artist": {
+        "name": "YOOKIE"
+      },
+      "album": {
+        "title": "THE DARK SiDE OF THE TRASH",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6b351c8c26eeb405e97a199c15a77028/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2606008242,
+      "title": "Seven Nation Army",
+      "duration": 249,
+      "rank": 255673,
+      "isrc": "QZK6L2037717",
+      "artist": {
+        "name": "Future Royalty"
+      },
+      "album": {
+        "title": "Seven Nation Army",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/cda3c83a348fcce982a270539a2e6ce7/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3683496712,
       "title": "Seven Nation Army (Live)",
-      "duration": 307,
-      "rank": 345037,
-      "isrc": "IT0UF1600008",
+      "duration": 175,
+      "rank": 264210,
+      "isrc": "USUG12510438",
       "artist": {
-        "name": "Rockin'1000"
+        "name": "Jack White"
       },
       "album": {
-        "title": "That's Live - Live in Cesena 2016"
+        "title": "Live at Ford Field",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/80a7cd250fe70edd4b80a8083f708ef2/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 500976072,
-      "title": "Seven Nation Army",
-      "duration": 159,
-      "rank": 342342,
-      "isrc": "USSM11804715",
-      "artist": {
-        "name": "2CELLOS"
-      },
-      "album": {
-        "title": "Seven Nation Army"
-      }
-    },
-    {
-      "id": 1398808112,
-      "title": "Seven Nation Army",
-      "duration": 215,
-      "rank": 371679,
-      "isrc": "QZGWX2210293",
-      "artist": {
-        "name": "Scary Pockets"
-      },
-      "album": {
-        "title": "Seven Nation Army"
-      }
-    },
-    {
-      "id": 493965392,
-      "title": "Seven Nation Army",
-      "duration": 239,
-      "rank": 395279,
-      "isrc": "DEHT41101123",
-      "artist": {
-        "name": "SEVEN NATION ARMY."
-      },
-      "album": {
-        "title": "Seven Nation Army"
-      }
-    },
-    {
-      "id": 107974292,
+      "id": 3638228622,
       "title": "Seven Nation Army",
       "duration": 128,
-      "rank": 325364,
-      "isrc": "ITC091500348",
+      "rank": 400650,
+      "isrc": "FXQ892500417",
       "artist": {
-        "name": "The Tibbs"
+        "name": "FRENCHGRL"
       },
       "album": {
-        "title": "Minionsongs (Ba Ba Ba Ba Ba Nana)"
+        "title": "Seven Nation Army",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f1b0b6349122f868f0e2ea60a0ada804/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4298769682,
+      "title": "Seven Nation Army",
+      "duration": 135,
+      "rank": 400719,
+      "isrc": "DEXN82064983",
+      "artist": {
+        "name": "The FifthGuys"
+      },
+      "album": {
+        "title": "Seven Nation Army",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7627e4af063157ca3d08c88a2f1c2e04/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 4005030971,
       "title": "Seven Nation Army",
       "duration": 247,
-      "rank": 311816,
+      "rank": 286957,
       "isrc": "QZK6M2301665",
       "artist": {
         "name": "VoicePlay"
       },
       "album": {
-        "title": "Seven Nation Army"
+        "title": "Seven Nation Army",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/89171c99607eec3d14ea39786fff36b0/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 3553744211,
-      "title": "Seven Nation Army (Tabata)",
-      "duration": 242,
-      "rank": 321522,
-      "isrc": "TCAFN2196839",
-      "artist": {
-        "name": "Tabata Songs"
-      },
-      "album": {
-        "title": "2000s Tabata Mixtape"
-      }
-    },
-    {
-      "id": 2531668651,
+      "id": 2876386142,
       "title": "Seven Nation Army",
-      "duration": 152,
-      "rank": 319775,
-      "isrc": "BE8LH2300284",
+      "duration": 157,
+      "rank": 412725,
+      "isrc": "NLZ542400518",
       "artist": {
-        "name": "KHEMIS"
+        "name": "Tungevaag"
       },
       "album": {
-        "title": "Seven Nation Army"
+        "title": "Seven Nation Army",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/589b15cd62ddee3f239b3c16b2a9468c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 500976072,
+      "title": "Seven Nation Army",
+      "duration": 159,
+      "rank": 376083,
+      "isrc": "USSM11804715",
+      "artist": {
+        "name": "2CELLOS"
+      },
+      "album": {
+        "title": "Seven Nation Army",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f1e35c68e695658a85a55cdc730affaf/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 509751352,
+      "title": "Seven Nation Army",
+      "duration": 262,
+      "rank": 318117,
+      "isrc": "FR2VZ9900084",
+      "artist": {
+        "name": "The Dynamics"
+      },
+      "album": {
+        "title": "Version Excursions",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/532566ad44c91175194327debac9a8f2/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3408415231,
+      "title": "Seven Nation Army",
+      "duration": 175,
+      "rank": 419237,
+      "isrc": "DEPI82559508",
+      "artist": {
+        "name": "Nic Johnston"
+      },
+      "album": {
+        "title": "Borderline Effect",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/802a3d699e5a4a3ab6e9267a4d0a7c1a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 878880222,
+      "title": "Seven Nation Army",
+      "duration": 235,
+      "rank": 121654,
+      "isrc": "GBSMU7476794",
+      "artist": {
+        "name": "Banda d'Objat"
+      },
+      "album": {
+        "title": "CD2 - Banda d'Objat",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ed015947142f8fd7cce268b9862de9ac/250x250-000000-80-0-0.jpg"
       }
     }
   ]

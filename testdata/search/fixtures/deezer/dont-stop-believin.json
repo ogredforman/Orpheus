@@ -4,13 +4,28 @@
       "id": 625643,
       "title": "Don't Stop Believin'",
       "duration": 249,
-      "rank": 916669,
+      "rank": 909861,
       "isrc": "USSM18100116",
       "artist": {
         "name": "Journey"
       },
       "album": {
-        "title": "The Essential Journey"
+        "title": "The Essential Journey",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b4ec4a1a920d792dd7d8d15dc29f0a39/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 534462,
+      "title": "Don't Stop Believin' (2024 Remaster)",
+      "duration": 249,
+      "rank": 563396,
+      "isrc": "USSM19932790",
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "Greatest Hits (2024 Remaster)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/41ccd8db6c17c02aaa1e7a9a965a721a/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -23,7 +38,50 @@
         "name": "Teddy Swims"
       },
       "album": {
-        "title": "Don't Stop Believin'"
+        "title": "Don't Stop Believin'",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/cb593076233f8b02ef5b2b344ba9e188/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 5404539,
+      "title": "Don't Stop Believin'",
+      "duration": 249,
+      "rank": 409983,
+      "isrc": "USSM19932790",
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "80s 100 Hits",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/65689ec5162126a39cf7bff42a28ba50/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4091818831,
+      "title": "Don't Stop Believin'",
+      "duration": 184,
+      "rank": 411666,
+      "isrc": "QZZ7T2657161",
+      "artist": {
+        "name": "Josh Fawaz"
+      },
+      "album": {
+        "title": "Dance Like Everyone's Watching",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f88833e19ddb09e6004653961e601898/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 62263275,
+      "title": "Don't Stop Believin'",
+      "duration": 311,
+      "rank": 535621,
+      "isrc": "USGRX1257910",
+      "artist": {
+        "name": "Love Canon"
+      },
+      "album": {
+        "title": "Greatest Hits Vol. 2",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c20210c75a56517ea9f39236c3dab7b3/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -36,293 +94,260 @@
         "name": "Glee Cast"
       },
       "album": {
-        "title": "Glee: The Music, Volume 1"
+        "title": "Glee: The Music, Volume 1",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/bc71e3eceea113db40a4a70034191e74/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 62263275,
-      "title": "Don't Stop Believin'",
-      "duration": 311,
-      "rank": 536832,
-      "isrc": "USGRX1257910",
+      "id": 1869378017,
+      "title": "Don't Stop Believin' (2022 Remaster)",
+      "duration": 249,
+      "rank": 413484,
+      "isrc": "USSM18100116",
       "artist": {
-        "name": "Love Canon"
+        "name": "Journey"
       },
       "album": {
-        "title": "Greatest Hits Vol. 2"
+        "title": "Escape (2022 Remaster)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0d4a3bfa2ee80789b86951e182a8e607/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 4091818831,
+      "id": 4089038951,
       "title": "Don't Stop Believin'",
       "duration": 184,
-      "rank": 415384,
+      "rank": 354785,
       "isrc": "QZZ7T2657161",
       "artist": {
         "name": "Josh Fawaz"
       },
       "album": {
-        "title": "Dance Like Everyone's Watching"
+        "title": "Dance Like Nobody's Watching",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b63dce0a6087d048bb219e116a2a3e8a/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 2476263881,
-      "title": "Don’t stop believin'",
-      "duration": 245,
-      "rank": 406612,
-      "isrc": "QZTB32391886",
+      "id": 412085912,
+      "title": "Don't Stop Believin' (Re-Recorded)",
+      "duration": 296,
+      "rank": 366933,
+      "isrc": "USHM81734910",
       "artist": {
-        "name": "Dino Fonseca"
+        "name": "Journey"
       },
       "album": {
-        "title": "Ao Vivo em São Paulo - Acoustic Sessions 2"
-      }
-    },
-    {
-      "id": 1034604342,
-      "title": "Don't Stop Believin' (Acoustic)",
-      "duration": 215,
-      "rank": 403560,
-      "isrc": "UK42F2000477",
-      "artist": {
-        "name": "Adam Christopher"
-      },
-      "album": {
-        "title": "Don't Stop Believin' (Acoustic)"
-      }
-    },
-    {
-      "id": 1867745197,
-      "title": "Don't Stop Believin'",
-      "duration": 168,
-      "rank": 370223,
-      "isrc": "DEWM92200321",
-      "artist": {
-        "name": "R.I.O."
-      },
-      "album": {
-        "title": "Don't Stop Believin'"
-      }
-    },
-    {
-      "id": 10686463,
-      "title": "Don't Stop Believin' (Regionals Version)",
-      "duration": 221,
-      "rank": 383760,
-      "isrc": "USQX91000383",
-      "artist": {
-        "name": "Glee Cast"
-      },
-      "album": {
-        "title": "Glee: The Music, Journey To Regionals"
-      }
-    },
-    {
-      "id": 3015242241,
-      "title": "Don't Stop Believin'",
-      "duration": 232,
-      "rank": 373351,
-      "isrc": "NL8RL2437811",
-      "artist": {
-        "name": "Acoustix"
-      },
-      "album": {
-        "title": "Rock Classics"
-      }
-    },
-    {
-      "id": 1730389227,
-      "title": "Don't Stop Believin'",
-      "duration": 287,
-      "rank": 372297,
-      "isrc": "SEBGA2200797",
-      "artist": {
-        "name": "Changes"
-      },
-      "album": {
-        "title": "Don't Stop Believin'"
-      }
-    },
-    {
-      "id": 2823698672,
-      "title": "Don't Stop Believin' (Felix Harrer Remix)",
-      "duration": 207,
-      "rank": 343139,
-      "isrc": "DEWM92200910",
-      "artist": {
-        "name": "R.I.O."
-      },
-      "album": {
-        "title": "Don't Stop Believin' (Felix Harrer Remix)"
-      }
-    },
-    {
-      "id": 3267005571,
-      "title": "Don't Stop Believin'",
-      "duration": 166,
-      "rank": 362164,
-      "isrc": "QZHNA2524822",
-      "artist": {
-        "name": "Nora Van Elken"
-      },
-      "album": {
-        "title": "Don't Stop Believin'"
+        "title": "Revelation",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ba4ccaf7434566239ed5a68fc9fe8ca9/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 1013918,
       "title": "Don't Stop Believin' (Live at The Summit, Houston, Texas, November 5, 1981)",
       "duration": 250,
-      "rank": 335819,
+      "rank": 325786,
       "isrc": "USSM18100343",
       "artist": {
         "name": "Journey"
       },
       "album": {
-        "title": "Greatest Hits Live"
+        "title": "Greatest Hits Live",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/62801bdf32f22b375940e5fc573fd6de/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 2939290971,
-      "title": "Don't Stop Believin' (Cover of Journey)",
-      "duration": 232,
-      "rank": 309384,
-      "isrc": "USQX90900224",
-      "artist": {
-        "name": "Glee Cast"
-      },
-      "album": {
-        "title": "Glee Throwbacks"
-      }
-    },
-    {
-      "id": 3697441172,
+      "id": 2296432625,
       "title": "Don't Stop Believin'",
-      "duration": 165,
-      "rank": 296663,
-      "isrc": "DEUM72510790",
+      "duration": 259,
+      "rank": 166576,
+      "isrc": "CAOPL2300015",
       "artist": {
-        "name": "LIZOT"
+        "name": "Dan Avidan"
       },
       "album": {
-        "title": "Don't Stop Believin'"
+        "title": "Dan Avidan \u0026 Super Guitar Bros II",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d4be1f8b59c38fca5afb96caac7401c8/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 82519288,
+      "title": "Don't Stop Believin' [2022 Remaster] (Live at The Summit, Houston, Texas, November 6, 1981)",
+      "duration": 248,
+      "rank": 470979,
+      "isrc": "USSM10505571",
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "Live In Houston 1981: The Escape Tour (2022 Remaster)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/1b02d7cd73d80619e844070f3b404e16/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 809774792,
+      "title": "Don't Stop Believin",
+      "duration": 259,
+      "rank": 172534,
+      "isrc": "GBSMU7144754",
+      "artist": {
+        "name": "Benny Garner"
+      },
+      "album": {
+        "title": "Soft Piano Covers",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/bd56cd8b433701d3495db9cb74648b3e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2169154677,
+      "title": "Don't Stop Believin'",
+      "duration": 222,
+      "rank": 163756,
+      "isrc": "USUYG1470639",
+      "artist": {
+        "name": "T-Pain"
+      },
+      "album": {
+        "title": "On Top of The Covers",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/fb9ef73bb7a4692d04aea979d7b6bd0e/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 3962997271,
       "title": "Don't Stop Believin'",
       "duration": 209,
-      "rank": 340795,
+      "rank": 328875,
       "isrc": "GBMA22595455",
       "artist": {
         "name": "The Whiskey Brothers"
       },
       "album": {
-        "title": "On My Way"
+        "title": "On My Way",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/bae1ded72f5e4cb285ad0e1d802b17ef/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1034604342,
+      "title": "Don't Stop Believin' (Acoustic)",
+      "duration": 215,
+      "rank": 366356,
+      "isrc": "UK42F2000477",
+      "artist": {
+        "name": "Adam Christopher"
+      },
+      "album": {
+        "title": "Don't Stop Believin' (Acoustic)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3e7b7720ab4afad65e96f2a62fdd3aa8/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2226876567,
+      "title": "Don't Stop Believin'",
+      "duration": 208,
+      "rank": 245827,
+      "isrc": "QZ9Y21760441",
+      "artist": {
+        "name": "Imaginary Future"
+      },
+      "album": {
+        "title": "Don't Stop Believin'",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2498b5c5ca441fc5881afac93a95df4a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3319198551,
+      "title": "Don't Stop Believin'",
+      "duration": 247,
+      "rank": 81268,
+      "isrc": "QZHNA2336688",
+      "artist": {
+        "name": "Colm R. McGuinness"
+      },
+      "album": {
+        "title": "Don't Stop Believin'",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/63540acfa17ee3cbe67b317b8a69b9d0/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 3049210161,
       "title": "Don't Stop Believin'",
       "duration": 218,
-      "rank": 287962,
+      "rank": 263407,
       "isrc": "QMDA62481295",
       "artist": {
         "name": "Bodybangers"
       },
       "album": {
-        "title": "Don't Stop Believin'"
+        "title": "Don't Stop Believin'",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6677e24002e90849d5263883b9a0c87a/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 3670943192,
-      "title": "Don't Stop Believin' (feat. Jolie)",
-      "duration": 211,
-      "rank": 255654,
-      "isrc": "BEI662025006",
+      "id": 2939290971,
+      "title": "Don't Stop Believin' (Cover of Journey)",
+      "duration": 232,
+      "rank": 323216,
+      "isrc": "USQX90900224",
       "artist": {
-        "name": "Black Domino"
+        "name": "Glee Cast"
       },
       "album": {
-        "title": "Don't Stop Believin' (feat. Jolie)"
+        "title": "Glee Throwbacks",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c4dde5119f76227dda52f9143aa3f334/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1361592082,
+      "title": "Don't Stop Believin' (Blink Style)",
+      "duration": 178,
+      "rank": 216565,
+      "isrc": "QZHN52106730",
+      "artist": {
+        "name": "Alex Melton"
+      },
+      "album": {
+        "title": "Don't Stop Believin' (Blink Style)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/fc703480f844f8f0593895992f803004/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1168390422,
+      "title": "Don't Stop Believin' (feat. Violet Orlandi \u0026 Cole Rolland)",
+      "duration": 297,
+      "rank": 201214,
+      "isrc": "QZNWW2094022",
+      "artist": {
+        "name": "Halocene"
+      },
+      "album": {
+        "title": "Don't Stop Believin' (feat. Violet Orlandi \u0026 Cole Rolland)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/1623e18f049923580980d927c7f13b49/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4836767,
+      "title": "Don't Stop Believin'",
+      "duration": 248,
+      "rank": 188479,
+      "isrc": "USUM70913469",
+      "artist": {
+        "name": "Steel Panther"
+      },
+      "album": {
+        "title": "Don't Stop Believin'",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f35256f8e2bb2d0a8de5a2aa2fe41bc2/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 2827256042,
       "title": "Don't Stop Believin'",
       "duration": 131,
-      "rank": 278678,
+      "rank": 263841,
       "isrc": "ATB152400167",
       "artist": {
         "name": "Flip Capella"
       },
       "album": {
-        "title": "Don't Stop Believin'"
-      }
-    },
-    {
-      "id": 831712552,
-      "title": "Don't Stop Believin'",
-      "duration": 175,
-      "rank": 261916,
-      "isrc": "SEBGA1902652",
-      "artist": {
-        "name": "Leontine"
-      },
-      "album": {
-        "title": "Don't Stop Believin'"
-      }
-    },
-    {
-      "id": 1229572422,
-      "title": "Don't Stop Believin (Remix)",
-      "duration": 205,
-      "rank": 263033,
-      "isrc": "QZGWX2108648",
-      "artist": {
-        "name": "Mauricio Cury"
-      },
-      "album": {
-        "title": "Don't Stop Believin (Remix)"
-      }
-    },
-    {
-      "id": 3624348562,
-      "title": "Don't Stop Believin'",
-      "duration": 216,
-      "rank": 273970,
-      "isrc": "QT6622590169",
-      "artist": {
-        "name": "Music Travel Love"
-      },
-      "album": {
-        "title": "Don't Stop Believin'"
-      }
-    },
-    {
-      "id": 3199384091,
-      "title": "Don't Stop Believin'",
-      "duration": 220,
-      "rank": 245554,
-      "isrc": "NL8RL2502471",
-      "artist": {
-        "name": "Acoustix"
-      },
-      "album": {
-        "title": "Party Time"
-      }
-    },
-    {
-      "id": 3141174561,
-      "title": "Don't Stop Believin'",
-      "duration": 148,
-      "rank": 242160,
-      "isrc": "GXF972488467",
-      "artist": {
-        "name": "Lone Tusker"
-      },
-      "album": {
-        "title": "Don't Stop Believin'"
+        "title": "Don't Stop Believin'",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c162ba804dfeed8193349e47b4bb574c/250x250-000000-80-0-0.jpg"
       }
     }
   ]

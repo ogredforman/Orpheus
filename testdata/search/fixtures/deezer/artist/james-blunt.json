@@ -9,31 +9,47 @@
         "name": "James Blunt"
       },
       "album": {
-        "title": "Back to Bedlam"
+        "title": "Back to Bedlam",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/46785350b6f2a9daafacff35af8e055c/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 2659942,
-      "title": "Goodbye My Lover",
-      "duration": 258,
-      "rank": 419981,
+      "id": 4389466221,
+      "title": "Another Year",
+      "duration": 225,
+      "rank": 771296,
       "artist": {
         "name": "James Blunt"
       },
       "album": {
-        "title": "Back to Bedlam"
+        "title": "Another Year",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c87984714db1d7dedf54973236f5faeb/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 3657902,
       "title": "1973",
       "duration": 280,
-      "rank": 781981,
+      "rank": 788061,
       "artist": {
         "name": "James Blunt"
       },
       "album": {
-        "title": "All the Lost Souls"
+        "title": "All the Lost Souls",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a0902eb005feccee943acc7b4b10e5a7/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2659942,
+      "title": "Goodbye My Lover",
+      "duration": 258,
+      "rank": 380989,
+      "artist": {
+        "name": "James Blunt"
+      },
+      "album": {
+        "title": "Back to Bedlam",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/46785350b6f2a9daafacff35af8e055c/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -45,103 +61,47 @@
         "name": "James Blunt"
       },
       "album": {
-        "title": "Once Upon a Mind"
+        "title": "Once Upon a Mind",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ee5568272e8ee99d06bab9cd823143b1/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 71148356,
-      "title": "Bonfire Heart",
-      "duration": 238,
-      "rank": 272098,
+      "id": 4244695431,
+      "title": "Circles",
+      "duration": 232,
+      "rank": 668347,
       "artist": {
         "name": "James Blunt"
       },
       "album": {
-        "title": "Bonfire Heart EP"
+        "title": "Airplane Mode",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/1bec306df441b91cdb6877f982e4519a/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 2659939,
-      "title": "High",
-      "duration": 244,
-      "rank": 287389,
+      "id": 4244695491,
+      "title": "Hey, People",
+      "duration": 220,
+      "rank": 713273,
       "artist": {
         "name": "James Blunt"
       },
       "album": {
-        "title": "Back to Bedlam"
-      }
-    },
-    {
-      "id": 3657906,
-      "title": "Carry You Home",
-      "duration": 234,
-      "rank": 657925,
-      "artist": {
-        "name": "James Blunt"
-      },
-      "album": {
-        "title": "All the Lost Souls"
+        "title": "Airplane Mode",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/1bec306df441b91cdb6877f982e4519a/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 4183195462,
       "title": "Tastes Like Summer",
       "duration": 219,
-      "rank": 740456,
+      "rank": 696417,
       "artist": {
         "name": "James Blunt"
       },
       "album": {
-        "title": "Tastes Like Summer"
-      }
-    },
-    {
-      "id": 69714329,
-      "title": "Stay the Night",
-      "duration": 212,
-      "rank": 671481,
-      "artist": {
-        "name": "James Blunt"
-      },
-      "album": {
-        "title": "Some Kind of Trouble (Deluxe Edition)"
-      }
-    },
-    {
-      "id": 3657905,
-      "title": "Same Mistake",
-      "duration": 298,
-      "rank": 669978,
-      "artist": {
-        "name": "James Blunt"
-      },
-      "album": {
-        "title": "All the Lost Souls"
-      }
-    },
-    {
-      "id": 1536549282,
-      "title": "Postcards",
-      "duration": 284,
-      "rank": 235806,
-      "artist": {
-        "name": "James Blunt"
-      },
-      "album": {
-        "title": "The Stars Beneath My Feet (2004 - 2021)"
-      }
-    },
-    {
-      "id": 143798204,
-      "title": "California",
-      "duration": 200,
-      "rank": 28996,
-      "artist": {
-        "name": "James Blunt"
-      },
-      "album": {
-        "title": "The Afterlove (Extended Version)"
+        "title": "Tastes Like Summer",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2c77b7e0b162a5129bf3b9d7af0307e8/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -153,103 +113,86 @@
         "name": "James Blunt"
       },
       "album": {
-        "title": "Once Upon a Mind"
+        "title": "Once Upon a Mind",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ee5568272e8ee99d06bab9cd823143b1/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 143798208,
-      "title": "Time of Our Lives",
-      "duration": 270,
-      "rank": 17364,
+      "id": 85411240,
+      "title": "Always Hate Me",
+      "duration": 217,
+      "rank": 178843,
       "artist": {
         "name": "James Blunt"
       },
       "album": {
-        "title": "The Afterlove (Extended Version)"
+        "title": "Moon Landing",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/847630feb8f7954015f426013afc0dde/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1536549452,
-      "title": "I Came For Love",
-      "duration": 182,
-      "rank": 523011,
+      "id": 3657905,
+      "title": "Same Mistake",
+      "duration": 298,
+      "rank": 669978,
       "artist": {
         "name": "James Blunt"
       },
       "album": {
-        "title": "The Stars Beneath My Feet (2004 - 2021)"
+        "title": "All the Lost Souls",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a0902eb005feccee943acc7b4b10e5a7/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 2659941,
       "title": "Wisemen",
       "duration": 221,
-      "rank": 294232,
+      "rank": 263102,
       "artist": {
         "name": "James Blunt"
       },
       "album": {
-        "title": "Back to Bedlam"
+        "title": "Back to Bedlam",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/46785350b6f2a9daafacff35af8e055c/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 143798206,
-      "title": "Make Me Better",
-      "duration": 232,
-      "rank": 25303,
+      "id": 1536549232,
+      "title": "Bonfire Heart",
+      "duration": 236,
+      "rank": 280278,
       "artist": {
         "name": "James Blunt"
       },
       "album": {
-        "title": "The Afterlove (Extended Version)"
+        "title": "The Stars Beneath My Feet (2004 - 2021)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6ec97276d8e46b7ae5df1ff9787c31d8/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 69714331,
-      "title": "Best Laid Plans",
-      "duration": 209,
-      "rank": 323420,
+      "id": 69714338,
+      "title": "I'll Be Your Man",
+      "duration": 216,
+      "rank": 432480,
       "artist": {
         "name": "James Blunt"
       },
       "album": {
-        "title": "Some Kind of Trouble (Deluxe Edition)"
+        "title": "Some Kind of Trouble (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/238f35c0a0ee275324c58ed52fa545ff/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 4244695431,
-      "title": "Circles",
-      "duration": 232,
-      "rank": 639790,
+      "id": 4244695511,
+      "title": "Leftover Time",
+      "duration": 173,
+      "rank": 573273,
       "artist": {
         "name": "James Blunt"
       },
       "album": {
-        "title": "Airplane Mode"
-      }
-    },
-    {
-      "id": 1507870902,
-      "title": "Unstoppable",
-      "duration": 207,
-      "rank": 390389,
-      "artist": {
-        "name": "James Blunt"
-      },
-      "album": {
-        "title": "Unstoppable"
-      }
-    },
-    {
-      "id": 2659943,
-      "title": "Tears and Rain",
-      "duration": 244,
-      "rank": 341595,
-      "artist": {
-        "name": "James Blunt"
-      },
-      "album": {
-        "title": "Back to Bedlam"
+        "title": "Airplane Mode",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/1bec306df441b91cdb6877f982e4519a/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -261,319 +204,151 @@
         "name": "James Blunt"
       },
       "album": {
-        "title": "Cold"
+        "title": "Cold",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/efcccb43455c6317b38fce1bd5745527/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 2493868411,
-      "title": "Glow",
-      "duration": 170,
-      "rank": 316766,
+      "id": 2659939,
+      "title": "High",
+      "duration": 244,
+      "rank": 258175,
       "artist": {
         "name": "James Blunt"
       },
       "album": {
-        "title": "Who We Used To Be (Deluxe)"
+        "title": "Back to Bedlam",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/46785350b6f2a9daafacff35af8e055c/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 69714333,
-      "title": "No Tears",
-      "duration": 229,
-      "rank": 369507,
+      "id": 69714329,
+      "title": "Stay the Night",
+      "duration": 212,
+      "rank": 671481,
       "artist": {
         "name": "James Blunt"
       },
       "album": {
-        "title": "Some Kind of Trouble (Deluxe Edition)"
+        "title": "Some Kind of Trouble (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/238f35c0a0ee275324c58ed52fa545ff/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 648865462,
-      "title": "Walk Away",
-      "duration": 196,
-      "rank": 401259,
+      "id": 4244695471,
+      "title": "Weight Of It All",
+      "duration": 226,
+      "rank": 600320,
       "artist": {
-        "name": "Alle Farben"
+        "name": "James Blunt"
       },
       "album": {
-        "title": "Walk Away"
+        "title": "Airplane Mode",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/1bec306df441b91cdb6877f982e4519a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3657906,
+      "title": "Carry You Home",
+      "duration": 234,
+      "rank": 623847,
+      "artist": {
+        "name": "James Blunt"
+      },
+      "album": {
+        "title": "All the Lost Souls",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a0902eb005feccee943acc7b4b10e5a7/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1536549452,
+      "title": "I Came For Love",
+      "duration": 182,
+      "rank": 518096,
+      "artist": {
+        "name": "James Blunt"
+      },
+      "album": {
+        "title": "The Stars Beneath My Feet (2004 - 2021)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6ec97276d8e46b7ae5df1ff9787c31d8/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 85411226,
       "title": "Satellites",
       "duration": 192,
-      "rank": 103179,
+      "rank": 146852,
       "artist": {
         "name": "James Blunt"
       },
       "album": {
-        "title": "Moon Landing"
+        "title": "Moon Landing",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/847630feb8f7954015f426013afc0dde/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 3657907,
-      "title": "Give Me Some Love",
-      "duration": 216,
-      "rank": 396915,
+      "id": 4244695501,
+      "title": "In Your Blood",
+      "duration": 182,
+      "rank": 575178,
       "artist": {
         "name": "James Blunt"
       },
       "album": {
-        "title": "All the Lost Souls"
+        "title": "Airplane Mode",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/1bec306df441b91cdb6877f982e4519a/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 69714334,
-      "title": "Superstar",
-      "duration": 228,
-      "rank": 307077,
+      "id": 368993341,
+      "title": "Bartender",
+      "duration": 193,
+      "rank": 396553,
       "artist": {
         "name": "James Blunt"
       },
       "album": {
-        "title": "Some Kind of Trouble (Deluxe Edition)"
+        "title": "The Afterlove",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ded0f9b7f8568fa2542811779de3b43c/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 91084463,
-      "title": "When I Find Love Again (Apollo Edition Version)",
-      "duration": 184,
-      "rank": 71712,
+      "id": 4244695481,
+      "title": "Reason To Die",
+      "duration": 187,
+      "rank": 592069,
       "artist": {
         "name": "James Blunt"
       },
       "album": {
-        "title": "Smoke Signals EP"
+        "title": "Airplane Mode",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/1bec306df441b91cdb6877f982e4519a/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1536549262,
-      "title": "Heart To Heart",
-      "duration": 206,
-      "rank": 217351,
+      "id": 4244695441,
+      "title": "Time To Time",
+      "duration": 215,
+      "rank": 645852,
       "artist": {
         "name": "James Blunt"
       },
       "album": {
-        "title": "The Stars Beneath My Feet (2004 - 2021)"
+        "title": "Airplane Mode",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/1bec306df441b91cdb6877f982e4519a/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 3302654601,
-      "title": "Tears Dry Tonight",
-      "duration": 167,
-      "rank": 559895,
-      "artist": {
-        "name": "CYRIL"
-      },
-      "album": {
-        "title": "Tears Dry Tonight"
-      }
-    },
-    {
-      "id": 3015849181,
-      "title": "Billy (2024 Remaster)",
-      "duration": 216,
-      "rank": 187929,
+      "id": 2493868411,
+      "title": "Glow",
+      "duration": 170,
+      "rank": 329625,
       "artist": {
         "name": "James Blunt"
       },
       "album": {
-        "title": "Back To Bedlam (20th Anniversary Edition)"
-      }
-    },
-    {
-      "id": 69714336,
-      "title": "Calling out Your Name",
-      "duration": 203,
-      "rank": 365663,
-      "artist": {
-        "name": "James Blunt"
-      },
-      "album": {
-        "title": "Some Kind of Trouble (Deluxe Edition)"
-      }
-    },
-    {
-      "id": 4244686961,
-      "title": "Weight Of It All",
-      "duration": 226,
-      "rank": 491689,
-      "artist": {
-        "name": "James Blunt"
-      },
-      "album": {
-        "title": "Weight Of It All"
-      }
-    },
-    {
-      "id": 69714335,
-      "title": "These Are the Words",
-      "duration": 202,
-      "rank": 311671,
-      "artist": {
-        "name": "James Blunt"
-      },
-      "album": {
-        "title": "Some Kind of Trouble (Deluxe Edition)"
-      }
-    },
-    {
-      "id": 3015849161,
-      "title": "Out of My Mind (2024 Remaster)",
-      "duration": 214,
-      "rank": 207280,
-      "artist": {
-        "name": "James Blunt"
-      },
-      "album": {
-        "title": "Back To Bedlam (20th Anniversary Edition)"
-      }
-    },
-    {
-      "id": 2493868391,
-      "title": "I Won’t Die With You",
-      "duration": 184,
-      "rank": 351195,
-      "artist": {
-        "name": "James Blunt"
-      },
-      "album": {
-        "title": "Who We Used To Be (Deluxe)"
-      }
-    },
-    {
-      "id": 2659947,
-      "title": "Cry",
-      "duration": 246,
-      "rank": 278719,
-      "artist": {
-        "name": "James Blunt"
-      },
-      "album": {
-        "title": "Back to Bedlam"
-      }
-    },
-    {
-      "id": 866290632,
-      "title": "Halfway (feat. Ward Thomas)",
-      "duration": 191,
-      "rank": 399749,
-      "artist": {
-        "name": "James Blunt"
-      },
-      "album": {
-        "title": "Halfway (feat. Ward Thomas)"
-      }
-    },
-    {
-      "id": 2493868401,
-      "title": "Dark Thought",
-      "duration": 223,
-      "rank": 440052,
-      "artist": {
-        "name": "James Blunt"
-      },
-      "album": {
-        "title": "Who We Used To Be (Deluxe)"
-      }
-    },
-    {
-      "id": 2493868321,
-      "title": "Saving A Life",
-      "duration": 175,
-      "rank": 471153,
-      "artist": {
-        "name": "James Blunt"
-      },
-      "album": {
-        "title": "Who We Used To Be (Deluxe)"
-      }
-    },
-    {
-      "id": 69714332,
-      "title": "So Far Gone",
-      "duration": 210,
-      "rank": 445556,
-      "artist": {
-        "name": "James Blunt"
-      },
-      "album": {
-        "title": "Some Kind of Trouble (Deluxe Edition)"
-      }
-    },
-    {
-      "id": 69714330,
-      "title": "Dangerous",
-      "duration": 191,
-      "rank": 382368,
-      "artist": {
-        "name": "James Blunt"
-      },
-      "album": {
-        "title": "Some Kind of Trouble (Deluxe Edition)"
-      }
-    },
-    {
-      "id": 1000546802,
-      "title": "Monsters (Acoustic)",
-      "duration": 262,
-      "rank": 409782,
-      "artist": {
-        "name": "James Blunt"
-      },
-      "album": {
-        "title": "Once Upon A Mind (Time Suspended Edition)"
-      }
-    },
-    {
-      "id": 85411240,
-      "title": "Always Hate Me",
-      "duration": 217,
-      "rank": 88245,
-      "artist": {
-        "name": "James Blunt"
-      },
-      "album": {
-        "title": "Moon Landing"
-      }
-    },
-    {
-      "id": 2493868351,
-      "title": "Last Dance",
-      "duration": 168,
-      "rank": 374014,
-      "artist": {
-        "name": "James Blunt"
-      },
-      "album": {
-        "title": "Who We Used To Be (Deluxe)"
-      }
-    },
-    {
-      "id": 2493868361,
-      "title": "All The Love That I Ever Needed",
-      "duration": 197,
-      "rank": 544192,
-      "artist": {
-        "name": "James Blunt"
-      },
-      "album": {
-        "title": "Who We Used To Be (Deluxe)"
-      }
-    },
-    {
-      "id": 3657904,
-      "title": "I'll Take Everything",
-      "duration": 185,
-      "rank": 437023,
-      "artist": {
-        "name": "James Blunt"
-      },
-      "album": {
-        "title": "All the Lost Souls"
+        "title": "Who We Used To Be (Deluxe)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4884403ff5811e0b66462d7e69aaed44/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -585,19 +360,294 @@
         "name": "James Blunt"
       },
       "album": {
-        "title": "Who We Used To Be (Deluxe)"
+        "title": "Who We Used To Be (Deluxe)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4884403ff5811e0b66462d7e69aaed44/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 140861043,
-      "title": "Love Me Better",
-      "duration": 218,
-      "rank": 73948,
+      "id": 4244695531,
+      "title": "Oh, Daisy",
+      "duration": 222,
+      "rank": 547619,
       "artist": {
         "name": "James Blunt"
       },
       "album": {
-        "title": "Love Me Better"
+        "title": "Airplane Mode",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/1bec306df441b91cdb6877f982e4519a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4244695521,
+      "title": "Dancing In My Head",
+      "duration": 225,
+      "rank": 562859,
+      "artist": {
+        "name": "James Blunt"
+      },
+      "album": {
+        "title": "Airplane Mode",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/1bec306df441b91cdb6877f982e4519a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1536549282,
+      "title": "Postcards",
+      "duration": 284,
+      "rank": 191987,
+      "artist": {
+        "name": "James Blunt"
+      },
+      "album": {
+        "title": "The Stars Beneath My Feet (2004 - 2021)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6ec97276d8e46b7ae5df1ff9787c31d8/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2493868351,
+      "title": "Last Dance",
+      "duration": 168,
+      "rank": 338753,
+      "artist": {
+        "name": "James Blunt"
+      },
+      "album": {
+        "title": "Who We Used To Be (Deluxe)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4884403ff5811e0b66462d7e69aaed44/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1536549262,
+      "title": "Heart To Heart",
+      "duration": 206,
+      "rank": 240638,
+      "artist": {
+        "name": "James Blunt"
+      },
+      "album": {
+        "title": "The Stars Beneath My Feet (2004 - 2021)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6ec97276d8e46b7ae5df1ff9787c31d8/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4244695541,
+      "title": "This Is Not Forever",
+      "duration": 223,
+      "rank": 559072,
+      "artist": {
+        "name": "James Blunt"
+      },
+      "album": {
+        "title": "Airplane Mode",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/1bec306df441b91cdb6877f982e4519a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 69714334,
+      "title": "Superstar",
+      "duration": 228,
+      "rank": 312482,
+      "artist": {
+        "name": "James Blunt"
+      },
+      "album": {
+        "title": "Some Kind of Trouble (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/238f35c0a0ee275324c58ed52fa545ff/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2659943,
+      "title": "Tears and Rain",
+      "duration": 244,
+      "rank": 272074,
+      "artist": {
+        "name": "James Blunt"
+      },
+      "album": {
+        "title": "Back to Bedlam",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/46785350b6f2a9daafacff35af8e055c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2493868361,
+      "title": "All The Love That I Ever Needed",
+      "duration": 197,
+      "rank": 544192,
+      "artist": {
+        "name": "James Blunt"
+      },
+      "album": {
+        "title": "Who We Used To Be (Deluxe)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4884403ff5811e0b66462d7e69aaed44/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3302654601,
+      "title": "Tears Dry Tonight",
+      "duration": 167,
+      "rank": 527041,
+      "artist": {
+        "name": "CYRIL"
+      },
+      "album": {
+        "title": "Tears Dry Tonight",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c6b8442b4864372f18c05384de1e430a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 368993361,
+      "title": "Don't Give Me Those Eyes",
+      "duration": 244,
+      "rank": 409585,
+      "artist": {
+        "name": "James Blunt"
+      },
+      "album": {
+        "title": "The Afterlove",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ded0f9b7f8568fa2542811779de3b43c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4244695451,
+      "title": "Modern Love",
+      "duration": 195,
+      "rank": 618476,
+      "artist": {
+        "name": "James Blunt"
+      },
+      "album": {
+        "title": "Airplane Mode",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/1bec306df441b91cdb6877f982e4519a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2659948,
+      "title": "No Bravery",
+      "duration": 235,
+      "rank": 252834,
+      "artist": {
+        "name": "James Blunt"
+      },
+      "album": {
+        "title": "Back to Bedlam",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/46785350b6f2a9daafacff35af8e055c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1000546802,
+      "title": "Monsters (Acoustic)",
+      "duration": 262,
+      "rank": 402152,
+      "artist": {
+        "name": "James Blunt"
+      },
+      "album": {
+        "title": "Once Upon A Mind (Time Suspended Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2f08805e9abe6110bc5826489bd5af2f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2493868401,
+      "title": "Dark Thought",
+      "duration": 223,
+      "rank": 439113,
+      "artist": {
+        "name": "James Blunt"
+      },
+      "album": {
+        "title": "Who We Used To Be (Deluxe)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4884403ff5811e0b66462d7e69aaed44/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2493868421,
+      "title": "Confetti And Roses (Bonus Track)",
+      "duration": 223,
+      "rank": 309258,
+      "artist": {
+        "name": "James Blunt"
+      },
+      "album": {
+        "title": "Who We Used To Be (Deluxe)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4884403ff5811e0b66462d7e69aaed44/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2493868331,
+      "title": "Some Kind Of Beautiful",
+      "duration": 178,
+      "rank": 422219,
+      "artist": {
+        "name": "James Blunt"
+      },
+      "album": {
+        "title": "Who We Used To Be (Deluxe)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4884403ff5811e0b66462d7e69aaed44/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 6685808,
+      "title": "Out of My Mind",
+      "duration": 212,
+      "rank": 47438,
+      "artist": {
+        "name": "James Blunt"
+      },
+      "album": {
+        "title": "Back to Bedlam",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/46785350b6f2a9daafacff35af8e055c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 85411232,
+      "title": "Miss America",
+      "duration": 187,
+      "rank": 83027,
+      "artist": {
+        "name": "James Blunt"
+      },
+      "album": {
+        "title": "Moon Landing",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/847630feb8f7954015f426013afc0dde/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3657904,
+      "title": "I'll Take Everything",
+      "duration": 185,
+      "rank": 449797,
+      "artist": {
+        "name": "James Blunt"
+      },
+      "album": {
+        "title": "All the Lost Souls",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a0902eb005feccee943acc7b4b10e5a7/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1507870902,
+      "title": "Unstoppable",
+      "duration": 207,
+      "rank": 386308,
+      "artist": {
+        "name": "James Blunt"
+      },
+      "album": {
+        "title": "Unstoppable",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6ec97276d8e46b7ae5df1ff9787c31d8/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2493868391,
+      "title": "I Won’t Die With You",
+      "duration": 184,
+      "rank": 325220,
+      "artist": {
+        "name": "James Blunt"
+      },
+      "album": {
+        "title": "Who We Used To Be (Deluxe)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4884403ff5811e0b66462d7e69aaed44/250x250-000000-80-0-0.jpg"
       }
     }
   ]

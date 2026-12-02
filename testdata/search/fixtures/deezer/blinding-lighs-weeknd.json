@@ -10,176 +10,302 @@
         "name": "The Weeknd"
       },
       "album": {
-        "title": "After Hours"
+        "title": "After Hours",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/fd00ebd6d30d7253f813dba3bb1c66a9/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1161752782,
-      "title": "Blinding Lights (Remix)",
-      "duration": 216,
-      "rank": 471337,
-      "isrc": "USUG12004507",
+      "id": 908859852,
+      "title": "Blinding Lights",
+      "duration": 200,
+      "rank": 547586,
+      "isrc": "USUG11904206",
       "artist": {
         "name": "The Weeknd"
       },
       "album": {
-        "title": "Blinding Lights (Remix)"
+        "title": "After Hours",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f520bf0be2e3cfc476824e75d20a164a/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 2166259437,
-      "title": "Blinding Lights (Live)",
-      "duration": 253,
-      "rank": 425595,
-      "isrc": "USUG12301431",
+      "id": 1690933457,
+      "title": "Blinding Lights",
+      "duration": 200,
+      "rank": 303631,
+      "isrc": "USUG11904206",
       "artist": {
         "name": "The Weeknd"
       },
       "album": {
-        "title": "Live At SoFi Stadium"
+        "title": "After Hours (Deluxe)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3af7869f1acf0f94c760812888acd01d/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1078622732,
-      "title": "Blinding Lights (Chromatics Remix)",
-      "duration": 261,
-      "rank": 293848,
-      "isrc": "USUG12001115",
+      "id": 1078622712,
+      "title": "Blinding Lights",
+      "duration": 200,
+      "rank": 436421,
+      "isrc": "USUG11904206",
       "artist": {
         "name": "The Weeknd"
       },
       "album": {
-        "title": "Blinding Lights"
+        "title": "Blinding Lights",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/cf22674710be326f668dfb27d5af9576/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1078622722,
-      "title": "Blinding Lights (Major Lazer Remix)",
-      "duration": 198,
-      "rank": 297754,
-      "isrc": "USUG12001402",
+      "id": 1225758552,
+      "title": "Blinding Lights",
+      "duration": 201,
+      "rank": 411245,
+      "isrc": "USUG11904206",
       "artist": {
         "name": "The Weeknd"
       },
       "album": {
-        "title": "Blinding Lights"
+        "title": "The Highlights",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7c5999407b612875c906d7ded6358664/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1146504462,
-      "title": "Blinding Lights (Original by The Weeknd)",
-      "duration": 195,
-      "rank": 194622,
-      "isrc": "CH7812071410",
+      "id": 1225759392,
+      "title": "Blinding Lights",
+      "duration": 200,
+      "rank": 199981,
+      "isrc": "USUG11904206",
       "artist": {
-        "name": "Piano Cover by Lily Morgan"
+        "name": "The Weeknd"
       },
       "album": {
-        "title": "Blinding Lights (Original by The Weeknd)"
+        "title": "The Highlights",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e4ebb707bd120b6ba650fae2e1e7ec10/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 2282985187,
-      "title": "Blinding Lights The Weeknd",
-      "duration": 185,
-      "rank": 394412,
-      "isrc": "QM3DF2209090",
+      "id": 920991742,
+      "title": "Blinding Lights",
+      "duration": 204,
+      "rank": 349253,
+      "isrc": "USUG11904206",
       "artist": {
-        "name": "Pancadão GD Som"
+        "name": "The Weeknd"
       },
       "album": {
-        "title": "Seleção 26"
+        "title": "After Hours (Deluxe)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b5d7b0054e47ae579716bc251c4b08ae/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 906147422,
-      "title": "Blinding Lights (Tabata)",
-      "duration": 241,
-      "rank": 382963,
-      "isrc": "TCAES2032405",
+      "id": 1078617252,
+      "title": "Blinding Lights (Instrumental)",
+      "duration": 201,
+      "rank": 244519,
+      "isrc": "USUG12003586",
       "artist": {
-        "name": "Tabata Songs"
+        "name": "The Weeknd"
       },
       "album": {
-        "title": "Blinding Lights (Tabata)"
+        "title": "Blinding Lights (Instrumental)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/cf22674710be326f668dfb27d5af9576/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2654898522,
+      "title": "Blinding Lights",
+      "duration": 201,
+      "rank": 254972,
+      "isrc": "USUG11904206",
+      "artist": {
+        "name": "The Weeknd"
+      },
+      "album": {
+        "title": "The Highlights (Deluxe)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/fa03b7db1bf54e6672adb21e07759429/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 920989232,
+      "title": "Blinding Lights",
+      "duration": 200,
+      "rank": 288761,
+      "isrc": "USUG11904206",
+      "artist": {
+        "name": "The Weeknd"
+      },
+      "album": {
+        "title": "After Hours (Deluxe)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3af7869f1acf0f94c760812888acd01d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1690957487,
+      "title": "Blinding Lights",
+      "duration": 204,
+      "rank": 216538,
+      "isrc": "USUG11904206",
+      "artist": {
+        "name": "The Weeknd"
+      },
+      "album": {
+        "title": "After Hours (Deluxe)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b5d7b0054e47ae579716bc251c4b08ae/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1078622742,
+      "title": "Blinding Lights (Instrumental)",
+      "duration": 201,
+      "rank": 178401,
+      "isrc": "USUG12003586",
+      "artist": {
+        "name": "The Weeknd"
+      },
+      "album": {
+        "title": "Blinding Lights",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/cf22674710be326f668dfb27d5af9576/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1849037617,
+      "title": "Blinding Lights Originally (Performed By The Weeknd) (Instrumental)",
+      "duration": 211,
+      "rank": 46170,
+      "isrc": "QZDFP1829194",
+      "artist": {
+        "name": "B Lou"
+      },
+      "album": {
+        "title": "Blinding Lights Originally (Performed By The Weeknd) (Instrumental)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/cfc80f0f7c5422e115302900ea9c50ff/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 1009830622,
       "title": "Blinding Lights (Instrumental)",
       "duration": 262,
-      "rank": 72735,
+      "rank": 51580,
       "isrc": "USG7D2020001",
       "artist": {
         "name": "Lo-Fi Dreamers"
       },
       "album": {
-        "title": "Lo-Fi Dreamers Cover The Weeknd (Instrumental)"
+        "title": "Lo-Fi Dreamers Cover The Weeknd (Instrumental)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7936831e375a2539c196d21f86df29c3/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2370051665,
+      "title": "Blinding Lights (Piano Rendition)",
+      "duration": 203,
+      "rank": 22497,
+      "isrc": "CB2CY2355001",
+      "artist": {
+        "name": "The Blue Notes"
+      },
+      "album": {
+        "title": "Piano Moods - The Weeknd",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f4d6342a4e51f68da7679d7631a240d2/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1740389477,
+      "title": "Blinding Lights",
+      "duration": 293,
+      "rank": 10124,
+      "isrc": "USA2P2222221",
+      "artist": {
+        "name": "Ambient Light Orchestra"
+      },
+      "album": {
+        "title": "Ambient Translations of The Weeknd",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6bc5c1728af409bac725dcac62d3b668/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4413591691,
+      "title": "Blinding Lights (Made Famous by the Weeknd)",
+      "duration": 200,
+      "rank": 18910,
+      "isrc": "FR9W12338837",
+      "artist": {
+        "name": "Hits Selection"
+      },
+      "album": {
+        "title": "Blinding Lights (Made Famous by the Weeknd)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/52e3d99b375e07b17ec62ba1a8255454/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 2072794467,
       "title": "Blinding Lights (LoFI)",
       "duration": 171,
-      "rank": 67161,
+      "rank": 37073,
       "isrc": "QMBZ92279078",
       "artist": {
         "name": "LORDFI"
       },
       "album": {
-        "title": "Lofi Meets The Weeknd"
+        "title": "Lofi Meets The Weeknd",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0ed68f05eb06623dcf01aca26dbafb70/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 2194027887,
-      "title": "Blinding Lights (Extended Mix)",
-      "duration": 290,
-      "rank": 42375,
-      "isrc": "AUXN22302028",
+      "id": 988637722,
+      "title": "Blinding Lights (Instrumental)",
+      "duration": 208,
+      "rank": 25318,
+      "isrc": "ATR981209891",
       "artist": {
-        "name": "The Weeknights"
+        "name": "Weeknd Warriorz"
       },
       "album": {
-        "title": "Blinding Lights"
+        "title": "Blinding Lights (Instrumental)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7a17dd4c845f89c613dc6e7d214979f9/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 932302582,
-      "title": "Blinding Lights (Originally Performed By The Weekend) (Karaoke Version)",
-      "duration": 200,
-      "rank": 66396,
-      "isrc": "GBWUL2073051",
+      "id": 3562385121,
+      "title": "Binding Lights (feat. weekend) (Radio Edit)",
+      "duration": 184,
+      "rank": 32061,
+      "isrc": "QT3EX2557856",
       "artist": {
-        "name": "Urock"
+        "name": "Trilly"
       },
       "album": {
-        "title": "Blinding Lights (Originally Performed By The Weekend) (Karaoke Version)"
+        "title": "Binding Lights (feat. weekend) [Radio Edit]",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6ae074a359c8dac6bc491b83eba71bc2/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 862500012,
-      "title": "Blinding Lights (The Weeknd Cover Mix)",
-      "duration": 197,
-      "rank": 32433,
-      "isrc": "FRX281966069",
+      "id": 2183406217,
+      "title": "Blinding Lights",
+      "duration": 280,
+      "rank": 13580,
+      "isrc": "USA2P2313762",
       "artist": {
-        "name": "Alba"
+        "name": "Roma Symphony Orchestra"
       },
       "album": {
-        "title": "Blinding Lights (The Weeknd Cover Mix)"
+        "title": "RSO Performs The Weeknd",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4cc488a963c89058eb8d8c68f99263f2/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 2674904042,
-      "title": "Blinding lights The Weeknd (Piano arrangement)",
-      "duration": 174,
-      "rank": 23736,
-      "isrc": "QZES72407203",
+      "id": 1676442317,
+      "title": "Blinding Lights",
+      "duration": 190,
+      "rank": 21108,
+      "isrc": "TCAGC2201101",
       "artist": {
-        "name": "Piano Off"
+        "name": "Acoustic Guitar Revival"
       },
       "album": {
-        "title": "Blinding lights The Weeknd (Piano arrangement)"
+        "title": "The Weeknd Acoustic Renditions",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ae815a9208bba5a32a867a588ad29194/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -192,137 +318,36 @@
         "name": "8-Bit Arcade"
       },
       "album": {
-        "title": "By Request, Vol. 114"
+        "title": "By Request, Vol. 114",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d793963acf33c3108fa6b37d441d5773/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 515846032,
-      "title": "Marcia Baila (Acoustique)",
-      "duration": 370,
-      "rank": 591208,
-      "isrc": "FRY689600250",
-      "artist": {
-        "name": "Les Rita Mitsouko"
-      },
-      "album": {
-        "title": "Acoustiques"
-      }
-    },
-    {
-      "id": 3562385121,
-      "title": "Binding Lights (feat. weekend) (Radio Edit)",
-      "duration": 184,
-      "rank": 64127,
-      "isrc": "QT3EX2557856",
-      "artist": {
-        "name": "Trilly"
-      },
-      "album": {
-        "title": "Binding Lights (feat. weekend) [Radio Edit]"
-      }
-    },
-    {
-      "id": 1988743057,
-      "title": "Blinding Lights (Original Mix)",
-      "duration": 112,
-      "rank": 25444,
-      "isrc": "UKEX32236388",
-      "artist": {
-        "name": "The Retro Weeknd"
-      },
-      "album": {
-        "title": "After Hours"
-      }
-    },
-    {
-      "id": 3772381962,
+      "id": 3423463081,
       "title": "Blinding Lights",
-      "duration": 119,
-      "rank": 23948,
-      "isrc": "FIJPO2600001",
-      "artist": {
-        "name": "WKND"
-      },
-      "album": {
-        "title": "Blinding Lights"
-      }
-    },
-    {
-      "id": 3900857211,
-      "title": "Blinding Lights of the Weekend Beat for Free Style",
-      "duration": 176,
+      "duration": 162,
       "rank": 100000,
-      "isrc": "QZ5AB2667404",
+      "isrc": "QZNJW2599005",
       "artist": {
-        "name": "Onix"
+        "name": "The Weekd"
       },
       "album": {
-        "title": "Blinding Lights of the Weekend Beat for Free Style"
+        "title": "Show Yourself",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/62aad94c9abd637be9ab5a6a119fe3fc/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1367067502,
-      "title": "Repetition of Weeks",
-      "duration": 246,
-      "rank": 21916,
-      "isrc": "QZHZ32182154",
-      "artist": {
-        "name": "Light Blending In"
-      },
-      "album": {
-        "title": "Last Word"
-      }
-    },
-    {
-      "id": 1837449717,
-      "title": "Blinking Lights",
-      "duration": 151,
+      "id": 3586883621,
+      "title": "Blinding Lights (Lullaby)",
+      "duration": 144,
       "rank": 100000,
-      "isrc": "QZMEN2240206",
+      "isrc": "USANG2531815",
       "artist": {
-        "name": "Dub Poet Anton"
+        "name": "Sandman DeMarco"
       },
       "album": {
-        "title": "WEEKLY TRIO wk 39"
-      }
-    },
-    {
-      "id": 1216394332,
-      "title": "Blinding Lights (16-Bit The Weeknd Emulation)",
-      "duration": 199,
-      "rank": 18194,
-      "isrc": "AUXN22120740",
-      "artist": {
-        "name": "Arcade Player"
-      },
-      "album": {
-        "title": "The Impossible Game Soundtrack, Vol. 53"
-      }
-    },
-    {
-      "id": 988637722,
-      "title": "Blinding Lights (Instrumental)",
-      "duration": 208,
-      "rank": 56093,
-      "isrc": "ATR981209891",
-      "artist": {
-        "name": "Weeknd Warriorz"
-      },
-      "album": {
-        "title": "Blinding Lights (Instrumental)"
-      }
-    },
-    {
-      "id": 1849037617,
-      "title": "Blinding Lights Originally (Performed By The Weeknd) (Instrumental)",
-      "duration": 211,
-      "rank": 46873,
-      "isrc": "QZDFP1829194",
-      "artist": {
-        "name": "B Lou"
-      },
-      "album": {
-        "title": "Blinding Lights Originally (Performed By The Weeknd) (Instrumental)"
+        "title": "The Weekend Lullabies",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2b4dfc7ff7a3ea2e3364d4fc010720d5/250x250-000000-80-0-0.jpg"
       }
     }
   ]

@@ -1,6 +1,20 @@
 {
   "data": [
     {
+      "id": 3129926,
+      "title": "La Vie en rose",
+      "duration": 187,
+      "rank": 529409,
+      "isrc": "FRZ114700100",
+      "artist": {
+        "name": "Edith Piaf"
+      },
+      "album": {
+        "title": "30ème Anniversaire",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/87afc8224345f31fd3d367d77fb4d8b4/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
       "id": 94107292,
       "title": "La vie en rose",
       "duration": 188,
@@ -10,150 +24,232 @@
         "name": "Andrea Bocelli"
       },
       "album": {
-        "title": "Passione (Remastered)"
+        "title": "Passione (Remastered)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/520eb3f8cae6af051efc70c218d2bd38/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1130300712,
+      "title": "La vie en rose (Remasterisé en 2015)",
+      "duration": 187,
+      "rank": 304489,
+      "isrc": "FRZ111500542",
+      "artist": {
+        "name": "Edith Piaf"
+      },
+      "album": {
+        "title": "Les chansons d'or",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2fcd518378fc0b605f81f99e25b49749/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3058150601,
+      "title": "La vie en rose",
+      "duration": 188,
+      "rank": 264685,
+      "isrc": "ITZ041200139",
+      "artist": {
+        "name": "Andrea Bocelli"
+      },
+      "album": {
+        "title": "Duets (30th Anniversary)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f3434f400c2e78cac5b0bb0e898ece1a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3446737,
+      "title": "La Vie en rose",
+      "duration": 187,
+      "rank": 174607,
+      "isrc": "FRZ114700100",
+      "artist": {
+        "name": "Edith Piaf"
+      },
+      "album": {
+        "title": "Triple Best Of",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9b68b5178915b4a964de212ea7569d6b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 29190701,
+      "title": "La Vie en rose",
+      "duration": 187,
+      "rank": 177917,
+      "isrc": "FRZ114700100",
+      "artist": {
+        "name": "Edith Piaf"
+      },
+      "album": {
+        "title": "Le disque d'or",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/10f0b233da7b74200375759a65c3247c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 109834110,
+      "title": "La vie en rose (Remasterisé en 2015)",
+      "duration": 187,
+      "rank": 243970,
+      "isrc": "FRZ111500542",
+      "artist": {
+        "name": "Edith Piaf"
+      },
+      "album": {
+        "title": "100ème anniversaire - Best of 40 titres",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/11f0b4555dbff5342b94e0beb5c1b556/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3155316,
+      "title": "La Vie en rose",
+      "duration": 187,
+      "rank": 186424,
+      "isrc": "FRZ114700100",
+      "artist": {
+        "name": "Edith Piaf"
+      },
+      "album": {
+        "title": "Eternelle",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/322a66f8fe55ef139dc95526097ca084/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 71624724,
+      "title": "La vie en rose (2012 Remastered)",
+      "duration": 186,
+      "rank": 212605,
+      "isrc": "FRZ111200786",
+      "artist": {
+        "name": "Edith Piaf"
+      },
+      "album": {
+        "title": "Hymne à la môme (Best Of)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7fff7f2f9e2ac8dc58c2746fd2d5f8c7/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 2461889485,
       "title": "La vie en rose (Symphonique, orch. Nathan Stornetta)",
       "duration": 196,
-      "rank": 324614,
+      "rank": 298782,
       "isrc": "FRZ042300406",
       "artist": {
         "name": "Edith Piaf"
       },
       "album": {
-        "title": "Symphonique"
+        "title": "Symphonique",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ed9c9f5ae1c9a8c18e583ccefa306065/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 132658242,
       "title": "La vie en rose",
       "duration": 206,
-      "rank": 91202,
+      "rank": 119037,
       "isrc": "FR43D1553268",
       "artist": {
         "name": "Edith Piaf"
       },
       "album": {
-        "title": "Ses plus grands succès"
+        "title": "Ses plus grands succès",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3e77a2be54b6c7e8a4bfe63df438b5d0/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 3129941,
-      "title": "La Vie en rose",
-      "duration": 205,
-      "rank": 188469,
-      "isrc": "FRZ115000230",
+      "id": 3266946131,
+      "title": "La vie en rose",
+      "duration": 188,
+      "rank": 196854,
+      "isrc": "ITZ041200139",
+      "artist": {
+        "name": "Andrea Bocelli"
+      },
+      "album": {
+        "title": "Duets (30th Anniversary / Deluxe)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c392876d896262b2d4bbf7e2d9b20fda/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 862424862,
+      "title": "La vie en rose (Live au Carnegie Hall, 1957; 2012 Remastered)",
+      "duration": 266,
+      "rank": 206324,
+      "isrc": "FRZ111201025",
       "artist": {
         "name": "Edith Piaf"
       },
       "album": {
-        "title": "30ème Anniversaire"
-      }
-    },
-    {
-      "id": 1942620807,
-      "title": "La Vie En Rose",
-      "duration": 258,
-      "rank": 70526,
-      "isrc": "GBAVQ2200547",
-      "artist": {
-        "name": "Edith Piaf"
-      },
-      "album": {
-        "title": "La Vie En Rose"
-      }
-    },
-    {
-      "id": 2006910877,
-      "title": "La vie en rose (Live Paris 03/04/1954 Restauración 2022)",
-      "duration": 206,
-      "rank": 75453,
-      "isrc": "ARU8P2200207",
-      "artist": {
-        "name": "Edith Piaf"
-      },
-      "album": {
-        "title": "Au Public Paris 3 Avril 1954 (Live Restauración 2022)"
+        "title": "Hymne à la môme (2012 Remastered)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2f1fcb594c59e7097e74a957019bfa34/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 5355685,
       "title": "La vie en rose (French and English Version) (Live)",
       "duration": 233,
-      "rank": 30877,
+      "rank": 48523,
       "isrc": "FR9V01000058",
       "artist": {
         "name": "Edith Piaf"
       },
       "album": {
-        "title": "Les génies de la chanson : Edith Piaf in English"
+        "title": "Les génies de la chanson : Edith Piaf in English",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5f538b7e7b31242afaf69666189518c1/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 3188262991,
       "title": "La vie en rose",
       "duration": 240,
-      "rank": 25173,
+      "rank": 67270,
       "isrc": "SEVCE2500611",
       "artist": {
         "name": "Edith Piaf"
       },
       "album": {
-        "title": "Edith Piaf at Berns in Stockholm, 1958"
+        "title": "Edith Piaf at Berns in Stockholm, 1958",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0e695b4c1fc4557c9ffe36709f3478af/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 3688177442,
-      "title": "EDITH PIAF x DJ KELTON (La Vie En Rose (ZOUK 2025) FTNAISLAND PROD)",
-      "duration": 235,
-      "rank": 255083,
-      "isrc": "QT6F82599803",
+      "id": 1942620807,
+      "title": "La Vie En Rose",
+      "duration": 258,
+      "rank": 71226,
+      "isrc": "GBAVQ2200547",
       "artist": {
-        "name": "DJ Kelton"
+        "name": "Edith Piaf"
       },
       "album": {
-        "title": "EDITH PIAF x DJ KELTON (La Vie En Rose (ZOUK 2025) FTNAISLAND PROD)"
+        "title": "La Vie En Rose",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/21f2217d8b2349c86119e0a620b570dc/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1671948387,
-      "title": "Edith Piaf emporte autant que le vent \"La vie en rose... (Live)",
-      "duration": 193,
-      "rank": 94622,
-      "isrc": "ITE011800753",
+      "id": 10113458,
+      "title": "La Vie en rose",
+      "duration": 205,
+      "rank": 48218,
+      "isrc": "FRZ115000230",
       "artist": {
-        "name": "Hubert Stuppner"
+        "name": "Edith Piaf"
       },
       "album": {
-        "title": "La Chanson Française (Live)"
+        "title": "Les 100 plus belles chansons d'Edith Piaf",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0035b039555f827689178da3ae6979e3/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1846190127,
-      "title": "LA VIE EN ROSE instrumental EDITH PIAF",
-      "duration": 174,
-      "rank": 48726,
-      "isrc": "QZDFP1933517",
+      "id": 79836524,
+      "title": "La vie en rose",
+      "duration": 186,
+      "rank": 50111,
+      "isrc": "QMFMG1428904",
       "artist": {
-        "name": "SAXO BELLO"
+        "name": "Edith Piaf"
       },
       "album": {
-        "title": "LA VIE EN ROSE instrumental EDITH PIAF"
-      }
-    },
-    {
-      "id": 1386155432,
-      "title": "Hommage Aan Edith Piaf: Milord / La vie en rose / Les mots d'amour / Non, je ne regrette rien",
-      "duration": 296,
-      "rank": 21605,
-      "isrc": "NLE321801482",
-      "artist": {
-        "name": "Conny Vandenbos"
-      },
-      "album": {
-        "title": "Het Allerbeste Van Conny Vandenbos"
+        "title": "Je ne regrette rien - The Essential Edith Piaf",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8a719728efe70f24d43048f209803834/250x250-000000-80-0-0.jpg"
       }
     }
   ]

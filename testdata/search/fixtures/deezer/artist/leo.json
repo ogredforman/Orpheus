@@ -1,0 +1,654 @@
+{
+  "data": [
+    {
+      "id": 2650031562,
+      "title": "Funky Cold Medina (Metal Version)",
+      "duration": 266,
+      "rank": 222255,
+      "artist": {
+        "name": "Leo"
+      },
+      "album": {
+        "title": "Funky Cold Medina (Metal Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7fe95bd120ee2a61c1cb293e2eaf8391/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 141889875,
+      "title": "Waka Waka (This Time for Africa) [Metal Version]",
+      "duration": 218,
+      "rank": 238667,
+      "artist": {
+        "name": "Leo"
+      },
+      "album": {
+        "title": "Metal Covers, Vol. 12",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6ceedf93029bbb872f39a10e514c381e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 118138706,
+      "title": "(Don´t Fear) The Reaper (Metal Cover)",
+      "duration": 240,
+      "rank": 209386,
+      "artist": {
+        "name": "Leo"
+      },
+      "album": {
+        "title": "Leo Metal Covers Volume 6",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5ee77beb351dce5a1464c3a450044a44/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 845979502,
+      "title": "Toss a Coin to Your Witcher (Metal Version)",
+      "duration": 280,
+      "rank": 375108,
+      "artist": {
+        "name": "Leo"
+      },
+      "album": {
+        "title": "Toss a Coin to Your Witcher (Metal Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e43806a71c8da1e4bbe6b7a9b66158de/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 141809305,
+      "title": "Come as You Are (Metal Cover)",
+      "duration": 217,
+      "rank": 68774,
+      "artist": {
+        "name": "Leo"
+      },
+      "album": {
+        "title": "Come as You Are (Metal Cover)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4a4bd6c467c33c47186c7bf06c2f4f4a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 118132412,
+      "title": "Hello (Metal Cover)",
+      "duration": 273,
+      "rank": 278472,
+      "artist": {
+        "name": "Leo"
+      },
+      "album": {
+        "title": "Hello (Metal Cover)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3930272bbc5b8435b9328c08bf0c543b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1544883172,
+      "title": "Holding Out for a Hero (Metal Version)",
+      "duration": 255,
+      "rank": 129803,
+      "artist": {
+        "name": "Leo"
+      },
+      "album": {
+        "title": "Holding Out for a Hero (Metal Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/85fe66b9443749ce1377a3b22ba6b99b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 404262612,
+      "title": "Africa (Metal Cover)",
+      "duration": 238,
+      "rank": 329197,
+      "artist": {
+        "name": "Leo"
+      },
+      "album": {
+        "title": "Leo Metal Covers, Vol. 15",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/bf71f5b6d249220421353982ae933799/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 841948642,
+      "title": "Dance Monkey (Metal Version)",
+      "duration": 267,
+      "rank": 402309,
+      "artist": {
+        "name": "Leo"
+      },
+      "album": {
+        "title": "Dance Monkey (Metal Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/07efd8c12dc68cb7ef9a5f0389acd907/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 114575096,
+      "title": "Feel Good Inc. (Metal Cover)",
+      "duration": 244,
+      "rank": 318448,
+      "artist": {
+        "name": "Leo"
+      },
+      "album": {
+        "title": "Feel Good Inc. (Metal Cover)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/1bf27da9e19261e38795d39c82439eab/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 138358433,
+      "title": "All I Want For Christmas Is You (Metal Cover)",
+      "duration": 224,
+      "rank": 309749,
+      "artist": {
+        "name": "Leo"
+      },
+      "album": {
+        "title": "Metal Covers, Vol. 11",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/12cc3824d10e4f5e357920af6d283c54/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 134086680,
+      "title": "Zombie (Metal Cover) [Feat. Stine Vea Moracchioli]",
+      "duration": 297,
+      "rank": 384997,
+      "artist": {
+        "name": "Leo"
+      },
+      "album": {
+        "title": "Metal Covers, Vol. 10",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6be0a74ce3b5dd9c9ad0905583376387/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 106013852,
+      "title": "Let it Go - Metal Cover",
+      "duration": 221,
+      "rank": 228643,
+      "artist": {
+        "name": "Leo"
+      },
+      "album": {
+        "title": "Leo Metal Covers Volume 2",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/452e71f4b38611e97e13a2df2d50fd9d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 670817942,
+      "title": "Baby Shark (Metal Version)",
+      "duration": 210,
+      "rank": 249373,
+      "artist": {
+        "name": "Leo"
+      },
+      "album": {
+        "title": "Leo Does Children´s Metal Songs",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7cf40ea56b11d0983780106e5e436bee/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 743796662,
+      "title": "Take Me Home, Country Roads (Metal Version)",
+      "duration": 246,
+      "rank": 181707,
+      "artist": {
+        "name": "Leo"
+      },
+      "album": {
+        "title": "Leo Metal, Vol. 25",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9d55c0fcb23da590e7cfe700d415c8e1/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 952676512,
+      "title": "I'm Still Standing (Metal Version)",
+      "duration": 238,
+      "rank": 88529,
+      "artist": {
+        "name": "Leo"
+      },
+      "album": {
+        "title": "I'm Still Standing (Metal Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/860c634419498e4f9bd1d73ac03e3017/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 141889881,
+      "title": "Californication (Metal Version)",
+      "duration": 335,
+      "rank": 158123,
+      "artist": {
+        "name": "Leo"
+      },
+      "album": {
+        "title": "Metal Covers, Vol. 12",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6ceedf93029bbb872f39a10e514c381e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 134820208,
+      "title": "I Like to Move It (Metal Cover)",
+      "duration": 227,
+      "rank": 86812,
+      "artist": {
+        "name": "Leo"
+      },
+      "album": {
+        "title": "I Like to Move It (Metal Cover)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a30409dcb27beef8c230e3f6d950b4cc/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 124329674,
+      "title": "Eye of the Tiger (Feat. Rob Lundgren) [Metal Cover]",
+      "duration": 266,
+      "rank": 288815,
+      "artist": {
+        "name": "Leo"
+      },
+      "album": {
+        "title": "Leo Metal Covers Volume 8",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6c1ce663e11473b1b46b090e09920b47/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 353739911,
+      "title": "Johnny B. Goode (Metal Cover)",
+      "duration": 192,
+      "rank": 240404,
+      "artist": {
+        "name": "Leo"
+      },
+      "album": {
+        "title": "Metal Covers, Vol. 13",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d69d3dd7d9693c52834626c7818ec301/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 931223332,
+      "title": "Blinding Lights (Metal Version)",
+      "duration": 240,
+      "rank": 176184,
+      "artist": {
+        "name": "Leo"
+      },
+      "album": {
+        "title": "Leo Metal, Vol. 28",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b1c5dbbd0b515d37308cbf47a8e21a24/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 133439500,
+      "title": "Heathens (Metal Cover)",
+      "duration": 211,
+      "rank": 86952,
+      "artist": {
+        "name": "Leo"
+      },
+      "album": {
+        "title": "Heathens (Metal Cover)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e28e0fc7761d8724e4da135249d85fc6/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 138358417,
+      "title": "Cotton Eye Joe (Metal Cover)",
+      "duration": 190,
+      "rank": 197074,
+      "artist": {
+        "name": "Leo"
+      },
+      "album": {
+        "title": "Metal Covers, Vol. 11",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/12cc3824d10e4f5e357920af6d283c54/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 618370452,
+      "title": "Thunderstruck (Metal Version)",
+      "duration": 274,
+      "rank": 146902,
+      "artist": {
+        "name": "Leo"
+      },
+      "album": {
+        "title": "Thunderstruck (Metal Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d6f57ef79924d323f7cc27ecd659b932/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 106675678,
+      "title": "Uptown Funk - Metal Cover",
+      "duration": 211,
+      "rank": 181713,
+      "artist": {
+        "name": "Leo"
+      },
+      "album": {
+        "title": "Leo Metal Covers Volume 4",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9693f7797c4d9ff6913bafa045310e26/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 385718051,
+      "title": "Despacito (Metal Version)",
+      "duration": 281,
+      "rank": 89752,
+      "artist": {
+        "name": "Leo"
+      },
+      "album": {
+        "title": "Despacito (Metal Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/047f933ca01fa2afb3e8a61723afbeb1/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 106676490,
+      "title": "Poker Face - Metal Cover",
+      "duration": 212,
+      "rank": 259333,
+      "artist": {
+        "name": "Leo"
+      },
+      "album": {
+        "title": "Leo Metal Covers Volume 1",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/699bd1540b667dd77b4c06469d446f49/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 106676500,
+      "title": "Stayin´ Alive - Metal Cover",
+      "duration": 195,
+      "rank": 179972,
+      "artist": {
+        "name": "Leo"
+      },
+      "album": {
+        "title": "Leo Metal Covers Volume 1",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/699bd1540b667dd77b4c06469d446f49/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 743796672,
+      "title": "All the Things She Said (Metal Version)",
+      "duration": 257,
+      "rank": 238919,
+      "artist": {
+        "name": "Leo"
+      },
+      "album": {
+        "title": "Leo Metal, Vol. 25",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9d55c0fcb23da590e7cfe700d415c8e1/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 931223262,
+      "title": "Paint It Black (Metal Version)",
+      "duration": 253,
+      "rank": 168276,
+      "artist": {
+        "name": "Leo"
+      },
+      "album": {
+        "title": "Leo Metal, Vol. 28",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b1c5dbbd0b515d37308cbf47a8e21a24/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 124329668,
+      "title": "Danger Zone (Feat. Eric Calderone) [Metal Cover]",
+      "duration": 166,
+      "rank": 216833,
+      "artist": {
+        "name": "Leo"
+      },
+      "album": {
+        "title": "Leo Metal Covers Volume 8",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6c1ce663e11473b1b46b090e09920b47/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 106013846,
+      "title": "Chandelier - Metal Cover",
+      "duration": 206,
+      "rank": 232251,
+      "artist": {
+        "name": "Leo"
+      },
+      "album": {
+        "title": "Leo Metal Covers Volume 2",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/452e71f4b38611e97e13a2df2d50fd9d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1249976962,
+      "title": "Wellerman (Metal Version)",
+      "duration": 190,
+      "rank": 178364,
+      "artist": {
+        "name": "Leo"
+      },
+      "album": {
+        "title": "Leo Metal, Vol. 32",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/74120221cbe87689930fcbd2fd4d4e89/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 699602212,
+      "title": "Jolene (Metal Version)",
+      "duration": 241,
+      "rank": 185684,
+      "artist": {
+        "name": "Leo"
+      },
+      "album": {
+        "title": "Leo Metal, Vol. 24",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/affccc2ea2032fe2c3a21b9fe1d1df91/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 106676486,
+      "title": "Push It - Metal Cover",
+      "duration": 184,
+      "rank": 166011,
+      "artist": {
+        "name": "Leo"
+      },
+      "album": {
+        "title": "Leo Metal Covers Volume 1",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/699bd1540b667dd77b4c06469d446f49/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 486004662,
+      "title": "Sultans of Swing (Metal Version)",
+      "duration": 309,
+      "rank": 356237,
+      "artist": {
+        "name": "Leo"
+      },
+      "album": {
+        "title": "Leo Metal, Vol. 18",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f36f06fb2ccca99bafabc768d86ab6df/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 376857881,
+      "title": "Believer (Metal Version)",
+      "duration": 287,
+      "rank": 165029,
+      "artist": {
+        "name": "Leo"
+      },
+      "album": {
+        "title": "Leo Metal Covers, Vol. 14",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/fe8243891736011790f0617d2f04ad5b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 516207102,
+      "title": "Smooth Criminal (Metal Version)",
+      "duration": 257,
+      "rank": 235652,
+      "artist": {
+        "name": "Leo"
+      },
+      "album": {
+        "title": "Leo Metal, Vol. 19",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f94d017d7f137529b94ff9814304ba1a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 138358419,
+      "title": "Sail (Metal Cover)",
+      "duration": 261,
+      "rank": 190524,
+      "artist": {
+        "name": "Leo"
+      },
+      "album": {
+        "title": "Metal Covers, Vol. 11",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/12cc3824d10e4f5e357920af6d283c54/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1257099262,
+      "title": "Listen to Your Heart (Metal Version)",
+      "duration": 302,
+      "rank": 174960,
+      "artist": {
+        "name": "Leo"
+      },
+      "album": {
+        "title": "Listen to Your Heart (Metal Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d7d12ab438caffb47511d4a81037cbfa/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 741712772,
+      "title": "99 Luftballons (Metal Version)",
+      "duration": 264,
+      "rank": 100620,
+      "artist": {
+        "name": "Leo"
+      },
+      "album": {
+        "title": "99 Luftballons (Metal Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6f2a3068725e73ac41ad7d34311fed44/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 704277522,
+      "title": "The House of the Rising Sun (Metal Version)",
+      "duration": 286,
+      "rank": 108951,
+      "artist": {
+        "name": "Leo"
+      },
+      "album": {
+        "title": "The House of the Rising Sun (Metal Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2f20d03a5a9efdc3fa2365a790540597/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2816943122,
+      "title": "Sweet Home Alabama (Metal Version)",
+      "duration": 244,
+      "rank": 163894,
+      "artist": {
+        "name": "Leo"
+      },
+      "album": {
+        "title": "Leo Metal, Vol. 46",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/aa39c3c4730a5c16c7f8e675d198a691/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 106035308,
+      "title": "Ghostbusters - Metal Cover",
+      "duration": 204,
+      "rank": 214347,
+      "artist": {
+        "name": "Leo"
+      },
+      "album": {
+        "title": "Leo Metal Covers Volume 3",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/382020cd8d99968beaec533c027540e0/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1249976992,
+      "title": "It's Beginning To Look A Lot Like Christmas (Metal Version)",
+      "duration": 182,
+      "rank": 25695,
+      "artist": {
+        "name": "Leo"
+      },
+      "album": {
+        "title": "Leo Metal, Vol. 32",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/74120221cbe87689930fcbd2fd4d4e89/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 134086678,
+      "title": "Losing My Religion (Metal Cover)",
+      "duration": 284,
+      "rank": 192559,
+      "artist": {
+        "name": "Leo"
+      },
+      "album": {
+        "title": "Metal Covers, Vol. 10",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6be0a74ce3b5dd9c9ad0905583376387/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 627998312,
+      "title": "Run Rudolph Run (Metal Version)",
+      "duration": 181,
+      "rank": 159475,
+      "artist": {
+        "name": "Leo"
+      },
+      "album": {
+        "title": "Leo Metal, Vol. 22",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/397bf645444b4c55732bf9c332b49b74/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 516207132,
+      "title": "Toxic (Metal Version)",
+      "duration": 241,
+      "rank": 189384,
+      "artist": {
+        "name": "Leo"
+      },
+      "album": {
+        "title": "Leo Metal, Vol. 19",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f94d017d7f137529b94ff9814304ba1a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 93040478,
+      "title": "Rolling In The Deep - Metal Cover",
+      "duration": 226,
+      "rank": 104996,
+      "artist": {
+        "name": "Leo"
+      },
+      "album": {
+        "title": "Rolling In The Deep - Metal Cover",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/fec03755cf47f6293ed3786355452d0f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 106013854,
+      "title": "Take On Me - Metal Cover",
+      "duration": 217,
+      "rank": 235215,
+      "artist": {
+        "name": "Leo"
+      },
+      "album": {
+        "title": "Leo Metal Covers Volume 2",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/452e71f4b38611e97e13a2df2d50fd9d/250x250-000000-80-0-0.jpg"
+      }
+    }
+  ]
+}

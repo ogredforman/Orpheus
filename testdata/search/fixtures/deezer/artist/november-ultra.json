@@ -1,0 +1,654 @@
+{
+  "data": [
+    {
+      "id": 2035243277,
+      "title": "novembre",
+      "duration": 185,
+      "rank": 699425,
+      "artist": {
+        "name": "November Ultra"
+      },
+      "album": {
+        "title": "novembre",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/863d4fc6cc0a6cb622cc6395cf892229/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2097617497,
+      "title": "over \u0026 over \u0026 over",
+      "duration": 263,
+      "rank": 559136,
+      "artist": {
+        "name": "November Ultra"
+      },
+      "album": {
+        "title": "bedroom walls",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6ee5301249d1c309d1f83843dfe2d77e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3092819981,
+      "title": "sunflower ‘24",
+      "duration": 171,
+      "rank": 557703,
+      "artist": {
+        "name": "November Ultra"
+      },
+      "album": {
+        "title": "postcard season",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ed5c07d2f88e966378ea1192e3514c7c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2097617507,
+      "title": "soft \u0026 tender",
+      "duration": 265,
+      "rank": 578952,
+      "artist": {
+        "name": "November Ultra"
+      },
+      "album": {
+        "title": "bedroom walls",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6ee5301249d1c309d1f83843dfe2d77e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2097617527,
+      "title": "monomania",
+      "duration": 236,
+      "rank": 475077,
+      "artist": {
+        "name": "November Ultra"
+      },
+      "album": {
+        "title": "bedroom walls",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6ee5301249d1c309d1f83843dfe2d77e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3882322281,
+      "title": "Charlie",
+      "duration": 122,
+      "rank": 423635,
+      "artist": {
+        "name": "November Ultra"
+      },
+      "album": {
+        "title": "Quelqu'un devrait interdire les dimanches après-midi (Bande originale de la série)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/cd77432a8ecf5f87c36a7df6a042c214/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2097617517,
+      "title": "le manège",
+      "duration": 229,
+      "rank": 553771,
+      "artist": {
+        "name": "November Ultra"
+      },
+      "album": {
+        "title": "bedroom walls",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6ee5301249d1c309d1f83843dfe2d77e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2097617537,
+      "title": "miel",
+      "duration": 246,
+      "rank": 521567,
+      "artist": {
+        "name": "November Ultra"
+      },
+      "album": {
+        "title": "bedroom walls",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6ee5301249d1c309d1f83843dfe2d77e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2097617547,
+      "title": "fade",
+      "duration": 206,
+      "rank": 472392,
+      "artist": {
+        "name": "November Ultra"
+      },
+      "album": {
+        "title": "bedroom walls",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6ee5301249d1c309d1f83843dfe2d77e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2097617557,
+      "title": "nostalgia / ultra",
+      "duration": 571,
+      "rank": 484579,
+      "artist": {
+        "name": "November Ultra"
+      },
+      "album": {
+        "title": "bedroom walls",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6ee5301249d1c309d1f83843dfe2d77e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2097617587,
+      "title": "bedroom walls",
+      "duration": 144,
+      "rank": 454023,
+      "artist": {
+        "name": "November Ultra"
+      },
+      "album": {
+        "title": "bedroom walls",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6ee5301249d1c309d1f83843dfe2d77e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2097617577,
+      "title": "septembre",
+      "duration": 212,
+      "rank": 431364,
+      "artist": {
+        "name": "November Ultra"
+      },
+      "album": {
+        "title": "bedroom walls",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6ee5301249d1c309d1f83843dfe2d77e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3635994162,
+      "title": "Clouds Away",
+      "duration": 251,
+      "rank": 140480,
+      "artist": {
+        "name": "November Ultra"
+      },
+      "album": {
+        "title": "Arco (Original Motion Picture Soundtrack)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/baffc667c978ecc4314b0a70cf61347d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2290893215,
+      "title": "corazón caramelo",
+      "duration": 157,
+      "rank": 584294,
+      "artist": {
+        "name": "November Ultra"
+      },
+      "album": {
+        "title": "corazón caramelo",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/32b35e3ef1af745ec3b2782f6f22ee32/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1810087137,
+      "title": "come into my arms",
+      "duration": 132,
+      "rank": 580248,
+      "artist": {
+        "name": "November Ultra"
+      },
+      "album": {
+        "title": "come into my arms",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b3cf2d488ea43f32b6fc9eabd69a9c78/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1689150637,
+      "title": "Honey",
+      "duration": 247,
+      "rank": 353976,
+      "artist": {
+        "name": "November Ultra"
+      },
+      "album": {
+        "title": "Honey Please Be Soft \u0026 Tender",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/72df79ed38fb86bc98da35b44e7712d0/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2988682071,
+      "title": "Silencio",
+      "duration": 261,
+      "rank": 637165,
+      "artist": {
+        "name": "Patrick Watson"
+      },
+      "album": {
+        "title": "Silencio",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/bc8203e6d4e1c3f90303fd5e57c0221b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2652675362,
+      "title": "Cariño",
+      "duration": 198,
+      "rank": 538371,
+      "artist": {
+        "name": "Emma Peters"
+      },
+      "album": {
+        "title": "Tout de suite",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/194fb59b1849df3334979239434637e8/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2831637532,
+      "title": "En Amour, Pt. 1",
+      "duration": 387,
+      "rank": 350607,
+      "artist": {
+        "name": "Laurent Bardainne"
+      },
+      "album": {
+        "title": "En Amour - Adrien M \u0026 Claire B (Bande originale)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/da2c7aaf5f00cf0e3221933ec3675dcb/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2300140795,
+      "title": "the end.",
+      "duration": 183,
+      "rank": 564959,
+      "artist": {
+        "name": "November Ultra"
+      },
+      "album": {
+        "title": "bedroom walls : le salon",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5ba9e56644ebe63e8645c92b29e0228c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2831637542,
+      "title": "En Amour, Pt. 2",
+      "duration": 426,
+      "rank": 318886,
+      "artist": {
+        "name": "Laurent Bardainne"
+      },
+      "album": {
+        "title": "En Amour - Adrien M \u0026 Claire B (Bande originale)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/da2c7aaf5f00cf0e3221933ec3675dcb/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1559253692,
+      "title": "Prière pour la nuit",
+      "duration": 272,
+      "rank": 585125,
+      "artist": {
+        "name": "Barbara Pravi"
+      },
+      "album": {
+        "title": "Les prières - racines",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/033a08b2ca36dc5f8cf3ec972b53cfe8/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2536770591,
+      "title": "novembre (ultra version)",
+      "duration": 237,
+      "rank": 495013,
+      "artist": {
+        "name": "November Ultra"
+      },
+      "album": {
+        "title": "novembre (ultra version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/79c8f68725fd68aa0cc8f6f6022fddd3/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2831637552,
+      "title": "En Amour, Pt. 3",
+      "duration": 498,
+      "rank": 292761,
+      "artist": {
+        "name": "Laurent Bardainne"
+      },
+      "album": {
+        "title": "En Amour - Adrien M \u0026 Claire B (Bande originale)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/da2c7aaf5f00cf0e3221933ec3675dcb/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2300140755,
+      "title": "i talk too much",
+      "duration": 204,
+      "rank": 511917,
+      "artist": {
+        "name": "November Ultra"
+      },
+      "album": {
+        "title": "bedroom walls : le salon",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5ba9e56644ebe63e8645c92b29e0228c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3814312152,
+      "title": "Leave a message (Live)",
+      "duration": 274,
+      "rank": 633543,
+      "artist": {
+        "name": "Nilusi"
+      },
+      "album": {
+        "title": "Lettre à l'Univers (Live)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c89d63d4602fbf9733efb1dc5e9f0738/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3882322201,
+      "title": "Louise",
+      "duration": 214,
+      "rank": 394779,
+      "artist": {
+        "name": "November Ultra"
+      },
+      "album": {
+        "title": "Quelqu'un devrait interdire les dimanches après-midi (Bande originale de la série)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/cd77432a8ecf5f87c36a7df6a042c214/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3882322291,
+      "title": "Charlie rêve",
+      "duration": 130,
+      "rank": 276689,
+      "artist": {
+        "name": "November Ultra"
+      },
+      "album": {
+        "title": "Quelqu'un devrait interdire les dimanches après-midi (Bande originale de la série)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/cd77432a8ecf5f87c36a7df6a042c214/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2285410787,
+      "title": "corazón caramelo - A COLORS SHOW",
+      "duration": 175,
+      "rank": 470479,
+      "artist": {
+        "name": "November Ultra"
+      },
+      "album": {
+        "title": "corazón caramelo - A COLORS SHOW",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/af73510d2bdaceb6a9d89b33844c0271/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3870786341,
+      "title": "Amnésie (November Ultra Version)",
+      "duration": 231,
+      "rank": 592911,
+      "artist": {
+        "name": "P.R2B"
+      },
+      "album": {
+        "title": "Amnésie (November Ultra Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/128df0c25527b08dfbcb3fca0335dee5/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3882322191,
+      "title": "Les Dimanches",
+      "duration": 107,
+      "rank": 636882,
+      "artist": {
+        "name": "November Ultra"
+      },
+      "album": {
+        "title": "Quelqu'un devrait interdire les dimanches après-midi (Bande originale de la série)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/cd77432a8ecf5f87c36a7df6a042c214/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4076221601,
+      "title": "Contigo Aprendí (Take 3)",
+      "duration": 133,
+      "rank": 513624,
+      "artist": {
+        "name": "Simon Mény"
+      },
+      "album": {
+        "title": "Contigo Aprendí (Take 3)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/404109eb9c3727c1cbdf919cf51b3e47/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3567478621,
+      "title": "Parfois",
+      "duration": 179,
+      "rank": 582038,
+      "artist": {
+        "name": "Solann"
+      },
+      "album": {
+        "title": "Si on sombre ce sera beau (promis)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/44961015475e8be5cbc4b9b426e3c799/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1245535932,
+      "title": "echo",
+      "duration": 167,
+      "rank": 383831,
+      "artist": {
+        "name": "Anna Majidson"
+      },
+      "album": {
+        "title": "Mixtape Telecom",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/065ea6edd93853997c8ed65194e01ede/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3882322481,
+      "title": "Sometimes, somewhere, anywhere (lullaby version)",
+      "duration": 156,
+      "rank": 275362,
+      "artist": {
+        "name": "November Ultra"
+      },
+      "album": {
+        "title": "Quelqu'un devrait interdire les dimanches après-midi (Bande originale de la série)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/cd77432a8ecf5f87c36a7df6a042c214/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3882322271,
+      "title": "Words are wisdom",
+      "duration": 184,
+      "rank": 360186,
+      "artist": {
+        "name": "November Ultra"
+      },
+      "album": {
+        "title": "Quelqu'un devrait interdire les dimanches après-midi (Bande originale de la série)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/cd77432a8ecf5f87c36a7df6a042c214/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3882322231,
+      "title": "Life is strange",
+      "duration": 180,
+      "rank": 376966,
+      "artist": {
+        "name": "November Ultra"
+      },
+      "album": {
+        "title": "Quelqu'un devrait interdire les dimanches après-midi (Bande originale de la série)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/cd77432a8ecf5f87c36a7df6a042c214/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3882322251,
+      "title": "Nelson rêve",
+      "duration": 194,
+      "rank": 320377,
+      "artist": {
+        "name": "November Ultra"
+      },
+      "album": {
+        "title": "Quelqu'un devrait interdire les dimanches après-midi (Bande originale de la série)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/cd77432a8ecf5f87c36a7df6a042c214/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3882322221,
+      "title": "Louise (ukulélé)",
+      "duration": 212,
+      "rank": 330200,
+      "artist": {
+        "name": "November Ultra"
+      },
+      "album": {
+        "title": "Quelqu'un devrait interdire les dimanches après-midi (Bande originale de la série)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/cd77432a8ecf5f87c36a7df6a042c214/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3882322261,
+      "title": "Nelson vie",
+      "duration": 165,
+      "rank": 329476,
+      "artist": {
+        "name": "November Ultra"
+      },
+      "album": {
+        "title": "Quelqu'un devrait interdire les dimanches après-midi (Bande originale de la série)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/cd77432a8ecf5f87c36a7df6a042c214/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2041041037,
+      "title": "Soleil Soleil (feat. November Ultra)",
+      "duration": 182,
+      "rank": 540075,
+      "artist": {
+        "name": "Voyou"
+      },
+      "album": {
+        "title": "Les Royaumes Minuscules",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2a830e5d26a49ad0e59799666ed27be4/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3092819991,
+      "title": "blue door",
+      "duration": 173,
+      "rank": 391369,
+      "artist": {
+        "name": "November Ultra"
+      },
+      "album": {
+        "title": "postcard season",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ed5c07d2f88e966378ea1192e3514c7c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3882322311,
+      "title": "Sometimes, somewhere, anywhere",
+      "duration": 174,
+      "rank": 363950,
+      "artist": {
+        "name": "November Ultra"
+      },
+      "album": {
+        "title": "Quelqu'un devrait interdire les dimanches après-midi (Bande originale de la série)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/cd77432a8ecf5f87c36a7df6a042c214/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2300140775,
+      "title": "thelma \u0026 louise",
+      "duration": 208,
+      "rank": 457016,
+      "artist": {
+        "name": "November Ultra"
+      },
+      "album": {
+        "title": "bedroom walls : le salon",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5ba9e56644ebe63e8645c92b29e0228c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3882322371,
+      "title": "Shut up and drive",
+      "duration": 192,
+      "rank": 253989,
+      "artist": {
+        "name": "November Ultra"
+      },
+      "album": {
+        "title": "Quelqu'un devrait interdire les dimanches après-midi (Bande originale de la série)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/cd77432a8ecf5f87c36a7df6a042c214/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3882322301,
+      "title": "Charlie vie",
+      "duration": 214,
+      "rank": 314128,
+      "artist": {
+        "name": "November Ultra"
+      },
+      "album": {
+        "title": "Quelqu'un devrait interdire les dimanches après-midi (Bande originale de la série)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/cd77432a8ecf5f87c36a7df6a042c214/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3882322331,
+      "title": "La Valse de Charlie \u0026 Alix",
+      "duration": 97,
+      "rank": 298012,
+      "artist": {
+        "name": "November Ultra"
+      },
+      "album": {
+        "title": "Quelqu'un devrait interdire les dimanches après-midi (Bande originale de la série)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/cd77432a8ecf5f87c36a7df6a042c214/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2831637562,
+      "title": "En Amour, Pt. 4",
+      "duration": 458,
+      "rank": 272290,
+      "artist": {
+        "name": "Laurent Bardainne"
+      },
+      "album": {
+        "title": "En Amour - Adrien M \u0026 Claire B (Bande originale)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/da2c7aaf5f00cf0e3221933ec3675dcb/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3882322451,
+      "title": "La Pluie",
+      "duration": 205,
+      "rank": 301937,
+      "artist": {
+        "name": "November Ultra"
+      },
+      "album": {
+        "title": "Quelqu'un devrait interdire les dimanches après-midi (Bande originale de la série)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/cd77432a8ecf5f87c36a7df6a042c214/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3882322361,
+      "title": "L'Orage",
+      "duration": 183,
+      "rank": 261660,
+      "artist": {
+        "name": "November Ultra"
+      },
+      "album": {
+        "title": "Quelqu'un devrait interdire les dimanches après-midi (Bande originale de la série)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/cd77432a8ecf5f87c36a7df6a042c214/250x250-000000-80-0-0.jpg"
+      }
+    }
+  ]
+}

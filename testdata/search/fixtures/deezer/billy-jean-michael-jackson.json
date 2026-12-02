@@ -10,319 +10,344 @@
         "name": "Michael Jackson"
       },
       "album": {
-        "title": "Michael Jackson's This Is It"
+        "title": "Michael Jackson's This Is It",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a0ad67d1beb761f2cb9f8b60e5bcf07a/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 14552224,
-      "title": "Immortal Megamix: Can You Feel It / Don't Stop 'Til You Get Enough / Billie Jean/Black or White (Immortal Version)",
-      "duration": 550,
-      "rank": 513909,
-      "isrc": "USSM11105976",
+      "id": 13129199,
+      "title": "Billie Jean",
+      "duration": 293,
+      "rank": 381225,
+      "isrc": "USSM19902991",
       "artist": {
         "name": "Michael Jackson"
       },
       "album": {
-        "title": "Immortal"
+        "title": "Number Ones",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d602fda192ef89e16da0768448dfe4a3/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 3494561921,
-      "title": "Billie Jean - His Eyes Were Like Mine (Hoodtrap)",
-      "duration": 301,
-      "rank": 413794,
-      "isrc": "MXA3V2445665",
+      "id": 14874863,
+      "title": "Billie Jean",
+      "duration": 293,
+      "rank": 441706,
+      "isrc": "USSM19902991",
       "artist": {
-        "name": "HoodTrapJerk"
+        "name": "Michael Jackson"
       },
       "album": {
-        "title": "Billie Jean - His Eyes Were Like Mine (Hoodtrap)"
+        "title": "The Essential Michael Jackson",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/041e3b8fc5ed298264b6e374b825b24f/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 3853458701,
-      "title": "Billie Jean Indian Remix",
-      "duration": 96,
-      "rank": 325368,
-      "isrc": "AUXN22607223",
+      "id": 906513342,
+      "title": "Só Uma Noite",
+      "duration": 230,
+      "rank": 414828,
+      "isrc": "BXFAS2000003",
       "artist": {
-        "name": "Vindaloo Singh"
+        "name": "Fabio Brazza"
       },
       "album": {
-        "title": "Billie Jean Indian Remix"
+        "title": "Só Uma Noite",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5d635643b2990d8c88b6d356445e03e6/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1056026162,
-      "title": "Billy Jean (Acoustic Guitar Mix Cover of Michael Jackson)",
-      "duration": 182,
-      "rank": 38771,
-      "isrc": "AUXN22068649",
+      "id": 1040592962,
+      "title": "Good News (feat. Breagh Isabel)",
+      "duration": 206,
+      "rank": 206950,
+      "isrc": "CAUM82000070",
       "artist": {
-        "name": "Zane Ezra"
+        "name": "Classified"
       },
       "album": {
-        "title": "Acoustic Hits Top 100, Vol. 1"
+        "title": "Time",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ad2e1ae1f42cf89ceac1ab0bc5954893/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 4504272,
-      "title": "Billy Jean (as made famous by Michael Jackson)",
-      "duration": 217,
-      "rank": 7819,
-      "isrc": "USA370919438",
+      "id": 928279992,
+      "title": "Good News",
+      "duration": 206,
+      "rank": 155833,
+      "isrc": "CAUM82000070",
       "artist": {
-        "name": "The Symphonic Pop Orchestra"
+        "name": "Classified"
       },
       "album": {
-        "title": "The Symphonic Music Of Michael Jackson"
+        "title": "Good News",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/15a132a942426c9687e804b49a676e17/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1000208532,
+      "title": "Só Uma Noite",
+      "duration": 230,
+      "rank": 472309,
+      "isrc": "BXFAS2000003",
+      "artist": {
+        "name": "Fabio Brazza"
+      },
+      "album": {
+        "title": "Isso não é um disco de Rap",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6c29b047e6cce87927461d2364bae093/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4421138921,
+      "title": "Só uma Noite",
+      "duration": 238,
+      "rank": 113221,
+      "isrc": "BRYAT2500133",
+      "artist": {
+        "name": "Fabio Brazza"
+      },
+      "album": {
+        "title": "O Novo Sempre Vem: Fabio Brazza",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/db25710e4de62042e04d61c61affffef/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1799359547,
+      "title": "Good News (Acoustic)",
+      "duration": 156,
+      "rank": 60985,
+      "isrc": "CACN42200013",
+      "artist": {
+        "name": "Classified"
+      },
+      "album": {
+        "title": "Retrospected (Acoustic)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/736b4a38c9a1efde44d661561b557627/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 68263012,
+      "title": "Billy Jean",
+      "duration": 163,
+      "rank": 38390,
+      "isrc": "TCABO1356157",
+      "artist": {
+        "name": "The Moon Walkers"
+      },
+      "album": {
+        "title": "Greatest Hits of Michael Jackson",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9dfb148a3676bb76ac72ad61b5217804/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 18004915,
+      "title": "Billy Jean Riddim Track",
+      "duration": 305,
+      "rank": 21865,
+      "isrc": "US8QV1200001",
+      "artist": {
+        "name": "Chaka Demus \u0026 Pliers"
+      },
+      "album": {
+        "title": "Still The King-Reggae Dancehall Celebrates The Music Of Michael Jackson",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/061dc4c17674a7581272eeacaacc5675/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 912213482,
+      "title": "Michael Jackson Medley: I´ll Be There / Man in the Mirror /Smooth Criminal / Billy Jean / Triller / Beat It",
+      "duration": 207,
+      "rank": 18205,
+      "isrc": "USCGJ2075224",
+      "artist": {
+        "name": "Cantarte Grupo Vocal"
+      },
+      "album": {
+        "title": "20-11",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ec757a96bc0c64a80947260f4df73dd9/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 78342654,
+      "title": "Billy Jean (Karaoke Version) (Originally Performed By Michael Jackson)",
+      "duration": 285,
+      "rank": 25488,
+      "isrc": "DEHB51272566",
+      "artist": {
+        "name": "Albert 2 Stone"
+      },
+      "album": {
+        "title": "Greatest Karaoke Hits, Vol. 422 (Karaoke Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/bb3a4bcf20258e79193e595c22793a31/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 18004916,
+      "title": "Billy Jean",
+      "duration": 305,
+      "rank": 22308,
+      "isrc": "US8QV1200002",
+      "artist": {
+        "name": "Chaka Demus \u0026 Pliers"
+      },
+      "album": {
+        "title": "Still The King-Reggae Dancehall Celebrates The Music Of Michael Jackson",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/061dc4c17674a7581272eeacaacc5675/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 885574342,
+      "title": "Bille Jean (8-Bit Micheal Jackson Emulation)",
+      "duration": 287,
+      "rank": 3436,
+      "isrc": "AUXN22028815",
+      "artist": {
+        "name": "8-Bit Arcade"
+      },
+      "album": {
+        "title": "By Request, Vol. 70",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4fbafc4bc4399bd42cd1d717f3b822ab/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 885573822,
+      "title": "Bille Jean (8-Bit Micheal Jackson Emulation)",
+      "duration": 289,
+      "rank": 1346,
+      "isrc": "AUXN22028879",
+      "artist": {
+        "name": "Arcade Player"
+      },
+      "album": {
+        "title": "The Impossible Game Soundtrack, Vol. 30",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0359cb143750e04b50fe0b0a1547cc54/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 114575916,
+      "title": "Billy Jean (Originally Performed by Michael Jackson) [Karaoke Version]",
+      "duration": 186,
+      "rank": 11486,
+      "isrc": "USE830997065",
+      "artist": {
+        "name": "Genero"
+      },
+      "album": {
+        "title": "Lights On Vol. 1",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f13c3db3ee81c6bbb3b02b779e02c23a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 831313,
+      "title": "Billie Jean",
+      "duration": 293,
+      "rank": 791744,
+      "isrc": "USSM19902991",
+      "artist": {
+        "name": "Michael Jackson"
+      },
+      "album": {
+        "title": "Thriller",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f01e09ceb8ad1e96707c1b4aadb5911b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 555641,
+      "title": "Billie Jean",
+      "duration": 293,
+      "rank": 673268,
+      "isrc": "USSM19902991",
+      "artist": {
+        "name": "Michael Jackson"
+      },
+      "album": {
+        "title": "Thriller 25 Super Deluxe Edition",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/92a024220a9532489c75c9d994835697/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 8164626,
+      "title": "Billie Jean",
+      "duration": 294,
+      "rank": 507396,
+      "isrc": "USSM18200001",
+      "artist": {
+        "name": "Michael Jackson"
+      },
+      "album": {
+        "title": "HIStory - PAST, PRESENT AND FUTURE - BOOK I",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/fbed9a8cfcdd8a5e48cebbea8d8078ea/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 2015880647,
       "title": "Billie Jean (Long Version)",
       "duration": 380,
-      "rank": 456517,
+      "rank": 449130,
       "isrc": "USSM10800026",
       "artist": {
         "name": "Michael Jackson"
       },
       "album": {
-        "title": "Thriller 40"
+        "title": "Thriller 40",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ad147d71933eb449a3bc3417e2f8b62d/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 555655,
-      "title": "Billie Jean (1981 Home Demo)",
-      "duration": 140,
-      "rank": 377215,
-      "isrc": "USSM10107865",
-      "artist": {
-        "name": "Michael Jackson"
-      },
-      "album": {
-        "title": "Thriller 25 Super Deluxe Edition"
-      }
-    },
-    {
-      "id": 555664,
-      "title": "Billie Jean (Underground Mix)",
-      "duration": 406,
-      "rank": 274508,
-      "isrc": "USSM10800117",
-      "artist": {
-        "name": "Michael Jackson"
-      },
-      "album": {
-        "title": "Thriller 25 Super Deluxe Edition"
-      }
-    },
-    {
-      "id": 119381120,
-      "title": "Billie Jean (Michael Jackson Cover)",
-      "duration": 302,
-      "rank": 147290,
-      "isrc": "CAC9I1601008",
-      "artist": {
-        "name": "Calum Graham"
-      },
-      "album": {
-        "title": "Tabula Rasa"
-      }
-    },
-    {
-      "id": 3024379471,
-      "title": "Billie Jean (Michael Jackson Cover)",
-      "duration": 224,
-      "rank": 38141,
-      "isrc": "QM4TW2487381",
-      "artist": {
-        "name": "Pop \u0026 Rock Covers Club"
-      },
-      "album": {
-        "title": "Pop Rock Vibes in Acoustic Versions"
-      }
-    },
-    {
-      "id": 555650,
-      "title": "Billie Jean (2008 Kanye West Mix) (feat. Kanye West) (Thriller 25th Anniversary Remix)",
-      "duration": 275,
-      "rank": 371059,
-      "isrc": "USSM10705931",
-      "artist": {
-        "name": "Michael Jackson"
-      },
-      "album": {
-        "title": "Thriller 25 Super Deluxe Edition"
-      }
-    },
-    {
-      "id": 85117016,
-      "title": "Billie Jean (Remix Dj Backdoor)",
-      "duration": 459,
-      "rank": 59925,
-      "isrc": "US7VG1461001",
-      "artist": {
-        "name": "DJ Backdoor"
-      },
-      "album": {
-        "title": "Remix Jackson"
-      }
-    },
-    {
-      "id": 4203691,
-      "title": "Billie Jean (Michael Jackson Cover)",
-      "duration": 177,
-      "rank": 165112,
-      "isrc": "FR9W10603696",
-      "artist": {
-        "name": "The Patriotic Sunday"
-      },
-      "album": {
-        "title": "Jonas"
-      }
-    },
-    {
-      "id": 4339886912,
-      "title": "Billie Jean(ガイド無しカラオケ) +1Key[原曲歌手:Michael Jackson]",
-      "duration": 293,
-      "rank": 100000,
-      "isrc": "JP92Y2615356",
-      "artist": {
-        "name": "歌っちゃ王"
-      },
-      "album": {
-        "title": "Billie Jean(ガイド無しカラオケ)[原曲歌手:Michael Jackson]"
-      }
-    },
-    {
-      "id": 4339886922,
-      "title": "Billie Jean(ガイド無しカラオケ) +2Key[原曲歌手:Michael Jackson]",
-      "duration": 293,
-      "rank": 100000,
-      "isrc": "JP92Y2615357",
-      "artist": {
-        "name": "歌っちゃ王"
-      },
-      "album": {
-        "title": "Billie Jean(ガイド無しカラオケ)[原曲歌手:Michael Jackson]"
-      }
-    },
-    {
-      "id": 4339886932,
-      "title": "Billie Jean(ガイド無しカラオケ) +3Key[原曲歌手:Michael Jackson]",
-      "duration": 294,
-      "rank": 100000,
-      "isrc": "JP92Y2615358",
-      "artist": {
-        "name": "歌っちゃ王"
-      },
-      "album": {
-        "title": "Billie Jean(ガイド無しカラオケ)[原曲歌手:Michael Jackson]"
-      }
-    },
-    {
-      "id": 4339886942,
-      "title": "Billie Jean(ガイド無しカラオケ) +4Key[原曲歌手:Michael Jackson]",
-      "duration": 294,
-      "rank": 100000,
-      "isrc": "JP92Y2615359",
-      "artist": {
-        "name": "歌っちゃ王"
-      },
-      "album": {
-        "title": "Billie Jean(ガイド無しカラオケ)[原曲歌手:Michael Jackson]"
-      }
-    },
-    {
-      "id": 4339886902,
-      "title": "Billie Jean(ガイド無しカラオケ) [原曲歌手:Michael Jackson]",
-      "duration": 293,
-      "rank": 100000,
-      "isrc": "JP92Y2615355",
-      "artist": {
-        "name": "歌っちゃ王"
-      },
-      "album": {
-        "title": "Billie Jean(ガイド無しカラオケ)[原曲歌手:Michael Jackson]"
-      }
-    },
-    {
-      "id": 2292926005,
-      "title": "Billie Jean (Acoustic)",
-      "duration": 185,
-      "rank": 146295,
-      "isrc": "UK42F2300096",
-      "artist": {
-        "name": "Amber Leigh Irish"
-      },
-      "album": {
-        "title": "Billie Jean (Acoustic)"
-      }
-    },
-    {
-      "id": 112938266,
+      "id": 3967022591,
       "title": "Billie Jean",
-      "duration": 279,
-      "rank": 105074,
-      "isrc": "GBDMT1300879",
+      "duration": 293,
+      "rank": 618840,
+      "isrc": "USSM19902991",
       "artist": {
-        "name": "Michael Henry \u0026 Justin Robinett"
+        "name": "Michael Jackson"
       },
       "album": {
-        "title": "Billie Jean (originally by Michael Jackson)"
+        "title": "Michael: Songs From The Motion Picture",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e4c533db8c3c0bd0c231b0fc00132321/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 3362586621,
-      "title": "Michael Jackson Billie Jean (DJ Ibrahim - Ali Shaa’ban Remix Remix)",
-      "duration": 186,
-      "rank": 109829,
-      "isrc": "QZNWW2562356",
+      "id": 3494561921,
+      "title": "Billie Jean - His Eyes Were Like Mine (Hoodtrap)",
+      "duration": 301,
+      "rank": 418527,
+      "isrc": "MXA3V2445665",
       "artist": {
-        "name": "Ibrahim_theDJ"
+        "name": "HoodTrapJerk"
       },
       "album": {
-        "title": "Michael Jackson Billie Jean (DJ Ibrahim - Ali Shaa’ban Remix Remix)"
+        "title": "Billie Jean - His Eyes Were Like Mine (Hoodtrap)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/bc5551020c8b1a9e793d5a3a6f028602/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1498030102,
-      "title": "Billie Jean (From Michael Jackson's This Is It)",
-      "duration": 264,
-      "rank": 66782,
-      "isrc": "TCAFT2170456",
+      "id": 2015880497,
+      "title": "Billie Jean",
+      "duration": 293,
+      "rank": 325882,
+      "isrc": "USSM19902991",
       "artist": {
-        "name": "Peter Meso"
+        "name": "Michael Jackson"
       },
       "album": {
-        "title": "Hollywood Soundtracks for Piano"
+        "title": "Thriller 40",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ad147d71933eb449a3bc3417e2f8b62d/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 4029600301,
-      "title": "Michael Jackson: Billie Jean (Acoustic Cover)",
-      "duration": 194,
-      "rank": 57141,
-      "isrc": "QZHZ42632144",
+      "id": 3993709271,
+      "title": "Billie Jean Indian Remix",
+      "duration": 96,
+      "rank": 256495,
+      "isrc": "AUXN22615900",
       "artist": {
-        "name": "Austin Miles"
+        "name": "Vindaloo Singh"
       },
       "album": {
-        "title": "Michael Jackson: Billie Jean (Acoustic Cover)"
-      }
-    },
-    {
-      "id": 291146551,
-      "title": "Billie Jean (Piano Version) [Original Performed by Michael Jackson]",
-      "duration": 278,
-      "rank": 22215,
-      "isrc": "ES7931600387",
-      "artist": {
-        "name": "Lang Project"
-      },
-      "album": {
-        "title": "80's at the Piano Vol. 1"
+        "title": "Michael 2026 Movie Soundtrack Indian Version",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c993458f7e7dd03bdce1952b9e230851/250x250-000000-80-0-0.jpg"
       }
     }
   ]

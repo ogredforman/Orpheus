@@ -10,7 +10,64 @@
         "name": "Daft Punk"
       },
       "album": {
-        "title": "Discovery"
+        "title": "Discovery",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5718f7c81c27e0b2417e2a4c45224f8a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 73954241,
+      "title": "Harder, Better, Faster, Stronger",
+      "duration": 226,
+      "rank": 310393,
+      "isrc": "GBDUW0000059",
+      "artist": {
+        "name": "Daft Punk"
+      },
+      "album": {
+        "title": "Harder, Better, Faster, Stronger",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/43a0af617608677263fba3fb4709b706/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3138878,
+      "title": "Harder, Better, Faster, Stronger",
+      "duration": 226,
+      "rank": 410796,
+      "isrc": "GBDUW0000059",
+      "artist": {
+        "name": "Daft Punk"
+      },
+      "album": {
+        "title": "Harder, Better, Faster, Stronger",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/91bc52f353e45a3844ddbebfb7d86412/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3428967,
+      "title": "Harder, Better, Faster, Stronger (Alive Radio Edit 2007)",
+      "duration": 204,
+      "rank": 550179,
+      "isrc": "GBDUW0700015",
+      "artist": {
+        "name": "Daft Punk"
+      },
+      "album": {
+        "title": "Harder, Better, Faster, Stronger (Alive Radio Edit 2007)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/43a0af617608677263fba3fb4709b706/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 14598352,
+      "title": "Harder, Better, Faster, Stronger",
+      "duration": 226,
+      "rank": 356321,
+      "isrc": "GBDUW0000059",
+      "artist": {
+        "name": "Daft Punk"
+      },
+      "album": {
+        "title": "Musique, Vol. 1",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/39e2281a0e9f564e73b4f49dfa06f4ab/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -23,254 +80,148 @@
         "name": "Daft Punk"
       },
       "album": {
-        "title": "Alive 2007"
-      }
-    },
-    {
-      "id": 3428967,
-      "title": "Harder, Better, Faster, Stronger (Alive Radio Edit 2007)",
-      "duration": 204,
-      "rank": 510995,
-      "isrc": "GBDUW0700015",
-      "artist": {
-        "name": "Daft Punk"
-      },
-      "album": {
-        "title": "Harder, Better, Faster, Stronger (Alive Radio Edit 2007)"
+        "title": "Alive 2007",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ad3dda2e1b770ad143d5dbfeb667fa39/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 3089387,
       "title": "Harder, Better, Faster, Stronger (The Neptunes Remix)",
       "duration": 312,
-      "rank": 357540,
+      "rank": 295586,
       "isrc": "GBDUW0100015",
       "artist": {
         "name": "Daft Punk"
       },
       "album": {
-        "title": "Daft Club"
+        "title": "Daft Club",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0416976ab8f3f32e0b447dd1b9b1e0cf/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 73953390,
       "title": "Harder, Better, Faster, Stronger (Alive Extended 2007)",
       "duration": 283,
-      "rank": 314221,
+      "rank": 330554,
       "isrc": "GBDUW0700028",
       "artist": {
         "name": "Daft Punk"
       },
       "album": {
-        "title": "Harder, Better, Faster, Stronger (Live)"
+        "title": "Harder, Better, Faster, Stronger (Live)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/43a0af617608677263fba3fb4709b706/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 73953389,
+      "title": "Harder, Better, Faster, Stronger (Alive Radio Edit 2007)",
+      "duration": 214,
+      "rank": 249331,
+      "isrc": "GBDUW0700015",
+      "artist": {
+        "name": "Daft Punk"
+      },
+      "album": {
+        "title": "Harder, Better, Faster, Stronger (Live)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/43a0af617608677263fba3fb4709b706/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 3089391,
       "title": "Harder, Better, Faster, Stronger (Jess \u0026 Crabbe Remix)",
       "duration": 361,
-      "rank": 322667,
+      "rank": 289782,
       "isrc": "GBDUW0100023",
       "artist": {
         "name": "Daft Punk"
       },
       "album": {
-        "title": "Daft Club"
-      }
-    },
-    {
-      "id": 73954242,
-      "title": "Harder, Better, Faster, Stronger (Breakers Break Remix)",
-      "duration": 278,
-      "rank": 180800,
-      "isrc": "GBDUW0100016",
-      "artist": {
-        "name": "Daft Punk"
-      },
-      "album": {
-        "title": "Harder, Better, Faster, Stronger"
+        "title": "Daft Club",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0416976ab8f3f32e0b447dd1b9b1e0cf/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 3138881,
       "title": "Harder, Better, Faster, Stronger (Pete Heller's Stylus Mix)",
       "duration": 554,
-      "rank": 114297,
+      "rank": 51907,
       "isrc": "GBDUW0100021",
       "artist": {
         "name": "Daft Punk"
       },
       "album": {
-        "title": "Harder, Better, Faster, Stronger"
+        "title": "Harder, Better, Faster, Stronger",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/91bc52f353e45a3844ddbebfb7d86412/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 3814502202,
-      "title": "Harder, Better, Faster, Stronger",
-      "duration": 161,
-      "rank": 456018,
-      "isrc": "CA5KR2614156",
-      "artist": {
-        "name": "Charles B"
-      },
-      "album": {
-        "title": "Harder, Better, Faster, Stronger"
-      }
-    },
-    {
-      "id": 1862307467,
-      "title": "Daft Punk Medley: One More Time / Harder, Better, Faster, Stronger / Technologic / Get Lucky / Digital Love",
-      "duration": 179,
-      "rank": 40671,
-      "isrc": "DESJ22200047",
-      "artist": {
-        "name": "6erBlas"
-      },
-      "album": {
-        "title": "Gefühlsecht"
-      }
-    },
-    {
-      "id": 15734351,
-      "title": "Technologic",
-      "duration": 284,
-      "rank": 275183,
-      "isrc": "GBDUW0400109",
+      "id": 73954242,
+      "title": "Harder, Better, Faster, Stronger (Breakers Break Remix)",
+      "duration": 278,
+      "rank": 202922,
+      "isrc": "GBDUW0100016",
       "artist": {
         "name": "Daft Punk"
       },
       "album": {
-        "title": "Human After All"
+        "title": "Harder, Better, Faster, Stronger",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/43a0af617608677263fba3fb4709b706/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3138879,
+      "title": "Harder, Better, Faster, Stronger (Breakers Break Remix)",
+      "duration": 278,
+      "rank": 167650,
+      "isrc": "GBDUW0100016",
+      "artist": {
+        "name": "Daft Punk"
+      },
+      "album": {
+        "title": "Harder, Better, Faster, Stronger",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/91bc52f353e45a3844ddbebfb7d86412/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3138880,
+      "title": "Harder, Better, Faster, Stronger (The Neptunes Remix)",
+      "duration": 312,
+      "rank": 83913,
+      "isrc": "GBDUW0100015",
+      "artist": {
+        "name": "Daft Punk"
+      },
+      "album": {
+        "title": "Harder, Better, Faster, Stronger",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/91bc52f353e45a3844ddbebfb7d86412/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 120338582,
+      "title": "Stronger",
+      "duration": 313,
+      "rank": 486967,
+      "isrc": "USUM70741329",
+      "artist": {
+        "name": "Kanye West"
+      },
+      "album": {
+        "title": "Graduation",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c3bf0695a63938bcfd486b606dfcddb7/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 2323938685,
       "title": "Harder, Better, Faster, Stronger. (Original Mix)",
       "duration": 185,
-      "rank": 144501,
+      "rank": 76741,
       "isrc": "UKEX32324547",
       "artist": {
         "name": "Draft Punk"
       },
       "album": {
-        "title": "Sacrifice"
-      }
-    },
-    {
-      "id": 607990122,
-      "title": "Harder, Better, Faster, Stronger (16-Bit Daft Punk Emulation)",
-      "duration": 221,
-      "rank": 18035,
-      "isrc": "AUXN21815110",
-      "artist": {
-        "name": "Arcade Player"
-      },
-      "album": {
-        "title": "The Impossible Game Soundtrack, Vol. 3"
-      }
-    },
-    {
-      "id": 3160499131,
-      "title": "Daft Punk (Rework) [Harder, Better, Faster, Stronger]",
-      "duration": 126,
-      "rank": 6115,
-      "isrc": "QT3F22459922",
-      "artist": {
-        "name": "pandixel"
-      },
-      "album": {
-        "title": "Daft Punk (Rework) [Harder, Better, Faster, Stronger]"
-      }
-    },
-    {
-      "id": 14994128,
-      "title": "Harder Better Faster Stronger",
-      "duration": 390,
-      "rank": 25762,
-      "isrc": "NLCK41012537",
-      "artist": {
-        "name": "Daft Punk"
-      },
-      "album": {
-        "title": "Harder is Better, Faster is Stronger"
-      }
-    },
-    {
-      "id": 919639432,
-      "title": "Harder Better Faster Stronger Computer Game Version",
-      "duration": 219,
-      "rank": 10032,
-      "isrc": "AUXN22036526",
-      "artist": {
-        "name": "8-Bit Arcade"
-      },
-      "album": {
-        "title": "The Ultimate Daft Punk"
-      }
-    },
-    {
-      "id": 1363787962,
-      "title": "Harder, Better, Faster, Stronger",
-      "duration": 224,
-      "rank": 26774,
-      "isrc": "USA2P2116304",
-      "artist": {
-        "name": "8-Bit Misfits"
-      },
-      "album": {
-        "title": "Arcade Versions of Daft Punk"
-      }
-    },
-    {
-      "id": 3417672521,
-      "title": "Harder, Better, Faster, Stronger",
-      "duration": 175,
-      "rank": 44904,
-      "isrc": "USEWC2521005",
-      "artist": {
-        "name": "Rockabye Baby!"
-      },
-      "album": {
-        "title": "Lullaby Renditions of Daft Punk"
-      }
-    },
-    {
-      "id": 4016839031,
-      "title": "Harder Better Faster Stronger (By Daft Punk) (Instrumental Karaoke Version)",
-      "duration": 226,
-      "rank": 100000,
-      "isrc": "KSB012317955",
-      "artist": {
-        "name": "ZZang KARAOKE"
-      },
-      "album": {
-        "title": "ZZang KARAOKE 2024 POP Vol.128"
-      }
-    },
-    {
-      "id": 2249067897,
-      "title": "HARDER BETTER FASTER STRONGER (Cover) [melody] [Originally Performed by Daft Punk]",
-      "duration": 39,
-      "rank": 10837,
-      "isrc": "TCJPO2132166",
-      "artist": {
-        "name": "Mobile Melody Series"
-      },
-      "album": {
-        "title": "Mobile Melody Series omnibus vol.817"
-      }
-    },
-    {
-      "id": 3928677861,
-      "title": "Harder, Better, Faster, Stronger",
-      "duration": 210,
-      "rank": 22352,
-      "isrc": "QMBZ92568266",
-      "artist": {
-        "name": "The Magic Hours"
-      },
-      "album": {
-        "title": "Made of Steel: A Tropical Tribute to the Songs of Daft Punk"
+        "title": "Sacrifice",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/dd9f9167fe2050b484e8479aa7e2bd0c/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -283,7 +234,92 @@
         "name": "Twinkle Twinkle Little Rock Star"
       },
       "album": {
-        "title": "Lullaby Versions of Daft Punk"
+        "title": "Lullaby Versions of Daft Punk",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/637bdb4e5d0dccd31f0744309ff50967/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 919639432,
+      "title": "Harder Better Faster Stronger Computer Game Version",
+      "duration": 219,
+      "rank": 10032,
+      "isrc": "AUXN22036526",
+      "artist": {
+        "name": "8-Bit Arcade"
+      },
+      "album": {
+        "title": "The Ultimate Daft Punk",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f287d2b95c2e10e2f662d11da44d3751/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 14994128,
+      "title": "Harder Better Faster Stronger",
+      "duration": 390,
+      "rank": 54784,
+      "isrc": "NLCK41012537",
+      "artist": {
+        "name": "Daft Punk"
+      },
+      "album": {
+        "title": "Harder is Better, Faster is Stronger",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5629ea15a75d321da58c527272537646/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3928677861,
+      "title": "Harder, Better, Faster, Stronger",
+      "duration": 210,
+      "rank": 22352,
+      "isrc": "QMBZ92568266",
+      "artist": {
+        "name": "The Magic Hours"
+      },
+      "album": {
+        "title": "Made of Steel: A Tropical Tribute to the Songs of Daft Punk",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/188ff7f778d683d315ea69239a01c40f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1363787962,
+      "title": "Harder, Better, Faster, Stronger",
+      "duration": 224,
+      "rank": 26774,
+      "isrc": "USA2P2116304",
+      "artist": {
+        "name": "8-Bit Misfits"
+      },
+      "album": {
+        "title": "Arcade Versions of Daft Punk",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/45c97525144674e12ef4c553b351846c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4016839021,
+      "title": "Harder Better Faster Stronger (By Daft Punk) (Melody Karaoke Version)",
+      "duration": 226,
+      "rank": 100000,
+      "isrc": "KSB012317954",
+      "artist": {
+        "name": "ZZang KARAOKE"
+      },
+      "album": {
+        "title": "ZZang KARAOKE 2024 POP Vol.128",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f020d8ecb494c50cb53559b073611e4f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2249067897,
+      "title": "HARDER BETTER FASTER STRONGER (Cover) [melody] [Originally Performed by Daft Punk]",
+      "duration": 39,
+      "rank": 10837,
+      "isrc": "TCJPO2132166",
+      "artist": {
+        "name": "Mobile Melody Series"
+      },
+      "album": {
+        "title": "Mobile Melody Series omnibus vol.817",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2dd5248289c5ca22902289906a9ace84/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -296,20 +332,22 @@
         "name": "Robot Baby"
       },
       "album": {
-        "title": "A Lullaby Tribute to Daft Punk"
+        "title": "A Lullaby Tribute to Daft Punk",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9cfa1a8f2b05fe2811c3c86d4a1d82b7/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 3266794641,
-      "title": "KOSHUR FLEX",
-      "duration": 231,
-      "rank": 100000,
-      "isrc": "INA4Z2200007",
+      "id": 607990122,
+      "title": "Harder, Better, Faster, Stronger (16-Bit Daft Punk Emulation)",
+      "duration": 221,
+      "rank": 18035,
+      "isrc": "AUXN21815110",
       "artist": {
-        "name": "SOS"
+        "name": "Arcade Player"
       },
       "album": {
-        "title": "KEEF"
+        "title": "The Impossible Game Soundtrack, Vol. 3",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f9f4ae61d6d6e2d8f50077d1a64e87a2/250x250-000000-80-0-0.jpg"
       }
     }
   ]

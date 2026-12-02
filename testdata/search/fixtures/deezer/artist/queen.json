@@ -9,7 +9,21 @@
         "name": "Queen"
       },
       "album": {
-        "title": "A Night At The Opera"
+        "title": "A Night At The Opera",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0b56f4eee05fa1ea753c5654b2cdb70c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4091932171,
+      "title": "Under Pressure (feat. David Bowie)",
+      "duration": 247,
+      "rank": 951938,
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Hot Space (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/051352b56a65f61a396e22bd5ec0687a/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -21,19 +35,8 @@
         "name": "Queen"
       },
       "album": {
-        "title": "Jazz"
-      }
-    },
-    {
-      "id": 4091932171,
-      "title": "Under Pressure (feat. David Bowie)",
-      "duration": 247,
-      "rank": 920416,
-      "artist": {
-        "name": "Queen"
-      },
-      "album": {
-        "title": "Hot Space (Deluxe Edition)"
+        "title": "Jazz",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4b8ab9c1f112b63c07e3983b98e98006/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -45,7 +48,8 @@
         "name": "Queen"
       },
       "album": {
-        "title": "The Game"
+        "title": "The Game",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/156c197582a4d4b40e17d72b79d3df62/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -57,43 +61,21 @@
         "name": "Queen"
       },
       "album": {
-        "title": "Bohemian Rhapsody (The Original Soundtrack)"
+        "title": "Bohemian Rhapsody (The Original Soundtrack)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5bbfab8ae2def08b9d58932b5e6121a4/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 4092326601,
       "title": "Radio Ga Ga",
       "duration": 347,
-      "rank": 842811,
+      "rank": 873744,
       "artist": {
         "name": "Queen"
       },
       "album": {
-        "title": "Greatest Hits II"
-      }
-    },
-    {
-      "id": 4091936611,
-      "title": "Somebody To Love",
-      "duration": 298,
-      "rank": 832516,
-      "artist": {
-        "name": "Queen"
-      },
-      "album": {
-        "title": "Bohemian Rhapsody (The Original Soundtrack)"
-      }
-    },
-    {
-      "id": 4091936691,
-      "title": "Crazy Little Thing Called Love",
-      "duration": 164,
-      "rank": 769459,
-      "artist": {
-        "name": "Queen"
-      },
-      "album": {
-        "title": "Bohemian Rhapsody (The Original Soundtrack)"
+        "title": "Greatest Hits II",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9a3d400b9397879df564df1d0a66c69a/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -105,7 +87,47 @@
         "name": "Queen"
       },
       "album": {
-        "title": "Greatest Hits"
+        "title": "Greatest Hits",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3856be3ba91c7009c6e469d9e57c7ea9/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4091936611,
+      "title": "Somebody To Love",
+      "duration": 298,
+      "rank": 832516,
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Bohemian Rhapsody (The Original Soundtrack)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5bbfab8ae2def08b9d58932b5e6121a4/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4092348411,
+      "title": "Thank God It's Christmas",
+      "duration": 259,
+      "rank": 903431,
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Greatest Hits III",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ab2e63f5958049e7c8eb48a11596b002/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4091936691,
+      "title": "Crazy Little Thing Called Love",
+      "duration": 164,
+      "rank": 769459,
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Bohemian Rhapsody (The Original Soundtrack)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5bbfab8ae2def08b9d58932b5e6121a4/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -117,55 +139,8 @@
         "name": "Queen"
       },
       "album": {
-        "title": "Greatest Hits II"
-      }
-    },
-    {
-      "id": 4092326581,
-      "title": "A Kind of Magic",
-      "duration": 263,
-      "rank": 812469,
-      "artist": {
-        "name": "Queen"
-      },
-      "album": {
-        "title": "Greatest Hits II"
-      }
-    },
-    {
-      "id": 4092323401,
-      "title": "I Want It All (Single Version)",
-      "duration": 241,
-      "rank": 783007,
-      "artist": {
-        "name": "Queen"
-      },
-      "album": {
-        "title": "The Miracle (Collector's Edition)"
-      }
-    },
-    {
-      "id": 4091932161,
-      "title": "Cool Cat",
-      "duration": 209,
-      "rank": 754402,
-      "artist": {
-        "name": "Queen"
-      },
-      "album": {
-        "title": "Hot Space (Deluxe Edition)"
-      }
-    },
-    {
-      "id": 4092338911,
-      "title": "You're My Best Friend",
-      "duration": 170,
-      "rank": 651609,
-      "artist": {
-        "name": "Queen"
-      },
-      "album": {
-        "title": "Greatest Hits"
+        "title": "Greatest Hits II",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9a3d400b9397879df564df1d0a66c69a/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -177,19 +152,8 @@
         "name": "Queen"
       },
       "album": {
-        "title": "The Platinum Collection"
-      }
-    },
-    {
-      "id": 4092338901,
-      "title": "Bicycle Race",
-      "duration": 184,
-      "rank": 657247,
-      "artist": {
-        "name": "Queen"
-      },
-      "album": {
-        "title": "Greatest Hits"
+        "title": "The Platinum Collection",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7d9ac548995daae90ebad9b694e132c5/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -201,19 +165,73 @@
         "name": "Queen"
       },
       "album": {
-        "title": "The Works"
+        "title": "The Works",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e292eacc66bc3c9cd174a20db4c36531/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 4092326671,
-      "title": "Who Wants To Live Forever",
-      "duration": 297,
-      "rank": 743948,
+      "id": 4092326581,
+      "title": "A Kind of Magic",
+      "duration": 263,
+      "rank": 849006,
       "artist": {
         "name": "Queen"
       },
       "album": {
-        "title": "Greatest Hits II"
+        "title": "Greatest Hits II",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9a3d400b9397879df564df1d0a66c69a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4091932161,
+      "title": "Cool Cat",
+      "duration": 209,
+      "rank": 754402,
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Hot Space (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/051352b56a65f61a396e22bd5ec0687a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4092323401,
+      "title": "I Want It All (Single Version)",
+      "duration": 241,
+      "rank": 783007,
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "The Miracle (Collector's Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/154713f9b1b57b19f4f415f38a794879/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4092338911,
+      "title": "You're My Best Friend",
+      "duration": 170,
+      "rank": 651609,
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Greatest Hits",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3856be3ba91c7009c6e469d9e57c7ea9/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4092338901,
+      "title": "Bicycle Race",
+      "duration": 184,
+      "rank": 687567,
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Greatest Hits",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3856be3ba91c7009c6e469d9e57c7ea9/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -225,19 +243,8 @@
         "name": "Queen"
       },
       "album": {
-        "title": "Bohemian Rhapsody (The Original Soundtrack)"
-      }
-    },
-    {
-      "id": 4091937331,
-      "title": "'39",
-      "duration": 211,
-      "rank": 597857,
-      "artist": {
-        "name": "Queen"
-      },
-      "album": {
-        "title": "A Night At The Opera"
+        "title": "Bohemian Rhapsody (The Original Soundtrack)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5bbfab8ae2def08b9d58932b5e6121a4/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -249,31 +256,21 @@
         "name": "Queen"
       },
       "album": {
-        "title": "A Kind Of Magic"
-      }
-    },
-    {
-      "id": 4091936831,
-      "title": "Don't Stop Me Now (...Revisited)",
-      "duration": 218,
-      "rank": 705197,
-      "artist": {
-        "name": "Queen"
-      },
-      "album": {
-        "title": "Bohemian Rhapsody (The Original Soundtrack)"
+        "title": "A Kind Of Magic",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/383a5cc3b1fcda7bea15b4e95950e141/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 10392098,
       "title": "Somebody to Love",
       "duration": 318,
-      "rank": 640204,
+      "rank": 675671,
       "artist": {
         "name": "George Michael"
       },
       "album": {
-        "title": "Ladies \u0026 Gentlemen"
+        "title": "Ladies \u0026 Gentlemen",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4c9fd7e1257024bff5be2a795fc7e5ca/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -285,67 +282,112 @@
         "name": "Queen"
       },
       "album": {
-        "title": "Greatest Hits II"
+        "title": "Greatest Hits II",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9a3d400b9397879df564df1d0a66c69a/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 4091936711,
-      "title": "We Will Rock You (Movie Mix)",
-      "duration": 129,
-      "rank": 721092,
+      "id": 4091936831,
+      "title": "Don't Stop Me Now (...Revisited)",
+      "duration": 218,
+      "rank": 705197,
       "artist": {
         "name": "Queen"
       },
       "album": {
-        "title": "Bohemian Rhapsody (The Original Soundtrack)"
+        "title": "Bohemian Rhapsody (The Original Soundtrack)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5bbfab8ae2def08b9d58932b5e6121a4/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4091937331,
+      "title": "'39",
+      "duration": 211,
+      "rank": 597857,
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "A Night At The Opera",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0b56f4eee05fa1ea753c5654b2cdb70c/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 4092321591,
       "title": "Seven Seas of Rhye",
       "duration": 169,
-      "rank": 535921,
+      "rank": 504591,
       "artist": {
         "name": "Queen"
       },
       "album": {
-        "title": "Queen II"
+        "title": "Queen II",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/eb1e0ee08a9f0052f83a8dd5df535498/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 4091933791,
-      "title": "Tie Your Mother Down",
-      "duration": 288,
-      "rank": 447294,
+      "id": 4092326671,
+      "title": "Who Wants To Live Forever",
+      "duration": 297,
+      "rank": 743948,
       "artist": {
         "name": "Queen"
       },
       "album": {
-        "title": "A Day At The Races"
+        "title": "Greatest Hits II",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9a3d400b9397879df564df1d0a66c69a/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 4092348411,
-      "title": "Thank God It's Christmas",
-      "duration": 259,
-      "rank": 658954,
+      "id": 4092336171,
+      "title": "Flash",
+      "duration": 168,
+      "rank": 506785,
       "artist": {
         "name": "Queen"
       },
       "album": {
-        "title": "Greatest Hits III"
+        "title": "The Platinum Collection",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7d9ac548995daae90ebad9b694e132c5/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 4091932731,
+      "id": 4092337241,
       "title": "I Want It All",
       "duration": 281,
-      "rank": 531932,
+      "rank": 647504,
       "artist": {
         "name": "Queen"
       },
       "album": {
-        "title": "Anthems"
+        "title": "The Miracle",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/171b3c2868d0fd7edcd43afb74abbed4/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4091936711,
+      "title": "We Will Rock You (Movie Mix)",
+      "duration": 129,
+      "rank": 690199,
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Bohemian Rhapsody (The Original Soundtrack)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5bbfab8ae2def08b9d58932b5e6121a4/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4380770331,
+      "title": "We Are the Champions (Live in Budapest)",
+      "duration": 231,
+      "rank": 361623,
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Queen Budapest",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e26e88c6155782c0c18e1327592c3395/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -357,43 +399,8 @@
         "name": "Queen"
       },
       "album": {
-        "title": "Bohemian Rhapsody (The Original Soundtrack)"
-      }
-    },
-    {
-      "id": 4092326881,
-      "title": "Heaven For Everyone",
-      "duration": 336,
-      "rank": 580031,
-      "artist": {
-        "name": "Queen"
-      },
-      "album": {
-        "title": "Made In Heaven (Deluxe Edition)"
-      }
-    },
-    {
-      "id": 4092326711,
-      "title": "The Invisible Man",
-      "duration": 239,
-      "rank": 498262,
-      "artist": {
-        "name": "Queen"
-      },
-      "album": {
-        "title": "Greatest Hits II"
-      }
-    },
-    {
-      "id": 4092338701,
-      "title": "These Are The Days Of Our Lives",
-      "duration": 256,
-      "rank": 489362,
-      "artist": {
-        "name": "Queen"
-      },
-      "album": {
-        "title": "Innuendo"
+        "title": "Bohemian Rhapsody (The Original Soundtrack)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5bbfab8ae2def08b9d58932b5e6121a4/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -405,163 +412,73 @@
         "name": "Queen"
       },
       "album": {
-        "title": "Greatest Hits II"
+        "title": "Greatest Hits II",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9a3d400b9397879df564df1d0a66c69a/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 4092326061,
-      "title": "I Was Born To Love You",
-      "duration": 290,
-      "rank": 543675,
-      "artist": {
-        "name": "Queen"
-      },
-      "album": {
-        "title": "Made In Heaven"
-      }
-    },
-    {
-      "id": 4092331591,
-      "title": "Innuendo",
-      "duration": 392,
-      "rank": 554427,
-      "artist": {
-        "name": "Queen"
-      },
-      "album": {
-        "title": "Innuendo (Deluxe Edition)"
-      }
-    },
-    {
-      "id": 1306700592,
-      "title": "Bohemian Rhapsody / Radio Ga Ga (Live at Wembley Stadium, 13th July 1985)",
-      "duration": 390,
-      "rank": 463210,
-      "artist": {
-        "name": "Queen"
-      },
-      "album": {
-        "title": "Queen at Live Aid (Live at Wembley Stadium, 13th July 1985)"
-      }
-    },
-    {
-      "id": 4092326091,
-      "title": "You Don't Fool Me",
-      "duration": 325,
-      "rank": 575750,
-      "artist": {
-        "name": "Queen"
-      },
-      "album": {
-        "title": "Made In Heaven"
-      }
-    },
-    {
-      "id": 4091934381,
-      "title": "One Year Of Love",
-      "duration": 267,
-      "rank": 327858,
-      "artist": {
-        "name": "Queen"
-      },
-      "album": {
-        "title": "A Kind Of Magic"
-      }
-    },
-    {
-      "id": 4092312901,
-      "title": "My Melancholy Blues",
-      "duration": 211,
-      "rank": 534512,
-      "artist": {
-        "name": "Queen"
-      },
-      "album": {
-        "title": "News Of The World"
-      }
-    },
-    {
-      "id": 4092340521,
-      "title": "We Will Rock You (Megan Thee Stallion Version)",
-      "duration": 103,
-      "rank": 244804,
-      "artist": {
-        "name": "Queen"
-      },
-      "album": {
-        "title": "We Will Rock You (Megan Thee Stallion Version)"
-      }
-    },
-    {
-      "id": 4092338981,
-      "title": "Play The Game",
-      "duration": 213,
-      "rank": 483926,
-      "artist": {
-        "name": "Queen"
-      },
-      "album": {
-        "title": "Greatest Hits"
-      }
-    },
-    {
-      "id": 4092337201,
-      "title": "Face It Alone",
+      "id": 4404025901,
+      "title": "Thank God It's Christmas... Again! (Radio Edit)",
       "duration": 248,
-      "rank": 564873,
+      "rank": 697499,
       "artist": {
         "name": "Queen"
       },
       "album": {
-        "title": "Face It Alone"
+        "title": "Thank God It's Christmas... Again!",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/fcb7f60974c3690642b4a207710f4bca/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 4092326731,
-      "title": "Friends Will Be Friends",
-      "duration": 249,
-      "rank": 551310,
+      "id": 4092325121,
+      "title": "These Are The Days Of Our Lives",
+      "duration": 256,
+      "rank": 450884,
       "artist": {
         "name": "Queen"
       },
       "album": {
-        "title": "Greatest Hits II"
+        "title": "Queen Forever (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/fee024cbadc1551541cb1c1c090660b4/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 4092312841,
-      "title": "Spread Your Wings",
-      "duration": 275,
-      "rank": 502472,
+      "id": 4380770221,
+      "title": "Tavaszi Szél Vizet Áraszt",
+      "duration": 135,
+      "rank": 518024,
       "artist": {
         "name": "Queen"
       },
       "album": {
-        "title": "News Of The World"
+        "title": "Queen Budapest",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e26e88c6155782c0c18e1327592c3395/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 4091932681,
+      "id": 4092338931,
       "title": "Save Me",
       "duration": 229,
-      "rank": 409573,
+      "rank": 534281,
       "artist": {
         "name": "Queen"
       },
       "album": {
-        "title": "Anthems"
+        "title": "Greatest Hits",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3856be3ba91c7009c6e469d9e57c7ea9/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 4091932841,
-      "title": "Too Much Love Will Kill You",
-      "duration": 260,
-      "rank": 437370,
+      "id": 4092329641,
+      "title": "Bicycle Race",
+      "duration": 184,
+      "rank": 327052,
       "artist": {
         "name": "Queen"
       },
       "album": {
-        "title": "Ballads"
+        "title": "Jazz",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4b8ab9c1f112b63c07e3983b98e98006/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -573,31 +490,164 @@
         "name": "Queen"
       },
       "album": {
-        "title": "Bohemian Rhapsody (The Original Soundtrack)"
+        "title": "Bohemian Rhapsody (The Original Soundtrack)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5bbfab8ae2def08b9d58932b5e6121a4/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 4092326651,
+      "id": 4092338961,
+      "title": "Now I'm Here",
+      "duration": 255,
+      "rank": 440459,
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Greatest Hits",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3856be3ba91c7009c6e469d9e57c7ea9/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4092312841,
+      "title": "Spread Your Wings",
+      "duration": 275,
+      "rank": 502472,
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "News Of The World",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7a423dd31a478954f492c560ae90559d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4092318471,
       "title": "It's A Hard Life",
       "duration": 247,
-      "rank": 560362,
+      "rank": 459936,
       "artist": {
         "name": "Queen"
       },
       "album": {
-        "title": "Greatest Hits II"
+        "title": "The Works (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e292eacc66bc3c9cd174a20db4c36531/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 4092342471,
-      "title": "Bohemian Rhapsody (Live At Wembley Stadium / July 1986)",
-      "duration": 351,
-      "rank": 617130,
+      "id": 4092326631,
+      "title": "Innuendo",
+      "duration": 388,
+      "rank": 609919,
       "artist": {
         "name": "Queen"
       },
       "album": {
-        "title": "Live at Wembley Stadium"
+        "title": "Greatest Hits II",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9a3d400b9397879df564df1d0a66c69a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4092326081,
+      "title": "Too Much Love Will Kill You",
+      "duration": 260,
+      "rank": 530242,
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Made In Heaven",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/578ab4a026dcf47daa9faf17975eba51/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4091933681,
+      "title": "One Year Of Love",
+      "duration": 267,
+      "rank": 452772,
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Deep Cuts (Vol. 3 / 1984-1995)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e12e8eca7ac1eae0434cd02d90878646/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4092326731,
+      "title": "Friends Will Be Friends",
+      "duration": 249,
+      "rank": 551310,
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Greatest Hits II",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9a3d400b9397879df564df1d0a66c69a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4092342521,
+      "title": "Radio Ga Ga (Live At Wembley Stadium / July 1986)",
+      "duration": 357,
+      "rank": 443483,
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Live at Wembley Stadium",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/bffe9bbf3a5270200d59f9537c5581ed/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4092326091,
+      "title": "You Don't Fool Me",
+      "duration": 325,
+      "rank": 610167,
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Made In Heaven",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/578ab4a026dcf47daa9faf17975eba51/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4092326711,
+      "title": "The Invisible Man",
+      "duration": 239,
+      "rank": 498262,
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Greatest Hits II",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9a3d400b9397879df564df1d0a66c69a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1090978972,
+      "title": "Who Wants To Live Forever (Live At The Isle Of Wight Festival, UK, 2016)",
+      "duration": 275,
+      "rank": 164496,
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Live Around the World (Deluxe)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8d741cce7897d5b4b30234e2a728fd0f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4092338981,
+      "title": "Play The Game",
+      "duration": 213,
+      "rank": 483926,
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Greatest Hits",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3856be3ba91c7009c6e469d9e57c7ea9/250x250-000000-80-0-0.jpg"
       }
     }
   ]

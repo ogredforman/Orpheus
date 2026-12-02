@@ -4,13 +4,42 @@
       "id": 3786206112,
       "title": "99 Luftballons",
       "duration": 232,
-      "rank": 759014,
+      "rank": 759618,
       "isrc": "DEE868300011",
       "artist": {
         "name": "Nena"
       },
       "album": {
-        "title": "99 Luftballons"
+        "title": "99 Luftballons",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/568fa4197d547efe4c6aec1c087ab57b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3786035302,
+      "title": "99 Luftballons",
+      "duration": 232,
+      "rank": 505974,
+      "isrc": "DEE868300011",
+      "artist": {
+        "name": "Nena"
+      },
+      "album": {
+        "title": "Nena",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c7c1153188e48a2ae756b1bc3fd6b441/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 7633179,
+      "title": "99 Luftballons",
+      "duration": 236,
+      "rank": 400593,
+      "isrc": "DET461000178",
+      "artist": {
+        "name": "Nena"
+      },
+      "album": {
+        "title": "99 Luftballons [2009]",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/159caa602436df03658127433916f15c/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -23,306 +52,302 @@
         "name": "Zaho de Sagazan"
       },
       "album": {
-        "title": "La bonne étoile"
+        "title": "La bonne étoile",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c5fa589117ea6a75f7f9e76bbca5fd64/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 3482732861,
       "title": "99 Luftballons",
       "duration": 234,
-      "rank": 444310,
+      "rank": 438809,
       "isrc": "GBMYF1700070",
       "artist": {
         "name": "KALEIDA"
       },
       "album": {
-        "title": "Tear the Roots"
-      }
-    },
-    {
-      "id": 7633179,
-      "title": "99 Luftballons",
-      "duration": 236,
-      "rank": 422987,
-      "isrc": "DET461000178",
-      "artist": {
-        "name": "Nena"
-      },
-      "album": {
-        "title": "99 Luftballons [2009]"
-      }
-    },
-    {
-      "id": 2323714575,
-      "title": "99 Luftballons",
-      "duration": 166,
-      "rank": 418326,
-      "isrc": "CH7812354089",
-      "artist": {
-        "name": "Jiyagi"
-      },
-      "album": {
-        "title": "99 Luftballons"
-      }
-    },
-    {
-      "id": 2005185357,
-      "title": "99 Luftballons",
-      "duration": 126,
-      "rank": 435209,
-      "isrc": "BEIW12200559",
-      "artist": {
-        "name": "Harris \u0026 Ford"
-      },
-      "album": {
-        "title": "The Crystal Winter"
-      }
-    },
-    {
-      "id": 4363453441,
-      "title": "99 Luftballons",
-      "duration": 236,
-      "rank": 343643,
-      "isrc": "QTA832664361",
-      "artist": {
-        "name": "Kopf \u0026 Hörer"
-      },
-      "album": {
-        "title": "99 Luftballons"
+        "title": "Tear the Roots",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7113ea3855cd03b4165ab3381ce67598/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 2518937941,
       "title": "99 Luftballons (Techno)",
       "duration": 122,
-      "rank": 341354,
+      "rank": 362454,
       "isrc": "GXBDS2334550",
       "artist": {
         "name": "Snoblack"
       },
       "album": {
-        "title": "99 Luftballons (Techno)"
+        "title": "99 Luftballons (Techno)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5eab73b6db0ce9fccf44be9c3fbdf602/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 6944090,
+      "id": 887671032,
       "title": "99 Luftballons",
-      "duration": 298,
-      "rank": 273337,
-      "isrc": "DEF069811460",
+      "duration": 232,
+      "rank": 257673,
+      "isrc": "GBMYF1700070",
       "artist": {
-        "name": "Nena"
+        "name": "KALEIDA"
       },
       "album": {
-        "title": "Live '98"
+        "title": "Atomic Blonde (Original Motion Picture Soundtrack)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/04889657595822f4c72093a0d00be24f/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 576951372,
-      "title": "99 Luftballons (Live)",
-      "duration": 307,
-      "rank": 256575,
-      "isrc": "DET461800399",
-      "artist": {
-        "name": "Nena"
-      },
-      "album": {
-        "title": "Nichts versäumt Live"
-      }
-    },
-    {
-      "id": 3410221781,
+      "id": 2005185357,
       "title": "99 Luftballons",
-      "duration": 108,
-      "rank": 222967,
-      "isrc": "NL1DT2500759",
+      "duration": 126,
+      "rank": 387488,
+      "isrc": "BEIW12200559",
       "artist": {
-        "name": "Sebastian Bronk"
+        "name": "Harris \u0026 Ford"
       },
       "album": {
-        "title": "99 Luftballons"
-      }
-    },
-    {
-      "id": 4208558922,
-      "title": "99 LUFTBALLONS",
-      "duration": 153,
-      "rank": 208237,
-      "isrc": "DECE72601047",
-      "artist": {
-        "name": "Tream"
-      },
-      "album": {
-        "title": "STAMMTISCHPAROLEN"
-      }
-    },
-    {
-      "id": 7118124,
-      "title": "99 Luftballons (Live)",
-      "duration": 263,
-      "rank": 204254,
-      "isrc": "DET461000164",
-      "artist": {
-        "name": "Nena"
-      },
-      "album": {
-        "title": "Made in Germany Live"
-      }
-    },
-    {
-      "id": 2626431712,
-      "title": "99 Luftballons",
-      "duration": 204,
-      "rank": 244715,
-      "isrc": "DEUM72400136",
-      "artist": {
-        "name": "Stereoact"
-      },
-      "album": {
-        "title": "99 Luftballons"
-      }
-    },
-    {
-      "id": 2170941347,
-      "title": "99 Luftballons (aus \"The Voice Kids, Staffel 11\") (Live)",
-      "duration": 151,
-      "rank": 175967,
-      "isrc": "DETO32300071",
-      "artist": {
-        "name": "Mia K"
-      },
-      "album": {
-        "title": "99 Luftballons (aus \"The Voice Kids, Staffel 11\") (Live)"
-      }
-    },
-    {
-      "id": 743796722,
-      "title": "99 Luftballons (Metal Version)",
-      "duration": 264,
-      "rank": 184418,
-      "isrc": "QZGWW1958309",
-      "artist": {
-        "name": "Leo"
-      },
-      "album": {
-        "title": "Leo Metal, Vol. 25"
-      }
-    },
-    {
-      "id": 2514580631,
-      "title": "99 Luftballons (aus \"The Voice of Germany 2023\") (Live)",
-      "duration": 183,
-      "rank": 194592,
-      "isrc": "DETO32300578",
-      "artist": {
-        "name": "Anna Ebner"
-      },
-      "album": {
-        "title": "99 Luftballons (aus \"The Voice of Germany 2023\") (Live)"
-      }
-    },
-    {
-      "id": 4319220862,
-      "title": "99 Luftballons (Acoustic)",
-      "duration": 173,
-      "rank": 186199,
-      "isrc": "US2AE2600601",
-      "artist": {
-        "name": "Intended Immigration"
-      },
-      "album": {
-        "title": "99 Luftballons (Acoustic)"
-      }
-    },
-    {
-      "id": 3682408032,
-      "title": "99 Luftballons",
-      "duration": 172,
-      "rank": 188386,
-      "isrc": "DGA072583163",
-      "artist": {
-        "name": "GRiNGO"
-      },
-      "album": {
-        "title": "99 Luftballons"
-      }
-    },
-    {
-      "id": 3688864812,
-      "title": "99 Luftballons",
-      "duration": 233,
-      "rank": 172942,
-      "isrc": "FRDVN2400008",
-      "artist": {
-        "name": "Covers by David fils de Momone"
-      },
-      "album": {
-        "title": "99 Luftballons"
-      }
-    },
-    {
-      "id": 2274663487,
-      "title": "99 Luftballons",
-      "duration": 231,
-      "rank": 160245,
-      "isrc": "DEPI82308129",
-      "artist": {
-        "name": "BLVCK CROWZ"
-      },
-      "album": {
-        "title": "99 Luftballons"
+        "title": "The Crystal Winter",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/78400e95492d2f0b2321764de50aad54/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 2804731462,
       "title": "99 Luftballons",
       "duration": 139,
-      "rank": 149562,
+      "rank": 202872,
       "isrc": "ITV952400301",
       "artist": {
         "name": "DES3ETT"
       },
       "album": {
-        "title": "99 Luftballons"
+        "title": "99 Luftballons",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b236d3e23f4549013d94c11839e8ab0f/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 71664098,
-      "title": "99 Luftballons (feat. Barbara Schulz)",
-      "duration": 203,
-      "rank": 142747,
-      "isrc": "FRZ051300185",
+      "id": 2450322165,
+      "title": "ART DECO (TEKKNO) (SPED UP)",
+      "duration": 149,
+      "rank": 336738,
+      "isrc": "GX4R52358333",
       "artist": {
-        "name": "Helmut"
+        "name": "Clarke 99"
       },
       "album": {
-        "title": "Decalage immédiat"
+        "title": "ART DECO (TEKKNO)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/06ca92599a8297ffd5c7f912ca85645d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2323714575,
+      "title": "99 Luftballons",
+      "duration": 166,
+      "rank": 395053,
+      "isrc": "CH7812354089",
+      "artist": {
+        "name": "Jiyagi"
+      },
+      "album": {
+        "title": "99 Luftballons",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a926f242001853e844b172eba053963f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 743796722,
+      "title": "99 Luftballons (Metal Version)",
+      "duration": 264,
+      "rank": 166240,
+      "isrc": "QZGWW1958309",
+      "artist": {
+        "name": "Leo"
+      },
+      "album": {
+        "title": "Leo Metal, Vol. 25",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9d55c0fcb23da590e7cfe700d415c8e1/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3718509972,
+      "title": "99 Luftballons (40th Anniversary / Remastered 2023)",
+      "duration": 233,
+      "rank": 261299,
+      "isrc": "DELV42300297",
+      "artist": {
+        "name": "Nena"
+      },
+      "album": {
+        "title": "99 Luftballons (40th Anniversary / Remastered 2023)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6aea4acd4e990a06f1139abfdff78207/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 741712772,
+      "title": "99 Luftballons (Metal Version)",
+      "duration": 264,
+      "rank": 100620,
+      "isrc": "QZGWW1958309",
+      "artist": {
+        "name": "Leo"
+      },
+      "album": {
+        "title": "99 Luftballons (Metal Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6f2a3068725e73ac41ad7d34311fed44/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4363453441,
+      "title": "99 Luftballons",
+      "duration": 236,
+      "rank": 352382,
+      "isrc": "QTA832664361",
+      "artist": {
+        "name": "Kopf \u0026 Hörer"
+      },
+      "album": {
+        "title": "99 Luftballons",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/967b815336ed08ab2e14a3060be9952f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2626431712,
+      "title": "99 Luftballons",
+      "duration": 204,
+      "rank": 288791,
+      "isrc": "DEUM72400136",
+      "artist": {
+        "name": "Stereoact"
+      },
+      "album": {
+        "title": "99 Luftballons",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8932ae7e5f06b257cdcc4409ff783d72/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3410221781,
+      "title": "99 Luftballons",
+      "duration": 108,
+      "rank": 232113,
+      "isrc": "NL1DT2500759",
+      "artist": {
+        "name": "Sebastian Bronk"
+      },
+      "album": {
+        "title": "99 Luftballons",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6777b1c4ae7b3e1f6e3cac5cd15d4f1a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4208558922,
+      "title": "99 LUFTBALLONS",
+      "duration": 153,
+      "rank": 294864,
+      "isrc": "DECE72601047",
+      "artist": {
+        "name": "Tream"
+      },
+      "album": {
+        "title": "STAMMTISCHPAROLEN",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ad0e4e953dfe2945f239666bf3150e99/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3787939332,
+      "title": "99 Luftballons (Remastered 2024)",
+      "duration": 233,
+      "rank": 196844,
+      "isrc": "DELV42400964",
+      "artist": {
+        "name": "Nena"
+      },
+      "album": {
+        "title": "NENA (Remastered \u0026 Selected Works)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/65a00a5f9c7e8e692382be596afc964d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2514580631,
+      "title": "99 Luftballons (aus \"The Voice of Germany 2023\") (Live)",
+      "duration": 183,
+      "rank": 275093,
+      "isrc": "DETO32300578",
+      "artist": {
+        "name": "Anna Ebner"
+      },
+      "album": {
+        "title": "99 Luftballons (aus \"The Voice of Germany 2023\") (Live)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/edb8edfd5fab7f49bc86c594a452a587/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1165841152,
+      "title": "99 Luftballons",
+      "duration": 212,
+      "rank": 162928,
+      "isrc": "GBDMT2000065",
+      "artist": {
+        "name": "Postmodern Jukebox"
+      },
+      "album": {
+        "title": "OK Crooner",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9cdf7a006cd4a501312fe87096e623b8/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 6944090,
+      "title": "99 Luftballons",
+      "duration": 298,
+      "rank": 263800,
+      "isrc": "DEF069811460",
+      "artist": {
+        "name": "Nena"
+      },
+      "album": {
+        "title": "Live '98",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ea35c50f2033fff538bbf04a1cbade61/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 576951372,
+      "title": "99 Luftballons (Live)",
+      "duration": 307,
+      "rank": 241798,
+      "isrc": "DET461800399",
+      "artist": {
+        "name": "Nena"
+      },
+      "album": {
+        "title": "Nichts versäumt Live",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/68c61162622f9f32dae932fea4d55caf/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 7118124,
+      "title": "99 Luftballons (Live)",
+      "duration": 263,
+      "rank": 259724,
+      "isrc": "DET461000164",
+      "artist": {
+        "name": "Nena"
+      },
+      "album": {
+        "title": "Made in Germany Live",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d0111144d4400795d1330847eeae145c/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 120305682,
       "title": "99 Luftballons (Live)",
       "duration": 260,
-      "rank": 168467,
+      "rank": 193774,
       "isrc": "DET461600312",
       "artist": {
         "name": "Nena"
       },
       "album": {
-        "title": "Live at SO36"
-      }
-    },
-    {
-      "id": 102192572,
-      "title": "99 Luftballons",
-      "duration": 230,
-      "rank": 134524,
-      "isrc": "CAM460413051",
-      "artist": {
-        "name": "Starlite Saxophones"
-      },
-      "album": {
-        "title": "80s Hits on Saxophone"
+        "title": "Live at SO36",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ddfef3b192e0d1aef79ea326f728977f/250x250-000000-80-0-0.jpg"
       }
     }
   ]

@@ -10,7 +10,8 @@
         "name": "Oasis"
       },
       "album": {
-        "title": "(What's The Story) Morning Glory?"
+        "title": "(What's The Story) Morning Glory?",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ddb062c517401ee74d8a4df6f895d75e/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -23,306 +24,316 @@
         "name": "Oasis"
       },
       "album": {
-        "title": "Stop The Clocks"
+        "title": "Stop The Clocks",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9fb38b8f280cbbe9ee5fd66621855a8a/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 3418942591,
       "title": "Wonderwall (Unplugged)",
       "duration": 251,
-      "rank": 685581,
+      "rank": 704082,
       "isrc": "GBQCP2500095",
       "artist": {
         "name": "Oasis"
       },
       "album": {
-        "title": "(What's The Story) Morning Glory? (30th Anniversary Deluxe Edition)"
+        "title": "(What's The Story) Morning Glory? (30th Anniversary Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ff11476a823112623d3d8088ba4913a3/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 987053242,
+      "title": "Wonderwall (Remastered)",
+      "duration": 258,
+      "rank": 591942,
+      "isrc": "GBQCP1400109",
+      "artist": {
+        "name": "Oasis"
+      },
+      "album": {
+        "title": "(What's The Story) Morning Glory? (Deluxe Remastered Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ddb062c517401ee74d8a4df6f895d75e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 985721592,
+      "title": "Wonderwall",
+      "duration": 258,
+      "rank": 318082,
+      "isrc": "GBAAW9500189",
+      "artist": {
+        "name": "Oasis"
+      },
+      "album": {
+        "title": "Wonderwall",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2618e369dd2aba858169d38aea9e2492/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3418942471,
+      "title": "Wonderwall (Remastered)",
+      "duration": 258,
+      "rank": 302062,
+      "isrc": "GBQCP1400109",
+      "artist": {
+        "name": "Oasis"
+      },
+      "album": {
+        "title": "(What's The Story) Morning Glory? (30th Anniversary Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ff11476a823112623d3d8088ba4913a3/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 1540063342,
       "title": "Wonderwall (Live at Knebworth, 10 August '96)",
       "duration": 244,
-      "rank": 462781,
+      "rank": 437006,
       "isrc": "GBQCP2100014",
       "artist": {
         "name": "Oasis"
       },
       "album": {
-        "title": "Wonderwall (Live at Knebworth, 10 August '96)"
+        "title": "Wonderwall (Live at Knebworth, 10 August '96)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/997ad4e974a637663c007c8c8102d68b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1455167112,
+      "title": "Wonderwall (Live at Knebworth, 10 August '96)",
+      "duration": 244,
+      "rank": 318428,
+      "isrc": "GBQCP2100014",
+      "artist": {
+        "name": "Oasis"
+      },
+      "album": {
+        "title": "Knebworth 1996 (Live)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/76dccf428027b8c4cfcbb5a3efb46a95/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 3537756951,
       "title": "Wonderwall (Live from Dublin, 16 August '25)",
       "duration": 261,
-      "rank": 383733,
+      "rank": 411754,
       "isrc": "GBQCP2500142",
       "artist": {
         "name": "Oasis"
       },
       "album": {
-        "title": "Wonderwall (Live from Dublin, 16 August '25)"
+        "title": "Wonderwall (Live from Dublin, 16 August '25)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/bb156ee643f23c4ba8d991b923f10015/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 985986832,
       "title": "Wonderwall (Live at Wembley Stadium, July 2000)",
       "duration": 286,
-      "rank": 289173,
+      "rank": 259920,
       "isrc": "GBBQY0002025",
       "artist": {
         "name": "Oasis"
       },
       "album": {
-        "title": "Familiar To Millions (Live)"
+        "title": "Familiar To Millions (Live)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/1e21603b3c3487eeeaff1e3b2ce775f4/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 985721612,
-      "title": "The Swamp Song",
-      "duration": 259,
-      "rank": 70733,
-      "isrc": "GBAAW9500192",
+      "id": 3023908231,
+      "title": "Wonderwall (Live at Wembley Stadium, July 2000)",
+      "duration": 286,
+      "rank": 242156,
+      "isrc": "GBBQY0002025",
       "artist": {
         "name": "Oasis"
       },
       "album": {
-        "title": "Wonderwall"
+        "title": "Familiar To Millions (Live)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ad4ddeda10c389069e14a2a0ddfdc17f/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 985721602,
-      "title": "Round Are Way",
-      "duration": 342,
-      "rank": 127866,
-      "isrc": "GBAAW9500546",
+      "id": 3118004121,
+      "title": "Wonderwall (Oasis)",
+      "duration": 253,
+      "rank": 57934,
+      "isrc": "QZZ7P2442575",
       "artist": {
-        "name": "Oasis"
+        "name": "The Fourth Floor"
       },
       "album": {
-        "title": "Wonderwall"
-      }
-    },
-    {
-      "id": 132233388,
-      "title": "Wonderwall (in the style of Oasis)",
-      "duration": 262,
-      "rank": 186379,
-      "isrc": "BGA261636518",
-      "artist": {
-        "name": "Pop Music Workshop"
-      },
-      "album": {
-        "title": "Free Guitar Backing Tracks, Vol. 12"
-      }
-    },
-    {
-      "id": 2875411322,
-      "title": "Wonderwall (Karaoke Version Originally Performed by Oasis)",
-      "duration": 257,
-      "rank": 67135,
-      "isrc": "AUXN22475189",
-      "artist": {
-        "name": "Singer's Best"
-      },
-      "album": {
-        "title": "Karaoke Version - A Tribute to Oasis"
-      }
-    },
-    {
-      "id": 554838072,
-      "title": "Wonderwall (Oasis Acoustic Cover)",
-      "duration": 256,
-      "rank": 22198,
-      "isrc": "QM6N21848000",
-      "artist": {
-        "name": "Last Day Of Summer"
-      },
-      "album": {
-        "title": "Hard to Swallow"
-      }
-    },
-    {
-      "id": 69379861,
-      "title": "Wonderwall (Originally Performed By Oasis)",
-      "duration": 234,
-      "rank": 37636,
-      "isrc": "DEHK91373215",
-      "artist": {
-        "name": "The Piano Man"
-      },
-      "album": {
-        "title": "Ultimate Chart Hits On Piano"
-      }
-    },
-    {
-      "id": 2674328662,
-      "title": "Oasis by Wonderwall",
-      "duration": 139,
-      "rank": 1980,
-      "isrc": "TCABW1428407",
-      "artist": {
-        "name": "Sledding With Tigers"
-      },
-      "album": {
-        "title": "A Necessary Bummer"
-      }
-    },
-    {
-      "id": 86694495,
-      "title": "Wonderwall (Backing Track with No Guitars) [In the Style of Oasis]",
-      "duration": 233,
-      "rank": 11607,
-      "isrc": "GBG7W1473727",
-      "artist": {
-        "name": "Zoom Entertainments Limited"
-      },
-      "album": {
-        "title": "Backing Tracks For Guitarists, Vol. 40"
-      }
-    },
-    {
-      "id": 1546043892,
-      "title": "Wonderwall",
-      "duration": 144,
-      "rank": 183539,
-      "isrc": "NL4NL2165296",
-      "artist": {
-        "name": "Osis"
-      },
-      "album": {
-        "title": "Wonderwall"
-      }
-    },
-    {
-      "id": 1896156317,
-      "title": "Wonderwall (Instrumental)",
-      "duration": 227,
-      "rank": 126508,
-      "isrc": "QZNWU2243374",
-      "artist": {
-        "name": "Alison Sparrow"
-      },
-      "album": {
-        "title": "Wonderwall (Instrumental)"
+        "title": "The Snack Pack EP (Volume One)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/23b35098a17c5ba6f69c240627221572/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 1635275152,
       "title": "Wonderwall",
       "duration": 260,
-      "rank": 130710,
+      "rank": 124906,
       "isrc": "DEAR42039683",
       "artist": {
         "name": "Ohasis"
       },
       "album": {
-        "title": "Après Ski Partyhits - Best of Hüttengaudi (Die Mega Hits Partyedition - Das Beste für die Piste)"
+        "title": "Après Ski Partyhits - Best of Hüttengaudi (Die Mega Hits Partyedition - Das Beste für die Piste)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e01a7d89c095b0e538a59b8668b023c5/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 2275465007,
-      "title": "Wonderwall (Remix)",
-      "duration": 187,
-      "rank": 63772,
-      "isrc": "AUXN22323544",
-      "artist": {
-        "name": "Bass Boosted Guys"
-      },
-      "album": {
-        "title": "Bass Boosted: Car Music Hits, Vol. 3"
-      }
-    },
-    {
-      "id": 3338225051,
-      "title": "WONDERWALL (Dubstep)",
-      "duration": 233,
-      "rank": 10104,
-      "isrc": "GX3HH2574895",
-      "artist": {
-        "name": "Raisin"
-      },
-      "album": {
-        "title": "WONDERWALL (Dubstep)"
-      }
-    },
-    {
-      "id": 1596361092,
+      "id": 1546043892,
       "title": "Wonderwall",
-      "duration": 256,
-      "rank": 71150,
-      "isrc": "DKPNC9800907",
+      "duration": 144,
+      "rank": 164851,
+      "isrc": "NL4NL2165296",
       "artist": {
-        "name": "The Wonderwalls"
+        "name": "Osis"
       },
       "album": {
-        "title": "The Greatest Guitar Hits Of Oasis"
+        "title": "Wonderwall",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/30de89cf8f280fe617f8a439e52e39e8/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 112538530,
+      "id": 1742691047,
       "title": "Wonderwall",
-      "duration": 288,
-      "rank": 68149,
-      "isrc": "GBDMT1100304",
+      "duration": 144,
+      "rank": 63096,
+      "isrc": "NL4NL2165296",
       "artist": {
-        "name": "Katy McAllister"
+        "name": "Osis"
       },
       "album": {
-        "title": "Wonderwall (Originally Performed By Oasis)"
+        "title": "Covers By OSIS (Pt. 1)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/401ce4c29d1f657fd21b6b78c261aeff/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 12732472,
-      "title": "Wonderwall (Full Instrumental Performance with Guitar)",
-      "duration": 257,
-      "rank": 53511,
-      "isrc": "NLG620461801",
+      "id": 985721612,
+      "title": "The Swamp Song",
+      "duration": 259,
+      "rank": 66686,
+      "isrc": "GBAAW9500192",
       "artist": {
-        "name": "The Backing Tracks "
+        "name": "Oasis"
       },
       "album": {
-        "title": "Play Guitar with Oasis' 'What's the Story Morning Glory'"
+        "title": "Wonderwall",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2618e369dd2aba858169d38aea9e2492/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 9440117,
+      "id": 985721602,
+      "title": "Round Are Way",
+      "duration": 342,
+      "rank": 108356,
+      "isrc": "GBAAW9500546",
+      "artist": {
+        "name": "Oasis"
+      },
+      "album": {
+        "title": "Wonderwall",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2618e369dd2aba858169d38aea9e2492/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4281695022,
+      "title": "Wonderwall Oasis",
+      "duration": 232,
+      "rank": 100000,
+      "isrc": "QT8QL2641766",
+      "artist": {
+        "name": "Astiyan"
+      },
+      "album": {
+        "title": "Acoustic Afterglow",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/86922ebf0a6255560258099540361f87/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4033618471,
+      "title": "Wonderwall (Oasis Cover) (Live)",
+      "duration": 298,
+      "rank": 3162,
+      "isrc": "GX4R52694009",
+      "artist": {
+        "name": "The Cex Club Bandits"
+      },
+      "album": {
+        "title": "Live @ The Cex Club",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0b71d7e234002d33c7708d7b875451ba/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3523874731,
+      "title": "Wonderwall (Oasis) (Remix)",
+      "duration": 243,
+      "rank": 26198,
+      "isrc": "QZZ7L2501810",
+      "artist": {
+        "name": "Nico Rocking"
+      },
+      "album": {
+        "title": "Wonderwall (Oasis) (Remix)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e69311b131cf6a06cd0cdeb125ad7220/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2310932475,
+      "title": "Wonderwall (Oasis cover)",
+      "duration": 207,
+      "rank": 6879,
+      "isrc": "JP92Q2215033",
+      "artist": {
+        "name": "Midium"
+      },
+      "album": {
+        "title": "Do Vocaloids Dream of Recollections?",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ffbae8d6e41ec007e2e171c506899873/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 985721622,
+      "title": "The Masterplan",
+      "duration": 322,
+      "rank": 149284,
+      "isrc": "GBAAW9500350",
+      "artist": {
+        "name": "Oasis"
+      },
+      "album": {
+        "title": "Wonderwall",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2618e369dd2aba858169d38aea9e2492/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1121364872,
       "title": "Wonderwall",
-      "duration": 214,
-      "rank": 310186,
-      "isrc": "ARF470900217",
+      "duration": 235,
+      "rank": 1694,
+      "isrc": "USA2P2038650",
       "artist": {
-        "name": "Sponsors"
+        "name": "Midnite String Quartet"
       },
       "album": {
-        "title": "Wonderwall (OASIS)"
+        "title": "MSQ Performs Oasis",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6a71f598e750cf0ed6e051442a2cc8e8/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 3031911481,
-      "title": "Wonderwall (Piano Instrumental)",
-      "duration": 247,
-      "rank": 106093,
-      "isrc": "QZPJ32405854",
+      "id": 65933251,
+      "title": "Wonderwall (Made Famous by Oasis)",
+      "duration": 213,
+      "rank": 83339,
+      "isrc": "USG7D1035334",
       "artist": {
-        "name": "Piano Paws"
+        "name": "Piano Tribute Players"
       },
       "album": {
-        "title": "Oasis Piano Covers"
-      }
-    },
-    {
-      "id": 46099321,
-      "title": "Wonderwall",
-      "duration": 249,
-      "rank": 35356,
-      "isrc": "USA2P1213145",
-      "artist": {
-        "name": "Twinkle Twinkle Little Rock Star"
-      },
-      "album": {
-        "title": "Lullaby Versions of Oasis"
+        "title": "35 Piano Rock Classics",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/59b2893b46bc27af77c1744b8ececced/250x250-000000-80-0-0.jpg"
       }
     }
   ]

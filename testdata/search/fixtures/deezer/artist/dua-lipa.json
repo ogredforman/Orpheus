@@ -9,19 +9,21 @@
         "name": "Dua Lipa"
       },
       "album": {
-        "title": "Training Season"
+        "title": "Training Season",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d2d717350a1f2fcc7ef9fb01eb84163f/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 366297921,
-      "title": "New Rules",
-      "duration": 209,
-      "rank": 836763,
+      "id": 4417978021,
+      "title": "Go Easy (from GTAVI: The Album)",
+      "duration": 191,
+      "rank": 945739,
       "artist": {
         "name": "Dua Lipa"
       },
       "album": {
-        "title": "Dua Lipa (Deluxe)"
+        "title": "Go Easy (from GTAVI: The Album)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/dc492b8d028525c713a52713b9bb005d/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -33,43 +35,21 @@
         "name": "Dua Lipa"
       },
       "album": {
-        "title": "Future Nostalgia"
+        "title": "Future Nostalgia",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f8364f090ba04f1b19b381ec0390f3e4/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 366297871,
-      "title": "IDGAF",
-      "duration": 217,
-      "rank": 786410,
+      "id": 366297921,
+      "title": "New Rules",
+      "duration": 209,
+      "rank": 836763,
       "artist": {
         "name": "Dua Lipa"
       },
       "album": {
-        "title": "Dua Lipa (Deluxe)"
-      }
-    },
-    {
-      "id": 1124841712,
-      "title": "Love Again",
-      "duration": 258,
-      "rank": 887755,
-      "artist": {
-        "name": "Dua Lipa"
-      },
-      "album": {
-        "title": "Future Nostalgia"
-      }
-    },
-    {
-      "id": 1679489667,
-      "title": "Sweetest Pie",
-      "duration": 201,
-      "rank": 668005,
-      "artist": {
-        "name": "Megan Thee Stallion"
-      },
-      "album": {
-        "title": "Sweetest Pie"
+        "title": "Dua Lipa (Deluxe)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0ce25be244d0f09009da83b66b080bc4/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -81,19 +61,34 @@
         "name": "Dua Lipa"
       },
       "album": {
-        "title": "Break My Heart"
+        "title": "Break My Heart",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e7957c650782f233d56a769869c86224/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 2299840635,
-      "title": "Dance The Night (From Barbie The Album)",
-      "duration": 176,
-      "rank": 886338,
+      "id": 366297871,
+      "title": "IDGAF",
+      "duration": 217,
+      "rank": 786410,
       "artist": {
         "name": "Dua Lipa"
       },
       "album": {
-        "title": "Dance The Night (From Barbie The Album)"
+        "title": "Dua Lipa (Deluxe)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0ce25be244d0f09009da83b66b080bc4/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1124841712,
+      "title": "Love Again",
+      "duration": 258,
+      "rank": 887755,
+      "artist": {
+        "name": "Dua Lipa"
+      },
+      "album": {
+        "title": "Future Nostalgia",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f8364f090ba04f1b19b381ec0390f3e4/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -105,31 +100,21 @@
         "name": "Dua Lipa"
       },
       "album": {
-        "title": "Houdini"
+        "title": "Houdini",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/12c05200e9097af48e0ad4fc259cee25/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 3113200541,
-      "title": "Training Season (Live from the Royal Albert Hall)",
-      "duration": 220,
-      "rank": 903635,
+      "id": 2299840635,
+      "title": "Dance The Night (From Barbie The Album)",
+      "duration": 176,
+      "rank": 854700,
       "artist": {
         "name": "Dua Lipa"
       },
       "album": {
-        "title": "Dua Lipa - Live from the Royal Albert Hall"
-      }
-    },
-    {
-      "id": 1151534112,
-      "title": "Prisoner (feat. Dua Lipa)",
-      "duration": 169,
-      "rank": 721156,
-      "artist": {
-        "name": "Miley Cyrus"
-      },
-      "album": {
-        "title": "Plastic Hearts"
+        "title": "Dance The Night (From Barbie The Album)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/67bbf9fc8e49fc8d373c91963061572b/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -141,7 +126,8 @@
         "name": "Dua Lipa"
       },
       "album": {
-        "title": "Levitating (feat. DaBaby)"
+        "title": "Levitating (feat. DaBaby)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/dcacd1ec05df9b16b85f0d2b71816b55/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -153,31 +139,34 @@
         "name": "Dua Lipa"
       },
       "album": {
-        "title": "Future Nostalgia"
+        "title": "Future Nostalgia",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f8364f090ba04f1b19b381ec0390f3e4/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 140856305,
-      "title": "Scared to Be Lonely",
-      "duration": 223,
-      "rank": 790157,
+      "id": 3113200541,
+      "title": "Training Season (Live from the Royal Albert Hall)",
+      "duration": 220,
+      "rank": 872986,
       "artist": {
-        "name": "Martin Garrix"
+        "name": "Dua Lipa"
       },
       "album": {
-        "title": "Scared to Be Lonely"
+        "title": "Dua Lipa - Live from the Royal Albert Hall",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/512ac88bf6636663303b73c3860d915b/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1026676342,
-      "title": "UN DIA (ONE DAY)",
-      "duration": 232,
-      "rank": 695674,
+      "id": 1679489667,
+      "title": "Sweetest Pie",
+      "duration": 201,
+      "rank": 668005,
       "artist": {
-        "name": "J. Balvin"
+        "name": "Megan Thee Stallion"
       },
       "album": {
-        "title": "UN DIA (ONE DAY)"
+        "title": "Sweetest Pie",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/98233168a56468d138825c7d517584c7/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -189,31 +178,47 @@
         "name": "Dua Lipa"
       },
       "album": {
-        "title": "Illusion"
+        "title": "Illusion",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7dee41c61553d7cd71cd9532937780c0/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 366297881,
-      "title": "Blow Your Mind (Mwah)",
-      "duration": 178,
-      "rank": 691567,
+      "id": 140856305,
+      "title": "Scared to Be Lonely",
+      "duration": 223,
+      "rank": 755156,
       "artist": {
-        "name": "Dua Lipa"
+        "name": "Martin Garrix"
       },
       "album": {
-        "title": "Dua Lipa (Deluxe)"
+        "title": "Scared to Be Lonely",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8e6e0c8973442986572a2e8a5492fdd9/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 109843102,
-      "title": "Be the One",
-      "duration": 202,
-      "rank": 750310,
+      "id": 1026676342,
+      "title": "UN DIA (ONE DAY)",
+      "duration": 232,
+      "rank": 695674,
       "artist": {
-        "name": "Dua Lipa"
+        "name": "J. Balvin"
       },
       "album": {
-        "title": "Be the One"
+        "title": "UN DIA (ONE DAY)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6d77b90fa3d27afa7056300ff0d8511d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1151534112,
+      "title": "Prisoner (feat. Dua Lipa)",
+      "duration": 169,
+      "rank": 721156,
+      "artist": {
+        "name": "Miley Cyrus"
+      },
+      "album": {
+        "title": "Plastic Hearts",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3f5dd91b74257de4190a92893347bdf8/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -225,175 +230,8 @@
         "name": "Silk City"
       },
       "album": {
-        "title": "Electricity (feat. Diplo \u0026 Mark Ronson)"
-      }
-    },
-    {
-      "id": 416461352,
-      "title": "New Rules (Acoustic)",
-      "duration": 213,
-      "rank": 824968,
-      "artist": {
-        "name": "Dua Lipa"
-      },
-      "album": {
-        "title": "New Rules (Acoustic)"
-      }
-    },
-    {
-      "id": 1516899042,
-      "title": "Cold Heart (Acoustic)",
-      "duration": 197,
-      "rank": 866164,
-      "artist": {
-        "name": "Elton John"
-      },
-      "album": {
-        "title": "Cold Heart (Acoustic)"
-      }
-    },
-    {
-      "id": 1124841642,
-      "title": "Future Nostalgia",
-      "duration": 184,
-      "rank": 502000,
-      "artist": {
-        "name": "Dua Lipa"
-      },
-      "album": {
-        "title": "Future Nostalgia"
-      }
-    },
-    {
-      "id": 568846222,
-      "title": "Kiss and Make Up",
-      "duration": 189,
-      "rank": 650514,
-      "artist": {
-        "name": "Dua Lipa"
-      },
-      "album": {
-        "title": "Dua Lipa (Complete Edition)"
-      }
-    },
-    {
-      "id": 2773576641,
-      "title": "End Of An Era",
-      "duration": 196,
-      "rank": 654681,
-      "artist": {
-        "name": "Dua Lipa"
-      },
-      "album": {
-        "title": "Radical Optimism"
-      }
-    },
-    {
-      "id": 1124841702,
-      "title": "Hallucinate",
-      "duration": 208,
-      "rank": 645568,
-      "artist": {
-        "name": "Dua Lipa"
-      },
-      "album": {
-        "title": "Future Nostalgia"
-      }
-    },
-    {
-      "id": 1234638672,
-      "title": "Pretty Please",
-      "duration": 194,
-      "rank": 566659,
-      "artist": {
-        "name": "Dua Lipa"
-      },
-      "album": {
-        "title": "Future Nostalgia (The Moonlight Edition)"
-      }
-    },
-    {
-      "id": 2705954702,
-      "title": "Training Season (Acoustic Version)",
-      "duration": 236,
-      "rank": 831991,
-      "artist": {
-        "name": "Dua Lipa"
-      },
-      "album": {
-        "title": "Training Season (Acoustic Version)"
-      }
-    },
-    {
-      "id": 2811058552,
-      "title": "Think I'm In Love With You (Live From The 59th ACM Awards)",
-      "duration": 277,
-      "rank": 552349,
-      "artist": {
-        "name": "Chris Stapleton"
-      },
-      "album": {
-        "title": "Think I’m In Love With You (Live From The 59th ACM Awards)"
-      }
-    },
-    {
-      "id": 2773576671,
-      "title": "These Walls",
-      "duration": 217,
-      "rank": 659091,
-      "artist": {
-        "name": "Dua Lipa"
-      },
-      "album": {
-        "title": "Radical Optimism"
-      }
-    },
-    {
-      "id": 1234055682,
-      "title": "We're Good",
-      "duration": 165,
-      "rank": 513909,
-      "artist": {
-        "name": "Dua Lipa"
-      },
-      "album": {
-        "title": "We're Good"
-      }
-    },
-    {
-      "id": 3070297111,
-      "title": "These Walls (feat. Pierre de Maere)",
-      "duration": 217,
-      "rank": 830288,
-      "artist": {
-        "name": "Dua Lipa"
-      },
-      "album": {
-        "title": "These Walls (feat. Pierre de Maere)"
-      }
-    },
-    {
-      "id": 1234638722,
-      "title": "Boys Will Be Boys",
-      "duration": 166,
-      "rank": 469776,
-      "artist": {
-        "name": "Dua Lipa"
-      },
-      "album": {
-        "title": "Future Nostalgia (The Moonlight Edition)"
-      }
-    },
-    {
-      "id": 1124841662,
-      "title": "Cool",
-      "duration": 209,
-      "rank": 604107,
-      "artist": {
-        "name": "Dua Lipa"
-      },
-      "album": {
-        "title": "Future Nostalgia"
+        "title": "Electricity (feat. Diplo \u0026 Mark Ronson)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f948ee6c4844c0451ad64c75e19c028f/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -405,19 +243,34 @@
         "name": "Whethan"
       },
       "album": {
-        "title": "Fifty Shades Freed (Original Motion Picture Soundtrack)"
+        "title": "Fifty Shades Freed (Original Motion Picture Soundtrack)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/136d036827c5ae936056d37839a80d2a/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1234638712,
-      "title": "Good In Bed",
-      "duration": 218,
-      "rank": 453568,
+      "id": 366297881,
+      "title": "Blow Your Mind (Mwah)",
+      "duration": 178,
+      "rank": 693027,
       "artist": {
         "name": "Dua Lipa"
       },
       "album": {
-        "title": "Future Nostalgia (The Moonlight Edition)"
+        "title": "Dua Lipa (Deluxe)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0ce25be244d0f09009da83b66b080bc4/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2773576641,
+      "title": "End Of An Era",
+      "duration": 196,
+      "rank": 620991,
+      "artist": {
+        "name": "Dua Lipa"
+      },
+      "album": {
+        "title": "Radical Optimism",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e77de425a3ba0c69f00e6525daec5738/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -429,43 +282,21 @@
         "name": "Calvin Harris"
       },
       "album": {
-        "title": "Potion"
+        "title": "Potion",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f8f0ef7ebb5cd8cea80d1c9ceabbdb9a/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 620692342,
-      "title": "Swan Song (From the Motion Picture \"Alita: Battle Angel\")",
-      "duration": 182,
-      "rank": 516812,
+      "id": 1124841662,
+      "title": "Cool",
+      "duration": 209,
+      "rank": 604365,
       "artist": {
         "name": "Dua Lipa"
       },
       "album": {
-        "title": "Swan Song (From the Motion Picture \"Alita: Battle Angel\")"
-      }
-    },
-    {
-      "id": 2773576711,
-      "title": "Falling Forever",
-      "duration": 223,
-      "rank": 580505,
-      "artist": {
-        "name": "Dua Lipa"
-      },
-      "album": {
-        "title": "Radical Optimism"
-      }
-    },
-    {
-      "id": 2773576691,
-      "title": "French Exit",
-      "duration": 201,
-      "rank": 494368,
-      "artist": {
-        "name": "Dua Lipa"
-      },
-      "album": {
-        "title": "Radical Optimism"
+        "title": "Future Nostalgia",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f8364f090ba04f1b19b381ec0390f3e4/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -477,43 +308,177 @@
         "name": "Dua Lipa"
       },
       "album": {
-        "title": "Dua Lipa - Live From Mexico"
+        "title": "Dua Lipa - Live From Mexico",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/eddcc541f10b50db78bcd09e6595bcaa/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 2773576681,
-      "title": "Whatcha Doing",
-      "duration": 198,
-      "rank": 567686,
+      "id": 620692342,
+      "title": "Swan Song (From the Motion Picture \"Alita: Battle Angel\")",
+      "duration": 182,
+      "rank": 552167,
       "artist": {
         "name": "Dua Lipa"
       },
       "album": {
-        "title": "Radical Optimism"
+        "title": "Swan Song (From the Motion Picture \"Alita: Battle Angel\")",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/dcec28827c029ef7e85def89683cd7ad/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 568846052,
-      "title": "Hotter Than Hell",
-      "duration": 187,
-      "rank": 563501,
+      "id": 2773576671,
+      "title": "These Walls",
+      "duration": 217,
+      "rank": 659091,
       "artist": {
         "name": "Dua Lipa"
       },
       "album": {
-        "title": "Dua Lipa (Complete Edition)"
+        "title": "Radical Optimism",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e77de425a3ba0c69f00e6525daec5738/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 366297941,
-      "title": "Homesick",
-      "duration": 230,
-      "rank": 575577,
+      "id": 1124841702,
+      "title": "Hallucinate",
+      "duration": 208,
+      "rank": 645568,
       "artist": {
         "name": "Dua Lipa"
       },
       "album": {
-        "title": "Dua Lipa (Deluxe)"
+        "title": "Future Nostalgia",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f8364f090ba04f1b19b381ec0390f3e4/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1234638722,
+      "title": "Boys Will Be Boys",
+      "duration": 166,
+      "rank": 504439,
+      "artist": {
+        "name": "Dua Lipa"
+      },
+      "album": {
+        "title": "Future Nostalgia (The Moonlight Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ddc6b752586a1eb1ab4c6579eae03344/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1516899042,
+      "title": "Cold Heart (Acoustic)",
+      "duration": 197,
+      "rank": 770588,
+      "artist": {
+        "name": "Elton John"
+      },
+      "album": {
+        "title": "Cold Heart (Acoustic)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0688a24c3ec63edbbc173eff549c2dba/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 109843102,
+      "title": "Be the One",
+      "duration": 202,
+      "rank": 750310,
+      "artist": {
+        "name": "Dua Lipa"
+      },
+      "album": {
+        "title": "Be the One",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/fef6ecfc480d7752659787eb46780ace/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 568846222,
+      "title": "Kiss and Make Up",
+      "duration": 189,
+      "rank": 681405,
+      "artist": {
+        "name": "Dua Lipa"
+      },
+      "album": {
+        "title": "Dua Lipa (Complete Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/31a802fa45d60b085fcb135c86b48420/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1124841642,
+      "title": "Future Nostalgia",
+      "duration": 184,
+      "rank": 502000,
+      "artist": {
+        "name": "Dua Lipa"
+      },
+      "album": {
+        "title": "Future Nostalgia",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f8364f090ba04f1b19b381ec0390f3e4/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3070297111,
+      "title": "These Walls (feat. Pierre de Maere)",
+      "duration": 217,
+      "rank": 865737,
+      "artist": {
+        "name": "Dua Lipa"
+      },
+      "album": {
+        "title": "These Walls (feat. Pierre de Maere)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6c2c1a78f959524655c380ecb4a45835/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1234055682,
+      "title": "We're Good",
+      "duration": 165,
+      "rank": 505194,
+      "artist": {
+        "name": "Dua Lipa"
+      },
+      "album": {
+        "title": "We're Good",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f30c4c941e3ec8afa5a9490bc5ce9303/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2811058552,
+      "title": "Think I'm In Love With You (Live From The 59th ACM Awards)",
+      "duration": 277,
+      "rank": 552349,
+      "artist": {
+        "name": "Chris Stapleton"
+      },
+      "album": {
+        "title": "Think I’m In Love With You (Live From The 59th ACM Awards)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8aba803b3bcbba8b2d4625cce15db9db/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1234638672,
+      "title": "Pretty Please",
+      "duration": 194,
+      "rank": 566659,
+      "artist": {
+        "name": "Dua Lipa"
+      },
+      "album": {
+        "title": "Future Nostalgia (The Moonlight Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ddc6b752586a1eb1ab4c6579eae03344/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 416461352,
+      "title": "New Rules (Acoustic)",
+      "duration": 213,
+      "rank": 703042,
+      "artist": {
+        "name": "Dua Lipa"
+      },
+      "album": {
+        "title": "New Rules (Acoustic)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8d218eb5b7474b99109843ee4e0141b0/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -525,79 +490,164 @@
         "name": "Dua Lipa"
       },
       "album": {
-        "title": "Radical Optimism"
+        "title": "Radical Optimism",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e77de425a3ba0c69f00e6525daec5738/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 343856421,
-      "title": "Scared to Be Lonely (Acoustic Version)",
-      "duration": 257,
-      "rank": 685225,
-      "artist": {
-        "name": "Martin Garrix"
-      },
-      "album": {
-        "title": "Scared to Be Lonely (Acoustic Version)"
-      }
-    },
-    {
-      "id": 1229168872,
-      "title": "Prisoner (feat. Dua Lipa) (Jax Jones Remix)",
-      "duration": 226,
-      "rank": 460833,
-      "artist": {
-        "name": "Miley Cyrus"
-      },
-      "album": {
-        "title": "Prisoner (feat. Dua Lipa) (Jax Jones Remix)"
-      }
-    },
-    {
-      "id": 3113200551,
-      "title": "These Walls (Live from the Royal Albert Hall)",
-      "duration": 230,
-      "rank": 516904,
+      "id": 2773576711,
+      "title": "Falling Forever",
+      "duration": 223,
+      "rank": 580505,
       "artist": {
         "name": "Dua Lipa"
       },
       "album": {
-        "title": "Dua Lipa - Live from the Royal Albert Hall"
-      }
-    },
-    {
-      "id": 3113200581,
-      "title": "Illusion (Live from the Royal Albert Hall)",
-      "duration": 237,
-      "rank": 443041,
-      "artist": {
-        "name": "Dua Lipa"
-      },
-      "album": {
-        "title": "Dua Lipa - Live from the Royal Albert Hall"
+        "title": "Radical Optimism",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e77de425a3ba0c69f00e6525daec5738/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 1047151572,
       "title": "Levitating (feat. Madonna and Missy Elliott) [The Blessed Madonna Remix]",
       "duration": 250,
-      "rank": 445898,
+      "rank": 446087,
       "artist": {
         "name": "Dua Lipa"
       },
       "album": {
-        "title": "Levitating (feat. Madonna and Missy Elliott) [The Blessed Madonna Remix]"
+        "title": "Levitating (feat. Madonna and Missy Elliott) [The Blessed Madonna Remix]",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ec2b464465cde444bc7c4eada496a616/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 3113200641,
-      "title": "Pretty Please (Live from the Royal Albert Hall)",
-      "duration": 205,
-      "rank": 401567,
+      "id": 2705954702,
+      "title": "Training Season (Acoustic Version)",
+      "duration": 236,
+      "rank": 723628,
       "artist": {
         "name": "Dua Lipa"
       },
       "album": {
-        "title": "Dua Lipa - Live from the Royal Albert Hall"
+        "title": "Training Season (Acoustic Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/77f01212c7f2e0a99ebe159da02531ef/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 568846052,
+      "title": "Hotter Than Hell",
+      "duration": 187,
+      "rank": 594914,
+      "artist": {
+        "name": "Dua Lipa"
+      },
+      "album": {
+        "title": "Dua Lipa (Complete Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/31a802fa45d60b085fcb135c86b48420/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 568846202,
+      "title": "Want To",
+      "duration": 211,
+      "rank": 476227,
+      "artist": {
+        "name": "Dua Lipa"
+      },
+      "album": {
+        "title": "Dua Lipa (Complete Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/31a802fa45d60b085fcb135c86b48420/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2773576691,
+      "title": "French Exit",
+      "duration": 201,
+      "rank": 493756,
+      "artist": {
+        "name": "Dua Lipa"
+      },
+      "album": {
+        "title": "Radical Optimism",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e77de425a3ba0c69f00e6525daec5738/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 366297941,
+      "title": "Homesick",
+      "duration": 230,
+      "rank": 575577,
+      "artist": {
+        "name": "Dua Lipa"
+      },
+      "album": {
+        "title": "Dua Lipa (Deluxe)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0ce25be244d0f09009da83b66b080bc4/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2773576681,
+      "title": "Whatcha Doing",
+      "duration": 198,
+      "rank": 567686,
+      "artist": {
+        "name": "Dua Lipa"
+      },
+      "album": {
+        "title": "Radical Optimism",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e77de425a3ba0c69f00e6525daec5738/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3113200521,
+      "title": "End Of An Era (Live from the Royal Albert Hall)",
+      "duration": 239,
+      "rank": 505572,
+      "artist": {
+        "name": "Dua Lipa"
+      },
+      "album": {
+        "title": "Dua Lipa - Live from the Royal Albert Hall",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/512ac88bf6636663303b73c3860d915b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2773576731,
+      "title": "Maria",
+      "duration": 187,
+      "rank": 531066,
+      "artist": {
+        "name": "Dua Lipa"
+      },
+      "album": {
+        "title": "Radical Optimism",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e77de425a3ba0c69f00e6525daec5738/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3113200561,
+      "title": "Whatcha Doing (Live from the Royal Albert Hall)",
+      "duration": 238,
+      "rank": 487636,
+      "artist": {
+        "name": "Dua Lipa"
+      },
+      "album": {
+        "title": "Dua Lipa - Live from the Royal Albert Hall",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/512ac88bf6636663303b73c3860d915b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 366297991,
+      "title": "Last Dance",
+      "duration": 228,
+      "rank": 416435,
+      "artist": {
+        "name": "Dua Lipa"
+      },
+      "album": {
+        "title": "Dua Lipa (Deluxe)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0ce25be244d0f09009da83b66b080bc4/250x250-000000-80-0-0.jpg"
       }
     }
   ]

@@ -1,0 +1,134 @@
+{
+  "data": [
+    {
+      "id": 2855939732,
+      "title": "Take Me Home, Country Roads (Karaoke Version Originally Performed by John Denver)",
+      "duration": 193,
+      "rank": 252028,
+      "artist": {
+        "name": "Singer's Best"
+      },
+      "album": {
+        "title": "Take Me Home, Country Roads (Karaoke Version Originally Performed by John Denver)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a6f48665e1163e2c1ff9a899b0cd60c7/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2824759412,
+      "title": "I'll Be Missing You (Karaoke Version Originally Performed by Puff Daddy \u0026 Faith Evans)",
+      "duration": 321,
+      "rank": 241053,
+      "artist": {
+        "name": "Singer's Best"
+      },
+      "album": {
+        "title": "I'll Be Missing You (Karaoke Version Originally Performed by Puff Daddy \u0026 Faith Evans)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8632e427f70383e88177d584ece58f44/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 80741892,
+      "title": "Macarena (Bayside Boys Remix) [Originally Performed By Los del Rio] [Karaoke Version]",
+      "duration": 225,
+      "rank": 25641,
+      "artist": {
+        "name": "Paris Music"
+      },
+      "album": {
+        "title": "Karaoke Hits 90's, Vol. 6",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/02dcd919e6fffb1c06f3f389f38523fd/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2865906022,
+      "title": "House of the Rising Sun (Karaoke Version Originally Performed by The Animals)",
+      "duration": 272,
+      "rank": 170211,
+      "artist": {
+        "name": "Singer's Best"
+      },
+      "album": {
+        "title": "House of the Rising Sun (Karaoke Version Originally Performed by The Animals)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/328a682e160248ae5fbf5d7beb3850ca/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2831165422,
+      "title": "I Have Nothing (Karaoke Version Originally Performed by Whitney Houston)",
+      "duration": 290,
+      "rank": 105912,
+      "artist": {
+        "name": "Singer's Best"
+      },
+      "album": {
+        "title": "I Have Nothing (Karaoke Version Originally Performed by Whitney Houston)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/59a3e8bfc9102088025b0e7d7067aee6/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2824750472,
+      "title": "Creep (Karaoke Version Originally Performed by Radiohead)",
+      "duration": 239,
+      "rank": 175852,
+      "artist": {
+        "name": "Singer's Best"
+      },
+      "album": {
+        "title": "Creep (Karaoke Version Originally Performed by Radiohead)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/442a244090c3934a73a8bdae146a6b94/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2874077562,
+      "title": "Heart of Glass (Karaoke Version Originally Performed by Blondie)",
+      "duration": 291,
+      "rank": 162903,
+      "artist": {
+        "name": "Singer's Best"
+      },
+      "album": {
+        "title": "Karaoke Version - A Tribute to Blondie",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/274fd64ec46b13c2b51609bcc6738fcf/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2869374422,
+      "title": "Lush Life (Karaoke Version Originally Performed by Zara Larsson)",
+      "duration": 202,
+      "rank": 74190,
+      "artist": {
+        "name": "Singer's Best"
+      },
+      "album": {
+        "title": "Lush Life (Karaoke Version Originally Performed by Zara Larsson)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6adc2161960471655c46d54691159c2b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2874072552,
+      "title": "I Can't Help Falling in Love with You (Karaoke Version Originally Performed by Elvis Presley)",
+      "duration": 181,
+      "rank": 87447,
+      "artist": {
+        "name": "Singer's Best"
+      },
+      "album": {
+        "title": "Karaoke Version - A Tribute to Elvis Presley, Vol. 1",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9cc824fc7c3a545b7f44288429a9138d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2874083422,
+      "title": "Viva La Vida (Karaoke Version Originally Performed by Coldplay)",
+      "duration": 248,
+      "rank": 65383,
+      "artist": {
+        "name": "Singer's Best"
+      },
+      "album": {
+        "title": "Karaoke Version - A Tribute to Coldplay",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a5304ef09d08b78fba0cac5c333f83f7/250x250-000000-80-0-0.jpg"
+      }
+    }
+  ]
+}

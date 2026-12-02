@@ -9,103 +9,8 @@
         "name": "Luis Fonsi"
       },
       "album": {
-        "title": "CAMBIARÉ"
-      }
-    },
-    {
-      "id": 2124394,
-      "title": "Aqui Estoy Yo",
-      "duration": 250,
-      "rank": 439058,
-      "artist": {
-        "name": "Luis Fonsi"
-      },
-      "album": {
-        "title": "Palabras Del Silencio"
-      }
-    },
-    {
-      "id": 568139992,
-      "title": "Imposible",
-      "duration": 163,
-      "rank": 568500,
-      "artist": {
-        "name": "Luis Fonsi"
-      },
-      "album": {
-        "title": "Imposible"
-      }
-    },
-    {
-      "id": 2124387,
-      "title": "No Me Doy Por Vencido",
-      "duration": 237,
-      "rank": 516156,
-      "artist": {
-        "name": "Luis Fonsi"
-      },
-      "album": {
-        "title": "Palabras Del Silencio"
-      }
-    },
-    {
-      "id": 1076966212,
-      "title": "Perfecta",
-      "duration": 195,
-      "rank": 375169,
-      "artist": {
-        "name": "Luis Fonsi"
-      },
-      "album": {
-        "title": "Perfecta"
-      }
-    },
-    {
-      "id": 405255262,
-      "title": "Party Animal",
-      "duration": 195,
-      "rank": 610364,
-      "artist": {
-        "name": "Charly Black"
-      },
-      "album": {
-        "title": "Party Animal"
-      }
-    },
-    {
-      "id": 543131842,
-      "title": "Sigamos Bailando",
-      "duration": 188,
-      "rank": 409010,
-      "artist": {
-        "name": "Gianluca Vacchi"
-      },
-      "album": {
-        "title": "Sigamos Bailando"
-      }
-    },
-    {
-      "id": 3449173221,
-      "title": "Imagínate",
-      "duration": 203,
-      "rank": 160820,
-      "artist": {
-        "name": "Andrés Cepeda"
-      },
-      "album": {
-        "title": "BOGOTÁ (DELUXE)"
-      }
-    },
-    {
-      "id": 2400731485,
-      "title": "Si Tú Quisieras",
-      "duration": 265,
-      "rank": 39919,
-      "artist": {
-        "name": "Luis Fonsi"
-      },
-      "album": {
-        "title": "Lo Mejor del Latin Pop"
+        "title": "CAMBIARÉ",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/cb6910ce5da403cafb14c3fd7d6f9223/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -117,7 +22,47 @@
         "name": "Luis Fonsi"
       },
       "album": {
-        "title": "Calypso"
+        "title": "Calypso",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2b2f57c92209dc1627d260d0eafa6d2a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2124387,
+      "title": "No Me Doy Por Vencido",
+      "duration": 237,
+      "rank": 523306,
+      "artist": {
+        "name": "Luis Fonsi"
+      },
+      "album": {
+        "title": "Palabras Del Silencio",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ab32fe4d2e0e95cb6399b127e4fd0ab1/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4208732482,
+      "title": "Me Despido",
+      "duration": 169,
+      "rank": 608876,
+      "artist": {
+        "name": "Luis Fonsi"
+      },
+      "album": {
+        "title": "Me Despido",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/313e3c79e39a09c497c223238ff3558d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1241524272,
+      "title": "Vacío",
+      "duration": 167,
+      "rank": 420580,
+      "artist": {
+        "name": "Luis Fonsi"
+      },
+      "album": {
+        "title": "Vacío",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/cf4e96ebe2ce1343d580bc6c5ca8adbd/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -129,223 +74,8 @@
         "name": "Jesse \u0026 Joy"
       },
       "album": {
-        "title": "Aire (Versión Día)"
-      }
-    },
-    {
-      "id": 4208732482,
-      "title": "Me Despido",
-      "duration": 169,
-      "rank": 579332,
-      "artist": {
-        "name": "Luis Fonsi"
-      },
-      "album": {
-        "title": "Me Despido"
-      }
-    },
-    {
-      "id": 623698202,
-      "title": "Calypso (Remix)",
-      "duration": 183,
-      "rank": 463862,
-      "artist": {
-        "name": "Luis Fonsi"
-      },
-      "album": {
-        "title": "VIDA"
-      }
-    },
-    {
-      "id": 669342482,
-      "title": "Date La Vuelta",
-      "duration": 219,
-      "rank": 494215,
-      "artist": {
-        "name": "Luis Fonsi"
-      },
-      "album": {
-        "title": "Date La Vuelta"
-      }
-    },
-    {
-      "id": 74929028,
-      "title": "Corazón En La Maleta",
-      "duration": 220,
-      "rank": 407325,
-      "artist": {
-        "name": "Luis Fonsi"
-      },
-      "album": {
-        "title": "Corazón En La Maleta"
-      }
-    },
-    {
-      "id": 2793120922,
-      "title": "San Juan",
-      "duration": 209,
-      "rank": 343749,
-      "artist": {
-        "name": "Luis Fonsi"
-      },
-      "album": {
-        "title": "El Viaje"
-      }
-    },
-    {
-      "id": 1241524272,
-      "title": "Vacío",
-      "duration": 167,
-      "rank": 468672,
-      "artist": {
-        "name": "Luis Fonsi"
-      },
-      "album": {
-        "title": "Vacío"
-      }
-    },
-    {
-      "id": 1183706242,
-      "title": "Despacito (Live)",
-      "duration": 274,
-      "rank": 211760,
-      "artist": {
-        "name": "Daddy Yankee"
-      },
-      "album": {
-        "title": "2K20, Pt. 3 (Live)"
-      }
-    },
-    {
-      "id": 15049538,
-      "title": "¿Quién Te Dijo Eso?",
-      "duration": 271,
-      "rank": 344859,
-      "artist": {
-        "name": "Luis Fonsi"
-      },
-      "album": {
-        "title": "Abrazar La Vida"
-      }
-    },
-    {
-      "id": 3564219781,
-      "title": "Vagabundo",
-      "duration": 207,
-      "rank": 765895,
-      "artist": {
-        "name": "Gusttavo Lima"
-      },
-      "album": {
-        "title": "Vagabundo"
-      }
-    },
-    {
-      "id": 78307706,
-      "title": "Que Quieres De Mi",
-      "duration": 274,
-      "rank": 360803,
-      "artist": {
-        "name": "Luis Fonsi"
-      },
-      "album": {
-        "title": "8 (Deluxe)"
-      }
-    },
-    {
-      "id": 144389810,
-      "title": "Despacito (Versión Salsa)",
-      "duration": 205,
-      "rank": 364055,
-      "artist": {
-        "name": "Luis Fonsi"
-      },
-      "album": {
-        "title": "Despacito (Versión Salsa)"
-      }
-    },
-    {
-      "id": 1386230782,
-      "title": "Bésame",
-      "duration": 169,
-      "rank": 477921,
-      "artist": {
-        "name": "Luis Fonsi"
-      },
-      "album": {
-        "title": "Bésame"
-      }
-    },
-    {
-      "id": 2793120902,
-      "title": "Andalucía",
-      "duration": 209,
-      "rank": 378193,
-      "artist": {
-        "name": "Luis Fonsi"
-      },
-      "album": {
-        "title": "El Viaje"
-      }
-    },
-    {
-      "id": 619668542,
-      "title": "Sola",
-      "duration": 205,
-      "rank": 429577,
-      "artist": {
-        "name": "Luis Fonsi"
-      },
-      "album": {
-        "title": "Sola"
-      }
-    },
-    {
-      "id": 15049547,
-      "title": "La Fuerza De Mi Corazon (Tema Principal de la Pelicula \"El Cid\")",
-      "duration": 252,
-      "rank": 208206,
-      "artist": {
-        "name": "Luis Fonsi"
-      },
-      "album": {
-        "title": "Abrazar La Vida"
-      }
-    },
-    {
-      "id": 2124388,
-      "title": "Aunque Estes Con El",
-      "duration": 278,
-      "rank": 268438,
-      "artist": {
-        "name": "Luis Fonsi"
-      },
-      "album": {
-        "title": "Palabras Del Silencio"
-      }
-    },
-    {
-      "id": 1621243742,
-      "title": "Vacaciones",
-      "duration": 155,
-      "rank": 475015,
-      "artist": {
-        "name": "Luis Fonsi"
-      },
-      "album": {
-        "title": "Vacaciones"
-      }
-    },
-    {
-      "id": 2655121552,
-      "title": "La Romana",
-      "duration": 155,
-      "rank": 442012,
-      "artist": {
-        "name": "Luis Fonsi"
-      },
-      "album": {
-        "title": "La Romana"
+        "title": "Aire (Versión Día)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/bc03623219475643f2662a8a4daea86d/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -357,247 +87,567 @@
         "name": "Luis Fonsi"
       },
       "album": {
-        "title": "Me Despido (Remix)"
+        "title": "Me Despido (Remix)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/25081254bc6388652e53328e9a806304/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 2617647062,
-      "title": "Santiago",
-      "duration": 199,
-      "rank": 299352,
-      "artist": {
-        "name": "Luis Fonsi"
-      },
-      "album": {
-        "title": "Santiago"
-      }
-    },
-    {
-      "id": 3602807062,
-      "title": "Te Lo Pido Por Favor",
-      "duration": 243,
-      "rank": 298276,
-      "artist": {
-        "name": "Juan Gabriel"
-      },
-      "album": {
-        "title": "Los Dúo (Deluxe)"
-      }
-    },
-    {
-      "id": 1055858522,
-      "title": "La Mentirosa",
-      "duration": 223,
-      "rank": 305233,
-      "artist": {
-        "name": "Luis Fonsi"
-      },
-      "album": {
-        "title": "La Mentirosa"
-      }
-    },
-    {
-      "id": 4678825,
-      "title": "Nada Es Para Siempre",
-      "duration": 240,
-      "rank": 369410,
-      "artist": {
-        "name": "Luis Fonsi"
-      },
-      "album": {
-        "title": "Paso A Paso"
-      }
-    },
-    {
-      "id": 2290881165,
-      "title": "Buenos Aires",
-      "duration": 177,
-      "rank": 349657,
-      "artist": {
-        "name": "Luis Fonsi"
-      },
-      "album": {
-        "title": "Buenos Aires"
-      }
-    },
-    {
-      "id": 934436832,
-      "title": "Sway (From Songland)",
-      "duration": 147,
-      "rank": 196839,
-      "artist": {
-        "name": "Luis Fonsi"
-      },
-      "album": {
-        "title": "Sway (From Songland)"
-      }
-    },
-    {
-      "id": 2793120892,
-      "title": "Santa Marta",
-      "duration": 200,
-      "rank": 312089,
-      "artist": {
-        "name": "Luis Fonsi"
-      },
-      "album": {
-        "title": "El Viaje"
-      }
-    },
-    {
-      "id": 2757214661,
-      "title": "Roma",
+      "id": 3564219781,
+      "title": "Vagabundo",
       "duration": 207,
-      "rank": 378708,
+      "rank": 743188,
       "artist": {
-        "name": "Luis Fonsi"
+        "name": "Gusttavo Lima"
       },
       "album": {
-        "title": "Roma"
+        "title": "Vagabundo",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8b08055c0eebb146a6aa17eb9ae64f96/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 2704432722,
-      "title": "Marbella",
-      "duration": 153,
-      "rank": 454459,
+      "id": 568139992,
+      "title": "Imposible",
+      "duration": 163,
+      "rank": 598188,
       "artist": {
         "name": "Luis Fonsi"
       },
       "album": {
-        "title": "Marbella"
+        "title": "Imposible",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a83f5a9a03b30d5d7ed562510acf8a8b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 15049547,
+      "title": "La Fuerza De Mi Corazon (Tema Principal de la Pelicula \"El Cid\")",
+      "duration": 252,
+      "rank": 207516,
+      "artist": {
+        "name": "Luis Fonsi"
+      },
+      "album": {
+        "title": "Abrazar La Vida",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/67d6381dce26183837deb8d228e206da/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2124394,
+      "title": "Aqui Estoy Yo",
+      "duration": 250,
+      "rank": 463843,
+      "artist": {
+        "name": "Luis Fonsi"
+      },
+      "album": {
+        "title": "Palabras Del Silencio",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ab32fe4d2e0e95cb6399b127e4fd0ab1/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 7278837,
+      "title": "¿Quién Te Dijo Eso?",
+      "duration": 271,
+      "rank": 143510,
+      "artist": {
+        "name": "Luis Fonsi"
+      },
+      "album": {
+        "title": "Exitos: 98:06",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/905ef756cd9ee6bd7b053f4bd936b372/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 669342482,
+      "title": "Date La Vuelta",
+      "duration": 219,
+      "rank": 494215,
+      "artist": {
+        "name": "Luis Fonsi"
+      },
+      "album": {
+        "title": "Date La Vuelta",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3db4107c503b4509fa0bddbdd7d997cc/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 74929028,
+      "title": "Corazón En La Maleta",
+      "duration": 220,
+      "rank": 407231,
+      "artist": {
+        "name": "Luis Fonsi"
+      },
+      "album": {
+        "title": "Corazón En La Maleta",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/36e8e0d3c96e548a21b6dd9aff2995e9/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1386230782,
+      "title": "Bésame",
+      "duration": 169,
+      "rank": 477921,
+      "artist": {
+        "name": "Luis Fonsi"
+      },
+      "album": {
+        "title": "Bésame",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/648d902a6b3efe3b0cc887cd1ef4ca38/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 405255262,
+      "title": "Party Animal",
+      "duration": 195,
+      "rank": 642277,
+      "artist": {
+        "name": "Charly Black"
+      },
+      "album": {
+        "title": "Party Animal",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b1dbb5718b6129a7da58fc0aec49bb34/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 623698202,
+      "title": "Calypso (Remix)",
+      "duration": 183,
+      "rank": 447829,
+      "artist": {
+        "name": "Luis Fonsi"
+      },
+      "album": {
+        "title": "VIDA",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7985ef4ccd9e66af2fc3c18d629689aa/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 2124385,
       "title": "Llueve Por Dentro",
       "duration": 237,
-      "rank": 234266,
+      "rank": 278061,
       "artist": {
         "name": "Luis Fonsi"
       },
       "album": {
-        "title": "Palabras Del Silencio"
-      }
-    },
-    {
-      "id": 1644507642,
-      "title": "Ley De Gravedad",
-      "duration": 142,
-      "rank": 363053,
-      "artist": {
-        "name": "Luis Fonsi"
-      },
-      "album": {
-        "title": "Ley De Gravedad"
-      }
-    },
-    {
-      "id": 1130577872,
-      "title": "Despacito \u0026 Échame La Culpa",
-      "duration": 273,
-      "rank": 299744,
-      "artist": {
-        "name": "Helene Fischer"
-      },
-      "album": {
-        "title": "Despacito \u0026 Échame La Culpa"
+        "title": "Palabras Del Silencio",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ab32fe4d2e0e95cb6399b127e4fd0ab1/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 144389864,
       "title": "Despacito",
       "duration": 228,
-      "rank": 440613,
+      "rank": 493550,
       "artist": {
         "name": "Luis Fonsi"
       },
       "album": {
-        "title": "Despacito (Versión Pop)"
+        "title": "Despacito (Versión Pop)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9fd6d3527f33f1880614af5d65ab4e7e/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 12352202,
-      "title": "Respira",
-      "duration": 258,
-      "rank": 226201,
+      "id": 2793120902,
+      "title": "Andalucía",
+      "duration": 209,
+      "rank": 354542,
       "artist": {
         "name": "Luis Fonsi"
       },
       "album": {
-        "title": "Tierra Firme"
+        "title": "El Viaje",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/dbd2c1befb4ab9675095608453619a90/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 3069015311,
-      "title": "Prayer In Your Eyes (From The Movie “Say A Little Prayer\")",
-      "duration": 207,
-      "rank": 194267,
+      "id": 2416652515,
+      "title": "Pasa La Página \"Panamá\"",
+      "duration": 170,
+      "rank": 298560,
       "artist": {
         "name": "Luis Fonsi"
       },
       "album": {
-        "title": "Prayer In Your Eyes (From The Movie “Say A Little Prayer)"
+        "title": "Pasa La Página \"Panamá\"",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c9ab0793892fd672c53f54b0d894f44e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2655121552,
+      "title": "La Romana",
+      "duration": 155,
+      "rank": 440419,
+      "artist": {
+        "name": "Luis Fonsi"
+      },
+      "album": {
+        "title": "La Romana",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f6e54680b1b28a2b7f7dd3a2a6d94178/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 144389810,
+      "title": "Despacito (Versión Salsa)",
+      "duration": 205,
+      "rank": 348493,
+      "artist": {
+        "name": "Luis Fonsi"
+      },
+      "album": {
+        "title": "Despacito (Versión Salsa)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6f981b932ee77b6ce347a9094f722ac7/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2793120922,
+      "title": "San Juan",
+      "duration": 209,
+      "rank": 360118,
+      "artist": {
+        "name": "Luis Fonsi"
+      },
+      "album": {
+        "title": "El Viaje",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/dbd2c1befb4ab9675095608453619a90/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4678825,
+      "title": "Nada Es Para Siempre",
+      "duration": 240,
+      "rank": 328597,
+      "artist": {
+        "name": "Luis Fonsi"
+      },
+      "album": {
+        "title": "Paso A Paso",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/bd2ecb0323ce31cea94e33154904ed85/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1621243742,
+      "title": "Vacaciones",
+      "duration": 155,
+      "rank": 475015,
+      "artist": {
+        "name": "Luis Fonsi"
+      },
+      "album": {
+        "title": "Vacaciones",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d6b70b1dc15cb60b80034bb02758ea47/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1055858522,
+      "title": "La Mentirosa",
+      "duration": 223,
+      "rank": 292168,
+      "artist": {
+        "name": "Luis Fonsi"
+      },
+      "album": {
+        "title": "La Mentirosa",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b762dc4d3187e569c99a62d83ea9bc77/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2124388,
+      "title": "Aunque Estes Con El",
+      "duration": 278,
+      "rank": 247939,
+      "artist": {
+        "name": "Luis Fonsi"
+      },
+      "album": {
+        "title": "Palabras Del Silencio",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ab32fe4d2e0e95cb6399b127e4fd0ab1/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1076966212,
+      "title": "Perfecta",
+      "duration": 195,
+      "rank": 405332,
+      "artist": {
+        "name": "Luis Fonsi"
+      },
+      "album": {
+        "title": "Perfecta",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a81080116380cafe4f1cc4a85351757f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2617647062,
+      "title": "Santiago",
+      "duration": 199,
+      "rank": 272823,
+      "artist": {
+        "name": "Luis Fonsi"
+      },
+      "album": {
+        "title": "Santiago",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/aa8394a414c676712c22d59079988a20/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2089477747,
+      "title": "CORAZONES ROTOS",
+      "duration": 230,
+      "rank": 343598,
+      "artist": {
+        "name": "Lola Indigo"
+      },
+      "album": {
+        "title": "CORAZONES ROTOS",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e8aca0445305b3e6306274bfb3118c82/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 696965792,
       "title": "Pa' Lante",
       "duration": 174,
-      "rank": 389921,
+      "rank": 357172,
       "artist": {
         "name": "Alex Sensation"
       },
       "album": {
-        "title": "Pa' Lante"
+        "title": "Pa' Lante",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/eb9a66a3b2c23305d47d1ab0774ed01b/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 995381,
-      "title": "Si No Te Hubiera Conocido",
-      "duration": 292,
-      "rank": 327546,
-      "artist": {
-        "name": "Christina Aguilera"
-      },
-      "album": {
-        "title": "Mi Reflejo"
-      }
-    },
-    {
-      "id": 12352210,
-      "title": "Se Supone",
-      "duration": 393,
-      "rank": 150243,
+      "id": 78307706,
+      "title": "Que Quieres De Mi",
+      "duration": 274,
+      "rank": 308338,
       "artist": {
         "name": "Luis Fonsi"
       },
       "album": {
-        "title": "Tierra Firme"
+        "title": "8 (Deluxe)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/da3152193e7cb279c9c1aa8197654daf/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 15049542,
-      "title": "Por Ti Podría Morir (Album Version)",
-      "duration": 240,
-      "rank": 210901,
+      "id": 12352209,
+      "title": "Claridad",
+      "duration": 245,
+      "rank": 184654,
       "artist": {
         "name": "Luis Fonsi"
       },
       "album": {
-        "title": "Abrazar La Vida"
+        "title": "Tierra Firme",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/22ad1fcd5b0ed575121d7d9395f98321/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1345132212,
+      "title": "Pues",
+      "duration": 127,
+      "rank": 237893,
+      "artist": {
+        "name": "R3HAB"
+      },
+      "album": {
+        "title": "Pues",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/dea2ce629dc5862f86208f372f0c7b8d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 623698152,
+      "title": "Más Fuerte Que Yo",
+      "duration": 229,
+      "rank": 309473,
+      "artist": {
+        "name": "Luis Fonsi"
+      },
+      "album": {
+        "title": "VIDA",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7985ef4ccd9e66af2fc3c18d629689aa/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 356004291,
+      "title": "Despacito (Versión Urbana/Sky)",
+      "duration": 222,
+      "rank": 300273,
+      "artist": {
+        "name": "Luis Fonsi"
+      },
+      "album": {
+        "title": "Despacito (Versión Urbana/Sky)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e378e2a11721927337932563f6bae5cf/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 543131842,
+      "title": "Sigamos Bailando",
+      "duration": 188,
+      "rank": 379199,
+      "artist": {
+        "name": "Gianluca Vacchi"
+      },
+      "album": {
+        "title": "Sigamos Bailando",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/59ad5d441cabbdbf73f33e344b3e21b9/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 12352202,
+      "title": "Respira",
+      "duration": 258,
+      "rank": 234564,
+      "artist": {
+        "name": "Luis Fonsi"
+      },
+      "album": {
+        "title": "Tierra Firme",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/22ad1fcd5b0ed575121d7d9395f98321/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 934436832,
+      "title": "Sway (From Songland)",
+      "duration": 147,
+      "rank": 186631,
+      "artist": {
+        "name": "Luis Fonsi"
+      },
+      "album": {
+        "title": "Sway (From Songland)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6630d09e27aedde8bbe120ff0575d73a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 623698062,
+      "title": "Sola",
+      "duration": 205,
+      "rank": 289714,
+      "artist": {
+        "name": "Luis Fonsi"
+      },
+      "album": {
+        "title": "VIDA",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7985ef4ccd9e66af2fc3c18d629689aa/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 623698132,
+      "title": "Tanto Para Nada",
+      "duration": 230,
+      "rank": 279438,
+      "artist": {
+        "name": "Luis Fonsi"
+      },
+      "album": {
+        "title": "VIDA",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7985ef4ccd9e66af2fc3c18d629689aa/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2290881165,
+      "title": "Buenos Aires",
+      "duration": 177,
+      "rank": 352599,
+      "artist": {
+        "name": "Luis Fonsi"
+      },
+      "album": {
+        "title": "Buenos Aires",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/20230c38eb3ffa7020be57a619f5754c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2704432722,
+      "title": "Marbella",
+      "duration": 153,
+      "rank": 413123,
+      "artist": {
+        "name": "Luis Fonsi"
+      },
+      "album": {
+        "title": "Marbella",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9305197ecdd10ca6018323dc4132164b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 623698172,
+      "title": "Ahí Estas Tú",
+      "duration": 202,
+      "rank": 291047,
+      "artist": {
+        "name": "Luis Fonsi"
+      },
+      "album": {
+        "title": "VIDA",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7985ef4ccd9e66af2fc3c18d629689aa/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 623698082,
+      "title": "Le Pido Al Cielo",
+      "duration": 248,
+      "rank": 334373,
+      "artist": {
+        "name": "Luis Fonsi"
+      },
+      "album": {
+        "title": "VIDA",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7985ef4ccd9e66af2fc3c18d629689aa/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2757214661,
+      "title": "Roma",
+      "duration": 207,
+      "rank": 390557,
+      "artist": {
+        "name": "Luis Fonsi"
+      },
+      "album": {
+        "title": "Roma",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/193ba02215bff9e28c5de6bce27a3e1a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 623698102,
+      "title": "Poco A Poco",
+      "duration": 176,
+      "rank": 375348,
+      "artist": {
+        "name": "Luis Fonsi"
+      },
+      "album": {
+        "title": "VIDA",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7985ef4ccd9e66af2fc3c18d629689aa/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 1476735692,
       "title": "Yo No Te Olvido",
       "duration": 162,
-      "rank": 339901,
+      "rank": 292993,
       "artist": {
         "name": "Cali Y El Dandee"
       },
       "album": {
-        "title": "Yo No Te Olvido"
+        "title": "Yo No Te Olvido",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b0cd2370ffda6c5a093ca410f9e3200f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 63461019,
+      "title": "Imagíname Sin Ti",
+      "duration": 247,
+      "rank": 321375,
+      "artist": {
+        "name": "Luis Fonsi"
+      },
+      "album": {
+        "title": "Romances",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f9dfba94c2ee7082afd03bf10d0e9cd4/250x250-000000-80-0-0.jpg"
       }
     }
   ]

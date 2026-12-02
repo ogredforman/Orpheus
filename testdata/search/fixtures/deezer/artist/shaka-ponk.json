@@ -1,27 +1,16 @@
 {
   "data": [
     {
-      "id": 4126793151,
-      "title": "My Name Is Stain",
-      "duration": 207,
-      "rank": 796428,
+      "id": 605633832,
+      "title": "How We Kill Stars",
+      "duration": 223,
+      "rank": 535731,
       "artist": {
         "name": "Shaka Ponk"
       },
       "album": {
-        "title": "The Geeks and the Jerkin' Socks"
-      }
-    },
-    {
-      "id": 605632792,
-      "title": "Smells Like Teen Spirit",
-      "duration": 331,
-      "rank": 729278,
-      "artist": {
-        "name": "Shaka Ponk"
-      },
-      "album": {
-        "title": "Smells Like Teen Spirit"
+        "title": "Bad Porn Movie Trax",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9fcbcd9e7874c95b217f0b036588f261/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -33,55 +22,34 @@
         "name": "Shaka Ponk"
       },
       "album": {
-        "title": "The Geeks and the Jerkin' Socks"
+        "title": "The Geeks and the Jerkin' Socks",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0685a6a08baac9cd42b156489c307df6/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 2589964032,
-      "title": "I'm Picky (Unplugged)",
-      "duration": 205,
-      "rank": 759637,
+      "id": 4126793151,
+      "title": "My Name Is Stain",
+      "duration": 207,
+      "rank": 796428,
       "artist": {
         "name": "Shaka Ponk"
       },
       "album": {
-        "title": "I'm Picky (Unplugged)"
+        "title": "The Geeks and the Jerkin' Socks",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0685a6a08baac9cd42b156489c307df6/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 605637302,
-      "title": "Bunker",
-      "duration": 234,
-      "rank": 489336,
+      "id": 605632792,
+      "title": "Smells Like Teen Spirit",
+      "duration": 331,
+      "rank": 761584,
       "artist": {
         "name": "Shaka Ponk"
       },
       "album": {
-        "title": "The Evol'"
-      }
-    },
-    {
-      "id": 605633832,
-      "title": "How We Kill Stars",
-      "duration": 223,
-      "rank": 504788,
-      "artist": {
-        "name": "Shaka Ponk"
-      },
-      "album": {
-        "title": "Bad Porn Movie Trax"
-      }
-    },
-    {
-      "id": 605634282,
-      "title": "Lucky G1rl",
-      "duration": 192,
-      "rank": 445443,
-      "artist": {
-        "name": "Shaka Ponk"
-      },
-      "album": {
-        "title": "The White Pixel Ape (Smoking Isolate to Keep in Shape)"
+        "title": "Smells Like Teen Spirit",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/bc4573af1f1ddc37e70573a1f5985094/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -93,19 +61,8 @@
         "name": "Shaka Ponk"
       },
       "album": {
-        "title": "The Geeks and the Jerkin' Socks"
-      }
-    },
-    {
-      "id": 605637272,
-      "title": "Gung Ho",
-      "duration": 306,
-      "rank": 520621,
-      "artist": {
-        "name": "Shaka Ponk"
-      },
-      "album": {
-        "title": "The Evol'"
+        "title": "The Geeks and the Jerkin' Socks",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0685a6a08baac9cd42b156489c307df6/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -117,79 +74,47 @@
         "name": "Shaka Ponk"
       },
       "album": {
-        "title": "The Evol'"
+        "title": "The Evol'",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4715551c192e32c5f853539af95ba953/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 605634292,
-      "title": "Wanna Get Free",
-      "duration": 181,
-      "rank": 636712,
+      "id": 2589964032,
+      "title": "I'm Picky (Unplugged)",
+      "duration": 205,
+      "rank": 759637,
       "artist": {
         "name": "Shaka Ponk"
       },
       "album": {
-        "title": "The White Pixel Ape (Smoking Isolate to Keep in Shape)"
+        "title": "I'm Picky (Unplugged)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c82084d0fd884017096391b7f9e7587f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 605637272,
+      "title": "Gung Ho",
+      "duration": 306,
+      "rank": 520621,
+      "artist": {
+        "name": "Shaka Ponk"
+      },
+      "album": {
+        "title": "The Evol'",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4715551c192e32c5f853539af95ba953/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 2894176151,
       "title": "Resign (2024)",
       "duration": 222,
-      "rank": 632296,
+      "rank": 669180,
       "artist": {
         "name": "Shaka Ponk"
       },
       "album": {
-        "title": "Resign (2024)"
-      }
-    },
-    {
-      "id": 605637502,
-      "title": "Twisted Minda (Live)",
-      "duration": 272,
-      "rank": 317869,
-      "artist": {
-        "name": "Shaka Ponk"
-      },
-      "album": {
-        "title": "Monkeys in Bercy"
-      }
-    },
-    {
-      "id": 605634392,
-      "title": "Heal Me Kill Me",
-      "duration": 296,
-      "rank": 380534,
-      "artist": {
-        "name": "Shaka Ponk"
-      },
-      "album": {
-        "title": "The White Pixel Ape (Smoking Isolate to Keep in Shape)"
-      }
-    },
-    {
-      "id": 605633932,
-      "title": "Stop the Bot",
-      "duration": 208,
-      "rank": 455964,
-      "artist": {
-        "name": "Shaka Ponk"
-      },
-      "album": {
-        "title": "Bad Porn Movie Trax"
-      }
-    },
-    {
-      "id": 2224414487,
-      "title": "Resign",
-      "duration": 222,
-      "rank": 548421,
-      "artist": {
-        "name": "Shaka Ponk"
-      },
-      "album": {
-        "title": "Shaka Ponk"
+        "title": "Resign (2024)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2234aceaa454d1438f9f18370ab548cf/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -201,43 +126,8 @@
         "name": "Shaka Ponk"
       },
       "album": {
-        "title": "Shaka Ponk"
-      }
-    },
-    {
-      "id": 605633962,
-      "title": "Disto Cake",
-      "duration": 199,
-      "rank": 417039,
-      "artist": {
-        "name": "Shaka Ponk"
-      },
-      "album": {
-        "title": "Loco Con da Frenchy Talkin' (Recycled Version 2009)"
-      }
-    },
-    {
-      "id": 2224414437,
-      "title": "J'aime pas les gens",
-      "duration": 269,
-      "rank": 656799,
-      "artist": {
-        "name": "Shaka Ponk"
-      },
-      "album": {
-        "title": "Shaka Ponk"
-      }
-    },
-    {
-      "id": 605637542,
-      "title": "Let's Bang (Live)",
-      "duration": 300,
-      "rank": 298798,
-      "artist": {
-        "name": "Shaka Ponk"
-      },
-      "album": {
-        "title": "Monkeys in Bercy"
+        "title": "Shaka Ponk",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2234aceaa454d1438f9f18370ab548cf/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -249,271 +139,8 @@
         "name": "Shaka Ponk"
       },
       "album": {
-        "title": "The Evol'"
-      }
-    },
-    {
-      "id": 4126793161,
-      "title": "Shiza Radio",
-      "duration": 300,
-      "rank": 346924,
-      "artist": {
-        "name": "Shaka Ponk"
-      },
-      "album": {
-        "title": "The Geeks and the Jerkin' Socks"
-      }
-    },
-    {
-      "id": 2224414397,
-      "title": "D'Essence",
-      "duration": 180,
-      "rank": 482375,
-      "artist": {
-        "name": "Shaka Ponk"
-      },
-      "album": {
-        "title": "Shaka Ponk"
-      }
-    },
-    {
-      "id": 2224414447,
-      "title": "Je m'avance",
-      "duration": 218,
-      "rank": 451791,
-      "artist": {
-        "name": "Shaka Ponk"
-      },
-      "album": {
-        "title": "Shaka Ponk"
-      }
-    },
-    {
-      "id": 958614702,
-      "title": "Demain demain",
-      "duration": 212,
-      "rank": 655368,
-      "artist": {
-        "name": "Blick Bassy"
-      },
-      "album": {
-        "title": "Demain demain"
-      }
-    },
-    {
-      "id": 2224414477,
-      "title": "Tout le monde danse",
-      "duration": 284,
-      "rank": 653115,
-      "artist": {
-        "name": "Shaka Ponk"
-      },
-      "album": {
-        "title": "Shaka Ponk"
-      }
-    },
-    {
-      "id": 605634352,
-      "title": "Story o' My Lf",
-      "duration": 294,
-      "rank": 602047,
-      "artist": {
-        "name": "Shaka Ponk"
-      },
-      "album": {
-        "title": "The White Pixel Ape (Smoking Isolate to Keep in Shape)"
-      }
-    },
-    {
-      "id": 605637392,
-      "title": "Killing Hallelujah",
-      "duration": 358,
-      "rank": 477680,
-      "artist": {
-        "name": "Shaka Ponk"
-      },
-      "album": {
-        "title": "The Evol'"
-      }
-    },
-    {
-      "id": 605634032,
-      "title": "Dot.Coma",
-      "duration": 208,
-      "rank": 342375,
-      "artist": {
-        "name": "Shaka Ponk"
-      },
-      "album": {
-        "title": "Loco Con da Frenchy Talkin' (Recycled Version 2009)"
-      }
-    },
-    {
-      "id": 605633972,
-      "title": "Eh Là Mala Lama Laïco",
-      "duration": 285,
-      "rank": 298407,
-      "artist": {
-        "name": "Shaka Ponk"
-      },
-      "album": {
-        "title": "Loco Con da Frenchy Talkin' (Recycled Version 2009)"
-      }
-    },
-    {
-      "id": 605634042,
-      "title": "My Boom Is Bumping",
-      "duration": 179,
-      "rank": 318461,
-      "artist": {
-        "name": "Shaka Ponk"
-      },
-      "album": {
-        "title": "Loco Con da Frenchy Talkin' (Recycled Version 2009)"
-      }
-    },
-    {
-      "id": 605633982,
-      "title": "Hell'o",
-      "duration": 170,
-      "rank": 432895,
-      "artist": {
-        "name": "Shaka Ponk"
-      },
-      "album": {
-        "title": "Loco Con da Frenchy Talkin' (Recycled Version 2009)"
-      }
-    },
-    {
-      "id": 4126793171,
-      "title": "Run Run Run",
-      "duration": 236,
-      "rank": 581044,
-      "artist": {
-        "name": "Shaka Ponk"
-      },
-      "album": {
-        "title": "The Geeks and the Jerkin' Socks"
-      }
-    },
-    {
-      "id": 605633822,
-      "title": "Some Guide",
-      "duration": 214,
-      "rank": 297090,
-      "artist": {
-        "name": "Shaka Ponk"
-      },
-      "album": {
-        "title": "Bad Porn Movie Trax"
-      }
-    },
-    {
-      "id": 605633992,
-      "title": "Body Cult",
-      "duration": 243,
-      "rank": 293586,
-      "artist": {
-        "name": "Shaka Ponk"
-      },
-      "album": {
-        "title": "Loco Con da Frenchy Talkin' (Recycled Version 2009)"
-      }
-    },
-    {
-      "id": 605634002,
-      "title": "Tekno Kills",
-      "duration": 224,
-      "rank": 298694,
-      "artist": {
-        "name": "Shaka Ponk"
-      },
-      "album": {
-        "title": "Loco Con da Frenchy Talkin' (Recycled Version 2009)"
-      }
-    },
-    {
-      "id": 2224414457,
-      "title": "Il y a",
-      "duration": 257,
-      "rank": 490453,
-      "artist": {
-        "name": "Shaka Ponk"
-      },
-      "album": {
-        "title": "Shaka Ponk"
-      }
-    },
-    {
-      "id": 605636722,
-      "title": "On the Ro'",
-      "duration": 174,
-      "rank": 324310,
-      "artist": {
-        "name": "Shaka Ponk"
-      },
-      "album": {
-        "title": "The Black Pixel Ape (Drinking Cigarettes to Take a Break)"
-      }
-    },
-    {
-      "id": 605644712,
-      "title": "Rocksta",
-      "duration": 272,
-      "rank": 358767,
-      "artist": {
-        "name": "Shaka Ponk"
-      },
-      "album": {
-        "title": "ApeTizer (100% Guaranteed Quality - The Best Quality for You)"
-      }
-    },
-    {
-      "id": 605634022,
-      "title": "Watch'ha",
-      "duration": 257,
-      "rank": 278503,
-      "artist": {
-        "name": "Shaka Ponk"
-      },
-      "album": {
-        "title": "Loco Con da Frenchy Talkin' (Recycled Version 2009)"
-      }
-    },
-    {
-      "id": 605634082,
-      "title": "Spit",
-      "duration": 256,
-      "rank": 405054,
-      "artist": {
-        "name": "Shaka Ponk"
-      },
-      "album": {
-        "title": "Loco Con da Frenchy Talkin' (Recycled Version 2009)"
-      }
-    },
-    {
-      "id": 605633792,
-      "title": "Twisted Minda",
-      "duration": 190,
-      "rank": 484638,
-      "artist": {
-        "name": "Shaka Ponk"
-      },
-      "album": {
-        "title": "Bad Porn Movie Trax"
-      }
-    },
-    {
-      "id": 2653858052,
-      "title": "Sirens Call",
-      "duration": 230,
-      "rank": 534299,
-      "artist": {
-        "name": "Shaka Ponk"
-      },
-      "album": {
-        "title": "Tôt ou tard - 25 ans (Édition 2024)"
+        "title": "The Evol'",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4715551c192e32c5f853539af95ba953/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -525,31 +152,164 @@
         "name": "Shaka Ponk"
       },
       "album": {
-        "title": "The Geeks and the Jerkin' Socks"
+        "title": "The Geeks and the Jerkin' Socks",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0685a6a08baac9cd42b156489c307df6/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 3046683671,
-      "title": "House of the Rising Sun (Live on Mars)",
-      "duration": 337,
-      "rank": 559379,
+      "id": 958614702,
+      "title": "Demain demain",
+      "duration": 212,
+      "rank": 655368,
+      "artist": {
+        "name": "Blick Bassy"
+      },
+      "album": {
+        "title": "Demain demain",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a75d170ccec436906d0572c4df4710a4/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 605634392,
+      "title": "Heal Me Kill Me",
+      "duration": 296,
+      "rank": 380534,
       "artist": {
         "name": "Shaka Ponk"
       },
       "album": {
-        "title": "Shaka Ponk (Deluxe)"
+        "title": "The White Pixel Ape (Smoking Isolate to Keep in Shape)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/bddcdc01354b12080621aa16460a7104/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 605637532,
-      "title": "I'm Picky (Live)",
-      "duration": 240,
-      "rank": 425828,
+      "id": 605644712,
+      "title": "Rocksta",
+      "duration": 272,
+      "rank": 401352,
       "artist": {
         "name": "Shaka Ponk"
       },
       "album": {
-        "title": "Monkeys in Bercy"
+        "title": "ApeTizer (100% Guaranteed Quality - The Best Quality for You)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c963f96ca6d991e1008d8f749405ca49/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2224414487,
+      "title": "Resign",
+      "duration": 222,
+      "rank": 548421,
+      "artist": {
+        "name": "Shaka Ponk"
+      },
+      "album": {
+        "title": "Shaka Ponk",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2234aceaa454d1438f9f18370ab548cf/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 605634292,
+      "title": "Wanna Get Free",
+      "duration": 181,
+      "rank": 636712,
+      "artist": {
+        "name": "Shaka Ponk"
+      },
+      "album": {
+        "title": "The White Pixel Ape (Smoking Isolate to Keep in Shape)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/bddcdc01354b12080621aa16460a7104/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3046683611,
+      "title": "The Underground",
+      "duration": 186,
+      "rank": 390427,
+      "artist": {
+        "name": "Shaka Ponk"
+      },
+      "album": {
+        "title": "Shaka Ponk (Deluxe)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/91cc406eed7c2c01b2e2c1d962b6b895/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4126793171,
+      "title": "Run Run Run",
+      "duration": 236,
+      "rank": 581044,
+      "artist": {
+        "name": "Shaka Ponk"
+      },
+      "album": {
+        "title": "The Geeks and the Jerkin' Socks",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0685a6a08baac9cd42b156489c307df6/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2224414447,
+      "title": "Je m'avance",
+      "duration": 218,
+      "rank": 469998,
+      "artist": {
+        "name": "Shaka Ponk"
+      },
+      "album": {
+        "title": "Shaka Ponk",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2234aceaa454d1438f9f18370ab548cf/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 605634352,
+      "title": "Story o' My Lf",
+      "duration": 294,
+      "rank": 602047,
+      "artist": {
+        "name": "Shaka Ponk"
+      },
+      "album": {
+        "title": "The White Pixel Ape (Smoking Isolate to Keep in Shape)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/bddcdc01354b12080621aa16460a7104/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2653858052,
+      "title": "Sirens Call",
+      "duration": 230,
+      "rank": 534299,
+      "artist": {
+        "name": "Shaka Ponk"
+      },
+      "album": {
+        "title": "Tôt ou tard - 25 ans (Édition 2024)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e2c144a86a4f4339dc3965c1aca09ebd/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2224414477,
+      "title": "Tout le monde danse",
+      "duration": 284,
+      "rank": 653115,
+      "artist": {
+        "name": "Shaka Ponk"
+      },
+      "album": {
+        "title": "Shaka Ponk",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2234aceaa454d1438f9f18370ab548cf/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 605634382,
+      "title": "Altered Native Soul",
+      "duration": 324,
+      "rank": 411200,
+      "artist": {
+        "name": "Shaka Ponk"
+      },
+      "album": {
+        "title": "The White Pixel Ape (Smoking Isolate to Keep in Shape)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/bddcdc01354b12080621aa16460a7104/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -561,43 +321,333 @@
         "name": "Shaka Ponk"
       },
       "album": {
-        "title": "The Evol'"
+        "title": "The Evol'",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4715551c192e32c5f853539af95ba953/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 605633932,
+      "title": "Stop the Bot",
+      "duration": 208,
+      "rank": 419909,
+      "artist": {
+        "name": "Shaka Ponk"
+      },
+      "album": {
+        "title": "Bad Porn Movie Trax",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9fcbcd9e7874c95b217f0b036588f261/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3046683671,
+      "title": "House of the Rising Sun (Live on Mars)",
+      "duration": 337,
+      "rank": 559379,
+      "artist": {
+        "name": "Shaka Ponk"
+      },
+      "album": {
+        "title": "Shaka Ponk (Deluxe)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/91cc406eed7c2c01b2e2c1d962b6b895/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 4126793131,
       "title": "I'm a Lady",
       "duration": 287,
-      "rank": 455189,
+      "rank": 451621,
       "artist": {
         "name": "Shaka Ponk"
       },
       "album": {
-        "title": "The Geeks and the Jerkin' Socks"
+        "title": "The Geeks and the Jerkin' Socks",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0685a6a08baac9cd42b156489c307df6/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4126792891,
+      "title": "Shiza Radio (2020)",
+      "duration": 297,
+      "rank": 508239,
+      "artist": {
+        "name": "Shaka Ponk"
+      },
+      "album": {
+        "title": "Apelogies",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e84f925c4aaee0a042611cc7940bd34b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 605633962,
+      "title": "Disto Cake",
+      "duration": 199,
+      "rank": 415363,
+      "artist": {
+        "name": "Shaka Ponk"
+      },
+      "album": {
+        "title": "Loco Con da Frenchy Talkin' (Recycled Version 2009)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a916044ae4e69728e04e070e99b0205c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2224414437,
+      "title": "J'aime pas les gens",
+      "duration": 269,
+      "rank": 656799,
+      "artist": {
+        "name": "Shaka Ponk"
+      },
+      "album": {
+        "title": "Shaka Ponk",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2234aceaa454d1438f9f18370ab548cf/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 605634322,
+      "title": "Black Listed",
+      "duration": 359,
+      "rank": 465782,
+      "artist": {
+        "name": "Shaka Ponk"
+      },
+      "album": {
+        "title": "The White Pixel Ape (Smoking Isolate to Keep in Shape)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/bddcdc01354b12080621aa16460a7104/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 605633792,
+      "title": "Twisted Minda",
+      "duration": 190,
+      "rank": 484638,
+      "artist": {
+        "name": "Shaka Ponk"
+      },
+      "album": {
+        "title": "Bad Porn Movie Trax",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9fcbcd9e7874c95b217f0b036588f261/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 605634332,
+      "title": "An Eloquent",
+      "duration": 283,
+      "rank": 414585,
+      "artist": {
+        "name": "Shaka Ponk"
+      },
+      "album": {
+        "title": "The White Pixel Ape (Smoking Isolate to Keep in Shape)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/bddcdc01354b12080621aa16460a7104/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 605634082,
+      "title": "Spit",
+      "duration": 256,
+      "rank": 405054,
+      "artist": {
+        "name": "Shaka Ponk"
+      },
+      "album": {
+        "title": "Loco Con da Frenchy Talkin' (Recycled Version 2009)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a916044ae4e69728e04e070e99b0205c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 605637302,
+      "title": "Bunker",
+      "duration": 234,
+      "rank": 489336,
+      "artist": {
+        "name": "Shaka Ponk"
+      },
+      "album": {
+        "title": "The Evol'",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4715551c192e32c5f853539af95ba953/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 605687622,
+      "title": "Morir Cantando",
+      "duration": 358,
+      "rank": 431498,
+      "artist": {
+        "name": "Shaka Ponk"
+      },
+      "album": {
+        "title": "The Black Pixel Ape (Drinking Cigarettes to Take a Break) [Deezer Edition]",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/dd4f63cd3409c902184f7e60573e49e2/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 605637392,
+      "title": "Killing Hallelujah",
+      "duration": 358,
+      "rank": 477680,
+      "artist": {
+        "name": "Shaka Ponk"
+      },
+      "album": {
+        "title": "The Evol'",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4715551c192e32c5f853539af95ba953/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2224414467,
+      "title": "Multiply",
+      "duration": 224,
+      "rank": 468887,
+      "artist": {
+        "name": "Shaka Ponk"
+      },
+      "album": {
+        "title": "Shaka Ponk",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2234aceaa454d1438f9f18370ab548cf/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 605634282,
+      "title": "Lucky G1rl",
+      "duration": 192,
+      "rank": 447241,
+      "artist": {
+        "name": "Shaka Ponk"
+      },
+      "album": {
+        "title": "The White Pixel Ape (Smoking Isolate to Keep in Shape)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/bddcdc01354b12080621aa16460a7104/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 605637382,
+      "title": "Mysterious Ways",
+      "duration": 271,
+      "rank": 502052,
+      "artist": {
+        "name": "Shaka Ponk"
+      },
+      "album": {
+        "title": "The Evol'",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4715551c192e32c5f853539af95ba953/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 605637502,
+      "title": "Twisted Minda (Live)",
+      "duration": 272,
+      "rank": 319793,
+      "artist": {
+        "name": "Shaka Ponk"
+      },
+      "album": {
+        "title": "Monkeys in Bercy",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/27833a5aa7fb39ea668fe6b3d90a69b7/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 2224414407,
       "title": "Alegria",
       "duration": 316,
-      "rank": 539641,
+      "rank": 534868,
       "artist": {
         "name": "Shaka Ponk"
       },
       "album": {
-        "title": "Shaka Ponk"
+        "title": "Shaka Ponk",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2234aceaa454d1438f9f18370ab548cf/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 605634382,
-      "title": "Altered Native Soul",
-      "duration": 324,
-      "rank": 416094,
+      "id": 605637542,
+      "title": "Let's Bang (Live)",
+      "duration": 300,
+      "rank": 321633,
       "artist": {
         "name": "Shaka Ponk"
       },
       "album": {
-        "title": "The White Pixel Ape (Smoking Isolate to Keep in Shape)"
+        "title": "Monkeys in Bercy",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/27833a5aa7fb39ea668fe6b3d90a69b7/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2224414397,
+      "title": "D'Essence",
+      "duration": 180,
+      "rank": 482375,
+      "artist": {
+        "name": "Shaka Ponk"
+      },
+      "album": {
+        "title": "Shaka Ponk",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2234aceaa454d1438f9f18370ab548cf/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 605633942,
+      "title": "French Touch Puta Madre (Live)",
+      "duration": 493,
+      "rank": 281739,
+      "artist": {
+        "name": "Shaka Ponk"
+      },
+      "album": {
+        "title": "Bad Porn Movie Trax",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9fcbcd9e7874c95b217f0b036588f261/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 605634032,
+      "title": "Dot.Coma",
+      "duration": 208,
+      "rank": 338595,
+      "artist": {
+        "name": "Shaka Ponk"
+      },
+      "album": {
+        "title": "Loco Con da Frenchy Talkin' (Recycled Version 2009)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a916044ae4e69728e04e070e99b0205c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 605633972,
+      "title": "Eh Là Mala Lama Laïco",
+      "duration": 285,
+      "rank": 336069,
+      "artist": {
+        "name": "Shaka Ponk"
+      },
+      "album": {
+        "title": "Loco Con da Frenchy Talkin' (Recycled Version 2009)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a916044ae4e69728e04e070e99b0205c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 605634042,
+      "title": "My Boom Is Bumping",
+      "duration": 179,
+      "rank": 305853,
+      "artist": {
+        "name": "Shaka Ponk"
+      },
+      "album": {
+        "title": "Loco Con da Frenchy Talkin' (Recycled Version 2009)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a916044ae4e69728e04e070e99b0205c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 605633982,
+      "title": "Hell'o",
+      "duration": 170,
+      "rank": 430687,
+      "artist": {
+        "name": "Shaka Ponk"
+      },
+      "album": {
+        "title": "Loco Con da Frenchy Talkin' (Recycled Version 2009)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a916044ae4e69728e04e070e99b0205c/250x250-000000-80-0-0.jpg"
       }
     }
   ]

@@ -1,15 +1,29 @@
 {
   "data": [
     {
-      "id": 613448192,
-      "title": "Working for the Weekend (Fitness Version 140 BPM)",
-      "duration": 274,
-      "rank": 22321,
+      "id": 6539608,
+      "title": "Clocks (Original Fashion Version)",
+      "duration": 299,
+      "rank": 73730,
       "artist": {
         "name": "Axel Force"
       },
       "album": {
-        "title": "Pure Kick Boxing 80S Hits Workout Collection (15 Tracks Non-Stop Mixed Compilation for Fitness \u0026 Workout - 140 BPM / 32 Count)"
+        "title": "Dance sabor latino",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0375d0cb9b58a4721c3586aae0c95b80/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 613448192,
+      "title": "Working for the Weekend (Fitness Version 140 BPM)",
+      "duration": 274,
+      "rank": 37710,
+      "artist": {
+        "name": "Axel Force"
+      },
+      "album": {
+        "title": "Pure Kick Boxing 80S Hits Workout Collection (15 Tracks Non-Stop Mixed Compilation for Fitness \u0026 Workout - 140 BPM / 32 Count)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9564860a08d6bc886c9c287f90b8454f/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -21,19 +35,8 @@
         "name": "Axel Force"
       },
       "album": {
-        "title": "Mega Dance Hrg Vol.2"
-      }
-    },
-    {
-      "id": 1298417662,
-      "title": "I Can't Get No Satisfaction (Workout Remix 128 Bpm)",
-      "duration": 210,
-      "rank": 55216,
-      "artist": {
-        "name": "Workout Music Tv"
-      },
-      "album": {
-        "title": "Running Hits Spring 2021 Workout Session (60 Minutes Non-Stop Mixed Compilation for Fitness \u0026 Workout 128 Bpm)"
+        "title": "Mega Dance Hrg Vol.2",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5916820a07e72d71dd2eb59ea78c4fe6/250x250-000000-80-0-0.jpg"
       }
     }
   ]

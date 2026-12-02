@@ -4,7 +4,7 @@
       "id": 3659829,
       "title": "I Write Sins Not Tragedies",
       "duration": 186,
-      "rank": 489574,
+      "rank": 450604,
       "artist": {
         "name": "Panic! At The Disco"
       },
@@ -40,10 +40,23 @@
       }
     },
     {
+      "id": 3659826,
+      "title": "Lying Is the Most Fun a Girl Can Have Without Taking Her Clothes Off",
+      "duration": 200,
+      "rank": 383539,
+      "artist": {
+        "name": "Panic! At The Disco"
+      },
+      "album": {
+        "title": "A Fever You Can't Sweat Out",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/bfb711ff0b1ea511c652ccc4e2493bf1/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
       "id": 4116913,
       "title": "New Perspective",
       "duration": 227,
-      "rank": 491070,
+      "rank": 501020,
       "artist": {
         "name": "Panic! At The Disco"
       },
@@ -53,10 +66,36 @@
       }
     },
     {
-      "id": 3659826,
-      "title": "Lying Is the Most Fun a Girl Can Have Without Taking Her Clothes Off",
-      "duration": 200,
-      "rank": 396682,
+      "id": 10161535,
+      "title": "The Ballad of Mona Lisa",
+      "duration": 226,
+      "rank": 551562,
+      "artist": {
+        "name": "Panic! At The Disco"
+      },
+      "album": {
+        "title": "Vices \u0026 Virtues",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/96851ff5d1aa00a04a7c9d0d36b74dca/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3659832,
+      "title": "Build God, Then We'll Talk",
+      "duration": 220,
+      "rank": 341873,
+      "artist": {
+        "name": "Panic! At The Disco"
+      },
+      "album": {
+        "title": "A Fever You Can't Sweat Out",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/bfb711ff0b1ea511c652ccc4e2493bf1/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3659828,
+      "title": "But It's Better If You Do",
+      "duration": 205,
+      "rank": 325002,
       "artist": {
         "name": "Panic! At The Disco"
       },
@@ -69,13 +108,52 @@
       "id": 116866554,
       "title": "Emperor's New Clothes",
       "duration": 158,
-      "rank": 582794,
+      "rank": 582236,
       "artist": {
         "name": "Panic! At The Disco"
       },
       "album": {
         "title": "Death of a Bachelor",
         "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9bc0f0530a19248354bb345e15fd4b1d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 792236,
+      "title": "Nine in the Afternoon (Single Mix)",
+      "duration": 191,
+      "rank": 369067,
+      "artist": {
+        "name": "Panic! At The Disco"
+      },
+      "album": {
+        "title": "Pretty. Odd.",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f346133b83331fecac14128889e3a6b1/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 116866556,
+      "title": "Death of a Bachelor",
+      "duration": 203,
+      "rank": 492668,
+      "artist": {
+        "name": "Panic! At The Disco"
+      },
+      "album": {
+        "title": "Death of a Bachelor",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9bc0f0530a19248354bb345e15fd4b1d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3659821,
+      "title": "The Only Difference Between Martyrdom and Suicide Is Press Coverage",
+      "duration": 174,
+      "rank": 352747,
+      "artist": {
+        "name": "Panic! At The Disco"
+      },
+      "album": {
+        "title": "A Fever You Can't Sweat Out",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/bfb711ff0b1ea511c652ccc4e2493bf1/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -92,19 +170,6 @@
       }
     },
     {
-      "id": 10161535,
-      "title": "The Ballad of Mona Lisa",
-      "duration": 226,
-      "rank": 582105,
-      "artist": {
-        "name": "Panic! At The Disco"
-      },
-      "album": {
-        "title": "Vices \u0026 Virtues",
-        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/96851ff5d1aa00a04a7c9d0d36b74dca/250x250-000000-80-0-0.jpg"
-      }
-    },
-    {
       "id": 116866548,
       "title": "Victorious",
       "duration": 178,
@@ -118,127 +183,23 @@
       }
     },
     {
-      "id": 3659832,
-      "title": "Build God, Then We'll Talk",
-      "duration": 220,
-      "rank": 344972,
-      "artist": {
-        "name": "Panic! At The Disco"
-      },
-      "album": {
-        "title": "A Fever You Can't Sweat Out",
-        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/bfb711ff0b1ea511c652ccc4e2493bf1/250x250-000000-80-0-0.jpg"
-      }
-    },
-    {
       "id": 71039597,
       "title": "This Is Gospel",
       "duration": 187,
-      "rank": 500878,
+      "rank": 485848,
       "artist": {
         "name": "Panic! At The Disco"
       },
       "album": {
         "title": "Too Weird to Live, Too Rare to Die!",
         "cover_medium": "https://cdn-images.dzcdn.net/images/cover/77debfbf2a94e8f5a59ddb3cb0853f6b/250x250-000000-80-0-0.jpg"
-      }
-    },
-    {
-      "id": 116866556,
-      "title": "Death of a Bachelor",
-      "duration": 203,
-      "rank": 487171,
-      "artist": {
-        "name": "Panic! At The Disco"
-      },
-      "album": {
-        "title": "Death of a Bachelor",
-        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9bc0f0530a19248354bb345e15fd4b1d/250x250-000000-80-0-0.jpg"
-      }
-    },
-    {
-      "id": 71039602,
-      "title": "Girls / Girls / Boys",
-      "duration": 206,
-      "rank": 495983,
-      "artist": {
-        "name": "Panic! At The Disco"
-      },
-      "album": {
-        "title": "Too Weird to Live, Too Rare to Die!",
-        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/77debfbf2a94e8f5a59ddb3cb0853f6b/250x250-000000-80-0-0.jpg"
-      }
-    },
-    {
-      "id": 3659828,
-      "title": "But It's Better If You Do",
-      "duration": 205,
-      "rank": 356134,
-      "artist": {
-        "name": "Panic! At The Disco"
-      },
-      "album": {
-        "title": "A Fever You Can't Sweat Out",
-        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/bfb711ff0b1ea511c652ccc4e2493bf1/250x250-000000-80-0-0.jpg"
-      }
-    },
-    {
-      "id": 792236,
-      "title": "Nine in the Afternoon (Single Mix)",
-      "duration": 191,
-      "rank": 362475,
-      "artist": {
-        "name": "Panic! At The Disco"
-      },
-      "album": {
-        "title": "Pretty. Odd.",
-        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f346133b83331fecac14128889e3a6b1/250x250-000000-80-0-0.jpg"
-      }
-    },
-    {
-      "id": 116866560,
-      "title": "LA Devotee",
-      "duration": 196,
-      "rank": 494674,
-      "artist": {
-        "name": "Panic! At The Disco"
-      },
-      "album": {
-        "title": "Death of a Bachelor",
-        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9bc0f0530a19248354bb345e15fd4b1d/250x250-000000-80-0-0.jpg"
-      }
-    },
-    {
-      "id": 71039601,
-      "title": "Nicotine",
-      "duration": 186,
-      "rank": 449067,
-      "artist": {
-        "name": "Panic! At The Disco"
-      },
-      "album": {
-        "title": "Too Weird to Live, Too Rare to Die!",
-        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/77debfbf2a94e8f5a59ddb3cb0853f6b/250x250-000000-80-0-0.jpg"
-      }
-    },
-    {
-      "id": 3659821,
-      "title": "The Only Difference Between Martyrdom and Suicide Is Press Coverage",
-      "duration": 174,
-      "rank": 337767,
-      "artist": {
-        "name": "Panic! At The Disco"
-      },
-      "album": {
-        "title": "A Fever You Can't Sweat Out",
-        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/bfb711ff0b1ea511c652ccc4e2493bf1/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 3659831,
       "title": "There's a Good Reason These Tables Are Numbered Honey, You Just Haven't Thought of It Yet",
       "duration": 196,
-      "rank": 338469,
+      "rank": 290323,
       "artist": {
         "name": "Panic! At The Disco"
       },
@@ -251,7 +212,7 @@
       "id": 3659824,
       "title": "Camisado",
       "duration": 191,
-      "rank": 284149,
+      "rank": 308404,
       "artist": {
         "name": "Panic! At The Disco"
       },
@@ -261,36 +222,23 @@
       }
     },
     {
-      "id": 1717308657,
-      "title": "Nine In the Afternoon",
+      "id": 71039598,
+      "title": "Miss Jackson (feat. LOLO)",
       "duration": 192,
-      "rank": 356735,
+      "rank": 482577,
       "artist": {
         "name": "Panic! At The Disco"
       },
       "album": {
-        "title": "Straight up 00's",
-        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/1d84c183309764d0f018af97a2dcb6e7/250x250-000000-80-0-0.jpg"
+        "title": "Too Weird to Live, Too Rare to Die!",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/77debfbf2a94e8f5a59ddb3cb0853f6b/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 3659825,
       "title": "Time to Dance",
       "duration": 202,
-      "rank": 315875,
-      "artist": {
-        "name": "Panic! At The Disco"
-      },
-      "album": {
-        "title": "A Fever You Can't Sweat Out",
-        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/bfb711ff0b1ea511c652ccc4e2493bf1/250x250-000000-80-0-0.jpg"
-      }
-    },
-    {
-      "id": 3659830,
-      "title": "I Constantly Thank God for Esteban",
-      "duration": 210,
-      "rank": 286534,
+      "rank": 323006,
       "artist": {
         "name": "Panic! At The Disco"
       },
@@ -303,7 +251,7 @@
       "id": 516351522,
       "title": "Hey Look Ma, I Made It",
       "duration": 169,
-      "rank": 481325,
+      "rank": 452539,
       "artist": {
         "name": "Panic! At The Disco"
       },
@@ -313,49 +261,10 @@
       }
     },
     {
-      "id": 116866552,
-      "title": "Hallelujah",
-      "duration": 180,
-      "rank": 394444,
-      "artist": {
-        "name": "Panic! At The Disco"
-      },
-      "album": {
-        "title": "Death of a Bachelor",
-        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9bc0f0530a19248354bb345e15fd4b1d/250x250-000000-80-0-0.jpg"
-      }
-    },
-    {
-      "id": 3659822,
-      "title": "London Beckoned Songs About Money Written by Machines",
-      "duration": 203,
-      "rank": 287485,
-      "artist": {
-        "name": "Panic! At The Disco"
-      },
-      "album": {
-        "title": "A Fever You Can't Sweat Out",
-        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/bfb711ff0b1ea511c652ccc4e2493bf1/250x250-000000-80-0-0.jpg"
-      }
-    },
-    {
-      "id": 516351542,
-      "title": "Roaring 20s",
+      "id": 71039601,
+      "title": "Nicotine",
       "duration": 186,
-      "rank": 436185,
-      "artist": {
-        "name": "Panic! At The Disco"
-      },
-      "album": {
-        "title": "Pray for the Wicked",
-        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/61a2e3b5a084305f503ea641e2841ecb/250x250-000000-80-0-0.jpg"
-      }
-    },
-    {
-      "id": 71039605,
-      "title": "Collar Full",
-      "duration": 198,
-      "rank": 333415,
+      "rank": 443428,
       "artist": {
         "name": "Panic! At The Disco"
       },
@@ -365,23 +274,10 @@
       }
     },
     {
-      "id": 116866558,
-      "title": "Crazy = Genius",
-      "duration": 198,
-      "rank": 440557,
-      "artist": {
-        "name": "Panic! At The Disco"
-      },
-      "album": {
-        "title": "Death of a Bachelor",
-        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9bc0f0530a19248354bb345e15fd4b1d/250x250-000000-80-0-0.jpg"
-      }
-    },
-    {
       "id": 792267,
       "title": "Northern Downpour",
       "duration": 247,
-      "rank": 305320,
+      "rank": 289018,
       "artist": {
         "name": "Panic! At The Disco"
       },
@@ -391,16 +287,68 @@
       }
     },
     {
-      "id": 71039598,
-      "title": "Miss Jackson (feat. LOLO)",
-      "duration": 192,
-      "rank": 471911,
+      "id": 116866560,
+      "title": "LA Devotee",
+      "duration": 196,
+      "rank": 498663,
+      "artist": {
+        "name": "Panic! At The Disco"
+      },
+      "album": {
+        "title": "Death of a Bachelor",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9bc0f0530a19248354bb345e15fd4b1d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 116866558,
+      "title": "Crazy = Genius",
+      "duration": 198,
+      "rank": 484668,
+      "artist": {
+        "name": "Panic! At The Disco"
+      },
+      "album": {
+        "title": "Death of a Bachelor",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9bc0f0530a19248354bb345e15fd4b1d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 71039602,
+      "title": "Girls / Girls / Boys",
+      "duration": 206,
+      "rank": 462994,
       "artist": {
         "name": "Panic! At The Disco"
       },
       "album": {
         "title": "Too Weird to Live, Too Rare to Die!",
         "cover_medium": "https://cdn-images.dzcdn.net/images/cover/77debfbf2a94e8f5a59ddb3cb0853f6b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 116866552,
+      "title": "Hallelujah",
+      "duration": 180,
+      "rank": 419225,
+      "artist": {
+        "name": "Panic! At The Disco"
+      },
+      "album": {
+        "title": "Death of a Bachelor",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9bc0f0530a19248354bb345e15fd4b1d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 516351512,
+      "title": "Say Amen (Saturday Night)",
+      "duration": 189,
+      "rank": 483471,
+      "artist": {
+        "name": "Panic! At The Disco"
+      },
+      "album": {
+        "title": "Pray for the Wicked",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/61a2e3b5a084305f503ea641e2841ecb/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -417,36 +365,23 @@
       }
     },
     {
+      "id": 1717308657,
+      "title": "Nine In the Afternoon",
+      "duration": 192,
+      "rank": 344965,
+      "artist": {
+        "name": "Panic! At The Disco"
+      },
+      "album": {
+        "title": "Straight up 00's",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/1d84c183309764d0f018af97a2dcb6e7/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
       "id": 10161544,
       "title": "Nearly Witches (Ever Since We Met...)",
       "duration": 256,
-      "rank": 300282,
-      "artist": {
-        "name": "Panic! At The Disco"
-      },
-      "album": {
-        "title": "Vices \u0026 Virtues",
-        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/96851ff5d1aa00a04a7c9d0d36b74dca/250x250-000000-80-0-0.jpg"
-      }
-    },
-    {
-      "id": 3659823,
-      "title": "Nails for Breakfast, Tacks for Snacks",
-      "duration": 203,
-      "rank": 292048,
-      "artist": {
-        "name": "Panic! At The Disco"
-      },
-      "album": {
-        "title": "A Fever You Can't Sweat Out",
-        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/bfb711ff0b1ea511c652ccc4e2493bf1/250x250-000000-80-0-0.jpg"
-      }
-    },
-    {
-      "id": 10161536,
-      "title": "Let's Kill Tonight",
-      "duration": 213,
-      "rank": 413498,
+      "rank": 310754,
       "artist": {
         "name": "Panic! At The Disco"
       },
@@ -459,7 +394,7 @@
       "id": 71039604,
       "title": "Far Too Young to Die",
       "duration": 197,
-      "rank": 358584,
+      "rank": 390096,
       "artist": {
         "name": "Panic! At The Disco"
       },
@@ -469,10 +404,36 @@
       }
     },
     {
-      "id": 10161539,
-      "title": "Trade Mistakes",
-      "duration": 216,
-      "rank": 288448,
+      "id": 792276,
+      "title": "When the Day Met the Night",
+      "duration": 293,
+      "rank": 223712,
+      "artist": {
+        "name": "Panic! At The Disco"
+      },
+      "album": {
+        "title": "Pretty. Odd.",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f346133b83331fecac14128889e3a6b1/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3659822,
+      "title": "London Beckoned Songs About Money Written by Machines",
+      "duration": 203,
+      "rank": 270362,
+      "artist": {
+        "name": "Panic! At The Disco"
+      },
+      "album": {
+        "title": "A Fever You Can't Sweat Out",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/bfb711ff0b1ea511c652ccc4e2493bf1/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 10161543,
+      "title": "Sarah Smiles",
+      "duration": 213,
+      "rank": 343020,
       "artist": {
         "name": "Panic! At The Disco"
       },
@@ -482,23 +443,62 @@
       }
     },
     {
-      "id": 516351512,
-      "title": "Say Amen (Saturday Night)",
-      "duration": 189,
-      "rank": 518233,
+      "id": 3659830,
+      "title": "I Constantly Thank God for Esteban",
+      "duration": 210,
+      "rank": 256868,
       "artist": {
         "name": "Panic! At The Disco"
       },
       "album": {
-        "title": "Pray for the Wicked",
-        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/61a2e3b5a084305f503ea641e2841ecb/250x250-000000-80-0-0.jpg"
+        "title": "A Fever You Can't Sweat Out",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/bfb711ff0b1ea511c652ccc4e2493bf1/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 792304,
-      "title": "She Had the World",
-      "duration": 227,
-      "rank": 194359,
+      "id": 792242,
+      "title": "She's a Handsome Woman",
+      "duration": 192,
+      "rank": 189759,
+      "artist": {
+        "name": "Panic! At The Disco"
+      },
+      "album": {
+        "title": "Pretty. Odd.",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f346133b83331fecac14128889e3a6b1/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 10161536,
+      "title": "Let's Kill Tonight",
+      "duration": 213,
+      "rank": 405615,
+      "artist": {
+        "name": "Panic! At The Disco"
+      },
+      "album": {
+        "title": "Vices \u0026 Virtues",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/96851ff5d1aa00a04a7c9d0d36b74dca/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3659823,
+      "title": "Nails for Breakfast, Tacks for Snacks",
+      "duration": 203,
+      "rank": 294409,
+      "artist": {
+        "name": "Panic! At The Disco"
+      },
+      "album": {
+        "title": "A Fever You Can't Sweat Out",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/bfb711ff0b1ea511c652ccc4e2493bf1/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 792257,
+      "title": "That Green Gentleman (Things Have Changed)",
+      "duration": 195,
+      "rank": 263404,
       "artist": {
         "name": "Panic! At The Disco"
       },
@@ -511,7 +511,7 @@
       "id": 14615969,
       "title": "C'mon (Single Version)",
       "duration": 214,
-      "rank": 304925,
+      "rank": 325884,
       "artist": {
         "name": "Panic! At The Disco"
       },
@@ -521,62 +521,10 @@
       }
     },
     {
-      "id": 116866562,
-      "title": "Golden Days",
-      "duration": 254,
-      "rank": 408551,
-      "artist": {
-        "name": "Panic! At The Disco"
-      },
-      "album": {
-        "title": "Death of a Bachelor",
-        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9bc0f0530a19248354bb345e15fd4b1d/250x250-000000-80-0-0.jpg"
-      }
-    },
-    {
-      "id": 792257,
-      "title": "That Green Gentleman (Things Have Changed)",
-      "duration": 195,
-      "rank": 237935,
-      "artist": {
-        "name": "Panic! At The Disco"
-      },
-      "album": {
-        "title": "Pretty. Odd.",
-        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f346133b83331fecac14128889e3a6b1/250x250-000000-80-0-0.jpg"
-      }
-    },
-    {
-      "id": 71039603,
-      "title": "Casual Affair",
-      "duration": 197,
-      "rank": 358931,
-      "artist": {
-        "name": "Panic! At The Disco"
-      },
-      "album": {
-        "title": "Too Weird to Live, Too Rare to Die!",
-        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/77debfbf2a94e8f5a59ddb3cb0853f6b/250x250-000000-80-0-0.jpg"
-      }
-    },
-    {
-      "id": 71039599,
-      "title": "Vegas Lights",
-      "duration": 189,
-      "rank": 329632,
-      "artist": {
-        "name": "Panic! At The Disco"
-      },
-      "album": {
-        "title": "Too Weird to Live, Too Rare to Die!",
-        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/77debfbf2a94e8f5a59ddb3cb0853f6b/250x250-000000-80-0-0.jpg"
-      }
-    },
-    {
-      "id": 516351502,
-      "title": "(Fuck A) Silver Lining",
-      "duration": 168,
-      "rank": 294038,
+      "id": 516351572,
+      "title": "The Overpass",
+      "duration": 177,
+      "rank": 326292,
       "artist": {
         "name": "Panic! At The Disco"
       },
@@ -586,49 +534,23 @@
       }
     },
     {
-      "id": 10161537,
-      "title": "Hurricane",
-      "duration": 265,
-      "rank": 344004,
-      "artist": {
-        "name": "Panic! At The Disco"
-      },
-      "album": {
-        "title": "Vices \u0026 Virtues",
-        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/96851ff5d1aa00a04a7c9d0d36b74dca/250x250-000000-80-0-0.jpg"
-      }
-    },
-    {
-      "id": 792287,
-      "title": "The Piano Knows Something I Don't Know",
-      "duration": 223,
-      "rank": 184085,
+      "id": 792260,
+      "title": "I Have Friends in Holy Spaces",
+      "duration": 116,
+      "rank": 166616,
       "artist": {
         "name": "Panic! At The Disco"
       },
       "album": {
         "title": "Pretty. Odd.",
         "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f346133b83331fecac14128889e3a6b1/250x250-000000-80-0-0.jpg"
-      }
-    },
-    {
-      "id": 10161542,
-      "title": "The Calendar",
-      "duration": 283,
-      "rank": 262937,
-      "artist": {
-        "name": "Panic! At The Disco"
-      },
-      "album": {
-        "title": "Vices \u0026 Virtues",
-        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/96851ff5d1aa00a04a7c9d0d36b74dca/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 116866564,
       "title": "The Good, the Bad and the Dirty",
       "duration": 171,
-      "rank": 389044,
+      "rank": 382380,
       "artist": {
         "name": "Panic! At The Disco"
       },
@@ -638,16 +560,94 @@
       }
     },
     {
-      "id": 516351582,
-      "title": "King of the Clouds",
-      "duration": 160,
-      "rank": 381426,
+      "id": 10161540,
+      "title": "Ready to Go (Get Me Out of My Mind)",
+      "duration": 217,
+      "rank": 391104,
       "artist": {
         "name": "Panic! At The Disco"
       },
       "album": {
-        "title": "Pray for the Wicked",
-        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/61a2e3b5a084305f503ea641e2841ecb/250x250-000000-80-0-0.jpg"
+        "title": "Vices \u0026 Virtues",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/96851ff5d1aa00a04a7c9d0d36b74dca/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 71039605,
+      "title": "Collar Full",
+      "duration": 198,
+      "rank": 334951,
+      "artist": {
+        "name": "Panic! At The Disco"
+      },
+      "album": {
+        "title": "Too Weird to Live, Too Rare to Die!",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/77debfbf2a94e8f5a59ddb3cb0853f6b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 116866562,
+      "title": "Golden Days",
+      "duration": 254,
+      "rank": 390134,
+      "artist": {
+        "name": "Panic! At The Disco"
+      },
+      "album": {
+        "title": "Death of a Bachelor",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9bc0f0530a19248354bb345e15fd4b1d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 792250,
+      "title": "Do You Know What I'm Seeing?",
+      "duration": 254,
+      "rank": 221083,
+      "artist": {
+        "name": "Panic! At The Disco"
+      },
+      "album": {
+        "title": "Pretty. Odd.",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f346133b83331fecac14128889e3a6b1/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 116866568,
+      "title": "Impossible Year",
+      "duration": 202,
+      "rank": 341833,
+      "artist": {
+        "name": "Panic! At The Disco"
+      },
+      "album": {
+        "title": "Death of a Bachelor",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9bc0f0530a19248354bb345e15fd4b1d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 803932652,
+      "title": "Into the Unknown (Panic! At The Disco Version)",
+      "duration": 189,
+      "rank": 526510,
+      "artist": {
+        "name": "Panic! At The Disco"
+      },
+      "album": {
+        "title": "Frozen 2 (Original Motion Picture Soundtrack/Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/bf38ba918f72837998b7c8918846ad43/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 71039599,
+      "title": "Vegas Lights",
+      "duration": 189,
+      "rank": 337646,
+      "artist": {
+        "name": "Panic! At The Disco"
+      },
+      "album": {
+        "title": "Too Weird to Live, Too Rare to Die!",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/77debfbf2a94e8f5a59ddb3cb0853f6b/250x250-000000-80-0-0.jpg"
       }
     }
   ]

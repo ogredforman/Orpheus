@@ -10,7 +10,22 @@
         "name": "Dua Lipa"
       },
       "album": {
-        "title": "Future Nostalgia"
+        "title": "Future Nostalgia",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f8364f090ba04f1b19b381ec0390f3e4/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1093313332,
+      "title": "Levitating (feat. DaBaby)",
+      "duration": 203,
+      "rank": 741079,
+      "isrc": "GBAHT2000942",
+      "artist": {
+        "name": "Dua Lipa"
+      },
+      "album": {
+        "title": "Levitating (feat. DaBaby)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/dcacd1ec05df9b16b85f0d2b71816b55/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -23,20 +38,92 @@
         "name": "Dua Lipa"
       },
       "album": {
-        "title": "Future Nostalgia (The Moonlight Edition)"
+        "title": "Future Nostalgia (The Moonlight Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ddc6b752586a1eb1ab4c6579eae03344/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1067328532,
+      "title": "Levitating",
+      "duration": 203,
+      "rank": 379036,
+      "isrc": "GBAHT1901299",
+      "artist": {
+        "name": "Dua Lipa"
+      },
+      "album": {
+        "title": "September",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/86a18cd1c725bbb7f65cb6039875a6e9/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1124841752,
+      "title": "Levitating (feat. DaBaby)",
+      "duration": 203,
+      "rank": 524786,
+      "isrc": "GBAHT2000942",
+      "artist": {
+        "name": "Dua Lipa"
+      },
+      "album": {
+        "title": "Future Nostalgia",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f8364f090ba04f1b19b381ec0390f3e4/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1234350252,
+      "title": "Levitating",
+      "duration": 203,
+      "rank": 319434,
+      "isrc": "GBAHT1901299",
+      "artist": {
+        "name": "Dua Lipa"
+      },
+      "album": {
+        "title": "Future Nostalgia (The Moonlight Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ddc6b752586a1eb1ab4c6579eae03344/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 3113200651,
       "title": "Levitating (Live from the Royal Albert Hall)",
       "duration": 264,
-      "rank": 478560,
+      "rank": 447776,
       "isrc": "GBAHT2400737",
       "artist": {
         "name": "Dua Lipa"
       },
       "album": {
-        "title": "Dua Lipa - Live from the Royal Albert Hall"
+        "title": "Dua Lipa - Live from the Royal Albert Hall",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/512ac88bf6636663303b73c3860d915b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1234638662,
+      "title": "Levitating",
+      "duration": 203,
+      "rank": 290463,
+      "isrc": "GBAHT1901299",
+      "artist": {
+        "name": "Dua Lipa"
+      },
+      "album": {
+        "title": "Future Nostalgia (The Moonlight Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ddc6b752586a1eb1ab4c6579eae03344/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4038634711,
+      "title": "Levitating",
+      "duration": 203,
+      "rank": 298028,
+      "isrc": "GBAHT1901299",
+      "artist": {
+        "name": "Dua Lipa"
+      },
+      "album": {
+        "title": "Dua Lipa - Live From Mexico",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/eddcc541f10b50db78bcd09e6595bcaa/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -49,85 +136,78 @@
         "name": "Dua Lipa"
       },
       "album": {
-        "title": "Dua Lipa - Live From Mexico"
+        "title": "Dua Lipa - Live From Mexico",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/eddcc541f10b50db78bcd09e6595bcaa/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1234350382,
+      "title": "Levitating (feat. DaBaby)",
+      "duration": 203,
+      "rank": 246209,
+      "isrc": "GBAHT2000942",
+      "artist": {
+        "name": "Dua Lipa"
+      },
+      "album": {
+        "title": "Future Nostalgia (The Moonlight Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ddc6b752586a1eb1ab4c6579eae03344/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2923129221,
+      "title": "Levitating (feat. DaBaby)",
+      "duration": 208,
+      "rank": 240552,
+      "isrc": "GBAHT2001061",
+      "artist": {
+        "name": "Dua Lipa"
+      },
+      "album": {
+        "title": "La Vida es un Remix",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9fe222a23ca8cb1ec58baebe73389e26/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1406784452,
+      "title": "Levitating (feat. DaBaby)",
+      "duration": 203,
+      "rank": 222596,
+      "isrc": "GBAHT2000942",
+      "artist": {
+        "name": "Dua Lipa"
+      },
+      "album": {
+        "title": "Summer Hits 2000-2021",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f9eb645354f844641965bbfe7567c122/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 2185926687,
       "title": "Levitating (Dua Lipa cover)",
       "duration": 278,
-      "rank": 24954,
+      "rank": 26102,
       "isrc": "FRDKW2303950",
       "artist": {
         "name": "INDAL"
       },
       "album": {
-        "title": "Set The Night On Fire"
+        "title": "Set The Night On Fire",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/559a8dce1c80676b6a9f0ace60f2dd51/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1047151572,
-      "title": "Levitating (feat. Madonna and Missy Elliott) [The Blessed Madonna Remix]",
-      "duration": 250,
-      "rank": 445898,
-      "isrc": "GBAHT2000584",
+      "id": 2768210991,
+      "title": "Bad Girls",
+      "duration": 65,
+      "rank": 31595,
+      "isrc": "QZMEP2125868",
       "artist": {
-        "name": "Dua Lipa"
+        "name": "sweetiele"
       },
       "album": {
-        "title": "Levitating (feat. Madonna and Missy Elliott) [The Blessed Madonna Remix]"
-      }
-    },
-    {
-      "id": 1193136852,
-      "title": "Levitating (Original by Dua Lipa feat. DaBaby)",
-      "duration": 177,
-      "rank": 97827,
-      "isrc": "CH7812076249",
-      "artist": {
-        "name": "Piano Cover by Lily Morgan"
-      },
-      "album": {
-        "title": "Levitating (Original by Dua Lipa feat. DaBaby)"
-      }
-    },
-    {
-      "id": 3416937891,
-      "title": "Levitating (feat. DaBaby) (Don Diablo Extended Remix)",
-      "duration": 268,
-      "rank": 57311,
-      "isrc": "GBAHT2001062",
-      "artist": {
-        "name": "Dua Lipa"
-      },
-      "album": {
-        "title": "Levitating (feat. DaBaby) (Don Diablo Extended Remix)"
-      }
-    },
-    {
-      "id": 2497506761,
-      "title": "Levitating (Originally performed by Dua Lipa)",
-      "duration": 203,
-      "rank": 38207,
-      "isrc": "SE5XG2351638",
-      "artist": {
-        "name": "The Dua Lipa Cover Band"
-      },
-      "album": {
-        "title": "Levitating (Originally performed by Dua Lipa)"
-      }
-    },
-    {
-      "id": 2217283147,
-      "title": "Levitating",
-      "duration": 156,
-      "rank": 100332,
-      "isrc": "USA2P2316812",
-      "artist": {
-        "name": "Acoustic Heartstrings"
-      },
-      "album": {
-        "title": "Acoustic Guitar Renditions of Dua Lipa"
+        "title": "Bad Girls",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/46d65ff7c7059179f16ccff7fb62a1f2/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -140,46 +220,22 @@
         "name": "Midnite String Quartet"
       },
       "album": {
-        "title": "MSQ Performs Dua Lipa"
+        "title": "MSQ Performs Dua Lipa",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/30eb5c7ec23d7a843fa346a23207796f/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1627897522,
-      "title": "Medley Dua Lipa: Levitating, Don't Start Now, Pretty Please",
-      "duration": 233,
-      "rank": 9336,
-      "isrc": "BCBQG2200002",
-      "artist": {
-        "name": "Ayleen"
-      },
-      "album": {
-        "title": "Medley Dua Lipa: Levitating, Don't Start Now, Pretty Please"
-      }
-    },
-    {
-      "id": 2876065432,
+      "id": 2217283147,
       "title": "Levitating",
-      "duration": 177,
-      "rank": 6887,
-      "isrc": "USA2P2442762",
+      "duration": 156,
+      "rank": 37269,
+      "isrc": "USA2P2316812",
       "artist": {
-        "name": "Roma Symphony Orchestra"
+        "name": "Acoustic Heartstrings"
       },
       "album": {
-        "title": "RSO Performs Dua Lipa"
-      }
-    },
-    {
-      "id": 2848261712,
-      "title": "Levitating",
-      "duration": 202,
-      "rank": 2756,
-      "isrc": "AUMEV2473357",
-      "artist": {
-        "name": "Piano Dreamland"
-      },
-      "album": {
-        "title": "Piano Renditions of Dua Lipa"
+        "title": "Acoustic Guitar Renditions of Dua Lipa",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0501759940ee7997857f9a71aa449f8a/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -192,111 +248,22 @@
         "name": "Singer's Best"
       },
       "album": {
-        "title": "Levitating (Karaoke Version Originally Performed by Dua Lipa)"
+        "title": "Levitating (Karaoke Version Originally Performed by Dua Lipa)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/55fea9810fb0b7bf20996dc28aaafa0f/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1125236692,
-      "title": "Levitating (As originally performed by Dua Lipa)",
-      "duration": 203,
-      "rank": 25090,
-      "isrc": "ITC092000423",
+      "id": 1627897522,
+      "title": "Medley Dua Lipa: Levitating, Don't Start Now, Pretty Please",
+      "duration": 233,
+      "rank": 9336,
+      "isrc": "BCBQG2200002",
       "artist": {
-        "name": "BT Band"
+        "name": "Ayleen"
       },
       "album": {
-        "title": "RADIO HITS vol. 31- K A R A O K E"
-      }
-    },
-    {
-      "id": 1095538882,
-      "title": "Levitating (Originally Performed by Dua Lipa) (Instrumental Version)",
-      "duration": 207,
-      "rank": 51458,
-      "isrc": "GBRBE0797434",
-      "artist": {
-        "name": "Hit The Button Karaoke"
-      },
-      "album": {
-        "title": "Karaoke Picks, Vol. 93"
-      }
-    },
-    {
-      "id": 1125236702,
-      "title": "Levitating + chorus (As originally performed by Dua Lipa)",
-      "duration": 206,
-      "rank": 26259,
-      "isrc": "ITC092000426",
-      "artist": {
-        "name": "BT Band"
-      },
-      "album": {
-        "title": "RADIO HITS vol. 31- K A R A O K E"
-      }
-    },
-    {
-      "id": 4005012471,
-      "title": "Levitating (Originally Perfomed By Dua Lipa) (Melody Karaoke Version)",
-      "duration": 204,
-      "rank": 100000,
-      "isrc": "KSB012309450",
-      "artist": {
-        "name": "ZZang KARAOKE"
-      },
-      "album": {
-        "title": "ZZang KARAOKE 2024 POP Vol.70"
-      }
-    },
-    {
-      "id": 3890795081,
-      "title": "Levitating (Originally Performed by Dua Lipa) (Acoustic Guitar Karaoke)",
-      "duration": 207,
-      "rank": 13697,
-      "isrc": "AURFF2202021",
-      "artist": {
-        "name": "Sing2Guitar"
-      },
-      "album": {
-        "title": "Levitating (Originally Performed by Dua Lipa) (Acoustic Guitar Karaoke)"
-      }
-    },
-    {
-      "id": 1536188502,
-      "title": "Levitating (Made Popular By Dua Lipa ft. DaBaby) [Karaoke Version]",
-      "duration": 213,
-      "rank": 10128,
-      "isrc": "USSYS1003708",
-      "artist": {
-        "name": "Party Tyme Karaoke"
-      },
-      "album": {
-        "title": "Party Tyme 108 (Karaoke Versions)"
-      }
-    },
-    {
-      "id": 1174352112,
-      "title": "Levitating (Karaoke Version Originally Performed By Dua Lipa feat. DaBaby)",
-      "duration": 187,
-      "rank": 1186,
-      "isrc": "DEXO22025394",
-      "artist": {
-        "name": "Cool Aid"
-      },
-      "album": {
-        "title": "Instrumental Playback Hits - Karaoke Remix Playlist 2020.2"
-      }
-    },
-    {
-      "id": 3891887181,
-      "title": "Levitating (Shortened) [Originally Performed by Dua Lipa] (Piano Karaoke Version)",
-      "duration": 207,
-      "rank": 25031,
-      "isrc": "AURFF2201647",
-      "artist": {
-        "name": "Sing2Piano"
-      },
-      "album": {
-        "title": "Levitating (Shortened) [Originally Performed by Dua Lipa] (Piano Karaoke Version)"
+        "title": "Medley Dua Lipa: Levitating, Don't Start Now, Pretty Please",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b38541e4703149e02c8c8256961e8fc3/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -309,20 +276,78 @@
         "name": "Instrumental Legends"
       },
       "album": {
-        "title": "Levitating (In the Style of Dua Lipa Feat. DaBaby) [Karaoke Version]"
+        "title": "Levitating (In the Style of Dua Lipa Feat. DaBaby) [Karaoke Version]",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b7505b6a6714dcbad971759a6304b733/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1056968762,
-      "title": "Levitating (The Blessed Madonna Remix) (Originally Performed by Dua Lipa, Madonna and Missy Elliot) (Instrumental)",
-      "duration": 243,
-      "rank": 20905,
-      "isrc": "USLZJ2003421",
+      "id": 1125236702,
+      "title": "Levitating + chorus (As originally performed by Dua Lipa)",
+      "duration": 206,
+      "rank": 26259,
+      "isrc": "ITC092000426",
       "artist": {
-        "name": "Karaoke Pro"
+        "name": "BT Band"
       },
       "album": {
-        "title": "Levitating (The Blessed Madonna Remix) (Originally Performed by Dua Lipa, Madonna and Missy Elliot) (Karaoke)"
+        "title": "RADIO HITS vol. 31- K A R A O K E",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e7d0ff57674942a08c33298d93432402/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3891887181,
+      "title": "Levitating (Shortened) [Originally Performed by Dua Lipa] (Piano Karaoke Version)",
+      "duration": 207,
+      "rank": 25031,
+      "isrc": "AURFF2201647",
+      "artist": {
+        "name": "Sing2Piano"
+      },
+      "album": {
+        "title": "Levitating (Shortened) [Originally Performed by Dua Lipa] (Piano Karaoke Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/29a343e636b0adb8845fbeb738cfab8e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4005012481,
+      "title": "Levitating (Originally Perfomed By Dua Lipa) (Instrumental Karaoke Version)",
+      "duration": 204,
+      "rank": 100000,
+      "isrc": "KSB012309451",
+      "artist": {
+        "name": "ZZang KARAOKE"
+      },
+      "album": {
+        "title": "ZZang KARAOKE 2024 POP Vol.70",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d37d91c827d53ea60a90775c539a9352/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1095538882,
+      "title": "Levitating (Originally Performed by Dua Lipa) (Instrumental Version)",
+      "duration": 207,
+      "rank": 51458,
+      "isrc": "GBRBE0797434",
+      "artist": {
+        "name": "Hit The Button Karaoke"
+      },
+      "album": {
+        "title": "Karaoke Picks, Vol. 93",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/18f05485db53b562a1c160ecd0e1b195/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2848261712,
+      "title": "Levitating",
+      "duration": 202,
+      "rank": 2756,
+      "isrc": "AUMEV2473357",
+      "artist": {
+        "name": "Piano Dreamland"
+      },
+      "album": {
+        "title": "Piano Renditions of Dua Lipa",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/50518c976fa4768b94b8e113bcbd409d/250x250-000000-80-0-0.jpg"
       }
     }
   ]

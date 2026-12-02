@@ -1,0 +1,654 @@
+{
+  "data": [
+    {
+      "id": 1516016272,
+      "title": "Dragostea Din Tei",
+      "duration": 203,
+      "rank": 443337,
+      "artist": {
+        "name": "Feuerschwanz"
+      },
+      "album": {
+        "title": "Memento Mori (Deluxe Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/220eb0b77172fefbff1dd050da4d71ee/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3223131521,
+      "title": "Knightclub (feat. Dag SDP)",
+      "duration": 200,
+      "rank": 388716,
+      "artist": {
+        "name": "Feuerschwanz"
+      },
+      "album": {
+        "title": "Knightclub",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b23653fd56bc4cf2644c37d1ef10f2ea/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3012092981,
+      "title": "The Dead Don't Die (feat. Feuerschwanz)",
+      "duration": 211,
+      "rank": 436128,
+      "artist": {
+        "name": "Dominum"
+      },
+      "album": {
+        "title": "The Dead Don't Die (feat. Feuerschwanz)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/30da8bc7e398422bd3d0c21a0734e15a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2639888552,
+      "title": "Highlander (English Version)",
+      "duration": 199,
+      "rank": 250000,
+      "artist": {
+        "name": "Feuerschwanz"
+      },
+      "album": {
+        "title": "Warriors",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ba1e45c5af2379edae874c35002380b3/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 917255892,
+      "title": "I See Fire",
+      "duration": 295,
+      "rank": 327367,
+      "artist": {
+        "name": "Feuerschwanz"
+      },
+      "album": {
+        "title": "Das Elfte Gebot (Deluxe Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e5b05373bd0ff15a6efa9b75548e7cf0/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1516016232,
+      "title": "Blinding Lights",
+      "duration": 189,
+      "rank": 309854,
+      "artist": {
+        "name": "Feuerschwanz"
+      },
+      "album": {
+        "title": "Memento Mori (Deluxe Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/220eb0b77172fefbff1dd050da4d71ee/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1551738332,
+      "title": "Warriors of the World United Feat. Angus Mcfife, Saltatio Mortis, Melissa Bonny",
+      "duration": 334,
+      "rank": 417396,
+      "artist": {
+        "name": "Feuerschwanz"
+      },
+      "album": {
+        "title": "Warriors of the World United",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/1baa6e47d9a1dfc2f9f52cb5eccee0f6/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2186020067,
+      "title": "Berzerkermode",
+      "duration": 189,
+      "rank": 373771,
+      "artist": {
+        "name": "Feuerschwanz"
+      },
+      "album": {
+        "title": "Berzerkermode",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b50f0da4d2505d594963e052c80bb58a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2639888562,
+      "title": "The Unholy Grail (feat. Dominum, Orden Ogan)",
+      "duration": 231,
+      "rank": 348992,
+      "artist": {
+        "name": "Feuerschwanz"
+      },
+      "album": {
+        "title": "Warriors",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ba1e45c5af2379edae874c35002380b3/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1516016172,
+      "title": "Feuer \u0026 Schwert",
+      "duration": 194,
+      "rank": 241133,
+      "artist": {
+        "name": "Feuerschwanz"
+      },
+      "album": {
+        "title": "Memento Mori (Deluxe Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/220eb0b77172fefbff1dd050da4d71ee/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2639888572,
+      "title": "The Forgotten Commandment",
+      "duration": 215,
+      "rank": 135984,
+      "artist": {
+        "name": "Feuerschwanz"
+      },
+      "album": {
+        "title": "Warriors",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ba1e45c5af2379edae874c35002380b3/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1516016222,
+      "title": "Skaldenmet",
+      "duration": 224,
+      "rank": 218519,
+      "artist": {
+        "name": "Feuerschwanz"
+      },
+      "album": {
+        "title": "Memento Mori (Deluxe Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/220eb0b77172fefbff1dd050da4d71ee/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1913381167,
+      "title": "Gimme! Gimme! Gimme!",
+      "duration": 187,
+      "rank": 178962,
+      "artist": {
+        "name": "Feuerschwanz"
+      },
+      "album": {
+        "title": "Gimme! Gimme! Gimme!",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/deb83fc1694dad3598d81023b0e79214/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2639888602,
+      "title": "Wardwarf (feat. Francesco Cavalieri)",
+      "duration": 216,
+      "rank": 280862,
+      "artist": {
+        "name": "Feuerschwanz"
+      },
+      "album": {
+        "title": "Warriors",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ba1e45c5af2379edae874c35002380b3/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2186287407,
+      "title": "Bastard von Asgard (feat. Fabienne Erni)",
+      "duration": 234,
+      "rank": 278670,
+      "artist": {
+        "name": "Feuerschwanz"
+      },
+      "album": {
+        "title": "Fegefeuer (Deluxe Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b50f0da4d2505d594963e052c80bb58a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1137682162,
+      "title": "Kaufmann und Maid",
+      "duration": 223,
+      "rank": 456098,
+      "artist": {
+        "name": "Saltatio Mortis"
+      },
+      "album": {
+        "title": "Kaufmann und Maid",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5fdc600e996803bf40c0acb12e064b37/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4380483191,
+      "title": "Donner",
+      "duration": 220,
+      "rank": 361927,
+      "artist": {
+        "name": "Dämmerland"
+      },
+      "album": {
+        "title": "Donner",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ed1c9d502059a8ebd1de74955030030a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3030762921,
+      "title": "Lords Of Fyre",
+      "duration": 222,
+      "rank": 314612,
+      "artist": {
+        "name": "Lord Of The Lost"
+      },
+      "album": {
+        "title": "Lords Of Fyre",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8f6a2e5c2f3067c7c287345aa7df880f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2639888662,
+      "title": "Valhalla Calling",
+      "duration": 228,
+      "rank": 319548,
+      "artist": {
+        "name": "Feuerschwanz"
+      },
+      "album": {
+        "title": "Warriors",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ba1e45c5af2379edae874c35002380b3/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2639888612,
+      "title": "Circlepit of Hell",
+      "duration": 229,
+      "rank": 180700,
+      "artist": {
+        "name": "Feuerschwanz"
+      },
+      "album": {
+        "title": "Warriors",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ba1e45c5af2379edae874c35002380b3/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1516016122,
+      "title": "Memento Mori",
+      "duration": 211,
+      "rank": 397603,
+      "artist": {
+        "name": "Feuerschwanz"
+      },
+      "album": {
+        "title": "Memento Mori (Deluxe Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/220eb0b77172fefbff1dd050da4d71ee/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3429085291,
+      "title": "Sam The Brave",
+      "duration": 191,
+      "rank": 246532,
+      "artist": {
+        "name": "Feuerschwanz"
+      },
+      "album": {
+        "title": "Knightclub",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2dd66a6015306591217acbcf5b649fa1/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 917255862,
+      "title": "Ding",
+      "duration": 208,
+      "rank": 359386,
+      "artist": {
+        "name": "Feuerschwanz"
+      },
+      "album": {
+        "title": "Das Elfte Gebot (Deluxe Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e5b05373bd0ff15a6efa9b75548e7cf0/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 130410956,
+      "title": "Krieger des Mets",
+      "duration": 280,
+      "rank": 152234,
+      "artist": {
+        "name": "Feuerschwanz"
+      },
+      "album": {
+        "title": "Sex is Muss",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/35d2f046c93fb34d72a8f9ecccd8e4a0/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 130410970,
+      "title": "Moralisch (höchst verwerflich)",
+      "duration": 197,
+      "rank": 215292,
+      "artist": {
+        "name": "Feuerschwanz"
+      },
+      "album": {
+        "title": "Sex is Muss",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/35d2f046c93fb34d72a8f9ecccd8e4a0/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1516016292,
+      "title": "Der Graf",
+      "duration": 202,
+      "rank": 113185,
+      "artist": {
+        "name": "Feuerschwanz"
+      },
+      "album": {
+        "title": "Memento Mori (Deluxe Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/220eb0b77172fefbff1dd050da4d71ee/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1516016392,
+      "title": "Hannibal (Intrumental)",
+      "duration": 202,
+      "rank": 50143,
+      "artist": {
+        "name": "Feuerschwanz"
+      },
+      "album": {
+        "title": "Memento Mori (Deluxe Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/220eb0b77172fefbff1dd050da4d71ee/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 917255802,
+      "title": "Mission Eskalation",
+      "duration": 210,
+      "rank": 178517,
+      "artist": {
+        "name": "Feuerschwanz"
+      },
+      "album": {
+        "title": "Das Elfte Gebot (Deluxe Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e5b05373bd0ff15a6efa9b75548e7cf0/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3429085271,
+      "title": "Testament",
+      "duration": 215,
+      "rank": 264568,
+      "artist": {
+        "name": "Feuerschwanz"
+      },
+      "album": {
+        "title": "Knightclub",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2dd66a6015306591217acbcf5b649fa1/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1516016132,
+      "title": "Untot im Drachenboot",
+      "duration": 215,
+      "rank": 368963,
+      "artist": {
+        "name": "Feuerschwanz"
+      },
+      "album": {
+        "title": "Memento Mori (Deluxe Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/220eb0b77172fefbff1dd050da4d71ee/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1516016142,
+      "title": "Ultima Nocte",
+      "duration": 218,
+      "rank": 314800,
+      "artist": {
+        "name": "Feuerschwanz"
+      },
+      "album": {
+        "title": "Memento Mori (Deluxe Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/220eb0b77172fefbff1dd050da4d71ee/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3313959541,
+      "title": "Gangnam Style",
+      "duration": 213,
+      "rank": 310186,
+      "artist": {
+        "name": "Feuerschwanz"
+      },
+      "album": {
+        "title": "Gangnam Style",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/48885656dea91be2797fc01a64609576/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 917255762,
+      "title": "Metfest",
+      "duration": 219,
+      "rank": 274064,
+      "artist": {
+        "name": "Feuerschwanz"
+      },
+      "album": {
+        "title": "Das Elfte Gebot (Deluxe Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e5b05373bd0ff15a6efa9b75548e7cf0/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 917255882,
+      "title": "Amen \u0026 Attack",
+      "duration": 233,
+      "rank": 219878,
+      "artist": {
+        "name": "Feuerschwanz"
+      },
+      "album": {
+        "title": "Das Elfte Gebot (Deluxe Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e5b05373bd0ff15a6efa9b75548e7cf0/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3388488931,
+      "title": "Das Elfte Gebot (Epic Edition)",
+      "duration": 242,
+      "rank": 122501,
+      "artist": {
+        "name": "Feuerschwanz"
+      },
+      "album": {
+        "title": "Das Elfte Gebot (Epic Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/451f2a1b0b28c35cdab45156c014b58b/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2186287577,
+      "title": "Dragostea Din Tei (Live in Wacken 2022)",
+      "duration": 260,
+      "rank": 137346,
+      "artist": {
+        "name": "Feuerschwanz"
+      },
+      "album": {
+        "title": "Fegefeuer (Deluxe Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b50f0da4d2505d594963e052c80bb58a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1516016182,
+      "title": "Das Herz eines Drachen",
+      "duration": 228,
+      "rank": 204197,
+      "artist": {
+        "name": "Feuerschwanz"
+      },
+      "album": {
+        "title": "Memento Mori (Deluxe Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/220eb0b77172fefbff1dd050da4d71ee/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 917255792,
+      "title": "Im Bauch des Wals",
+      "duration": 284,
+      "rank": 239596,
+      "artist": {
+        "name": "Feuerschwanz"
+      },
+      "album": {
+        "title": "Das Elfte Gebot (Deluxe Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e5b05373bd0ff15a6efa9b75548e7cf0/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3429086631,
+      "title": "Valhalla (Epic Edition)",
+      "duration": 212,
+      "rank": 138079,
+      "artist": {
+        "name": "Feuerschwanz"
+      },
+      "album": {
+        "title": "Knightclub (Deluxe Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2dd66a6015306591217acbcf5b649fa1/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1516016372,
+      "title": "Rohirrim (Intrumental)",
+      "duration": 232,
+      "rank": 48344,
+      "artist": {
+        "name": "Feuerschwanz"
+      },
+      "album": {
+        "title": "Memento Mori (Deluxe Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/220eb0b77172fefbff1dd050da4d71ee/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4290298162,
+      "title": "Carpe Noctem",
+      "duration": 188,
+      "rank": 297764,
+      "artist": {
+        "name": "Feuerschwanz"
+      },
+      "album": {
+        "title": "Carpe Noctem",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/59d8ac88bca20568c786398812c090e4/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1913824017,
+      "title": "The Final Countdown",
+      "duration": 282,
+      "rank": 237952,
+      "artist": {
+        "name": "Feuerschwanz"
+      },
+      "album": {
+        "title": "Todsünden",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/deb83fc1694dad3598d81023b0e79214/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1913823977,
+      "title": "Engel",
+      "duration": 266,
+      "rank": 204296,
+      "artist": {
+        "name": "Feuerschwanz"
+      },
+      "album": {
+        "title": "Todsünden",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/deb83fc1694dad3598d81023b0e79214/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3429085231,
+      "title": "Valhalla",
+      "duration": 213,
+      "rank": 169409,
+      "artist": {
+        "name": "Feuerschwanz"
+      },
+      "album": {
+        "title": "Knightclub",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2dd66a6015306591217acbcf5b649fa1/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 917255812,
+      "title": "Schildmaid",
+      "duration": 230,
+      "rank": 241172,
+      "artist": {
+        "name": "Feuerschwanz"
+      },
+      "album": {
+        "title": "Das Elfte Gebot (Deluxe Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e5b05373bd0ff15a6efa9b75548e7cf0/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1616852442,
+      "title": "Hurra Hurra die Pest ist da",
+      "duration": 257,
+      "rank": 259115,
+      "artist": {
+        "name": "Feuerschwanz"
+      },
+      "album": {
+        "title": "Metvernichter",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0d03fef7d25935094cf1c85bcf7e03da/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 534579162,
+      "title": "Die Hörner Hoch",
+      "duration": 227,
+      "rank": 312419,
+      "artist": {
+        "name": "Feuerschwanz"
+      },
+      "album": {
+        "title": "Methämmer",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/99b1d112d5918dc5871f0406c731725f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1913823917,
+      "title": "Hier kommt Alex",
+      "duration": 236,
+      "rank": 161805,
+      "artist": {
+        "name": "Feuerschwanz"
+      },
+      "album": {
+        "title": "Todsünden",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/deb83fc1694dad3598d81023b0e79214/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 917255782,
+      "title": "Kampfzwerg",
+      "duration": 215,
+      "rank": 291923,
+      "artist": {
+        "name": "Feuerschwanz"
+      },
+      "album": {
+        "title": "Das Elfte Gebot (Deluxe Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e5b05373bd0ff15a6efa9b75548e7cf0/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 534579152,
+      "title": "Schubsetanz",
+      "duration": 199,
+      "rank": 338716,
+      "artist": {
+        "name": "Feuerschwanz"
+      },
+      "album": {
+        "title": "Methämmer",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/99b1d112d5918dc5871f0406c731725f/250x250-000000-80-0-0.jpg"
+      }
+    }
+  ]
+}

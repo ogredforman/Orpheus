@@ -9,7 +9,8 @@
         "name": "Nirvana"
       },
       "album": {
-        "title": "Nevermind (Deluxe Edition)"
+        "title": "Nevermind (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/fb71ce45bc9d3f2cb53977cf18d43b0a/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -21,31 +22,8 @@
         "name": "Nirvana"
       },
       "album": {
-        "title": "Nevermind (30th Anniversary Super Deluxe)"
-      }
-    },
-    {
-      "id": 70466227,
-      "title": "Heart-Shaped Box",
-      "duration": 281,
-      "rank": 792382,
-      "artist": {
-        "name": "Nirvana"
-      },
-      "album": {
-        "title": "In Utero"
-      }
-    },
-    {
-      "id": 1105736,
-      "title": "The Man Who Sold The World (Live)",
-      "duration": 260,
-      "rank": 896767,
-      "artist": {
-        "name": "Nirvana"
-      },
-      "album": {
-        "title": "MTV Unplugged In New York"
+        "title": "Nevermind (30th Anniversary Super Deluxe)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/10e6b28ed3ec7c157844b3187d0ac2f4/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -57,31 +35,34 @@
         "name": "Nirvana"
       },
       "album": {
-        "title": "Nirvana"
+        "title": "Nirvana",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/753428fbca4850a4a63ce9e59a73a21c/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 13693487,
-      "title": "Breed",
-      "duration": 183,
-      "rank": 395388,
+      "id": 70466227,
+      "title": "Heart-Shaped Box",
+      "duration": 281,
+      "rank": 792382,
       "artist": {
         "name": "Nirvana"
       },
       "album": {
-        "title": "Nevermind (Remastered)"
+        "title": "In Utero",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4d0dfaf6d522f5323aebcc85903d92ac/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 13693492,
-      "title": "Lounge Act",
-      "duration": 156,
-      "rank": 308336,
+      "id": 1105736,
+      "title": "The Man Who Sold The World (Live)",
+      "duration": 260,
+      "rank": 896767,
       "artist": {
         "name": "Nirvana"
       },
       "album": {
-        "title": "Nevermind (Remastered)"
+        "title": "MTV Unplugged In New York",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/fe1082c5ef54876802146897e76b592e/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -93,7 +74,8 @@
         "name": "Nirvana"
       },
       "album": {
-        "title": "In Bloom / On A Plain / Lithium / Breed"
+        "title": "In Bloom / On A Plain / Lithium / Breed",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/10e6b28ed3ec7c157844b3187d0ac2f4/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -105,31 +87,8 @@
         "name": "Nirvana"
       },
       "album": {
-        "title": "In Utero"
-      }
-    },
-    {
-      "id": 1105746,
-      "title": "Where Did You Sleep Last Night (Live)",
-      "duration": 307,
-      "rank": 742912,
-      "artist": {
-        "name": "Nirvana"
-      },
-      "album": {
-        "title": "MTV Unplugged In New York"
-      }
-    },
-    {
-      "id": 529900431,
-      "title": "You Know You're Right",
-      "duration": 218,
-      "rank": 656405,
-      "artist": {
-        "name": "Nirvana"
-      },
-      "album": {
-        "title": "Nirvana"
+        "title": "In Utero",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4d0dfaf6d522f5323aebcc85903d92ac/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -141,7 +100,47 @@
         "name": "Nirvana"
       },
       "album": {
-        "title": "In Utero"
+        "title": "In Utero",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4d0dfaf6d522f5323aebcc85903d92ac/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 13693508,
+      "title": "Something In The Way",
+      "duration": 231,
+      "rank": 460581,
+      "artist": {
+        "name": "Nirvana"
+      },
+      "album": {
+        "title": "Nevermind (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/fb71ce45bc9d3f2cb53977cf18d43b0a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 13693487,
+      "title": "Breed",
+      "duration": 183,
+      "rank": 374346,
+      "artist": {
+        "name": "Nirvana"
+      },
+      "album": {
+        "title": "Nevermind (Remastered)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b8cb3222d8668ed4ed2d3172fb341a3a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 70466228,
+      "title": "Rape Me",
+      "duration": 170,
+      "rank": 759593,
+      "artist": {
+        "name": "Nirvana"
+      },
+      "album": {
+        "title": "In Utero",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4d0dfaf6d522f5323aebcc85903d92ac/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -153,79 +152,34 @@
         "name": "Nirvana"
       },
       "album": {
-        "title": "Nirvana"
+        "title": "Nirvana",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/753428fbca4850a4a63ce9e59a73a21c/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1105733,
-      "title": "About A Girl (Live)",
-      "duration": 217,
-      "rank": 744640,
+      "id": 1105746,
+      "title": "Where Did You Sleep Last Night (Live)",
+      "duration": 307,
+      "rank": 742912,
       "artist": {
         "name": "Nirvana"
       },
       "album": {
-        "title": "MTV Unplugged In New York"
+        "title": "MTV Unplugged In New York",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/fe1082c5ef54876802146897e76b592e/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1105744,
-      "title": "Lake Of Fire (Live)",
-      "duration": 175,
-      "rank": 635059,
+      "id": 529900431,
+      "title": "You Know You're Right",
+      "duration": 218,
+      "rank": 656405,
       "artist": {
         "name": "Nirvana"
       },
       "album": {
-        "title": "MTV Unplugged In New York"
-      }
-    },
-    {
-      "id": 13693491,
-      "title": "Drain You",
-      "duration": 224,
-      "rank": 286006,
-      "artist": {
-        "name": "Nirvana"
-      },
-      "album": {
-        "title": "Nevermind (Remastered)"
-      }
-    },
-    {
-      "id": 13693489,
-      "title": "Polly",
-      "duration": 174,
-      "rank": 304672,
-      "artist": {
-        "name": "Nirvana"
-      },
-      "album": {
-        "title": "Nevermind (Remastered)"
-      }
-    },
-    {
-      "id": 13693490,
-      "title": "Territorial Pissings",
-      "duration": 142,
-      "rank": 270135,
-      "artist": {
-        "name": "Nirvana"
-      },
-      "album": {
-        "title": "Nevermind (Remastered)"
-      }
-    },
-    {
-      "id": 70466050,
-      "title": "Marigold",
-      "duration": 153,
-      "rank": 515060,
-      "artist": {
-        "name": "Nirvana"
-      },
-      "album": {
-        "title": "In Utero (Deluxe Edition)"
+        "title": "Nirvana",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/753428fbca4850a4a63ce9e59a73a21c/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -237,103 +191,73 @@
         "name": "Nirvana"
       },
       "album": {
-        "title": "Bleach (Deluxe Edition)"
+        "title": "Bleach (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5c4474eb462a904d3b3e0ac13213e836/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 70466225,
-      "title": "Serve The Servants",
+      "id": 13693504,
+      "title": "Drain You",
+      "duration": 224,
+      "rank": 396618,
+      "artist": {
+        "name": "Nirvana"
+      },
+      "album": {
+        "title": "Nevermind (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/fb71ce45bc9d3f2cb53977cf18d43b0a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 13693492,
+      "title": "Lounge Act",
+      "duration": 156,
+      "rank": 308228,
+      "artist": {
+        "name": "Nirvana"
+      },
+      "album": {
+        "title": "Nevermind (Remastered)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b8cb3222d8668ed4ed2d3172fb341a3a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1105744,
+      "title": "Lake Of Fire (Live)",
+      "duration": 175,
+      "rank": 635059,
+      "artist": {
+        "name": "Nirvana"
+      },
+      "album": {
+        "title": "MTV Unplugged In New York",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/fe1082c5ef54876802146897e76b592e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1105733,
+      "title": "About A Girl (Live)",
       "duration": 217,
-      "rank": 534271,
+      "rank": 744640,
       "artist": {
         "name": "Nirvana"
       },
       "album": {
-        "title": "In Utero"
+        "title": "MTV Unplugged In New York",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/fe1082c5ef54876802146897e76b592e/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1137168492,
-      "title": "School",
-      "duration": 162,
-      "rank": 545099,
+      "id": 70466050,
+      "title": "Marigold",
+      "duration": 153,
+      "rank": 514004,
       "artist": {
         "name": "Nirvana"
       },
       "album": {
-        "title": "Bleach (Deluxe Edition)"
-      }
-    },
-    {
-      "id": 1105742,
-      "title": "Plateau (Live)",
-      "duration": 218,
-      "rank": 597878,
-      "artist": {
-        "name": "Nirvana"
-      },
-      "album": {
-        "title": "MTV Unplugged In New York"
-      }
-    },
-    {
-      "id": 549265772,
-      "title": "Aneurysm",
-      "duration": 275,
-      "rank": 533202,
-      "artist": {
-        "name": "Nirvana"
-      },
-      "album": {
-        "title": "Incesticide"
-      }
-    },
-    {
-      "id": 13693493,
-      "title": "Stay Away",
-      "duration": 211,
-      "rank": 258127,
-      "artist": {
-        "name": "Nirvana"
-      },
-      "album": {
-        "title": "Nevermind (Remastered)"
-      }
-    },
-    {
-      "id": 529900461,
-      "title": "Sliver",
-      "duration": 132,
-      "rank": 520164,
-      "artist": {
-        "name": "Nirvana"
-      },
-      "album": {
-        "title": "Nirvana"
-      }
-    },
-    {
-      "id": 1105743,
-      "title": "Oh Me (Live)",
-      "duration": 206,
-      "rank": 573835,
-      "artist": {
-        "name": "Nirvana"
-      },
-      "album": {
-        "title": "MTV Unplugged In New York"
-      }
-    },
-    {
-      "id": 13693494,
-      "title": "On A Plain",
-      "duration": 194,
-      "rank": 251305,
-      "artist": {
-        "name": "Nirvana"
-      },
-      "album": {
-        "title": "Nevermind (Remastered)"
+        "title": "In Utero (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/da53c541b5291a243f01628e5bb65643/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -345,127 +269,164 @@
         "name": "Nirvana"
       },
       "album": {
-        "title": "In Utero"
+        "title": "In Utero",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4d0dfaf6d522f5323aebcc85903d92ac/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 70466229,
-      "title": "Frances Farmer Will Have Her Revenge On Seattle",
-      "duration": 250,
-      "rank": 524700,
+      "id": 13693489,
+      "title": "Polly",
+      "duration": 174,
+      "rank": 309735,
       "artist": {
         "name": "Nirvana"
       },
       "album": {
-        "title": "In Utero"
+        "title": "Nevermind (Remastered)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b8cb3222d8668ed4ed2d3172fb341a3a/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 549265632,
-      "title": "Dive",
-      "duration": 233,
-      "rank": 457725,
+      "id": 13693490,
+      "title": "Territorial Pissings",
+      "duration": 142,
+      "rank": 294301,
       "artist": {
         "name": "Nirvana"
       },
       "album": {
-        "title": "Incesticide"
+        "title": "Nevermind (Remastered)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b8cb3222d8668ed4ed2d3172fb341a3a/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1105745,
-      "title": "All Apologies (Live)",
-      "duration": 263,
-      "rank": 603027,
+      "id": 70466225,
+      "title": "Serve The Servants",
+      "duration": 217,
+      "rank": 534271,
       "artist": {
         "name": "Nirvana"
       },
       "album": {
-        "title": "MTV Unplugged In New York"
+        "title": "In Utero",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4d0dfaf6d522f5323aebcc85903d92ac/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1105734,
-      "title": "Come As You Are (Live)",
-      "duration": 254,
-      "rank": 636392,
+      "id": 13693494,
+      "title": "On A Plain",
+      "duration": 194,
+      "rank": 227882,
       "artist": {
         "name": "Nirvana"
       },
       "album": {
-        "title": "MTV Unplugged In New York"
+        "title": "Nevermind (Remastered)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b8cb3222d8668ed4ed2d3172fb341a3a/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 70466231,
-      "title": "Very Ape",
-      "duration": 115,
-      "rank": 501660,
+      "id": 13693493,
+      "title": "Stay Away",
+      "duration": 211,
+      "rank": 265884,
       "artist": {
         "name": "Nirvana"
       },
       "album": {
-        "title": "In Utero"
+        "title": "Nevermind (Remastered)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b8cb3222d8668ed4ed2d3172fb341a3a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 549265772,
+      "title": "Aneurysm",
+      "duration": 275,
+      "rank": 533202,
+      "artist": {
+        "name": "Nirvana"
+      },
+      "album": {
+        "title": "Incesticide",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6ca145561feaf750192c8c5a4eca1b38/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 1137168472,
       "title": "Floyd The Barber",
       "duration": 138,
-      "rank": 461621,
+      "rank": 464304,
       "artist": {
         "name": "Nirvana"
       },
       "album": {
-        "title": "Bleach (Deluxe Edition)"
+        "title": "Bleach (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5c4474eb462a904d3b3e0ac13213e836/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 70466226,
-      "title": "Scentless Apprentice",
-      "duration": 228,
-      "rank": 518491,
+      "id": 529900461,
+      "title": "Sliver",
+      "duration": 132,
+      "rank": 520164,
       "artist": {
         "name": "Nirvana"
       },
       "album": {
-        "title": "In Utero"
+        "title": "Nirvana",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/753428fbca4850a4a63ce9e59a73a21c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1105734,
+      "title": "Come As You Are (Live)",
+      "duration": 254,
+      "rank": 666477,
+      "artist": {
+        "name": "Nirvana"
+      },
+      "album": {
+        "title": "MTV Unplugged In New York",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/fe1082c5ef54876802146897e76b592e/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 1137168522,
       "title": "Negative Creep",
       "duration": 175,
-      "rank": 460733,
+      "rank": 494526,
       "artist": {
         "name": "Nirvana"
       },
       "album": {
-        "title": "Bleach (Deluxe Edition)"
+        "title": "Bleach (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5c4474eb462a904d3b3e0ac13213e836/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1137168462,
-      "title": "Blew",
-      "duration": 174,
-      "rank": 541582,
+      "id": 529900561,
+      "title": "The Man Who Sold The World (Live)",
+      "duration": 260,
+      "rank": 597719,
       "artist": {
         "name": "Nirvana"
       },
       "album": {
-        "title": "Bleach (Deluxe Edition)"
+        "title": "Nirvana",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/753428fbca4850a4a63ce9e59a73a21c/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 78933852,
-      "title": "Sappy",
-      "duration": 205,
-      "rank": 528657,
+      "id": 1105743,
+      "title": "Oh Me (Live)",
+      "duration": 206,
+      "rank": 573835,
       "artist": {
         "name": "Nirvana"
       },
       "album": {
-        "title": "With The Lights Out - Box Set"
+        "title": "MTV Unplugged In New York",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/fe1082c5ef54876802146897e76b592e/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -477,127 +438,216 @@
         "name": "Nirvana"
       },
       "album": {
-        "title": "MTV Unplugged In New York"
+        "title": "MTV Unplugged In New York",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/fe1082c5ef54876802146897e76b592e/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1105740,
-      "title": "On A Plain (Live)",
-      "duration": 224,
-      "rank": 544087,
+      "id": 70466231,
+      "title": "Very Ape",
+      "duration": 115,
+      "rank": 501660,
       "artist": {
         "name": "Nirvana"
       },
       "album": {
-        "title": "MTV Unplugged In New York"
+        "title": "In Utero",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4d0dfaf6d522f5323aebcc85903d92ac/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1105737,
-      "title": "Pennyroyal Tea (Live)",
-      "duration": 220,
-      "rank": 561918,
+      "id": 1105742,
+      "title": "Plateau (Live)",
+      "duration": 218,
+      "rank": 601303,
       "artist": {
         "name": "Nirvana"
       },
       "album": {
-        "title": "MTV Unplugged In New York"
+        "title": "MTV Unplugged In New York",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/fe1082c5ef54876802146897e76b592e/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 549265682,
-      "title": "Molly's Lips (BBC John Peel Session 1990)",
-      "duration": 111,
-      "rank": 394674,
+      "id": 70466229,
+      "title": "Frances Farmer Will Have Her Revenge On Seattle",
+      "duration": 250,
+      "rank": 524700,
       "artist": {
         "name": "Nirvana"
       },
       "album": {
-        "title": "Incesticide"
+        "title": "In Utero",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4d0dfaf6d522f5323aebcc85903d92ac/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1137168492,
+      "title": "School",
+      "duration": 162,
+      "rank": 545099,
+      "artist": {
+        "name": "Nirvana"
+      },
+      "album": {
+        "title": "Bleach (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5c4474eb462a904d3b3e0ac13213e836/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 70466226,
+      "title": "Scentless Apprentice",
+      "duration": 228,
+      "rank": 512829,
+      "artist": {
+        "name": "Nirvana"
+      },
+      "album": {
+        "title": "In Utero",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4d0dfaf6d522f5323aebcc85903d92ac/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 70403742,
+      "title": "I Hate Myself And Want To Die (2013 Mix)",
+      "duration": 179,
+      "rank": 434945,
+      "artist": {
+        "name": "Nirvana"
+      },
+      "album": {
+        "title": "In Utero (Super Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7aa895fc7e3c22d5533817649f54f13f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 549265632,
+      "title": "Dive",
+      "duration": 233,
+      "rank": 457725,
+      "artist": {
+        "name": "Nirvana"
+      },
+      "album": {
+        "title": "Incesticide",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6ca145561feaf750192c8c5a4eca1b38/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1137168512,
+      "title": "Paper Cuts",
+      "duration": 246,
+      "rank": 476509,
+      "artist": {
+        "name": "Nirvana"
+      },
+      "album": {
+        "title": "Bleach (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5c4474eb462a904d3b3e0ac13213e836/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 70466235,
       "title": "Tourette's",
       "duration": 95,
-      "rank": 436113,
+      "rank": 469271,
       "artist": {
         "name": "Nirvana"
       },
       "album": {
-        "title": "In Utero"
+        "title": "In Utero",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4d0dfaf6d522f5323aebcc85903d92ac/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 13693496,
-      "title": "Endless, Nameless",
-      "duration": 400,
-      "rank": 181386,
+      "id": 1137168532,
+      "title": "Scoff",
+      "duration": 250,
+      "rank": 436446,
       "artist": {
         "name": "Nirvana"
       },
       "album": {
-        "title": "Nevermind (Remastered)"
+        "title": "Bleach (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5c4474eb462a904d3b3e0ac13213e836/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 70466232,
-      "title": "Milk It",
-      "duration": 234,
-      "rank": 450214,
+      "id": 1105737,
+      "title": "Pennyroyal Tea (Live)",
+      "duration": 220,
+      "rank": 595782,
       "artist": {
         "name": "Nirvana"
       },
       "album": {
-        "title": "In Utero"
+        "title": "MTV Unplugged In New York",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/fe1082c5ef54876802146897e76b592e/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1105739,
-      "title": "Polly (Live)",
-      "duration": 196,
-      "rank": 581789,
+      "id": 1137168462,
+      "title": "Blew",
+      "duration": 174,
+      "rank": 545279,
       "artist": {
         "name": "Nirvana"
       },
       "album": {
-        "title": "MTV Unplugged In New York"
+        "title": "Bleach (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5c4474eb462a904d3b3e0ac13213e836/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 549265692,
-      "title": "Son Of A Gun (BBC John Peel Session 1990)",
-      "duration": 168,
-      "rank": 383325,
+      "id": 1137168542,
+      "title": "Swap Meet",
+      "duration": 183,
+      "rank": 427119,
       "artist": {
         "name": "Nirvana"
       },
       "album": {
-        "title": "Incesticide"
+        "title": "Bleach (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5c4474eb462a904d3b3e0ac13213e836/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 549265752,
-      "title": "Aero Zeppelin",
-      "duration": 278,
-      "rank": 330284,
+      "id": 1105745,
+      "title": "All Apologies (Live)",
+      "duration": 263,
+      "rank": 603027,
       "artist": {
         "name": "Nirvana"
       },
       "album": {
-        "title": "Incesticide"
+        "title": "MTV Unplugged In New York",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/fe1082c5ef54876802146897e76b592e/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 78933790,
-      "title": "Lithium (Live Solo Acoustic)",
-      "duration": 108,
-      "rank": 474472,
+      "id": 78933852,
+      "title": "Sappy",
+      "duration": 205,
+      "rank": 528657,
       "artist": {
         "name": "Nirvana"
       },
       "album": {
-        "title": "With The Lights Out - Box Set"
+        "title": "With The Lights Out - Box Set",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/59f021fcf55435026bd3f1a18eacc94f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 549265682,
+      "title": "Molly's Lips (BBC John Peel Session 1990)",
+      "duration": 111,
+      "rank": 417095,
+      "artist": {
+        "name": "Nirvana"
+      },
+      "album": {
+        "title": "Incesticide",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6ca145561feaf750192c8c5a4eca1b38/250x250-000000-80-0-0.jpg"
       }
     }
   ]

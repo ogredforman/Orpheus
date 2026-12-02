@@ -10,215 +10,22 @@
         "name": "Queen"
       },
       "album": {
-        "title": "Bohemian Rhapsody (The Original Soundtrack)"
+        "title": "Bohemian Rhapsody (The Original Soundtrack)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5bbfab8ae2def08b9d58932b5e6121a4/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 4091936671,
       "title": "Bohemian Rhapsody",
       "duration": 354,
-      "rank": 715777,
+      "rank": 702227,
       "isrc": "GBUM71029604",
       "artist": {
         "name": "Queen"
       },
       "album": {
-        "title": "Bohemian Rhapsody (The Original Soundtrack)"
-      }
-    },
-    {
-      "id": 4091936791,
-      "title": "Ay-Oh (Live Aid)",
-      "duration": 41,
-      "rank": 462096,
-      "isrc": "GBUM71805981",
-      "artist": {
-        "name": "Queen"
-      },
-      "album": {
-        "title": "Bohemian Rhapsody (The Original Soundtrack)"
-      }
-    },
-    {
-      "id": 4091936781,
-      "title": "Radio Ga Ga (Live Aid)",
-      "duration": 246,
-      "rank": 627770,
-      "isrc": "GBUM71805980",
-      "artist": {
-        "name": "Queen"
-      },
-      "album": {
-        "title": "Bohemian Rhapsody (The Original Soundtrack)"
-      }
-    },
-    {
-      "id": 4091936641,
-      "title": "Killer Queen",
-      "duration": 182,
-      "rank": 828086,
-      "isrc": "GBUM71029606",
-      "artist": {
-        "name": "Queen"
-      },
-      "album": {
-        "title": "Bohemian Rhapsody (The Original Soundtrack)"
-      }
-    },
-    {
-      "id": 4092342471,
-      "title": "Bohemian Rhapsody (Live At Wembley Stadium / July 1986)",
-      "duration": 351,
-      "rank": 617130,
-      "isrc": "GBCEE0300050",
-      "artist": {
-        "name": "Queen"
-      },
-      "album": {
-        "title": "Live at Wembley Stadium"
-      }
-    },
-    {
-      "id": 4091936681,
-      "title": "Now I'm Here (Live At The Hammersmith Odeon, London / 1975)",
-      "duration": 266,
-      "rank": 454404,
-      "isrc": "GBUM71805974",
-      "artist": {
-        "name": "Queen"
-      },
-      "album": {
-        "title": "Bohemian Rhapsody (The Original Soundtrack)"
-      }
-    },
-    {
-      "id": 4298783512,
-      "title": "Bohemian Rhapsody",
-      "duration": 148,
-      "rank": 533488,
-      "isrc": "QZFYY2065104",
-      "artist": {
-        "name": "Angelina Jordan"
-      },
-      "album": {
-        "title": "Bohemian Rhapsody"
-      }
-    },
-    {
-      "id": 5617477,
-      "title": "Bohemian Rhapsody",
-      "duration": 238,
-      "rank": 512586,
-      "isrc": "USAT29800451",
-      "artist": {
-        "name": "The Braids"
-      },
-      "album": {
-        "title": "Here We Come"
-      }
-    },
-    {
-      "id": 4091936651,
-      "title": "Fat Bottomed Girls (Live In Paris, France, 27 February 1979)",
-      "duration": 278,
-      "rank": 493925,
-      "isrc": "GBUM71805973",
-      "artist": {
-        "name": "Queen"
-      },
-      "album": {
-        "title": "Bohemian Rhapsody (The Original Soundtrack)"
-      }
-    },
-    {
-      "id": 4091936741,
-      "title": "I Want To Break Free",
-      "duration": 223,
-      "rank": 734051,
-      "isrc": "GBUM71805978",
-      "artist": {
-        "name": "Queen"
-      },
-      "album": {
-        "title": "Bohemian Rhapsody (The Original Soundtrack)"
-      }
-    },
-    {
-      "id": 343545021,
-      "title": "Bohemian Rhapsody",
-      "duration": 355,
-      "rank": 431207,
-      "isrc": "USRC11700356",
-      "artist": {
-        "name": "Pentatonix"
-      },
-      "album": {
-        "title": "PTX Vol. IV - Classics"
-      }
-    },
-    {
-      "id": 107954168,
-      "title": "Bohemian Rhapsody",
-      "duration": 432,
-      "rank": 444544,
-      "isrc": "BRITK0800021",
-      "artist": {
-        "name": "Judson Mancebo"
-      },
-      "album": {
-        "title": "Babies Love Queen"
-      }
-    },
-    {
-      "id": 4091936801,
-      "title": "Hammer To Fall (Live Aid)",
-      "duration": 244,
-      "rank": 505736,
-      "isrc": "GBUM71805984",
-      "artist": {
-        "name": "Queen"
-      },
-      "album": {
-        "title": "Bohemian Rhapsody (The Original Soundtrack)"
-      }
-    },
-    {
-      "id": 94973468,
-      "title": "Bohemian Rhapsody (feat. The White Buffalo, Billy Valentine \u0026 Franky Perez) (From Sons of Anarchy)",
-      "duration": 402,
-      "rank": 419591,
-      "isrc": "USQX91401767",
-      "artist": {
-        "name": "The Forest Rangers"
-      },
-      "album": {
-        "title": "Songs of Anarchy, Vol. 4 (Music from Sons of Anarchy)"
-      }
-    },
-    {
-      "id": 4092314011,
-      "title": "Bohemian Rhapsody (Live At Milton Keynes Bowl / June 1982)",
-      "duration": 338,
-      "rank": 446864,
-      "isrc": "GBCEE0400076",
-      "artist": {
-        "name": "Queen"
-      },
-      "album": {
-        "title": "On Fire: Live At The Bowl"
-      }
-    },
-    {
-      "id": 401359152,
-      "title": "Bohemian Rhapsody",
-      "duration": 251,
-      "rank": 408737,
-      "isrc": "US3DF1722026",
-      "artist": {
-        "name": "Randy Coleman"
-      },
-      "album": {
-        "title": "Bohemian Rhapsody"
+        "title": "Bohemian Rhapsody (The Original Soundtrack)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5bbfab8ae2def08b9d58932b5e6121a4/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -231,98 +38,316 @@
         "name": "Panic! At The Disco"
       },
       "album": {
-        "title": "Suicide Squad: The Album"
+        "title": "Suicide Squad: The Album",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/552f4b953a02ecb92268b1c7a80d9b2d/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 4092335271,
-      "title": "Bohemian Rhapsody (Live)",
-      "duration": 328,
-      "rank": 390308,
-      "isrc": "GBCEE0700025",
+      "id": 4092338861,
+      "title": "Bohemian Rhapsody",
+      "duration": 355,
+      "rank": 475358,
+      "isrc": "GBUM71029604",
       "artist": {
         "name": "Queen"
       },
       "album": {
-        "title": "Queen Rock Montreal"
+        "title": "Greatest Hits",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3856be3ba91c7009c6e469d9e57c7ea9/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4091936681,
+      "title": "Now I'm Here (Live At The Hammersmith Odeon, London / 1975)",
+      "duration": 266,
+      "rank": 454404,
+      "isrc": "GBUM71805974",
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Bohemian Rhapsody (The Original Soundtrack)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5bbfab8ae2def08b9d58932b5e6121a4/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4091936791,
+      "title": "Ay-Oh (Live Aid)",
+      "duration": 41,
+      "rank": 462096,
+      "isrc": "GBUM71805981",
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Bohemian Rhapsody (The Original Soundtrack)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5bbfab8ae2def08b9d58932b5e6121a4/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4092336041,
+      "title": "Bohemian Rhapsody",
+      "duration": 358,
+      "rank": 494827,
+      "isrc": "GBUM71029604",
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "The Platinum Collection",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7d9ac548995daae90ebad9b694e132c5/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3093637591,
+      "title": "Bohemian Rapsody (Live)",
+      "duration": 337,
+      "rank": 105127,
+      "isrc": "RSA042401235",
+      "artist": {
+        "name": "40 Fingers"
+      },
+      "album": {
+        "title": "Tri boje zvuka (LIVE)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/db9dbd94f0dac2bdc94e78f7ad36b04e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1118438012,
+      "title": "Bohemian Rapsody",
+      "duration": 256,
+      "rank": 32982,
+      "isrc": "QZMZ92018027",
+      "artist": {
+        "name": "Maestro Misiuk"
+      },
+      "album": {
+        "title": "Maestro Misiuk In Concert, Vol. 2",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2814a32fdb0273bdb8d4096dc93767de/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 582198182,
+      "title": "Bohemian Rapsody",
+      "duration": 354,
+      "rank": 30888,
+      "isrc": "SEPVI9453019",
+      "artist": {
+        "name": "Vocal Six"
+      },
+      "album": {
+        "title": "Why Dance",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5b2c9e51eacea9f6b674f3f7afa5d0c7/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 81694034,
+      "title": "Bohemian Rapsody",
+      "duration": 237,
+      "rank": 26626,
+      "isrc": "FR6V82653060",
+      "artist": {
+        "name": "Ensemble Sea"
+      },
+      "album": {
+        "title": "Love Songs (Le canzoni per amare)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ff8f74a71db94b8114e6120ea4a2ee1f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 64946873,
+      "title": "Bohemian Rapsody",
+      "duration": 332,
+      "rank": 31249,
+      "isrc": "CSAO21240210",
+      "artist": {
+        "name": "Viva Vox"
+      },
+      "album": {
+        "title": "Live at Sava Centar",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/979fd3b8b999577c8df346483048b600/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4126694291,
+      "title": "Bohemian Rhapsody",
+      "duration": 354,
+      "rank": 184365,
+      "isrc": "GBUM71029604",
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Epic",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/12024ebc85067a2f8917d7a9bc0f8779/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 4091936591,
       "title": "20th Century Fox Fanfare",
       "duration": 25,
-      "rank": 166052,
+      "rank": 232358,
       "isrc": "GBUM71805969",
       "artist": {
         "name": "Queen"
       },
       "album": {
-        "title": "Bohemian Rhapsody (The Original Soundtrack)"
+        "title": "Bohemian Rhapsody (The Original Soundtrack)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5bbfab8ae2def08b9d58932b5e6121a4/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1372667642,
-      "title": "Bohemian Rhapsody (Live)",
-      "duration": 349,
-      "rank": 379387,
-      "isrc": "USRC12100846",
+      "id": 672209232,
+      "title": "Bohemian Rhapsody",
+      "duration": 366,
+      "rank": 116284,
+      "isrc": "US5261013814",
       "artist": {
-        "name": "P!nk"
+        "name": "Never Shout Never"
       },
       "album": {
-        "title": "All I Know So Far: Setlist"
+        "title": "Punk Goes Classic Rock",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/89dc136204acdfde78d6637eb3023c55/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 572356962,
-      "title": "Bohemian Rhapsody (Acoustic)",
-      "duration": 173,
-      "rank": 390748,
-      "isrc": "UK42F1800329",
-      "artist": {
-        "name": "John Adams"
-      },
-      "album": {
-        "title": "Bohemian Rhapsody (Acoustic)"
-      }
-    },
-    {
-      "id": 10686464,
+      "id": 15562399,
       "title": "Bohemian Rhapsody (feat. Jonathan Groff)",
       "duration": 356,
-      "rank": 344850,
+      "rank": 199980,
       "isrc": "USQX91000384",
       "artist": {
         "name": "Glee Cast"
       },
       "album": {
-        "title": "Glee: The Music, Journey To Regionals"
+        "title": "Glee: The Music, The Complete Season One",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e73fe384fa0feb434cab2484aae65b23/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 4091936631,
-      "title": "Keep Yourself Alive (Live At The Rainbow, London / March 1974)",
-      "duration": 236,
-      "rank": 506758,
-      "isrc": "GBUM71805972",
+      "id": 90122361,
+      "title": "Bohemian Rhapsody",
+      "duration": 237,
+      "rank": 251852,
+      "isrc": "USAT20108383",
+      "artist": {
+        "name": "The Braids"
+      },
+      "album": {
+        "title": "High School High - The Soundtrack",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/32fc28ca6969c9186547ef86f8260780/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4091936751,
+      "title": "Under Pressure (feat. David Bowie)",
+      "duration": 247,
+      "rank": 592963,
+      "isrc": "GBUM71029622",
       "artist": {
         "name": "Queen"
       },
       "album": {
-        "title": "Bohemian Rhapsody (The Original Soundtrack)"
+        "title": "Bohemian Rhapsody (The Original Soundtrack)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5bbfab8ae2def08b9d58932b5e6121a4/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1282734072,
-      "title": "Bohemian Rhapsody (Live at the Casino de Paris)",
-      "duration": 393,
-      "rank": 354193,
-      "isrc": "FR1Q01900015",
+      "id": 4091936711,
+      "title": "We Will Rock You (Movie Mix)",
+      "duration": 129,
+      "rank": 690199,
+      "isrc": "GBUM71805976",
       "artist": {
-        "name": "Imany"
+        "name": "Queen"
       },
       "album": {
-        "title": "Live at the Casino de Paris"
+        "title": "Bohemian Rhapsody (The Original Soundtrack)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5bbfab8ae2def08b9d58932b5e6121a4/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4091936621,
+      "title": "Doing All Right (...Revisited)",
+      "duration": 197,
+      "rank": 534052,
+      "isrc": "GBUM71805971",
+      "artist": {
+        "name": "Smile"
+      },
+      "album": {
+        "title": "Bohemian Rhapsody (The Original Soundtrack)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5bbfab8ae2def08b9d58932b5e6121a4/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4091936701,
+      "title": "Love Of My Life (Live At Rock In Rio Festival, 18 January 1985)",
+      "duration": 269,
+      "rank": 583741,
+      "isrc": "GBUM71805975",
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Bohemian Rhapsody (The Original Soundtrack)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5bbfab8ae2def08b9d58932b5e6121a4/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4091936721,
+      "title": "Another One Bites The Dust",
+      "duration": 217,
+      "rank": 565194,
+      "isrc": "GBUM71029605",
+      "artist": {
+        "name": "Queen"
+      },
+      "album": {
+        "title": "Bohemian Rhapsody (The Original Soundtrack)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5bbfab8ae2def08b9d58932b5e6121a4/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3788172632,
+      "title": "Brohemian Rhapsody",
+      "duration": 30,
+      "rank": 160964,
+      "isrc": "QMRSZ1600250",
+      "artist": {
+        "name": "blink-182"
+      },
+      "album": {
+        "title": "California",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8f1c44b603be709369ddf012764afe7f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2871670332,
+      "title": "Cuban Rhapsody 1917 (Part II - Remastered)",
+      "duration": 330,
+      "rank": 301364,
+      "isrc": "QMEU31611559",
+      "artist": {
+        "name": "Estas Tonne"
+      },
+      "album": {
+        "title": "Bohemian Skies (Remastered 2016)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/95442997b379211dcf1127bcf3ac85a1/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3806163382,
+      "title": "Brohemian Rhapsody",
+      "duration": 30,
+      "rank": 163369,
+      "isrc": "QMRSZ1600250",
+      "artist": {
+        "name": "blink-182"
+      },
+      "album": {
+        "title": "California (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7122399c367c6364ff733adef21f5ddf/250x250-000000-80-0-0.jpg"
       }
     }
   ]

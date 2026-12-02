@@ -10,33 +10,64 @@
         "name": "a-ha"
       },
       "album": {
-        "title": "Hunting High and Low"
+        "title": "Hunting High and Low",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e0ce8977ab98d73bcea00fc838ece034/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 432951302,
       "title": "Take On Me (2017 Acoustic)",
       "duration": 185,
-      "rank": 703300,
+      "rank": 710926,
       "isrc": "DEUM71724939",
       "artist": {
         "name": "a-ha"
       },
       "album": {
-        "title": "Take On Me (2017 Acoustic)"
+        "title": "Take On Me (2017 Acoustic)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/1a28cc1fde787f09921e900ac60c84bf/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 412539792,
       "title": "Take On Me (MTV Unplugged)",
       "duration": 253,
-      "rank": 662348,
+      "rank": 694634,
       "isrc": "DEUM71721371",
       "artist": {
         "name": "a-ha"
       },
       "album": {
-        "title": "MTV Unplugged - Summer Solstice"
+        "title": "MTV Unplugged - Summer Solstice",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/17a72bef8b06d425c5a5087956a1cfbd/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 6592988,
+      "title": "Take on Me",
+      "duration": 228,
+      "rank": 520337,
+      "isrc": "USWB11001072",
+      "artist": {
+        "name": "a-ha"
+      },
+      "album": {
+        "title": "Hunting High and Low (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c6e1c81758b0abb444888c863f686deb/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 859733152,
+      "title": "Take on Me (1985 Single Mix; 2015 Remaster)",
+      "duration": 288,
+      "rank": 359245,
+      "isrc": "USWB11506531",
+      "artist": {
+        "name": "a-ha"
+      },
+      "album": {
+        "title": "Hunting High and Low (30th Anniversary Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5fde89af52b63d986186343ccabb2b7c/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -49,280 +80,274 @@
         "name": "a-ha"
       },
       "album": {
-        "title": "Take On Me (MTV Unplugged / Edit)"
+        "title": "Take On Me (MTV Unplugged / Edit)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a6454f4afe9570ade3b816b3ba950746/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 107369408,
       "title": "Take on Me (Kygo Remix)",
       "duration": 226,
-      "rank": 463178,
+      "rank": 500842,
       "isrc": "USRH11502698",
       "artist": {
         "name": "a-ha"
       },
       "album": {
-        "title": "Take on Me (Kygo Remix)"
+        "title": "Take on Me (Kygo Remix)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e28fe6ad604fe182b971bb2ce194dd4f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 120434340,
+      "title": "Take on Me (2016 Remaster)",
+      "duration": 227,
+      "rank": 372259,
+      "isrc": "USRH11600696",
+      "artist": {
+        "name": "a-ha"
+      },
+      "album": {
+        "title": "Time and Again: The Ultimate a-ha",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/02a32dc306237089a06ec3ec061f83c0/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 565208182,
       "title": "Take on Me (Symphonic Version)",
       "duration": 231,
-      "rank": 424527,
+      "rank": 422010,
       "isrc": "USWB11802010",
       "artist": {
         "name": "a-ha"
       },
       "album": {
-        "title": "Take on Me (Symphonic Version)"
+        "title": "Take on Me (Symphonic Version)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c7f039cd2e8d51793f635db3ebc4f987/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 859733152,
-      "title": "Take on Me (1985 Single Mix; 2015 Remaster)",
-      "duration": 288,
-      "rank": 395327,
-      "isrc": "USWB11506531",
+      "id": 5932513,
+      "title": "Take on Me",
+      "duration": 224,
+      "rank": 325767,
+      "isrc": "USWB10403931",
       "artist": {
         "name": "a-ha"
       },
       "album": {
-        "title": "Hunting High and Low (30th Anniversary Edition)"
+        "title": "The Singles: 1984-2004",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/072a44473ac6ca5e75ed9dba24d688b7/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 859732772,
+      "title": "Take on Me (2015 Remaster)",
+      "duration": 228,
+      "rank": 246551,
+      "isrc": "USWB11506474",
+      "artist": {
+        "name": "a-ha"
+      },
+      "album": {
+        "title": "Hunting High and Low (30th Anniversary Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5fde89af52b63d986186343ccabb2b7c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 885725202,
+      "title": "Take on Me (2016 Remaster)",
+      "duration": 228,
+      "rank": 235162,
+      "isrc": "USRH11600696",
+      "artist": {
+        "name": "a-ha"
+      },
+      "album": {
+        "title": "Greatest Hits - Japanese Singles Collection",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/929fdb1debda3732e1726eab0210204e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 72547200,
+      "title": "Take on Me",
+      "duration": 225,
+      "rank": 197272,
+      "isrc": "USWB19901214",
+      "artist": {
+        "name": "a-ha"
+      },
+      "album": {
+        "title": "Headlines and Deadlines - The Hits of a-ha",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3b3cfd5012861e48326208e30aec6b35/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 859733272,
+      "title": "Take on Me (Video Version) (2015 Remaster)",
+      "duration": 224,
+      "rank": 271466,
+      "isrc": "USWB11506543",
+      "artist": {
+        "name": "a-ha"
+      },
+      "album": {
+        "title": "Hunting High and Low (30th Anniversary Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5fde89af52b63d986186343ccabb2b7c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4029965661,
+      "title": "Take On Me (Live on MTV Unplugged, Giske Harbour Hall, Giske, Norway, 6/22-6/23/2017)",
+      "duration": 253,
+      "rank": 190859,
+      "isrc": "DEUM71721371",
+      "artist": {
+        "name": "a-ha"
+      },
+      "album": {
+        "title": "MTV Unplugged - Summer Solstice (Live)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/98d4242b6cfc3d97fb7cd68f11da2c40/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 6592999,
       "title": "Take on Me (Single Version)",
       "duration": 198,
-      "rank": 310033,
+      "rank": 314465,
       "isrc": "USWB11001082",
       "artist": {
         "name": "a-ha"
       },
       "album": {
-        "title": "Hunting High and Low (Deluxe Edition)"
-      }
-    },
-    {
-      "id": 4029964781,
-      "title": "Take On Me (Live at Oslo Spektrum, Oslo, Norway, 12/4/2010)",
-      "duration": 287,
-      "rank": 231792,
-      "isrc": "GBV7Z1100020",
-      "artist": {
-        "name": "a-ha"
-      },
-      "album": {
-        "title": "Ending On a High Note (Deluxe Version) (Live)"
-      }
-    },
-    {
-      "id": 6593003,
-      "title": "Take on Me (Demo)",
-      "duration": 191,
-      "rank": 217617,
-      "isrc": "USWB11001086",
-      "artist": {
-        "name": "a-ha"
-      },
-      "album": {
-        "title": "Hunting High and Low (Deluxe Edition)"
-      }
-    },
-    {
-      "id": 6593029,
-      "title": "Take on Me (Instrumental)",
-      "duration": 228,
-      "rank": 187359,
-      "isrc": "USWB11001110",
-      "artist": {
-        "name": "a-ha"
-      },
-      "album": {
-        "title": "Hunting High and Low (Deluxe Edition)"
+        "title": "Hunting High and Low (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c6e1c81758b0abb444888c863f686deb/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 6593031,
       "title": "Take on Me (Single Mix)",
       "duration": 226,
-      "rank": 161910,
+      "rank": 212018,
       "isrc": "USWB11001112",
       "artist": {
         "name": "a-ha"
       },
       "album": {
-        "title": "Hunting High and Low (Deluxe Edition)"
+        "title": "Hunting High and Low (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c6e1c81758b0abb444888c863f686deb/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 884028,
-      "title": "Take A Chance On Me",
-      "duration": 243,
-      "rank": 662649,
-      "isrc": "SEAYD7702020",
+      "id": 120434378,
+      "title": "Take on Me (Kygo Remix)",
+      "duration": 225,
+      "rank": 197871,
+      "isrc": "USRH11600711",
       "artist": {
-        "name": "ABBA"
+        "name": "a-ha"
       },
       "album": {
-        "title": "ABBA Gold"
+        "title": "Time and Again: The Ultimate a-ha",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/02a32dc306237089a06ec3ec061f83c0/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 2175726097,
-      "title": "Please Take A Chance On Me",
-      "duration": 145,
-      "rank": 310090,
-      "isrc": "USCW62383401",
+      "id": 859733162,
+      "title": "Take on Me (Instrumental; 2015 Remaster)",
+      "duration": 229,
+      "rank": 101856,
+      "isrc": "USWB11506532",
       "artist": {
-        "name": "Hannibal"
+        "name": "a-ha"
       },
       "album": {
-        "title": "Please Take A Chance On Me b/w Love Is Funny"
+        "title": "Hunting High and Low (30th Anniversary Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5fde89af52b63d986186343ccabb2b7c/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 15739711,
-      "title": "Detroit Medley: Devil with the Blue Dress On / Good Golly Miss Molly / C.C. Rider / Jenny Take A Ride (Live at the Hammersmith Odeon, London, UK - November 1975)",
-      "duration": 422,
-      "rank": 145880,
-      "isrc": "USSM10507132",
+      "id": 4003913211,
+      "title": "Take On Me (2017 Acoustic)",
+      "duration": 184,
+      "rank": 221788,
+      "isrc": "DEUM71724939",
       "artist": {
-        "name": "Bruce Springsteen"
+        "name": "a-ha"
       },
       "album": {
-        "title": "Hammersmith Odeon, London '75"
+        "title": "Take On Me (2017 Acoustic)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/98d4242b6cfc3d97fb7cd68f11da2c40/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1134087532,
-      "title": "Take a Chance On Me / Waterloo / Mamma Mia / The Winner Takes It All / Dancing Queen",
-      "duration": 286,
-      "rank": 39668,
-      "isrc": "QZGWX2052008",
+      "id": 6593003,
+      "title": "Take on Me (Demo)",
+      "duration": 191,
+      "rank": 204956,
+      "isrc": "USWB11001086",
       "artist": {
-        "name": "Jared Halley"
+        "name": "a-ha"
       },
       "album": {
-        "title": "Take a Chance On Me / Waterloo / Mamma Mia / The Winner Takes It All / Dancing Queen"
+        "title": "Hunting High and Low (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c6e1c81758b0abb444888c863f686deb/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 3495266871,
-      "title": "Take a Chance On Me (Acapella)",
-      "duration": 215,
-      "rank": 64006,
-      "isrc": "QZPJ32317581",
+      "id": 4029964781,
+      "title": "Take On Me (Live at Oslo Spektrum, Oslo, Norway, 12/4/2010)",
+      "duration": 287,
+      "rank": 222331,
+      "isrc": "GBV7Z1100020",
       "artist": {
-        "name": "Jared Halley"
+        "name": "a-ha"
       },
       "album": {
-        "title": "Unforgettable Hits, Vol. 2"
+        "title": "Ending On a High Note (Deluxe Version) (Live)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f5a5c7e6641a248936df331f48eff22d/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 74964931,
-      "title": "Abba Goes Brass: Mamma Mia / The Winner Take's It All / Take a Chance On Me / I Have a Dream / Fernando / Thank You for the Music",
-      "duration": 462,
-      "rank": 37984,
-      "isrc": "CH6540861190",
+      "id": 6593029,
+      "title": "Take on Me (Instrumental)",
+      "duration": 228,
+      "rank": 163099,
+      "isrc": "USWB11001110",
       "artist": {
-        "name": "Caledonia Brass Quintet"
+        "name": "a-ha"
       },
       "album": {
-        "title": "Caledonia Brass"
+        "title": "Hunting High and Low (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c6e1c81758b0abb444888c863f686deb/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1830738987,
-      "title": "Take On Me (A-HA)",
-      "duration": 201,
-      "rank": 20108,
-      "isrc": "QZMEM2235431",
+      "id": 859733132,
+      "title": "Take on Me (1984Single Mix; 2015 Remaster)",
+      "duration": 226,
+      "rank": 25376,
+      "isrc": "USWB11506529",
       "artist": {
-        "name": "Ken Tamplin Vocal Academy"
+        "name": "a-ha"
       },
       "album": {
-        "title": "Take On Me (A-HA)"
+        "title": "Hunting High and Low (30th Anniversary Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5fde89af52b63d986186343ccabb2b7c/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 72876622,
-      "title": "Abba Goes Brass: Mamma Mia / The Winner Take's It All / Super Trouper / Take a Chance On Me / I Have a Dream / Fernando / Thank Yo",
-      "duration": 523,
-      "rank": 17905,
-      "isrc": "CH6540855048",
+      "id": 859733022,
+      "title": "Take on Me (Demo; 2015 Remaster)",
+      "duration": 191,
+      "rank": 32272,
+      "isrc": "USWB11506506",
       "artist": {
-        "name": "Brass Band De Bazuin Oenkerk"
+        "name": "a-ha"
       },
       "album": {
-        "title": "Countryside and Common People"
-      }
-    },
-    {
-      "id": 17097113,
-      "title": "Take A Chance On Me",
-      "duration": 249,
-      "rank": 18698,
-      "isrc": "NLHR51244869",
-      "artist": {
-        "name": "Tanz Orchester Klaus Hallen"
-      },
-      "album": {
-        "title": "Abba Songs for Dancing"
-      }
-    },
-    {
-      "id": 1968388,
-      "title": "Take A Chance On Me",
-      "duration": 140,
-      "rank": 34639,
-      "isrc": "USA370689807",
-      "artist": {
-        "name": "The Mighty Hannibal"
-      },
-      "album": {
-        "title": "Hannibalism!"
-      }
-    },
-    {
-      "id": 103154176,
-      "title": "Abba-Medley (Take a Chance on Me / Fernando / So Long / I Do, I Do, I Do, I Do, I Do / Honey Honey / I Have a Dream / Money, Money",
-      "duration": 736,
-      "rank": 8777,
-      "isrc": "DED811302490",
-      "artist": {
-        "name": "Heeresmusikkorps 2 Kassel"
-      },
-      "album": {
-        "title": "Von Märchen und Märschen"
-      }
-    },
-    {
-      "id": 1907574547,
-      "title": "Take on Me (Remix)",
-      "duration": 216,
-      "rank": 360544,
-      "isrc": "TCAGL2200710",
-      "artist": {
-        "name": "Shapeshifterz"
-      },
-      "album": {
-        "title": "Take on Me (Remix)"
-      }
-    },
-    {
-      "id": 1904022927,
-      "title": "TAKE ON ME HARDSTYLE",
-      "duration": 175,
-      "rank": 288606,
-      "isrc": "GX89G2235573",
-      "artist": {
-        "name": "SICK LEGEND"
-      },
-      "album": {
-        "title": "TAKE ON ME HARDSTYLE"
+        "title": "Hunting High and Low (30th Anniversary Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5fde89af52b63d986186343ccabb2b7c/250x250-000000-80-0-0.jpg"
       }
     }
   ]

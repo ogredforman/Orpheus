@@ -1,0 +1,82 @@
+{
+  "data": [
+    {
+      "id": 2344540705,
+      "title": "Brand New Days",
+      "duration": 196,
+      "rank": 18263,
+      "artist": {
+        "name": "Osis"
+      },
+      "album": {
+        "title": "Brand New Days",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/916812f9ea3237351f6de064b9354c47/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1545806692,
+      "title": "She Doesn't Mind",
+      "duration": 209,
+      "rank": 122853,
+      "artist": {
+        "name": "Osis"
+      },
+      "album": {
+        "title": "She Doesn't Mind",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9fb51e5304dff8ca2897f6b848785dff/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3442014131,
+      "title": "Elimination round 8: Osis",
+      "duration": 245,
+      "rank": 32491,
+      "artist": {
+        "name": "Osis"
+      },
+      "album": {
+        "title": "GBB24: Solo Elimination",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/eb6906537917003059e42345874bdf59/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1545806672,
+      "title": "Shivers",
+      "duration": 141,
+      "rank": 110483,
+      "artist": {
+        "name": "Osis"
+      },
+      "album": {
+        "title": "Shivers",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/1a75a2522b1d4cd9fdcd23271f6858c6/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1534098442,
+      "title": "Beautiful Girls",
+      "duration": 245,
+      "rank": 71207,
+      "artist": {
+        "name": "Osis"
+      },
+      "album": {
+        "title": "Beautiful Girls",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/441d511c998676660c0bb4d029e392b1/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3331772251,
+      "title": "You Can't Hold Me Down",
+      "duration": 114,
+      "rank": 70855,
+      "artist": {
+        "name": "Osis"
+      },
+      "album": {
+        "title": "You Can't Hold Me Down",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6947a792792de652a2865d0f1d0a6c10/250x250-000000-80-0-0.jpg"
+      }
+    }
+  ]
+}

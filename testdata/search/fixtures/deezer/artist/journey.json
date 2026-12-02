@@ -4,24 +4,26 @@
       "id": 625643,
       "title": "Don't Stop Believin'",
       "duration": 249,
-      "rank": 916669,
+      "rank": 909861,
       "artist": {
         "name": "Journey"
       },
       "album": {
-        "title": "The Essential Journey"
+        "title": "The Essential Journey",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b4ec4a1a920d792dd7d8d15dc29f0a39/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 534469,
       "title": "Separate Ways (Worlds Apart) [2024 Remaster]",
       "duration": 326,
-      "rank": 538612,
+      "rank": 506459,
       "artist": {
         "name": "Journey"
       },
       "album": {
-        "title": "Greatest Hits (2024 Remaster)"
+        "title": "Greatest Hits (2024 Remaster)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/41ccd8db6c17c02aaa1e7a9a965a721a/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -33,7 +35,21 @@
         "name": "Journey"
       },
       "album": {
-        "title": "Greatest Hits (2024 Remaster)"
+        "title": "Greatest Hits (2024 Remaster)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/41ccd8db6c17c02aaa1e7a9a965a721a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 534468,
+      "title": "Who's Crying Now (2024 Remaster)",
+      "duration": 301,
+      "rank": 564148,
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "Greatest Hits (2024 Remaster)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/41ccd8db6c17c02aaa1e7a9a965a721a/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -45,43 +61,8 @@
         "name": "Journey"
       },
       "album": {
-        "title": "Greatest Hits (2024 Remaster)"
-      }
-    },
-    {
-      "id": 534468,
-      "title": "Who's Crying Now (2024 Remaster)",
-      "duration": 301,
-      "rank": 560097,
-      "artist": {
-        "name": "Journey"
-      },
-      "album": {
-        "title": "Greatest Hits (2024 Remaster)"
-      }
-    },
-    {
-      "id": 534463,
-      "title": "Wheel in the Sky (2024 Remaster)",
-      "duration": 253,
-      "rank": 535012,
-      "artist": {
-        "name": "Journey"
-      },
-      "album": {
-        "title": "Greatest Hits (2024 Remaster)"
-      }
-    },
-    {
-      "id": 534471,
-      "title": "Lovin', Touchin', Squeezin' (2024 Remaster)",
-      "duration": 234,
-      "rank": 421648,
-      "artist": {
-        "name": "Journey"
-      },
-      "album": {
-        "title": "Greatest Hits (2024 Remaster)"
+        "title": "Greatest Hits (2024 Remaster)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/41ccd8db6c17c02aaa1e7a9a965a721a/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -93,259 +74,411 @@
         "name": "Journey"
       },
       "album": {
-        "title": "The Essential Journey"
+        "title": "The Essential Journey",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b4ec4a1a920d792dd7d8d15dc29f0a39/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 534463,
+      "title": "Wheel in the Sky (2024 Remaster)",
+      "duration": 253,
+      "rank": 535369,
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "Greatest Hits (2024 Remaster)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/41ccd8db6c17c02aaa1e7a9a965a721a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 534471,
+      "title": "Lovin', Touchin', Squeezin' (2024 Remaster)",
+      "duration": 234,
+      "rank": 382346,
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "Greatest Hits (2024 Remaster)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/41ccd8db6c17c02aaa1e7a9a965a721a/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 534461,
       "title": "Only the Young (2024 Remaster)",
       "duration": 245,
-      "rank": 441234,
+      "rank": 444381,
       "artist": {
         "name": "Journey"
       },
       "album": {
-        "title": "Greatest Hits (2024 Remaster)"
+        "title": "Greatest Hits (2024 Remaster)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/41ccd8db6c17c02aaa1e7a9a965a721a/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 534470,
       "title": "Lights (2024 Remaster)",
       "duration": 189,
-      "rank": 443821,
+      "rank": 389048,
       "artist": {
         "name": "Journey"
       },
       "album": {
-        "title": "Greatest Hits (2024 Remaster)"
-      }
-    },
-    {
-      "id": 534811,
-      "title": "Any Way You Want It",
-      "duration": 201,
-      "rank": 421974,
-      "artist": {
-        "name": "Journey"
-      },
-      "album": {
-        "title": "Captured"
-      }
-    },
-    {
-      "id": 534474,
-      "title": "Send Her My Love (2024 Remaster)",
-      "duration": 235,
-      "rank": 447702,
-      "artist": {
-        "name": "Journey"
-      },
-      "album": {
-        "title": "Greatest Hits (2024 Remaster)"
+        "title": "Greatest Hits (2024 Remaster)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/41ccd8db6c17c02aaa1e7a9a965a721a/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 74338253,
       "title": "Stone in Love",
       "duration": 265,
-      "rank": 349931,
+      "rank": 334143,
       "artist": {
         "name": "Journey"
       },
       "album": {
-        "title": "Greatest Hits 2"
-      }
-    },
-    {
-      "id": 534589,
-      "title": "When You Love a Woman (2024 Remaster)",
-      "duration": 248,
-      "rank": 470351,
-      "artist": {
-        "name": "Journey"
-      },
-      "album": {
-        "title": "Greatest Hits (2024 Remaster)"
-      }
-    },
-    {
-      "id": 534467,
-      "title": "Ask the Lonely (2024 Remaster)",
-      "duration": 234,
-      "rank": 408599,
-      "artist": {
-        "name": "Journey"
-      },
-      "album": {
-        "title": "Greatest Hits (2024 Remaster)"
+        "title": "Greatest Hits 2",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ca9469d45e359867c1ff9d776f4accd6/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 534465,
       "title": "I'll Be Alright Without You (2024 Remaster)",
       "duration": 274,
-      "rank": 388602,
+      "rank": 400168,
       "artist": {
         "name": "Journey"
       },
       "album": {
-        "title": "Greatest Hits (2024 Remaster)"
+        "title": "Greatest Hits (2024 Remaster)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/41ccd8db6c17c02aaa1e7a9a965a721a/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 534475,
       "title": "Be Good to Yourself (2024 Remaster)",
       "duration": 231,
-      "rank": 332584,
+      "rank": 346542,
       "artist": {
         "name": "Journey"
       },
       "album": {
-        "title": "Greatest Hits (2024 Remaster)"
+        "title": "Greatest Hits (2024 Remaster)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/41ccd8db6c17c02aaa1e7a9a965a721a/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 626291,
-      "title": "Wheel in the Sky",
-      "duration": 253,
-      "rank": 306590,
+      "id": 534474,
+      "title": "Send Her My Love (2024 Remaster)",
+      "duration": 235,
+      "rank": 447883,
       "artist": {
         "name": "Journey"
       },
       "album": {
-        "title": "The Essential Journey"
+        "title": "Greatest Hits (2024 Remaster)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/41ccd8db6c17c02aaa1e7a9a965a721a/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 563034,
       "title": "Feeling That Way",
       "duration": 207,
-      "rank": 310235,
+      "rank": 293874,
       "artist": {
         "name": "Journey"
       },
       "album": {
-        "title": "Infinity"
-      }
-    },
-    {
-      "id": 563035,
-      "title": "Anytime",
-      "duration": 208,
-      "rank": 192497,
-      "artist": {
-        "name": "Journey"
-      },
-      "album": {
-        "title": "Infinity"
-      }
-    },
-    {
-      "id": 1712756577,
-      "title": "Separate Ways (Worlds Apart) (Bryce Miller/Alloy Tracks Remix)",
-      "duration": 165,
-      "rank": 526317,
-      "artist": {
-        "name": "Journey"
-      },
-      "album": {
-        "title": "Separate Ways (Worlds Apart) (Bryce Miller/Alloy Tracks Remix)"
+        "title": "Infinity",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/69d9f7638075b7edb68e07fb5eecb0b7/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 1869378057,
       "title": "Still They Ride (2022 Remaster)",
       "duration": 229,
-      "rank": 301747,
+      "rank": 281879,
       "artist": {
         "name": "Journey"
       },
       "album": {
-        "title": "Escape (2022 Remaster)"
+        "title": "Escape (2022 Remaster)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0d4a3bfa2ee80789b86951e182a8e607/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 412085962,
-      "title": "Separate Ways (Worlds Apart) [Re-Recorded]",
-      "duration": 328,
-      "rank": 297070,
+      "id": 534589,
+      "title": "When You Love a Woman (2024 Remaster)",
+      "duration": 248,
+      "rank": 483136,
       "artist": {
         "name": "Journey"
       },
       "album": {
-        "title": "Revelation"
+        "title": "Greatest Hits (2024 Remaster)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/41ccd8db6c17c02aaa1e7a9a965a721a/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 534473,
-      "title": "Girl Can't Help It (2024 Remaster)",
-      "duration": 232,
-      "rank": 351978,
+      "id": 1712756577,
+      "title": "Separate Ways (Worlds Apart) (Bryce Miller/Alloy Tracks Remix)",
+      "duration": 165,
+      "rank": 560303,
       "artist": {
         "name": "Journey"
       },
       "album": {
-        "title": "Greatest Hits (2024 Remaster)"
-      }
-    },
-    {
-      "id": 70333967,
-      "title": "Edge of the Blade (2023 Remaster)",
-      "duration": 270,
-      "rank": 299586,
-      "artist": {
-        "name": "Journey"
-      },
-      "album": {
-        "title": "Frontiers (2023 Remaster)"
-      }
-    },
-    {
-      "id": 412085842,
-      "title": "After All These Years",
-      "duration": 251,
-      "rank": 329482,
-      "artist": {
-        "name": "Journey"
-      },
-      "album": {
-        "title": "Revelation"
-      }
-    },
-    {
-      "id": 1806332527,
-      "title": "Separate Ways (Worlds Apart) (Steve Perry \u0026 Bryce Miller Extended Remix)",
-      "duration": 195,
-      "rank": 540721,
-      "artist": {
-        "name": "Journey"
-      },
-      "album": {
-        "title": "Stranger Things: Soundtrack from the Netflix Series, Season 4"
+        "title": "Separate Ways (Worlds Apart) (Bryce Miller/Alloy Tracks Remix)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/dc5688a7cf61b8aa35db99e135637128/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 69969596,
       "title": "Of a Lifetime",
       "duration": 410,
-      "rank": 322670,
+      "rank": 269507,
       "artist": {
         "name": "Journey"
       },
       "album": {
-        "title": "Journey"
+        "title": "Journey",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d084ea993b4fa526f5af97f52874b62f/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 74338254,
-      "title": "After the Fall",
-      "duration": 301,
-      "rank": 213450,
+      "id": 626291,
+      "title": "Wheel in the Sky",
+      "duration": 253,
+      "rank": 292853,
       "artist": {
         "name": "Journey"
       },
       "album": {
-        "title": "Greatest Hits 2"
+        "title": "The Essential Journey",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b4ec4a1a920d792dd7d8d15dc29f0a39/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 69969602,
+      "title": "Mystery Mountain",
+      "duration": 263,
+      "rank": 66160,
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "Journey",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d084ea993b4fa526f5af97f52874b62f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 69969601,
+      "title": "In My Lonely Feeling / Conversations",
+      "duration": 295,
+      "rank": 145712,
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "Journey",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d084ea993b4fa526f5af97f52874b62f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 534467,
+      "title": "Ask the Lonely (2024 Remaster)",
+      "duration": 234,
+      "rank": 374505,
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "Greatest Hits (2024 Remaster)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/41ccd8db6c17c02aaa1e7a9a965a721a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 534811,
+      "title": "Any Way You Want It",
+      "duration": 201,
+      "rank": 418028,
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "Captured",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b0382966bd900c15c3a802c092721fa6/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 69969600,
+      "title": "Topaz",
+      "duration": 371,
+      "rank": 147016,
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "Journey",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d084ea993b4fa526f5af97f52874b62f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1806332527,
+      "title": "Separate Ways (Worlds Apart) (Steve Perry \u0026 Bryce Miller Extended Remix)",
+      "duration": 195,
+      "rank": 550197,
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "Stranger Things: Soundtrack from the Netflix Series, Season 4",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0507305d9949537a84a39e0b17b18ffd/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 70333969,
+      "title": "Back Talk (2023 Remaster)",
+      "duration": 196,
+      "rank": 185047,
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "Frontiers (2023 Remaster)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c4271f52bce006889cc72287661e42c0/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 908273662,
+      "title": "Still She Cries",
+      "duration": 306,
+      "rank": 267555,
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "Trial By Fire",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/12a28083f366c6325662ffb09909f861/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 69969597,
+      "title": "In the Morning Day",
+      "duration": 262,
+      "rank": 67679,
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "Journey",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d084ea993b4fa526f5af97f52874b62f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 563035,
+      "title": "Anytime",
+      "duration": 208,
+      "rank": 237932,
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "Infinity",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/69d9f7638075b7edb68e07fb5eecb0b7/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1869378067,
+      "title": "Escape (2022 Remaster)",
+      "duration": 317,
+      "rank": 230485,
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "Escape (2022 Remaster)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0d4a3bfa2ee80789b86951e182a8e607/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1015064,
+      "title": "Faithfully (Live at The Budokan, Tokyo, Japan, March 2, 1983)",
+      "duration": 258,
+      "rank": 288284,
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "Greatest Hits Live",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/62801bdf32f22b375940e5fc573fd6de/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 534473,
+      "title": "Girl Can't Help It (2024 Remaster)",
+      "duration": 232,
+      "rank": 276817,
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "Greatest Hits (2024 Remaster)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/41ccd8db6c17c02aaa1e7a9a965a721a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 563050,
+      "title": "Just the Same Way",
+      "duration": 198,
+      "rank": 200464,
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "Evolution",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/30ed6d5f156c97f78a3d2513a57a5ce4/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 70333967,
+      "title": "Edge of the Blade (2023 Remaster)",
+      "duration": 270,
+      "rank": 316477,
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "Frontiers (2023 Remaster)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c4271f52bce006889cc72287661e42c0/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 69969598,
+      "title": "Kohoutek",
+      "duration": 403,
+      "rank": 163488,
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "Journey",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d084ea993b4fa526f5af97f52874b62f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 625749,
+      "title": "After the Fall",
+      "duration": 301,
+      "rank": 212750,
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "The Essential Journey",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b4ec4a1a920d792dd7d8d15dc29f0a39/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -357,247 +490,164 @@
         "name": "Journey"
       },
       "album": {
-        "title": "Live In Houston 1981: The Escape Tour (2022 Remaster)"
+        "title": "Live In Houston 1981: The Escape Tour (2022 Remaster)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/1b02d7cd73d80619e844070f3b404e16/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 563050,
-      "title": "Just the Same Way",
-      "duration": 198,
-      "rank": 169210,
+      "id": 563048,
+      "title": "Sweet and Simple",
+      "duration": 252,
+      "rank": 210496,
       "artist": {
         "name": "Journey"
       },
       "album": {
-        "title": "Evolution"
+        "title": "Evolution",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/30ed6d5f156c97f78a3d2513a57a5ce4/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 534664,
-      "title": "I'll Be Alright Without You",
-      "duration": 275,
-      "rank": 277463,
+      "id": 563040,
+      "title": "Winds of March",
+      "duration": 304,
+      "rank": 172286,
       "artist": {
         "name": "Journey"
       },
       "album": {
-        "title": "Raised On Radio"
-      }
-    },
-    {
-      "id": 563037,
-      "title": "Patiently",
-      "duration": 200,
-      "rank": 196273,
-      "artist": {
-        "name": "Journey"
-      },
-      "album": {
-        "title": "Infinity"
-      }
-    },
-    {
-      "id": 534662,
-      "title": "Happy to Give",
-      "duration": 229,
-      "rank": 281155,
-      "artist": {
-        "name": "Journey"
-      },
-      "album": {
-        "title": "Raised On Radio"
-      }
-    },
-    {
-      "id": 15177455,
-      "title": "All the Way",
-      "duration": 215,
-      "rank": 210340,
-      "artist": {
-        "name": "Journey"
-      },
-      "album": {
-        "title": "Arrival"
-      }
-    },
-    {
-      "id": 908273662,
-      "title": "Still She Cries",
-      "duration": 306,
-      "rank": 256709,
-      "artist": {
-        "name": "Journey"
-      },
-      "album": {
-        "title": "Trial By Fire"
-      }
-    },
-    {
-      "id": 1869378077,
-      "title": "Lay It Down (2022 Remaster)",
-      "duration": 253,
-      "rank": 167611,
-      "artist": {
-        "name": "Journey"
-      },
-      "album": {
-        "title": "Escape (2022 Remaster)"
-      }
-    },
-    {
-      "id": 1869378097,
-      "title": "Mother, Father (2022 Remaster)",
-      "duration": 328,
-      "rank": 272910,
-      "artist": {
-        "name": "Journey"
-      },
-      "album": {
-        "title": "Escape (2022 Remaster)"
-      }
-    },
-    {
-      "id": 82519264,
-      "title": "Open Arms [2022 Remaster] (Live at The Summit, Houston, Texas, November 6, 1981)",
-      "duration": 196,
-      "rank": 171837,
-      "artist": {
-        "name": "Journey"
-      },
-      "album": {
-        "title": "Live In Houston 1981: The Escape Tour (2022 Remaster)"
+        "title": "Infinity",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/69d9f7638075b7edb68e07fb5eecb0b7/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 1869378047,
       "title": "Keep on Runnin' (2022 Remaster)",
       "duration": 220,
-      "rank": 230182,
+      "rank": 210154,
       "artist": {
         "name": "Journey"
       },
       "album": {
-        "title": "Escape (2022 Remaster)"
+        "title": "Escape (2022 Remaster)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0d4a3bfa2ee80789b86951e182a8e607/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 625673,
-      "title": "Chain Reaction",
-      "duration": 260,
-      "rank": 147965,
+      "id": 534664,
+      "title": "I'll Be Alright Without You",
+      "duration": 275,
+      "rank": 305118,
       "artist": {
         "name": "Journey"
       },
       "album": {
-        "title": "The Essential Journey"
+        "title": "Raised On Radio",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ae2f3256ff8cd3a817006c701b725bf7/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 15177667,
-      "title": "Loved by You",
-      "duration": 242,
-      "rank": 255919,
+      "id": 1013713,
+      "title": "Separate Ways (Worlds Apart) (Live at The Budokan, Tokyo, Japan, March 2, 1983)",
+      "duration": 320,
+      "rank": 215446,
       "artist": {
         "name": "Journey"
       },
       "album": {
-        "title": "Arrival"
+        "title": "Greatest Hits Live",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/62801bdf32f22b375940e5fc573fd6de/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 534659,
-      "title": "Suzanne",
-      "duration": 218,
-      "rank": 334166,
+      "id": 564116,
+      "title": "Someday Soon",
+      "duration": 212,
+      "rank": 159540,
       "artist": {
         "name": "Journey"
       },
       "album": {
-        "title": "Raised On Radio"
+        "title": "Departure",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b20868708ba97fab459eb96a0ec9ccb9/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 412085842,
+      "title": "After All These Years",
+      "duration": 251,
+      "rank": 287253,
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "Revelation",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ba4ccaf7434566239ed5a68fc9fe8ca9/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 412085912,
+      "title": "Don't Stop Believin' (Re-Recorded)",
+      "duration": 296,
+      "rank": 366933,
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "Revelation",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ba4ccaf7434566239ed5a68fc9fe8ca9/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 1869378087,
       "title": "Dead or Alive (2022 Remaster)",
       "duration": 199,
-      "rank": 185139,
+      "rank": 184341,
       "artist": {
         "name": "Journey"
       },
       "album": {
-        "title": "Escape (2022 Remaster)"
+        "title": "Escape (2022 Remaster)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0d4a3bfa2ee80789b86951e182a8e607/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 412085932,
-      "title": "Faithfully (Re-Recorded)",
-      "duration": 287,
-      "rank": 167630,
+      "id": 534658,
+      "title": "Positive Touch",
+      "duration": 257,
+      "rank": 324581,
       "artist": {
         "name": "Journey"
       },
       "album": {
-        "title": "Revelation"
+        "title": "Raised On Radio",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ae2f3256ff8cd3a817006c701b725bf7/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 564124,
-      "title": "Stay Awhile",
-      "duration": 166,
-      "rank": 172003,
+      "id": 412085922,
+      "title": "Wheel in the Sky (Re-Recorded)",
+      "duration": 302,
+      "rank": 205278,
       "artist": {
         "name": "Journey"
       },
       "album": {
-        "title": "Departure"
+        "title": "Revelation",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ba4ccaf7434566239ed5a68fc9fe8ca9/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 15176183,
-      "title": "With Your Love",
-      "duration": 265,
-      "rank": 138336,
+      "id": 564119,
+      "title": "Where Were You",
+      "duration": 180,
+      "rank": 127784,
       "artist": {
         "name": "Journey"
       },
       "album": {
-        "title": "Arrival"
-      }
-    },
-    {
-      "id": 74338268,
-      "title": "When I Think of You",
-      "duration": 263,
-      "rank": 110751,
-      "artist": {
-        "name": "Journey"
-      },
-      "album": {
-        "title": "Greatest Hits 2"
-      }
-    },
-    {
-      "id": 412085802,
-      "title": "Like a Sunshower",
-      "duration": 270,
-      "rank": 180409,
-      "artist": {
-        "name": "Journey"
-      },
-      "album": {
-        "title": "Revelation"
-      }
-    },
-    {
-      "id": 2511436171,
-      "title": "Only the Young (Steve Perry \u0026 Bryce Miller Remix)",
-      "duration": 215,
-      "rank": 194649,
-      "artist": {
-        "name": "Journey"
-      },
-      "album": {
-        "title": "Only the Young (Steve Perry \u0026 Bryce Miller Remix)"
+        "title": "Departure",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b20868708ba97fab459eb96a0ec9ccb9/250x250-000000-80-0-0.jpg"
       }
     }
   ]

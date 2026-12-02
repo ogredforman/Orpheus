@@ -4,13 +4,56 @@
       "id": 625643,
       "title": "Don't Stop Believin'",
       "duration": 249,
-      "rank": 916669,
+      "rank": 909861,
       "isrc": "USSM18100116",
       "artist": {
         "name": "Journey"
       },
       "album": {
-        "title": "The Essential Journey"
+        "title": "The Essential Journey",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b4ec4a1a920d792dd7d8d15dc29f0a39/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 534462,
+      "title": "Don't Stop Believin' (2024 Remaster)",
+      "duration": 249,
+      "rank": 563396,
+      "isrc": "USSM19932790",
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "Greatest Hits (2024 Remaster)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/41ccd8db6c17c02aaa1e7a9a965a721a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 5404539,
+      "title": "Don't Stop Believin'",
+      "duration": 249,
+      "rank": 409983,
+      "isrc": "USSM19932790",
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "80s 100 Hits",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/65689ec5162126a39cf7bff42a28ba50/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1869378017,
+      "title": "Don't Stop Believin' (2022 Remaster)",
+      "duration": 249,
+      "rank": 413484,
+      "isrc": "USSM18100116",
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "Escape (2022 Remaster)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0d4a3bfa2ee80789b86951e182a8e607/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -23,215 +66,162 @@
         "name": "Journey"
       },
       "album": {
-        "title": "Live In Houston 1981: The Escape Tour (2022 Remaster)"
+        "title": "Live In Houston 1981: The Escape Tour (2022 Remaster)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/1b02d7cd73d80619e844070f3b404e16/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 412085912,
+      "title": "Don't Stop Believin' (Re-Recorded)",
+      "duration": 296,
+      "rank": 366933,
+      "isrc": "USHM81734910",
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "Revelation",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ba4ccaf7434566239ed5a68fc9fe8ca9/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1027161,
+      "title": "Don't Stop Believin'",
+      "duration": 249,
+      "rank": 250572,
+      "isrc": "USSM10015423",
+      "artist": {
+        "name": "Journey"
+      },
+      "album": {
+        "title": "Time3",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2f150d2df3132e87cec64ddb5cbf8299/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 1013918,
       "title": "Don't Stop Believin' (Live at The Summit, Houston, Texas, November 5, 1981)",
       "duration": 250,
-      "rank": 335819,
+      "rank": 325786,
       "isrc": "USSM18100343",
       "artist": {
         "name": "Journey"
       },
       "album": {
-        "title": "Greatest Hits Live"
+        "title": "Greatest Hits Live",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/62801bdf32f22b375940e5fc573fd6de/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 6580667,
-      "title": "Don't Stop Believin' (Cover of Journey)",
-      "duration": 232,
-      "rank": 584969,
-      "isrc": "USQX90900224",
-      "artist": {
-        "name": "Glee Cast"
-      },
-      "album": {
-        "title": "Glee: The Music, Volume 1"
-      }
-    },
-    {
-      "id": 1818529937,
-      "title": "Don't Stop Believin' (Cover of Journey)",
-      "duration": 232,
-      "rank": 308188,
-      "isrc": "USQX90900224",
-      "artist": {
-        "name": "Glee Cast"
-      },
-      "album": {
-        "title": "Glee LGBTQIA+ Pride"
-      }
-    },
-    {
-      "id": 10686463,
-      "title": "Don't Stop Believin' (Regionals Version)",
-      "duration": 221,
-      "rank": 383760,
-      "isrc": "USQX91000383",
-      "artist": {
-        "name": "Glee Cast"
-      },
-      "album": {
-        "title": "Glee: The Music, Journey To Regionals"
-      }
-    },
-    {
-      "id": 2939290971,
-      "title": "Don't Stop Believin' (Cover of Journey)",
-      "duration": 232,
-      "rank": 309384,
-      "isrc": "USQX90900224",
-      "artist": {
-        "name": "Glee Cast"
-      },
-      "album": {
-        "title": "Glee Throwbacks"
-      }
-    },
-    {
-      "id": 97082162,
-      "title": "Don't Stop Believin' (Cover of Journey)",
-      "duration": 232,
-      "rank": 229269,
-      "isrc": "USQX90900224",
-      "artist": {
-        "name": "Glee Cast"
-      },
-      "album": {
-        "title": "Glee: The Music, 2009"
-      }
-    },
-    {
-      "id": 8016631,
-      "title": "Don't Stop Believin' (Tribute to Journey)",
-      "duration": 244,
-      "rank": 57108,
-      "isrc": "USA371139511",
-      "artist": {
-        "name": "Super Bowl Music Makers"
-      },
-      "album": {
-        "title": "Super Bowl 2011"
-      }
-    },
-    {
-      "id": 53460341,
+      "id": 1282284932,
       "title": "Don't Stop Believin'",
-      "duration": 265,
-      "rank": 87660,
-      "isrc": "TCAAS1084474",
+      "duration": 249,
+      "rank": 226797,
+      "isrc": "USSM19932790",
       "artist": {
-        "name": "Odyssey Road"
+        "name": "Journey"
       },
       "album": {
-        "title": "Tribute to Journey - Essence Recaptured"
+        "title": "This Is...80s",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/464db43d548810efbdfe7a2b45747a2d/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 12112175,
-      "title": "Don’t Stop Believin’",
-      "duration": 256,
-      "rank": 112334,
-      "isrc": "USEWC1083224",
+      "id": 13131769,
+      "title": "Don't Stop Believin'",
+      "duration": 249,
+      "rank": 168580,
+      "isrc": "USSM18100116",
       "artist": {
-        "name": "Vitamin String Quartet"
+        "name": "Journey"
       },
       "album": {
-        "title": "Vitamin String Quartet Performs Journey"
+        "title": "Rock Classics",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/993a570fad4cb25adff8a718b2f797be/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 11542025,
-      "title": "Don’t Stop Believin' (Originally By Journey)",
-      "duration": 205,
-      "rank": 38416,
-      "isrc": "USA371277815",
+      "id": 2706167772,
+      "title": "Don't Stop Believin'",
+      "duration": 249,
+      "rank": 197047,
+      "isrc": "USSM18100116",
       "artist": {
-        "name": "Various Musique"
+        "name": "Journey"
       },
       "album": {
-        "title": "I Live For The 1980's Vol. 2"
+        "title": "Flashback Internacional",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0808bce05da035d3f592cd5c5f6cbc9f/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 9780034,
-      "title": "Pachelbel's Journey (Don't Stop Believin')",
-      "duration": 205,
-      "rank": 39821,
-      "isrc": "USHM80904421",
+      "id": 3237563351,
+      "title": "Don't Stop Believin'",
+      "duration": 249,
+      "rank": 149926,
+      "isrc": "USSM19932790",
       "artist": {
-        "name": "Pachelbel"
+        "name": "Journey"
       },
       "album": {
-        "title": "Pachelbel Meets: Canon in D Mixed With Contemporary Tunes"
+        "title": "Anos 80 - Nostalgia Internacionais",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5027ad160cdd81a59e162cc6bdb59784/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 2538324041,
       "title": "DONT STOP BELIEVING BY JOURNEY",
       "duration": 95,
-      "rank": 64377,
+      "rank": 32185,
       "isrc": "QZTBF2327255",
       "artist": {
         "name": "Angel Apricot"
       },
       "album": {
-        "title": "limoncello B sides"
+        "title": "limoncello B sides",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c1eaeb90cee834bf54ab25cc69c74a3b/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 3360533091,
-      "title": "Don't Stop Believing It's Journey",
-      "duration": 31,
-      "rank": 100000,
-      "isrc": "QZX6N2500060",
+      "id": 65933110,
+      "title": "Don't Stop Believing (Made Famous By Journey)",
+      "duration": 231,
+      "rank": 40464,
+      "isrc": "USG7D1032202",
       "artist": {
-        "name": "Kevin W. Walker"
+        "name": "Piano Tribute Players"
       },
       "album": {
-        "title": "Back To The 80's (Original Motion Picture Soundtrack)"
+        "title": "35 Piano Pop Classics",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ce2fc0bdf9fa76815719d02984c2fc2d/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 9293431,
-      "title": "Don't Stop Believing in The Journey",
-      "duration": 235,
-      "rank": 27290,
-      "isrc": "USX9P0942745",
+      "id": 80280118,
+      "title": "Who's Crying Now (Lullaby Version)",
+      "duration": 303,
+      "rank": 23883,
+      "isrc": "QMFMF1455160",
       "artist": {
-        "name": "Johnny Afro"
+        "name": "Merry Tune Makers"
       },
       "album": {
-        "title": "Streets Are Epic"
+        "title": "Don't Stop Believing - A Lullaby Tribute to Journey",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0d38c5462a42f9b2418e36916d58f764/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 62764489,
       "title": "Don't Stop Believing (Made Famous by Journey",
       "duration": 268,
-      "rank": 2390,
+      "rank": 66857,
       "isrc": "USA371246556",
       "artist": {
         "name": "Lullaby Ensemble"
       },
       "album": {
-        "title": "Baby Goes Pop - Baby Lullabies"
-      }
-    },
-    {
-      "id": 3121746171,
-      "title": "Don't Stop Believing, The Journey Never Ends",
-      "duration": 232,
-      "rank": 1460,
-      "isrc": "QZZ7R2428481",
-      "artist": {
-        "name": "Kelly Martwig"
-      },
-      "album": {
-        "title": "Don't Stop Believing, The Journey Never Ends"
+        "title": "Baby Goes Pop - Baby Lullabies",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b45c1148dd79912ebc9f114580b22dce/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -244,85 +234,120 @@
         "name": "Sweet Little Band"
       },
       "album": {
-        "title": "Babies Go Journey"
+        "title": "Babies Go Journey",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6c218c47bb4531df5a45f7e34aba4c4e/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 6794829,
-      "title": "Don't Stop Believing (Made Famous by Journey \u0026 the cast of Glee)",
-      "duration": 30,
-      "rank": 15414,
-      "isrc": "USA561007959",
+      "id": 80280126,
+      "title": "Any Way You Want It (Lullaby Version)",
+      "duration": 192,
+      "rank": 2288,
+      "isrc": "QMFMF1455164",
       "artist": {
-        "name": "Glee Club Players"
+        "name": "Merry Tune Makers"
       },
       "album": {
-        "title": "Glee Ringtones"
+        "title": "Don't Stop Believing - A Lullaby Tribute to Journey",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0d38c5462a42f9b2418e36916d58f764/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 131918240,
-      "title": "Don't Stop Believing",
-      "duration": 280,
-      "rank": 37311,
-      "isrc": "ES03S1602172",
+      "id": 3360533091,
+      "title": "Don't Stop Believing It's Journey",
+      "duration": 31,
+      "rank": 100000,
+      "isrc": "QZX6N2500060",
       "artist": {
-        "name": "Soul\u0026Roll"
+        "name": "Kevin W. Walker"
       },
       "album": {
-        "title": "Slow Journey"
+        "title": "Back To The 80's (Original Motion Picture Soundtrack)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8fbaefc3050f4c4466753537b1a215bf/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 2848284072,
-      "title": "Don't Stop Believing",
-      "duration": 245,
-      "rank": 10299,
-      "isrc": "AUMEV2471182",
+      "id": 9293431,
+      "title": "Don't Stop Believing in The Journey",
+      "duration": 235,
+      "rank": 27290,
+      "isrc": "USX9P0942745",
       "artist": {
-        "name": "Piano Dreamland"
+        "name": "Johnny Afro"
       },
       "album": {
-        "title": "Piano Renditions of Journey"
+        "title": "Streets Are Epic",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/96e1c1f79409f59b29565fd49fd00369/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 561297012,
-      "title": "Don't Stop Believing (North Light Mix)",
-      "duration": 201,
-      "rank": 27125,
-      "isrc": "GBULZ1801690",
+      "id": 3121746171,
+      "title": "Don't Stop Believing, The Journey Never Ends",
+      "duration": 232,
+      "rank": 1460,
+      "isrc": "QZZ7R2428481",
       "artist": {
-        "name": "Viktor Astoria"
+        "name": "Kelly Martwig"
       },
       "album": {
-        "title": "Fashion House Collection (A Journey into House Rhythms for Exclusive Party)"
+        "title": "Don't Stop Believing, The Journey Never Ends",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/33ba7d72d3db8e5e3c19c3608c9805ee/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 8606258,
-      "title": "I Wouldn't Take Nothing for My Journey Now",
-      "duration": 181,
-      "rank": 3073,
-      "isrc": "USL4Q0830331",
+      "id": 80280116,
+      "title": "Open Arms (Lullaby Version)",
+      "duration": 195,
+      "rank": 0,
+      "isrc": "QMFMF1455159",
       "artist": {
-        "name": "Sharron Kay King"
+        "name": "Merry Tune Makers"
       },
       "album": {
-        "title": "Don't Stop Believing"
+        "title": "Don't Stop Believing - A Lullaby Tribute to Journey",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0d38c5462a42f9b2418e36916d58f764/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 2678628292,
-      "title": "Don't Stop Believing (Journey karaoke)",
-      "duration": 270,
-      "rank": 25735,
-      "isrc": "GBVXC2300035",
+      "id": 80280124,
+      "title": "Lights (Lullaby Version)",
+      "duration": 194,
+      "rank": 6268,
+      "isrc": "QMFMF1455163",
       "artist": {
-        "name": "StudioPop.rocks"
+        "name": "Merry Tune Makers"
       },
       "album": {
-        "title": "Hard Rock Karaoke, Vol. 3"
+        "title": "Don't Stop Believing - A Lullaby Tribute to Journey",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0d38c5462a42f9b2418e36916d58f764/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 80280128,
+      "title": "Stone in Love (Lullaby Version)",
+      "duration": 216,
+      "rank": 0,
+      "isrc": "QMFMF1455165",
+      "artist": {
+        "name": "Merry Tune Makers"
+      },
+      "album": {
+        "title": "Don't Stop Believing - A Lullaby Tribute to Journey",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0d38c5462a42f9b2418e36916d58f764/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 80280120,
+      "title": "Faithfully (Lullaby Version)",
+      "duration": 262,
+      "rank": 5952,
+      "isrc": "QMFMF1455161",
+      "artist": {
+        "name": "Merry Tune Makers"
+      },
+      "album": {
+        "title": "Don't Stop Believing - A Lullaby Tribute to Journey",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0d38c5462a42f9b2418e36916d58f764/250x250-000000-80-0-0.jpg"
       }
     }
   ]

@@ -320,6 +320,12 @@ func TestArtistExpansion(t *testing.T) {
 			"lastfm/onerepublic-apologize.json": `{"track":{"listeners":"1053201","artist":{"name":"OneRepublic"}}}`,
 			"lastfm/baby-keem-apologize.json":   `{"track":{"listeners":"214055","artist":{"name":"Baby Keem"}}}`,
 		}, "52"},
+		{"accented artist counted under the plain spelling", "it girl", map[string]string{
+			deezerFile("it girl"):                    `{"data":[{"id":60,"title":"It Girl","duration":180,"rank":300000,"artist":{"name":"Aliyah's Interlude"}},{"id":61,"title":"It Girl","duration":192,"rank":300000,"artist":{"name":"Jason Derülo"}}]}`,
+			"lastfm/aliyah-s-interlude-it-girl.json": `{"track":{"listeners":"200000","artist":{"name":"Aliyah's Interlude"}}}`,
+			"lastfm/jason-derülo-it-girl.json":       `{"track":{"listeners":"14000","artist":{"name":"Jason Derülo"}}}`,
+			"lastfm/jason-derulo-it-girl.json":       `{"track":{"listeners":"900000","artist":{"name":"Jason Derulo"}}}`,
+		}, "61"},
 	}
 	for _, tt := range tests {
 		t.Run(tt.name, func(t *testing.T) {
@@ -415,6 +421,28 @@ func TestFindAudioSongsFailureTriesVideos(t *testing.T) {
 	got, err := s.FindAudio(context.Background(), search.CatalogTrack{Artist: "Artist", Title: "Song A", Duration: 200 * time.Second})
 	if err != nil || got.URL != "https://yt/a-video" {
 		t.Fatalf("FindAudio = %v, %v; want the YouTube video", got.URL, err)
+	}
+}
+
+// TestFindAudioExactMatchTolerance: an exact title + artist match may be up to 5 s off the
+// catalog duration; anything else keeps the 3 s limit.
+func TestFindAudioExactMatchTolerance(t *testing.T) {
+	tests := []struct {
+		name, song string
+		wantFound  bool
+	}{
+		{"exact match 4 s off", `{"title":"Song A","uploader":"Artist","duration":204,"webpage_url":"https://yt/a"}`, true},
+		{"exact match 6 s off", `{"title":"Song A","uploader":"Artist","duration":206,"webpage_url":"https://yt/a"}`, false},
+		{"featured credit 4 s off", `{"title":"Song A (feat. Artist)","uploader":"Other","duration":204,"webpage_url":"https://yt/a"}`, false},
+	}
+	for _, tt := range tests {
+		t.Run(tt.name, func(t *testing.T) {
+			dir := writeFixtures(t, map[string]string{songsFile("Artist Song A"): tt.song})
+			got, err := newSearcher(dir, nil, nil).FindAudio(context.Background(), search.CatalogTrack{Artist: "Artist", Title: "Song A", Duration: 200 * time.Second})
+			if found := err == nil && got.URL == "https://yt/a"; found != tt.wantFound {
+				t.Errorf("FindAudio = %+v, %v; want found %v", got, err, tt.wantFound)
+			}
+		})
 	}
 }
 

@@ -221,32 +221,45 @@ func (s *Searcher) score(ctx context.Context, q Query, tracks []CatalogTrack, li
 		k song
 		n int64
 	}
-	done := make(chan lookup, len(songs)) // buffered: late lookups never block
+	// Deezer's accented spelling can be Last.fm's near-empty page ("Jason Derülo": 14k against
+	// Jason Derulo's millions), so an accented artist is also looked up unaccented, best count wins.
+	type ask struct {
+		k      song
+		artist string
+	}
+	var asks []ask
 	for _, k := range songs {
+		asks = append(asks, ask{k, k.artist})
+		if plain := fold(k.artist); plain != k.artist {
+			asks = append(asks, ask{k, plain})
+		}
+	}
+	done := make(chan lookup, len(asks)) // buffered: late lookups never block
+	for _, a := range asks {
 		go func() {
 			var n int64
 			defer func() {
 				recover() // a failing optional service never fails a search (SPEC §5)
-				done <- lookup{k, n}
+				done <- lookup{a.k, n}
 			}()
-			if v, err := s.Popularity.Listeners(ctx, k.artist, k.name); err == nil {
+			if v, err := s.Popularity.Listeners(ctx, a.artist, a.k.name); err == nil {
 				n = v
 			}
 		}()
 	}
 	listeners := map[song]int64{}
-	for range songs {
+	for range asks {
 		select {
 		case l := <-done:
-			listeners[l.k] = l.n
+			listeners[l.k] = max(listeners[l.k], l.n)
 		case <-ctx.Done():
 			// Counts are relative to the top one, so a partial set could hand a cover the full
 			// score while the original's lookup is still out. Score without Last.fm instead.
-			s.took("lastfm listeners", start, "lookups", len(songs), "timedOut", true)
+			s.took("lastfm listeners", start, "lookups", len(asks), "timedOut", true)
 			return cands
 		}
 	}
-	s.took("lastfm listeners", start, "lookups", len(songs), "timedOut", false)
+	s.took("lastfm listeners", start, "lookups", len(asks), "timedOut", false)
 	var top int64
 	for _, n := range listeners {
 		top = max(top, n)
@@ -495,10 +508,15 @@ func (s *Searcher) fallback(ctx context.Context, q Query, w weights) (SearchResu
 	return res, nil
 }
 
-// audioMatches reports whether ref is t's audio: close in duration, the same variants (a remix
-// can be as long as the original), and a title + uploader containing t's song name and artist.
+// audioMatches reports whether ref is t's audio: close in duration (a little looser when title
+// and artist match exactly), the same variants (a remix can be as long as the original), and a
+// title + uploader containing t's song name and artist.
 func audioMatches(t CatalogTrack, ref AudioRef, w weights) bool {
-	if (ref.Duration - t.Duration).Abs() > w.durationTolerance {
+	tol := w.durationTolerance
+	if SameArtist(ref.Uploader, t.Artist) && slices.Equal(Normalize(ref.Title).Tokens, Normalize(t.Title).Tokens) {
+		tol = w.exactTolerance
+	}
+	if (ref.Duration - t.Duration).Abs() > tol {
 		return false
 	}
 	base, qual := splitTitle(t.Title)

@@ -1,75 +1,81 @@
 {
   "data": [
     {
-      "id": 4096756,
+      "id": 5404562,
       "title": "Stairway to Heaven",
       "duration": 238,
-      "rank": 337286,
+      "rank": 286317,
       "artist": {
         "name": "Far Corporation"
       },
       "album": {
-        "title": "Produced by: Frank Farian"
+        "title": "80s 100 Hits",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/65689ec5162126a39cf7bff42a28ba50/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 96461588,
       "title": "Stairway to Heaven",
       "duration": 574,
-      "rank": 256034,
+      "rank": 271661,
       "artist": {
         "name": "Far Corporation"
       },
       "album": {
-        "title": "Division One"
-      }
-    },
-    {
-      "id": 96461594,
-      "title": "Live Inside Your Dreams",
-      "duration": 214,
-      "rank": 46935,
-      "artist": {
-        "name": "Far Corporation"
-      },
-      "album": {
-        "title": "Division One"
-      }
-    },
-    {
-      "id": 96461592,
-      "title": "One Of Your Lovers",
-      "duration": 223,
-      "rank": 89590,
-      "artist": {
-        "name": "Far Corporation"
-      },
-      "album": {
-        "title": "Division One"
-      }
-    },
-    {
-      "id": 96461590,
-      "title": "You Are The Woman",
-      "duration": 272,
-      "rank": 111578,
-      "artist": {
-        "name": "Far Corporation"
-      },
-      "album": {
-        "title": "Division One"
+        "title": "Division One",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f719fa59cd26702c0959466a19bc850a/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 96461596,
       "title": "Johnny Don't Go The Distance",
       "duration": 390,
-      "rank": 92061,
+      "rank": 87131,
       "artist": {
         "name": "Far Corporation"
       },
       "album": {
-        "title": "Division One"
+        "title": "Division One",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f719fa59cd26702c0959466a19bc850a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 96461592,
+      "title": "One Of Your Lovers",
+      "duration": 223,
+      "rank": 69341,
+      "artist": {
+        "name": "Far Corporation"
+      },
+      "album": {
+        "title": "Division One",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f719fa59cd26702c0959466a19bc850a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 96461594,
+      "title": "Live Inside Your Dreams",
+      "duration": 214,
+      "rank": 39437,
+      "artist": {
+        "name": "Far Corporation"
+      },
+      "album": {
+        "title": "Division One",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f719fa59cd26702c0959466a19bc850a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 96461590,
+      "title": "You Are The Woman",
+      "duration": 272,
+      "rank": 63075,
+      "artist": {
+        "name": "Far Corporation"
+      },
+      "album": {
+        "title": "Division One",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f719fa59cd26702c0959466a19bc850a/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -81,7 +87,8 @@
         "name": "Far Corporation"
       },
       "album": {
-        "title": "Solitude"
+        "title": "Solitude",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/adb96ff4e6c78e36984aa835fed7d9d4/250x250-000000-80-0-0.jpg"
       }
     }
   ]

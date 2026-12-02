@@ -1,0 +1,654 @@
+{
+  "data": [
+    {
+      "id": 4417623991,
+      "title": "Mr. Brightside",
+      "duration": 165,
+      "rank": 469349,
+      "artist": {
+        "name": "Crystal Rock"
+      },
+      "album": {
+        "title": "Mr. Brightside",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c31a04261c6c6398fda346fbe2beb391/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4417624001,
+      "title": "Mr. Brightside (Extended Mix)",
+      "duration": 212,
+      "rank": 219077,
+      "artist": {
+        "name": "Crystal Rock"
+      },
+      "album": {
+        "title": "Mr. Brightside",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c31a04261c6c6398fda346fbe2beb391/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2616800322,
+      "title": "Heroes Tonight",
+      "duration": 187,
+      "rank": 482742,
+      "artist": {
+        "name": "Crystal Rock"
+      },
+      "album": {
+        "title": "Heroes Tonight",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/937cfc36ed4f0944fbca89d7bad2acaa/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 681023842,
+      "title": "Over My Shoulder",
+      "duration": 220,
+      "rank": 201672,
+      "artist": {
+        "name": "Marc Kiss"
+      },
+      "album": {
+        "title": "Over My Shoulder",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f84445e34e8a1d7c26c31bccc9b0372d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3698481952,
+      "title": "The Fate of Ophelia",
+      "duration": 176,
+      "rank": 237184,
+      "artist": {
+        "name": "Crystal Rock"
+      },
+      "album": {
+        "title": "The Fate of Ophelia",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8cc4e672500c2833a15f06d648d8123a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2803210222,
+      "title": "Airplanes",
+      "duration": 124,
+      "rank": 277186,
+      "artist": {
+        "name": "Crystal Rock"
+      },
+      "album": {
+        "title": "Airplanes",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/19e0ad6795a75a0851f193f851e383f4/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4296282842,
+      "title": "What Is Love",
+      "duration": 195,
+      "rank": 225914,
+      "artist": {
+        "name": "ROBIN WHITE"
+      },
+      "album": {
+        "title": "What Is Love",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b5f95c48002ecb46faafad8f7ce98e21/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4214623512,
+      "title": "Everytime",
+      "duration": 138,
+      "rank": 235726,
+      "artist": {
+        "name": "JØA"
+      },
+      "album": {
+        "title": "Everytime",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/af1ab657a24aff58b53002e72403403c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2560674402,
+      "title": "Jericho",
+      "duration": 168,
+      "rank": 343241,
+      "artist": {
+        "name": "Crystal Rock"
+      },
+      "album": {
+        "title": "Jericho",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/1a98f8c995348e072b00c6029de01a4e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2768531991,
+      "title": "Austin (Boots stop workin')",
+      "duration": 121,
+      "rank": 324705,
+      "artist": {
+        "name": "ROBIN WHITE"
+      },
+      "album": {
+        "title": "Austin (Boots stop workin')",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ee9bbc160b06a9c5d26737679f6c3ada/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4329265552,
+      "title": "Somebody to Love",
+      "duration": 141,
+      "rank": 292595,
+      "artist": {
+        "name": "Crystal Rock"
+      },
+      "album": {
+        "title": "Somebody to Love",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/cdfb776e993f5c24ab56810c2bfcfbbe/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4322058202,
+      "title": "Blade",
+      "duration": 148,
+      "rank": 194841,
+      "artist": {
+        "name": "Crystal Rock"
+      },
+      "album": {
+        "title": "Blade",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/15930c86f307f8b0a2288d81ea1fb2b9/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2087005617,
+      "title": "Sandstorm",
+      "duration": 146,
+      "rank": 22001,
+      "artist": {
+        "name": "Crystal Rock"
+      },
+      "album": {
+        "title": "Silvester Party Mix",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5d935be3754783f916be11343bdc3542/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3615618932,
+      "title": "Wonderful Dream (Holidays Are Coming)",
+      "duration": 193,
+      "rank": 283378,
+      "artist": {
+        "name": "Lawstylez"
+      },
+      "album": {
+        "title": "Wonderful Dream (Holidays Are Coming)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/805ced4ef67b7c7defedda10d02e0911/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1771187147,
+      "title": "World in Your Eyes",
+      "duration": 131,
+      "rank": 260845,
+      "artist": {
+        "name": "Neptunica"
+      },
+      "album": {
+        "title": "World in Your Eyes",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e6ce8afbcd8d2bd493ea6cbeecfe36d9/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3820276161,
+      "title": "Goodbye",
+      "duration": 165,
+      "rank": 230990,
+      "artist": {
+        "name": "Natty Rico"
+      },
+      "album": {
+        "title": "Goodbye",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/b5336aeab1bd717a3603daa0b76dd3a4/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2637608822,
+      "title": "Eyes Don't Lie",
+      "duration": 115,
+      "rank": 424267,
+      "artist": {
+        "name": "Crystal Rock"
+      },
+      "album": {
+        "title": "Eyes Don't Lie",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4eda4ddfae23bb9564cf14959ebaed7f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1471211152,
+      "title": "Light",
+      "duration": 138,
+      "rank": 175983,
+      "artist": {
+        "name": "Crystal Rock"
+      },
+      "album": {
+        "title": "Light",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c5f56de812556547a4c2dd5e9937d213/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3877292031,
+      "title": "Lush Life",
+      "duration": 133,
+      "rank": 325228,
+      "artist": {
+        "name": "Crystal Rock"
+      },
+      "album": {
+        "title": "Lush Life",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2f08dd2bf963daa238d405fd7393b098/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2168991707,
+      "title": "Another Love",
+      "duration": 191,
+      "rank": 233412,
+      "artist": {
+        "name": "Crystal Rock"
+      },
+      "album": {
+        "title": "Another Love",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/99423cedb4181d72a671d09c75329dd0/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2438384925,
+      "title": "Astronaut In The Ocean",
+      "duration": 133,
+      "rank": 345628,
+      "artist": {
+        "name": "Crystal Rock"
+      },
+      "album": {
+        "title": "Astronaut In The Ocean",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e0e17e2306ab59abddfc7cdc748b37f1/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2103860767,
+      "title": "Celestial",
+      "duration": 204,
+      "rank": 194514,
+      "artist": {
+        "name": "Crystal Rock"
+      },
+      "album": {
+        "title": "Celestial",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/90e91ec64aa296544ec2f689b91d1e00/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4043209321,
+      "title": "New Religion",
+      "duration": 163,
+      "rank": 314808,
+      "artist": {
+        "name": "Crystal Rock"
+      },
+      "album": {
+        "title": "New Religion",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/77a2f1509d57c871df1a4d865bbee14c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2048746097,
+      "title": "Santa Tell Me",
+      "duration": 157,
+      "rank": 346799,
+      "artist": {
+        "name": "Crystal Rock"
+      },
+      "album": {
+        "title": "Santa Tell Me",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9278486767d5e81a79e4013c55234bbe/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2430401235,
+      "title": "Prada",
+      "duration": 124,
+      "rank": 330326,
+      "artist": {
+        "name": "Crystal Rock"
+      },
+      "album": {
+        "title": "Prada",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0fd5d7a9aa9c36a40887342d772cfd8c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1572798982,
+      "title": "Friday I'm in Love",
+      "duration": 173,
+      "rank": 187339,
+      "artist": {
+        "name": "Crystal Rock"
+      },
+      "album": {
+        "title": "Friday I'm in Love",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c2e3f5a38ace39913b9e0f58d897d8da/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1751341067,
+      "title": "Insomnia",
+      "duration": 156,
+      "rank": 404896,
+      "artist": {
+        "name": "Marc Kiss"
+      },
+      "album": {
+        "title": "Insomnia",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ede9804be75ccc2105569e5ac4ef0dd2/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1291288472,
+      "title": "Stand by Me (Charming Horses Deep Mix)",
+      "duration": 159,
+      "rank": 269567,
+      "artist": {
+        "name": "Deeply Dip"
+      },
+      "album": {
+        "title": "Stand by Me",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/659ad635e241d206e49ab891a8a9b51a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4016641061,
+      "title": "Forgot How To Love",
+      "duration": 141,
+      "rank": 173691,
+      "artist": {
+        "name": "Lordnox"
+      },
+      "album": {
+        "title": "Forgot How To Love",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ed72d895317854742e7c4c363bc4aa1a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3519552181,
+      "title": "High In The Clouds",
+      "duration": 122,
+      "rank": 195283,
+      "artist": {
+        "name": "ROBIN WHITE"
+      },
+      "album": {
+        "title": "High In The Clouds",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3539b0dd5e62b0f78a424bb8f059aa25/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3068584791,
+      "title": "Who's That Girl",
+      "duration": 111,
+      "rank": 260542,
+      "artist": {
+        "name": "MATTN"
+      },
+      "album": {
+        "title": "Who's That Girl",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/afb9fe5f2a793f1f7f66bab1692c1df8/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 695798602,
+      "title": "Over My Shoulder (VIP Mix)",
+      "duration": 197,
+      "rank": 200171,
+      "artist": {
+        "name": "Marc Kiss"
+      },
+      "album": {
+        "title": "Over My Shoulder (VIP Mix)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f84445e34e8a1d7c26c31bccc9b0372d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1745675147,
+      "title": "Something",
+      "duration": 203,
+      "rank": 249767,
+      "artist": {
+        "name": "Hr. Troels"
+      },
+      "album": {
+        "title": "Something",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f78c05b89f9bc20c405f9e917a763569/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3100277741,
+      "title": "Heaven",
+      "duration": 227,
+      "rank": 255530,
+      "artist": {
+        "name": "Crystal Rock"
+      },
+      "album": {
+        "title": "Heaven",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/475ac0ddf545f107ae5b37eeb7535b38/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1136553522,
+      "title": "Hypnotized",
+      "duration": 160,
+      "rank": 258075,
+      "artist": {
+        "name": "Crystal Rock"
+      },
+      "album": {
+        "title": "Hypnotized",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/63827ac5fd0312378ecaff3ebd853858/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1427942492,
+      "title": "I Can See Clearly Now (Crystal Rock \u0026 Marc Kiss Remix)",
+      "duration": 155,
+      "rank": 275728,
+      "artist": {
+        "name": "Duguneh"
+      },
+      "album": {
+        "title": "I Can See Clearly Now (Crystal Rock \u0026 Marc Kiss Remix)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d20f93fb3071c969fb0cb8532c35fa0f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2542249681,
+      "title": "Let It Go",
+      "duration": 248,
+      "rank": 226137,
+      "artist": {
+        "name": "Crystal Rock"
+      },
+      "album": {
+        "title": "Let It Go",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5f9b9e6efeaaea065f9a136e25a3a0f6/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 925304622,
+      "title": "Missing",
+      "duration": 245,
+      "rank": 192839,
+      "artist": {
+        "name": "Chris van Dutch"
+      },
+      "album": {
+        "title": "Missing",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7adf7ff2478bca23798b9201e1b56c3c/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1671681452,
+      "title": "Happy Ending (feat. Voice Impact \u0026 Yazik)",
+      "duration": 132,
+      "rank": 379288,
+      "artist": {
+        "name": "Crystal Rock"
+      },
+      "album": {
+        "title": "Happy Ending (feat. Voice Impact \u0026 Yazik)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/19a1881a8f2330807289885b650c8a24/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1791410067,
+      "title": "Unstoppable",
+      "duration": 156,
+      "rank": 216128,
+      "artist": {
+        "name": "Crystal Rock"
+      },
+      "album": {
+        "title": "Unstoppable",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/c858e7f2ff257fc3fbf4fdf05164a2e2/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2631795442,
+      "title": "Shut Up And Dance",
+      "duration": 147,
+      "rank": 286705,
+      "artist": {
+        "name": "Crystal Rock"
+      },
+      "album": {
+        "title": "Shut Up And Dance",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/8cf904a877c2a26f798ec73fe3114d3d/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4322617622,
+      "title": "The Boys Of Summer",
+      "duration": 164,
+      "rank": 257787,
+      "artist": {
+        "name": "Voltrack"
+      },
+      "album": {
+        "title": "The Boys Of Summer",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d2bde50b94acf6181b353fb236472b45/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4374901601,
+      "title": "Greece 2000",
+      "duration": 135,
+      "rank": 330256,
+      "artist": {
+        "name": "Crystal Rock"
+      },
+      "album": {
+        "title": "Greece 2000",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/17b3faf44c4f27c7a339311961d16418/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4348377482,
+      "title": "Outside World",
+      "duration": 161,
+      "rank": 244722,
+      "artist": {
+        "name": "ROBIN WHITE"
+      },
+      "album": {
+        "title": "Outside World",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2654ab9131aa881abf2dfe4daf8aeceb/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2076515257,
+      "title": "Pokémon Theme (Fallen Superhero Remix)",
+      "duration": 167,
+      "rank": 212757,
+      "artist": {
+        "name": "Crystal Rock"
+      },
+      "album": {
+        "title": "Pokémon Theme (Fallen Superhero Remix)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/de9eff093399ace57418809786ed5d1e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2891583552,
+      "title": "Love Again",
+      "duration": 119,
+      "rank": 327837,
+      "artist": {
+        "name": "Lawstylez"
+      },
+      "album": {
+        "title": "Love Again",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/6d0ac6ac370b3bd289665836f4cf3677/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4319635212,
+      "title": "The Passenger",
+      "duration": 170,
+      "rank": 232590,
+      "artist": {
+        "name": "Bodybangers"
+      },
+      "album": {
+        "title": "The Passenger",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/30c89462fa93308d6b2b6a985f1617e3/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4075101951,
+      "title": "FOMO",
+      "duration": 131,
+      "rank": 177829,
+      "artist": {
+        "name": "Crystal Rock"
+      },
+      "album": {
+        "title": "FOMO",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4ab14e3ea60907b83b6824704f512c85/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2043716727,
+      "title": "Last Christmas",
+      "duration": 185,
+      "rank": 237574,
+      "artist": {
+        "name": "Crystal Rock"
+      },
+      "album": {
+        "title": "Last Christmas",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/48b6037c0d59cb380258f3ce71dd9687/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2507697351,
+      "title": "Gummibärenbande",
+      "duration": 100,
+      "rank": 295795,
+      "artist": {
+        "name": "Crystal Rock"
+      },
+      "album": {
+        "title": "Gummibärenbande",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/80e7714d9c5ea781dbc2102882bf9d6c/250x250-000000-80-0-0.jpg"
+      }
+    }
+  ]
+}

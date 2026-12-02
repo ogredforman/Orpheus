@@ -9,7 +9,21 @@
         "name": "Jawsh 685"
       },
       "album": {
-        "title": "Savage Love (Laxed - Siren Beat)"
+        "title": "Savage Love (Laxed - Siren Beat)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/28d40bc883db4866c43f06fd82ab5153/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 129314018,
+      "title": "Whatcha Say (2016 Platinum Hits Edition)",
+      "duration": 222,
+      "rank": 451899,
+      "artist": {
+        "name": "Jason Derulo"
+      },
+      "album": {
+        "title": "Platinum Hits",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/87c2e1a5f1a3c2d1a35c26b3a1581ced/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -21,91 +35,34 @@
         "name": "Jason Derulo"
       },
       "album": {
-        "title": "Everything Is 4"
-      }
-    },
-    {
-      "id": 129314018,
-      "title": "Whatcha Say (2016 Platinum Hits Edition)",
-      "duration": 222,
-      "rank": 471708,
-      "artist": {
-        "name": "Jason Derulo"
-      },
-      "album": {
-        "title": "Platinum Hits"
+        "title": "Everything Is 4",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4e438c2f2ad8cde2ff67009ce311df06/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 129314012,
       "title": "Talk Dirty (feat. 2 Chainz)",
       "duration": 177,
-      "rank": 401525,
+      "rank": 406952,
       "artist": {
         "name": "Jason Derulo"
       },
       "album": {
-        "title": "Platinum Hits"
+        "title": "Platinum Hits",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/87c2e1a5f1a3c2d1a35c26b3a1581ced/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 1041801392,
-      "title": "In My Head",
-      "duration": 199,
-      "rank": 356707,
+      "id": 129314014,
+      "title": "Wiggle (feat. Snoop Dogg)",
+      "duration": 193,
+      "rank": 413777,
       "artist": {
         "name": "Jason Derulo"
       },
       "album": {
-        "title": "Jason Derulo (10th Anniversary Deluxe)"
-      }
-    },
-    {
-      "id": 129314016,
-      "title": "Trumpets",
-      "duration": 217,
-      "rank": 457034,
-      "artist": {
-        "name": "Jason Derulo"
-      },
-      "album": {
-        "title": "Platinum Hits"
-      }
-    },
-    {
-      "id": 129314020,
-      "title": "Ridin' Solo (2016 Platinum Hits Edition)",
-      "duration": 216,
-      "rank": 266592,
-      "artist": {
-        "name": "Jason Derulo"
-      },
-      "album": {
-        "title": "Platinum Hits"
-      }
-    },
-    {
-      "id": 13749633,
-      "title": "It Girl",
-      "duration": 192,
-      "rank": 665674,
-      "artist": {
-        "name": "Jason Derulo"
-      },
-      "album": {
-        "title": "It Girl"
-      }
-    },
-    {
-      "id": 1030654822,
-      "title": "Take You Dancing",
-      "duration": 190,
-      "rank": 778203,
-      "artist": {
-        "name": "Jason Derulo"
-      },
-      "album": {
-        "title": "Take You Dancing"
+        "title": "Platinum Hits",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/87c2e1a5f1a3c2d1a35c26b3a1581ced/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -117,7 +74,47 @@
         "name": "Jason Derulo"
       },
       "album": {
-        "title": "Swalla (feat. Nicki Minaj \u0026 Ty Dolla $ign)"
+        "title": "Swalla (feat. Nicki Minaj \u0026 Ty Dolla $ign)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3eaa869a2b298f79a739abc44eb19e04/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1041801392,
+      "title": "In My Head",
+      "duration": 199,
+      "rank": 360708,
+      "artist": {
+        "name": "Jason Derulo"
+      },
+      "album": {
+        "title": "Jason Derulo (10th Anniversary Deluxe)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5449d2e7a1d52878afe3c30623999967/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 129314016,
+      "title": "Trumpets",
+      "duration": 217,
+      "rank": 496445,
+      "artist": {
+        "name": "Jason Derulo"
+      },
+      "album": {
+        "title": "Platinum Hits",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/87c2e1a5f1a3c2d1a35c26b3a1581ced/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 13749633,
+      "title": "It Girl",
+      "duration": 192,
+      "rank": 665674,
+      "artist": {
+        "name": "Jason Derulo"
+      },
+      "album": {
+        "title": "It Girl",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9cd19bd552915d3a0a59d955391dcfaa/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -129,127 +126,8 @@
         "name": "Jason Derulo"
       },
       "album": {
-        "title": "Don't Wanna Go Home"
-      }
-    },
-    {
-      "id": 129314026,
-      "title": "The Other Side",
-      "duration": 226,
-      "rank": 353918,
-      "artist": {
-        "name": "Jason Derulo"
-      },
-      "album": {
-        "title": "Platinum Hits"
-      }
-    },
-    {
-      "id": 129314014,
-      "title": "Wiggle (feat. Snoop Dogg)",
-      "duration": 193,
-      "rank": 408667,
-      "artist": {
-        "name": "Jason Derulo"
-      },
-      "album": {
-        "title": "Platinum Hits"
-      }
-    },
-    {
-      "id": 1132799812,
-      "title": "Love Not War (The Tampa Beat)",
-      "duration": 195,
-      "rank": 682822,
-      "artist": {
-        "name": "Jason Derulo"
-      },
-      "album": {
-        "title": "Love Not War (The Tampa Beat)"
-      }
-    },
-    {
-      "id": 3716631782,
-      "title": "Lifestyle (David Guetta Slap House Mix)",
-      "duration": 135,
-      "rank": 298086,
-      "artist": {
-        "name": "Jason Derulo"
-      },
-      "album": {
-        "title": "Lifestyle (David Guetta Slap House Mix)"
-      }
-    },
-    {
-      "id": 129314024,
-      "title": "Marry Me",
-      "duration": 225,
-      "rank": 304343,
-      "artist": {
-        "name": "Jason Derulo"
-      },
-      "album": {
-        "title": "Platinum Hits"
-      }
-    },
-    {
-      "id": 1475015172,
-      "title": "Acapulco",
-      "duration": 139,
-      "rank": 722625,
-      "artist": {
-        "name": "Jason Derulo"
-      },
-      "album": {
-        "title": "Acapulco"
-      }
-    },
-    {
-      "id": 425012712,
-      "title": "Tip Toe (feat. French Montana)",
-      "duration": 187,
-      "rank": 557518,
-      "artist": {
-        "name": "Jason Derulo"
-      },
-      "album": {
-        "title": "Tip Toe (feat. French Montana)"
-      }
-    },
-    {
-      "id": 2232859187,
-      "title": "Ta Ta Ta (with Jason Derulo)",
-      "duration": 159,
-      "rank": 563169,
-      "artist": {
-        "name": "Bayanni"
-      },
-      "album": {
-        "title": "Ta Ta Ta (with Jason Derulo)"
-      }
-    },
-    {
-      "id": 12785907,
-      "title": "Whatcha Say (Acoustic)",
-      "duration": 222,
-      "rank": 557462,
-      "artist": {
-        "name": "Jason Derulo"
-      },
-      "album": {
-        "title": "Jason Derulo Special Edition EP"
-      }
-    },
-    {
-      "id": 543892482,
-      "title": "Goodbye (feat. Nicki Minaj \u0026 Willy William)",
-      "duration": 195,
-      "rank": 570185,
-      "artist": {
-        "name": "Jason Derulo"
-      },
-      "album": {
-        "title": "Goodbye (feat. Nicki Minaj \u0026 Willy William)"
+        "title": "Don't Wanna Go Home",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/0f8c5376d6ad5edd6334f4146cf373a2/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -261,31 +139,112 @@
         "name": "Jason Derulo"
       },
       "album": {
-        "title": "Everything Is 4"
+        "title": "Everything Is 4",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4e438c2f2ad8cde2ff67009ce311df06/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 77380962,
-      "title": "Vertigo (feat. Jordin Sparks)",
-      "duration": 233,
-      "rank": 111186,
+      "id": 129314020,
+      "title": "Ridin' Solo (2016 Platinum Hits Edition)",
+      "duration": 216,
+      "rank": 263790,
       "artist": {
         "name": "Jason Derulo"
       },
       "album": {
-        "title": "Talk Dirty"
+        "title": "Platinum Hits",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/87c2e1a5f1a3c2d1a35c26b3a1581ced/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 3725858062,
-      "title": "Ayo Girl (Haitian Konpa Remix)",
-      "duration": 134,
-      "rank": 252050,
+      "id": 1030654822,
+      "title": "Take You Dancing",
+      "duration": 190,
+      "rank": 778203,
       "artist": {
         "name": "Jason Derulo"
       },
       "album": {
-        "title": "Nu King"
+        "title": "Take You Dancing",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a33d372cb3e7525ecceb13606b2e6f4f/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1475015172,
+      "title": "Acapulco",
+      "duration": 139,
+      "rank": 722625,
+      "artist": {
+        "name": "Jason Derulo"
+      },
+      "album": {
+        "title": "Acapulco",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9558f236d4d01b83fe127eb5e8db5cab/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 129314026,
+      "title": "The Other Side",
+      "duration": 226,
+      "rank": 270455,
+      "artist": {
+        "name": "Jason Derulo"
+      },
+      "album": {
+        "title": "Platinum Hits",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/87c2e1a5f1a3c2d1a35c26b3a1581ced/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 543892482,
+      "title": "Goodbye (feat. Nicki Minaj \u0026 Willy William)",
+      "duration": 195,
+      "rank": 570185,
+      "artist": {
+        "name": "Jason Derulo"
+      },
+      "album": {
+        "title": "Goodbye (feat. Nicki Minaj \u0026 Willy William)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/11eea1ef066cb8a4deddba6646b8d566/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 425012712,
+      "title": "Tip Toe (feat. French Montana)",
+      "duration": 187,
+      "rank": 557518,
+      "artist": {
+        "name": "Jason Derulo"
+      },
+      "album": {
+        "title": "Tip Toe (feat. French Montana)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d3a464f1b8af73fa5502221304033f42/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2632562582,
+      "title": "Spicy Margarita",
+      "duration": 154,
+      "rank": 618794,
+      "artist": {
+        "name": "Jason Derulo"
+      },
+      "album": {
+        "title": "Spicy Margarita",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/613443943ef93f8457f67ddf45d8b3d4/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2533216881,
+      "title": "Closer To Christmas",
+      "duration": 192,
+      "rank": 553593,
+      "artist": {
+        "name": "Jason Derulo"
+      },
+      "album": {
+        "title": "Closer To Christmas",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/a057ef7c0f45cc334e0902d39facc120/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -297,31 +256,21 @@
         "name": "Tesher"
       },
       "album": {
-        "title": "Jalebi Baby"
+        "title": "Jalebi Baby",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/81f05318319eff0434981d2698fa8aec/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 2632562582,
-      "title": "Spicy Margarita",
-      "duration": 154,
-      "rank": 617364,
+      "id": 469425822,
+      "title": "Colors (Coca-Cola® Anthem, 2018 FIFA World CupTM)",
+      "duration": 187,
+      "rank": 584230,
       "artist": {
         "name": "Jason Derulo"
       },
       "album": {
-        "title": "Spicy Margarita"
-      }
-    },
-    {
-      "id": 4168455682,
-      "title": "Privacy",
-      "duration": 194,
-      "rank": 340676,
-      "artist": {
-        "name": "Pitbull"
-      },
-      "album": {
-        "title": "PITCOIN"
+        "title": "Colors (Coca-Cola® Anthem, 2018 FIFA World CupTM)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/684a195ac8eeeb4c868f5462aa648343/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -333,259 +282,47 @@
         "name": "Frozy"
       },
       "album": {
-        "title": "From the Islands (kompa pasión)"
-      }
-    },
-    {
-      "id": 469425822,
-      "title": "Colors (Coca-Cola® Anthem, 2018 FIFA World CupTM)",
-      "duration": 187,
-      "rank": 621850,
-      "artist": {
-        "name": "Jason Derulo"
-      },
-      "album": {
-        "title": "Colors (Coca-Cola® Anthem, 2018 FIFA World CupTM)"
-      }
-    },
-    {
-      "id": 77380967,
-      "title": "Stupid Love",
-      "duration": 214,
-      "rank": 64912,
-      "artist": {
-        "name": "Jason Derulo"
-      },
-      "album": {
-        "title": "Talk Dirty"
-      }
-    },
-    {
-      "id": 1400843232,
-      "title": "Lifestyle",
-      "duration": 153,
-      "rank": 339260,
-      "artist": {
-        "name": "Jason Derulo"
-      },
-      "album": {
-        "title": "JORDI (Deluxe)"
-      }
-    },
-    {
-      "id": 2485723501,
-      "title": "Hands On Me (feat. Meghan Trainor)",
-      "duration": 183,
-      "rank": 432975,
-      "artist": {
-        "name": "Jason Derulo"
-      },
-      "album": {
-        "title": "Hands On Me (feat. Meghan Trainor)"
+        "title": "From the Islands (kompa pasión)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/1efb1efbf63bff278ffb261af9d0b6ed/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 3939085511,
       "title": "Sexy For Me (Remix)",
       "duration": 144,
-      "rank": 348027,
+      "rank": 353401,
       "artist": {
         "name": "Jason Derulo"
       },
       "album": {
-        "title": "Sexy For Me (Remix)"
+        "title": "Sexy For Me (Remix)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/95eb51c9239ce63937c97a3a9338570c/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 3168053181,
-      "title": "You Can Do Anything (MTG DA SIA)",
-      "duration": 122,
-      "rank": 520177,
-      "artist": {
-        "name": "DJ Lucas Beat"
-      },
-      "album": {
-        "title": "You Can Do Anything (MTG DA SIA)"
-      }
-    },
-    {
-      "id": 14629129,
-      "title": "Breathing",
-      "duration": 234,
-      "rank": 584804,
+      "id": 1132799812,
+      "title": "Love Not War (The Tampa Beat)",
+      "duration": 195,
+      "rank": 682822,
       "artist": {
         "name": "Jason Derulo"
       },
       "album": {
-        "title": "Future History (Deluxe Edition)"
+        "title": "Love Not War (The Tampa Beat)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/be1e216047c094e90e686cbd0a67c7ff/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 121710324,
-      "title": "If It Ain't Love",
-      "duration": 203,
-      "rank": 441744,
+      "id": 129314024,
+      "title": "Marry Me",
+      "duration": 225,
+      "rank": 301170,
       "artist": {
         "name": "Jason Derulo"
       },
       "album": {
-        "title": "If It Ain't Love"
-      }
-    },
-    {
-      "id": 129314032,
-      "title": "Kiss the Sky",
-      "duration": 222,
-      "rank": 441832,
-      "artist": {
-        "name": "Jason Derulo"
-      },
-      "album": {
-        "title": "Platinum Hits"
-      }
-    },
-    {
-      "id": 100598484,
-      "title": "Cheyenne",
-      "duration": 215,
-      "rank": 381794,
-      "artist": {
-        "name": "Jason Derulo"
-      },
-      "album": {
-        "title": "Everything Is 4"
-      }
-    },
-    {
-      "id": 14629132,
-      "title": "Fight for You",
-      "duration": 242,
-      "rank": 402949,
-      "artist": {
-        "name": "Jason Derulo"
-      },
-      "album": {
-        "title": "Future History (Deluxe Edition)"
-      }
-    },
-    {
-      "id": 705566762,
-      "title": "Mamacita (feat. Farruko)",
-      "duration": 204,
-      "rank": 440794,
-      "artist": {
-        "name": "Jason Derulo"
-      },
-      "album": {
-        "title": "Mamacita (feat. Farruko)"
-      }
-    },
-    {
-      "id": 2857517132,
-      "title": "Tonight (D.I.Y.A)",
-      "duration": 181,
-      "rank": 461633,
-      "artist": {
-        "name": "Jax Jones"
-      },
-      "album": {
-        "title": "Tonight (D.I.Y.A)"
-      }
-    },
-    {
-      "id": 1680752617,
-      "title": "Ayo Girl (Fayahh Beat) [feat. Rema]",
-      "duration": 165,
-      "rank": 457701,
-      "artist": {
-        "name": "Robinson"
-      },
-      "album": {
-        "title": "Ayo Girl (Fayahh Beat) [feat. Rema]"
-      }
-    },
-    {
-      "id": 635271962,
-      "title": "Let's Shut Up \u0026 Dance",
-      "duration": 208,
-      "rank": 384988,
-      "artist": {
-        "name": "Jason Derulo"
-      },
-      "album": {
-        "title": "Let's Shut Up \u0026 Dance"
-      }
-    },
-    {
-      "id": 3765735842,
-      "title": "Sexy For Me",
-      "duration": 129,
-      "rank": 477842,
-      "artist": {
-        "name": "Jason Derulo"
-      },
-      "album": {
-        "title": "The Last Dance (Part 1)"
-      }
-    },
-    {
-      "id": 2317542975,
-      "title": "Slow Low",
-      "duration": 184,
-      "rank": 434564,
-      "artist": {
-        "name": "Jason Derulo"
-      },
-      "album": {
-        "title": "Slow Low"
-      }
-    },
-    {
-      "id": 7830701,
-      "title": "What If",
-      "duration": 203,
-      "rank": 179323,
-      "artist": {
-        "name": "Jason Derulo"
-      },
-      "album": {
-        "title": "What If"
-      }
-    },
-    {
-      "id": 739169622,
-      "title": "Too Hot",
-      "duration": 158,
-      "rank": 347883,
-      "artist": {
-        "name": "Jason Derulo"
-      },
-      "album": {
-        "title": "Too Hot"
-      }
-    },
-    {
-      "id": 2287928157,
-      "title": "When Love Sucks (feat. Dido)",
-      "duration": 169,
-      "rank": 571985,
-      "artist": {
-        "name": "Jason Derulo"
-      },
-      "album": {
-        "title": "When Love Sucks (feat. Dido)"
-      }
-    },
-    {
-      "id": 100598498,
-      "title": "Try Me (feat. Jennifer Lopez and Matoma)",
-      "duration": 200,
-      "rank": 445715,
-      "artist": {
-        "name": "Jason Derulo"
-      },
-      "album": {
-        "title": "Everything Is 4"
+        "title": "Platinum Hits",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/87c2e1a5f1a3c2d1a35c26b3a1581ced/250x250-000000-80-0-0.jpg"
       }
     },
     {
@@ -597,7 +334,320 @@
         "name": "Jason Derulo"
       },
       "album": {
-        "title": "Coño"
+        "title": "Coño",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/48d7630279ba3d55837f79ad7aeb7737/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1400843232,
+      "title": "Lifestyle",
+      "duration": 153,
+      "rank": 334038,
+      "artist": {
+        "name": "Jason Derulo"
+      },
+      "album": {
+        "title": "JORDI (Deluxe)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/62d6f17a706ac04fdd3dccddfdb65653/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2317542975,
+      "title": "Slow Low",
+      "duration": 184,
+      "rank": 459477,
+      "artist": {
+        "name": "Jason Derulo"
+      },
+      "album": {
+        "title": "Slow Low",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f981c23f294579bf8185c22e68a285eb/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 77380961,
+      "title": "Bubblegum (feat. Tyga)",
+      "duration": 205,
+      "rank": 94709,
+      "artist": {
+        "name": "Jason Derulo"
+      },
+      "album": {
+        "title": "Talk Dirty",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7a8e603d37c79356a2d81867e8918770/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4154155432,
+      "title": "Privacy",
+      "duration": 194,
+      "rank": 475429,
+      "artist": {
+        "name": "Pitbull"
+      },
+      "album": {
+        "title": "Privacy",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/2b3b89b408b2ca63771dafa3d9cab39a/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2485723501,
+      "title": "Hands On Me (feat. Meghan Trainor)",
+      "duration": 183,
+      "rank": 415079,
+      "artist": {
+        "name": "Jason Derulo"
+      },
+      "album": {
+        "title": "Hands On Me (feat. Meghan Trainor)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d0efb8172d10f90a9dfa23f05cae5d9e/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1012527742,
+      "title": "Don't Cry For Me",
+      "duration": 155,
+      "rank": 456830,
+      "artist": {
+        "name": "Alok"
+      },
+      "album": {
+        "title": "Don’t Cry For Me",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5fc32a751538a51800ba86bbd1051894/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 12785907,
+      "title": "Whatcha Say (Acoustic)",
+      "duration": 222,
+      "rank": 552696,
+      "artist": {
+        "name": "Jason Derulo"
+      },
+      "album": {
+        "title": "Jason Derulo Special Edition EP",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/e7f6a30c5e591e29bf8db001d00cd6de/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 129314032,
+      "title": "Kiss the Sky",
+      "duration": 222,
+      "rank": 430504,
+      "artist": {
+        "name": "Jason Derulo"
+      },
+      "album": {
+        "title": "Platinum Hits",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/87c2e1a5f1a3c2d1a35c26b3a1581ced/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3765735842,
+      "title": "Sexy For Me",
+      "duration": 129,
+      "rank": 503406,
+      "artist": {
+        "name": "Jason Derulo"
+      },
+      "album": {
+        "title": "The Last Dance (Part 1)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5cff7b526b3b3e35e6d19e90a5a1c217/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 14629132,
+      "title": "Fight for You",
+      "duration": 242,
+      "rank": 409231,
+      "artist": {
+        "name": "Jason Derulo"
+      },
+      "album": {
+        "title": "Future History (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/07431ba1104975b29aa3fa48b38f1530/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2287928157,
+      "title": "When Love Sucks (feat. Dido)",
+      "duration": 169,
+      "rank": 543304,
+      "artist": {
+        "name": "Jason Derulo"
+      },
+      "album": {
+        "title": "When Love Sucks (feat. Dido)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9b648eb80e0b77d6471c1aed157cb779/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 3168053181,
+      "title": "You Can Do Anything (MTG DA SIA)",
+      "duration": 122,
+      "rank": 521081,
+      "artist": {
+        "name": "DJ Lucas Beat"
+      },
+      "album": {
+        "title": "You Can Do Anything (MTG DA SIA)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f8432391b05c63e417a7a166155794ca/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2857517132,
+      "title": "Tonight (D.I.Y.A)",
+      "duration": 181,
+      "rank": 460230,
+      "artist": {
+        "name": "Jax Jones"
+      },
+      "album": {
+        "title": "Tonight (D.I.Y.A)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d5dc5888c96d6c9c3dd543ea15c1b4d8/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 399084092,
+      "title": "If I'm Lucky",
+      "duration": 212,
+      "rank": 457239,
+      "artist": {
+        "name": "Jason Derulo"
+      },
+      "album": {
+        "title": "If I'm Lucky",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d979914b49c7a49c3f826caf5f1b36de/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 77380967,
+      "title": "Stupid Love",
+      "duration": 214,
+      "rank": 113341,
+      "artist": {
+        "name": "Jason Derulo"
+      },
+      "album": {
+        "title": "Talk Dirty",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/7a8e603d37c79356a2d81867e8918770/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 1680752617,
+      "title": "Ayo Girl (Fayahh Beat) [feat. Rema]",
+      "duration": 165,
+      "rank": 525310,
+      "artist": {
+        "name": "Robinson"
+      },
+      "album": {
+        "title": "Ayo Girl (Fayahh Beat) [feat. Rema]",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/42d185025b27120dfd7d4c1072bc5537/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 14629129,
+      "title": "Breathing",
+      "duration": 234,
+      "rank": 584804,
+      "artist": {
+        "name": "Jason Derulo"
+      },
+      "album": {
+        "title": "Future History (Deluxe Edition)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/07431ba1104975b29aa3fa48b38f1530/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 635271962,
+      "title": "Let's Shut Up \u0026 Dance",
+      "duration": 208,
+      "rank": 407020,
+      "artist": {
+        "name": "Jason Derulo"
+      },
+      "album": {
+        "title": "Let's Shut Up \u0026 Dance",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/5cd690175b2b66b3f2c0f4b302d48f14/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2232859187,
+      "title": "Ta Ta Ta (with Jason Derulo)",
+      "duration": 159,
+      "rank": 563169,
+      "artist": {
+        "name": "Bayanni"
+      },
+      "album": {
+        "title": "Ta Ta Ta (with Jason Derulo)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9ed841c1e2925da411209e76f56a55d7/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 100598484,
+      "title": "Cheyenne",
+      "duration": 215,
+      "rank": 378869,
+      "artist": {
+        "name": "Jason Derulo"
+      },
+      "album": {
+        "title": "Everything Is 4",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4e438c2f2ad8cde2ff67009ce311df06/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 121710324,
+      "title": "If It Ain't Love",
+      "duration": 203,
+      "rank": 441744,
+      "artist": {
+        "name": "Jason Derulo"
+      },
+      "album": {
+        "title": "If It Ain't Love",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/290f6d6f7616bbf3267c961639c92956/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 92534308,
+      "title": "Follow Me (feat. Jason Derulo)",
+      "duration": 200,
+      "rank": 154839,
+      "artist": {
+        "name": "Hardwell"
+      },
+      "album": {
+        "title": "United We Are",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/1fb103f73745945e51ad3fc1f361eeb6/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2766934931,
+      "title": "Spicy Margarita (feat. Maria Becerra)",
+      "duration": 154,
+      "rank": 400084,
+      "artist": {
+        "name": "Jason Derulo"
+      },
+      "album": {
+        "title": "Spicy Margarita (feat. Maria Becerra)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/9239e65282ef9f5b91a56cf3e9820d53/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2794973982,
+      "title": "Morning (with Galantis)",
+      "duration": 184,
+      "rank": 374288,
+      "artist": {
+        "name": "Cheat Codes"
+      },
+      "album": {
+        "title": "Morning (with Galantis)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/36f2592d71facb2ed93001262ccb6685/250x250-000000-80-0-0.jpg"
       }
     }
   ]

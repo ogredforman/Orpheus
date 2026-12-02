@@ -1,18 +1,6 @@
 {
   "data": [
     {
-      "id": 663626,
-      "title": "Cupid's Chokehold / Breakfast in America",
-      "duration": 243,
-      "rank": 745278,
-      "artist": {
-        "name": "Gym Class Heroes"
-      },
-      "album": {
-        "title": "The Papercut Chronicles"
-      }
-    },
-    {
       "id": 14495564,
       "title": "Stereo Hearts (feat. Adam Levine)",
       "duration": 210,
@@ -21,583 +9,645 @@
         "name": "Gym Class Heroes"
       },
       "album": {
-        "title": "The Papercut Chronicles II"
+        "title": "The Papercut Chronicles II",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/48c0176e8c9fb3c8dabfc86dc06b2f78/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 663626,
+      "title": "Cupid's Chokehold / Breakfast in America",
+      "duration": 243,
+      "rank": 745278,
+      "artist": {
+        "name": "Gym Class Heroes"
+      },
+      "album": {
+        "title": "The Papercut Chronicles",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d75be311f5aba14b534eef0a22b801e4/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 708037,
       "title": "Cupid's Chokehold / Breakfast in America (Radio Mix)",
       "duration": 237,
-      "rank": 613881,
+      "rank": 663066,
       "artist": {
         "name": "Gym Class Heroes"
       },
       "album": {
-        "title": "As Cruel as School Children"
+        "title": "As Cruel as School Children",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3c1336089785f66ce4a98ae1e7a67173/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 14495578,
       "title": "Ass Back Home (feat. Neon Hitch)",
       "duration": 222,
-      "rank": 375213,
+      "rank": 379822,
       "artist": {
         "name": "Gym Class Heroes"
       },
       "album": {
-        "title": "The Papercut Chronicles II"
+        "title": "The Papercut Chronicles II",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/dcf0934b0cdcf6631a52931e52eaad91/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 14495581,
       "title": "The Fighter",
       "duration": 228,
-      "rank": 383989,
+      "rank": 375928,
       "artist": {
         "name": "Gym Class Heroes"
       },
       "album": {
-        "title": "The Papercut Chronicles II"
+        "title": "The Papercut Chronicles II",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/dcf0934b0cdcf6631a52931e52eaad91/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 2133807,
       "title": "Cookie Jar (feat. The-Dream)",
       "duration": 215,
-      "rank": 454411,
+      "rank": 413400,
       "artist": {
         "name": "Gym Class Heroes"
       },
       "album": {
-        "title": "The Quilt"
+        "title": "The Quilt",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f668f9a33f872bc21453c70d5ab2a240/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 707994,
-      "title": "Clothes Off!!",
-      "duration": 235,
-      "rank": 208936,
+      "id": 3657974,
+      "title": "The Queen and I",
+      "duration": 194,
+      "rank": 66547,
       "artist": {
         "name": "Gym Class Heroes"
       },
       "album": {
-        "title": "As Cruel as School Children"
+        "title": "As Cruel as School Children",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/ee9e03e370b50c5d583bbfc168f99390/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4377526981,
+      "title": "Useless",
+      "duration": 145,
+      "rank": 221696,
+      "artist": {
+        "name": "Gym Class Heroes"
+      },
+      "album": {
+        "title": "Useless",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/66e57ab15139e9606b4428a1a2d2fa6f/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 663616,
       "title": "Papercuts",
       "duration": 206,
-      "rank": 140353,
+      "rank": 137037,
       "artist": {
         "name": "Gym Class Heroes"
       },
       "album": {
-        "title": "The Papercut Chronicles"
-      }
-    },
-    {
-      "id": 663620,
-      "title": "Taxi Driver",
-      "duration": 119,
-      "rank": 155453,
-      "artist": {
-        "name": "Gym Class Heroes"
-      },
-      "album": {
-        "title": "The Papercut Chronicles"
-      }
-    },
-    {
-      "id": 2133809,
-      "title": "Don't Tell Me It's Over",
-      "duration": 251,
-      "rank": 66039,
-      "artist": {
-        "name": "Gym Class Heroes"
-      },
-      "album": {
-        "title": "The Quilt"
-      }
-    },
-    {
-      "id": 707974,
-      "title": "The Queen and I",
-      "duration": 194,
-      "rank": 294040,
-      "artist": {
-        "name": "Gym Class Heroes"
-      },
-      "album": {
-        "title": "As Cruel as School Children"
-      }
-    },
-    {
-      "id": 14495566,
-      "title": "Holy Horseshit, Batman!",
-      "duration": 221,
-      "rank": 52007,
-      "artist": {
-        "name": "Gym Class Heroes"
-      },
-      "album": {
-        "title": "The Papercut Chronicles II"
-      }
-    },
-    {
-      "id": 708001,
-      "title": "Viva La White Girl",
-      "duration": 233,
-      "rank": 90631,
-      "artist": {
-        "name": "Gym Class Heroes"
-      },
-      "album": {
-        "title": "As Cruel as School Children"
-      }
-    },
-    {
-      "id": 2133813,
-      "title": "No Place to Run",
-      "duration": 225,
-      "rank": 50446,
-      "artist": {
-        "name": "Gym Class Heroes"
-      },
-      "album": {
-        "title": "The Quilt"
-      }
-    },
-    {
-      "id": 663617,
-      "title": "Petrified Life and the Twice Told Joke (Decrepit Bricks)",
-      "duration": 293,
-      "rank": 80379,
-      "artist": {
-        "name": "Gym Class Heroes"
-      },
-      "album": {
-        "title": "The Papercut Chronicles"
+        "title": "The Papercut Chronicles",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d75be311f5aba14b534eef0a22b801e4/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 2133803,
       "title": "Peace Sign / Index Down (feat. Busta Rhymes)",
       "duration": 241,
-      "rank": 171217,
+      "rank": 179514,
       "artist": {
         "name": "Gym Class Heroes"
       },
       "album": {
-        "title": "The Quilt"
-      }
-    },
-    {
-      "id": 663619,
-      "title": "Make Out Club",
-      "duration": 283,
-      "rank": 138316,
-      "artist": {
-        "name": "Gym Class Heroes"
-      },
-      "album": {
-        "title": "The Papercut Chronicles"
-      }
-    },
-    {
-      "id": 51302901,
-      "title": "The Fighter (feat. Ryan Tedder) (Rock-It! Scientists Remix)",
-      "duration": 228,
-      "rank": 105041,
-      "artist": {
-        "name": "Gym Class Heroes"
-      },
-      "album": {
-        "title": "The Fighter (feat. Ryan Tedder)"
-      }
-    },
-    {
-      "id": 663622,
-      "title": "Everyday's Forecast",
-      "duration": 261,
-      "rank": 99655,
-      "artist": {
-        "name": "Gym Class Heroes"
-      },
-      "album": {
-        "title": "The Papercut Chronicles"
-      }
-    },
-    {
-      "id": 2133805,
-      "title": "Blinded by the Sun",
-      "duration": 180,
-      "rank": 100394,
-      "artist": {
-        "name": "Gym Class Heroes"
-      },
-      "album": {
-        "title": "The Quilt"
-      }
-    },
-    {
-      "id": 663625,
-      "title": "Simple Livin'",
-      "duration": 186,
-      "rank": 89843,
-      "artist": {
-        "name": "Gym Class Heroes"
-      },
-      "album": {
-        "title": "The Papercut Chronicles"
-      }
-    },
-    {
-      "id": 2133808,
-      "title": "Live a Little",
-      "duration": 223,
-      "rank": 171629,
-      "artist": {
-        "name": "Gym Class Heroes"
-      },
-      "album": {
-        "title": "The Quilt"
-      }
-    },
-    {
-      "id": 672208642,
-      "title": "Under The Bridge",
-      "duration": 204,
-      "rank": 88356,
-      "artist": {
-        "name": "Gym Class Heroes"
-      },
-      "album": {
-        "title": "Punk Goes 90's"
-      }
-    },
-    {
-      "id": 707981,
-      "title": "Shoot Down the Stars",
-      "duration": 218,
-      "rank": 94131,
-      "artist": {
-        "name": "Gym Class Heroes"
-      },
-      "album": {
-        "title": "As Cruel as School Children"
-      }
-    },
-    {
-      "id": 663624,
-      "title": "Pillmatic",
-      "duration": 191,
-      "rank": 107240,
-      "artist": {
-        "name": "Gym Class Heroes"
-      },
-      "album": {
-        "title": "The Papercut Chronicles"
+        "title": "The Quilt",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f668f9a33f872bc21453c70d5ab2a240/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 2223942467,
       "title": "Cupid's Chokehold (Club Mix)",
       "duration": 130,
-      "rank": 164109,
+      "rank": 169459,
       "artist": {
         "name": "Gym Class Heroes"
       },
       "album": {
-        "title": "Cupid's Chokehold (Club Mix)"
-      }
-    },
-    {
-      "id": 2133811,
-      "title": "Kissin' Ears (feat. The-Dream)",
-      "duration": 222,
-      "rank": 39497,
-      "artist": {
-        "name": "Gym Class Heroes"
-      },
-      "album": {
-        "title": "The Quilt"
+        "title": "Cupid's Chokehold (Club Mix)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/799e75e9248f67023d6257c8750b0e8d/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 2133801,
       "title": "Guilty as Charged (feat. Estelle)",
       "duration": 242,
-      "rank": 159925,
+      "rank": 165217,
       "artist": {
         "name": "Gym Class Heroes"
       },
       "album": {
-        "title": "The Quilt"
+        "title": "The Quilt",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f668f9a33f872bc21453c70d5ab2a240/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 663615,
-      "title": "Za Intro",
-      "duration": 100,
-      "rank": 59750,
+      "id": 707994,
+      "title": "Clothes Off!!",
+      "duration": 235,
+      "rank": 126509,
       "artist": {
         "name": "Gym Class Heroes"
       },
       "album": {
-        "title": "The Papercut Chronicles"
-      }
-    },
-    {
-      "id": 14495580,
-      "title": "Lazarus, Ze Gitan",
-      "duration": 230,
-      "rank": 53390,
-      "artist": {
-        "name": "Gym Class Heroes"
-      },
-      "album": {
-        "title": "The Papercut Chronicles II"
-      }
-    },
-    {
-      "id": 4097469961,
-      "title": "Universal Language",
-      "duration": 199,
-      "rank": 200901,
-      "artist": {
-        "name": "Gym Class Heroes"
-      },
-      "album": {
-        "title": "Universal Language"
-      }
-    },
-    {
-      "id": 2133810,
-      "title": "Live Forever (Fly with Me) [feat. Daryl Hall]",
-      "duration": 428,
-      "rank": 37891,
-      "artist": {
-        "name": "Gym Class Heroes"
-      },
-      "album": {
-        "title": "The Quilt"
-      }
-    },
-    {
-      "id": 663627,
-      "title": "Faces in the Hall",
-      "duration": 253,
-      "rank": 18100,
-      "artist": {
-        "name": "Gym Class Heroes"
-      },
-      "album": {
-        "title": "The Papercut Chronicles"
-      }
-    },
-    {
-      "id": 708032,
-      "title": "On My Own Time (Write On!)",
-      "duration": 280,
-      "rank": 55574,
-      "artist": {
-        "name": "Gym Class Heroes"
-      },
-      "album": {
-        "title": "As Cruel as School Children"
-      }
-    },
-    {
-      "id": 708009,
-      "title": "It's OK, but Just This Once!",
-      "duration": 190,
-      "rank": 246477,
-      "artist": {
-        "name": "Gym Class Heroes"
-      },
-      "album": {
-        "title": "As Cruel as School Children"
-      }
-    },
-    {
-      "id": 2133804,
-      "title": "Like Father, Like Son (Papa's Song)",
-      "duration": 256,
-      "rank": 77908,
-      "artist": {
-        "name": "Gym Class Heroes"
-      },
-      "album": {
-        "title": "The Quilt"
-      }
-    },
-    {
-      "id": 708006,
-      "title": "7 Weeks",
-      "duration": 231,
-      "rank": 34833,
-      "artist": {
-        "name": "Gym Class Heroes"
-      },
-      "album": {
-        "title": "As Cruel as School Children"
-      }
-    },
-    {
-      "id": 707746,
-      "title": "New Friend Request",
-      "duration": 254,
-      "rank": 110876,
-      "artist": {
-        "name": "Gym Class Heroes"
-      },
-      "album": {
-        "title": "As Cruel as School Children"
-      }
-    },
-    {
-      "id": 663629,
-      "title": "Apollo 3-1-5",
-      "duration": 149,
-      "rank": 114654,
-      "artist": {
-        "name": "Gym Class Heroes"
-      },
-      "album": {
-        "title": "The Papercut Chronicles"
-      }
-    },
-    {
-      "id": 14495582,
-      "title": "Kid Nothing and the Never-Ending Naked Nightmare",
-      "duration": 503,
-      "rank": 31080,
-      "artist": {
-        "name": "Gym Class Heroes"
-      },
-      "album": {
-        "title": "The Papercut Chronicles II"
+        "title": "As Cruel as School Children",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3c1336089785f66ce4a98ae1e7a67173/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 663633,
       "title": "To Bob Ross with Love",
       "duration": 158,
-      "rank": 72226,
+      "rank": 64299,
       "artist": {
         "name": "Gym Class Heroes"
       },
       "album": {
-        "title": "The Papercut Chronicles"
+        "title": "The Papercut Chronicles",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d75be311f5aba14b534eef0a22b801e4/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 708026,
-      "title": "Scandalous Scholastics",
-      "duration": 257,
-      "rank": 40478,
+      "id": 14954244,
+      "title": "Stereo Hearts (feat. Adam Levine) (Dillon Francis Extended Mix)",
+      "duration": 226,
+      "rank": 41560,
       "artist": {
         "name": "Gym Class Heroes"
       },
       "album": {
-        "title": "As Cruel as School Children"
+        "title": "Stereo Hearts (feat. Adam Levine) (Remixes)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/047f41701e6662d6283277fd30b33cd3/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 14954242,
-      "title": "Stereo Hearts (feat. Adam Levine) (Dillon Francis Radio Edit)",
-      "duration": 216,
-      "rank": 19540,
+      "id": 708009,
+      "title": "It's OK, but Just This Once!",
+      "duration": 190,
+      "rank": 277067,
       "artist": {
         "name": "Gym Class Heroes"
       },
       "album": {
-        "title": "Stereo Hearts (feat. Adam Levine) (Remixes)"
+        "title": "As Cruel as School Children",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3c1336089785f66ce4a98ae1e7a67173/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 14495562,
-      "title": "Martyrial Girl$",
-      "duration": 217,
-      "rank": 25245,
+      "id": 663620,
+      "title": "Taxi Driver",
+      "duration": 119,
+      "rank": 209274,
       "artist": {
         "name": "Gym Class Heroes"
       },
       "album": {
-        "title": "The Papercut Chronicles II"
+        "title": "The Papercut Chronicles",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d75be311f5aba14b534eef0a22b801e4/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 14495563,
-      "title": "Life Goes On (feat. Oh Land)",
-      "duration": 251,
-      "rank": 73415,
+      "id": 708018,
+      "title": "Biters Block",
+      "duration": 228,
+      "rank": 38995,
       "artist": {
         "name": "Gym Class Heroes"
       },
       "album": {
-        "title": "The Papercut Chronicles II"
-      }
-    },
-    {
-      "id": 14495565,
-      "title": "Solo Discotheque (Whiskey Bitness)",
-      "duration": 240,
-      "rank": 52434,
-      "artist": {
-        "name": "Gym Class Heroes"
-      },
-      "album": {
-        "title": "The Papercut Chronicles II"
-      }
-    },
-    {
-      "id": 2133802,
-      "title": "Drnk Txt Rmeo",
-      "duration": 204,
-      "rank": 54430,
-      "artist": {
-        "name": "Gym Class Heroes"
-      },
-      "album": {
-        "title": "The Quilt"
+        "title": "As Cruel as School Children",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3c1336089785f66ce4a98ae1e7a67173/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 663637,
       "title": "Kid Nothing Boy vs. the Echo Factor",
       "duration": 241,
-      "rank": 40532,
+      "rank": 82573,
       "artist": {
         "name": "Gym Class Heroes"
       },
       "album": {
-        "title": "The Papercut Chronicles"
+        "title": "The Papercut Chronicles",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d75be311f5aba14b534eef0a22b801e4/250x250-000000-80-0-0.jpg"
       }
     },
     {
-      "id": 14954243,
-      "title": "Stereo Hearts (feat. Adam Levine) (Soul Seekers Retronica Radio Edit)",
-      "duration": 215,
-      "rank": 161162,
+      "id": 2133814,
+      "title": "Coming Clean",
+      "duration": 180,
+      "rank": 54031,
       "artist": {
         "name": "Gym Class Heroes"
       },
       "album": {
-        "title": "Stereo Hearts (feat. Adam Levine) (Remixes)"
+        "title": "The Quilt",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f668f9a33f872bc21453c70d5ab2a240/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 663615,
+      "title": "Za Intro",
+      "duration": 100,
+      "rank": 67226,
+      "artist": {
+        "name": "Gym Class Heroes"
+      },
+      "album": {
+        "title": "The Papercut Chronicles",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d75be311f5aba14b534eef0a22b801e4/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 663619,
+      "title": "Make Out Club",
+      "duration": 283,
+      "rank": 150353,
+      "artist": {
+        "name": "Gym Class Heroes"
+      },
+      "album": {
+        "title": "The Papercut Chronicles",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d75be311f5aba14b534eef0a22b801e4/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 14495562,
+      "title": "Martyrial Girl$",
+      "duration": 217,
+      "rank": 58465,
+      "artist": {
+        "name": "Gym Class Heroes"
+      },
+      "album": {
+        "title": "The Papercut Chronicles II",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/48c0176e8c9fb3c8dabfc86dc06b2f78/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2133804,
+      "title": "Like Father, Like Son (Papa's Song)",
+      "duration": 256,
+      "rank": 46748,
+      "artist": {
+        "name": "Gym Class Heroes"
+      },
+      "album": {
+        "title": "The Quilt",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f668f9a33f872bc21453c70d5ab2a240/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 4097469961,
+      "title": "Universal Language",
+      "duration": 199,
+      "rank": 170956,
+      "artist": {
+        "name": "Gym Class Heroes"
+      },
+      "album": {
+        "title": "Universal Language",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/4ff3bbda2b8e7a2ba25f01cc29abebba/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 672208642,
+      "title": "Under The Bridge",
+      "duration": 204,
+      "rank": 70814,
+      "artist": {
+        "name": "Gym Class Heroes"
+      },
+      "album": {
+        "title": "Punk Goes 90's",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/953ffc6b3c6a1b60d3cf3ef475fa876a/250x250-000000-80-0-0.jpg"
       }
     },
     {
       "id": 707809,
       "title": "New Friend Request (Papoose Remix)",
       "duration": 254,
-      "rank": 98294,
+      "rank": 83493,
       "artist": {
         "name": "Gym Class Heroes"
       },
       "album": {
-        "title": "As Cruel as School Children"
+        "title": "As Cruel as School Children",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3c1336089785f66ce4a98ae1e7a67173/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 708001,
+      "title": "Viva La White Girl",
+      "duration": 233,
+      "rank": 122814,
+      "artist": {
+        "name": "Gym Class Heroes"
+      },
+      "album": {
+        "title": "As Cruel as School Children",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3c1336089785f66ce4a98ae1e7a67173/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 708006,
+      "title": "7 Weeks",
+      "duration": 231,
+      "rank": 21714,
+      "artist": {
+        "name": "Gym Class Heroes"
+      },
+      "album": {
+        "title": "As Cruel as School Children",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3c1336089785f66ce4a98ae1e7a67173/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 14495561,
+      "title": "Za Intro",
+      "duration": 92,
+      "rank": 50764,
+      "artist": {
+        "name": "Gym Class Heroes"
+      },
+      "album": {
+        "title": "The Papercut Chronicles II",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/48c0176e8c9fb3c8dabfc86dc06b2f78/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2133810,
+      "title": "Live Forever (Fly with Me) [feat. Daryl Hall]",
+      "duration": 428,
+      "rank": 98953,
+      "artist": {
+        "name": "Gym Class Heroes"
+      },
+      "album": {
+        "title": "The Quilt",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f668f9a33f872bc21453c70d5ab2a240/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 707986,
+      "title": "New Friend Request",
+      "duration": 254,
+      "rank": 95273,
+      "artist": {
+        "name": "Gym Class Heroes"
+      },
+      "album": {
+        "title": "As Cruel as School Children",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3c1336089785f66ce4a98ae1e7a67173/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 663629,
+      "title": "Apollo 3-1-5",
+      "duration": 149,
+      "rank": 131962,
+      "artist": {
+        "name": "Gym Class Heroes"
+      },
+      "album": {
+        "title": "The Papercut Chronicles",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d75be311f5aba14b534eef0a22b801e4/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2133812,
+      "title": "Home",
+      "duration": 309,
+      "rank": 125797,
+      "artist": {
+        "name": "Gym Class Heroes"
+      },
+      "album": {
+        "title": "The Quilt",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f668f9a33f872bc21453c70d5ab2a240/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 663625,
+      "title": "Simple Livin'",
+      "duration": 186,
+      "rank": 113202,
+      "artist": {
+        "name": "Gym Class Heroes"
+      },
+      "album": {
+        "title": "The Papercut Chronicles",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d75be311f5aba14b534eef0a22b801e4/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2133802,
+      "title": "Drnk Txt Rmeo",
+      "duration": 204,
+      "rank": 38580,
+      "artist": {
+        "name": "Gym Class Heroes"
+      },
+      "album": {
+        "title": "The Quilt",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f668f9a33f872bc21453c70d5ab2a240/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 708032,
+      "title": "On My Own Time (Write On!)",
+      "duration": 280,
+      "rank": 85917,
+      "artist": {
+        "name": "Gym Class Heroes"
+      },
+      "album": {
+        "title": "As Cruel as School Children",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3c1336089785f66ce4a98ae1e7a67173/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2133809,
+      "title": "Don't Tell Me It's Over",
+      "duration": 251,
+      "rank": 76989,
+      "artist": {
+        "name": "Gym Class Heroes"
+      },
+      "album": {
+        "title": "The Quilt",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f668f9a33f872bc21453c70d5ab2a240/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 14954243,
+      "title": "Stereo Hearts (feat. Adam Levine) (Soul Seekers Retronica Radio Edit)",
+      "duration": 215,
+      "rank": 159330,
+      "artist": {
+        "name": "Gym Class Heroes"
+      },
+      "album": {
+        "title": "Stereo Hearts (feat. Adam Levine) (Remixes)",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/047f41701e6662d6283277fd30b33cd3/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 663624,
+      "title": "Pillmatic",
+      "duration": 191,
+      "rank": 72171,
+      "artist": {
+        "name": "Gym Class Heroes"
+      },
+      "album": {
+        "title": "The Papercut Chronicles",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d75be311f5aba14b534eef0a22b801e4/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 14495568,
+      "title": "Nil-Nil-Draw",
+      "duration": 195,
+      "rank": 29521,
+      "artist": {
+        "name": "Gym Class Heroes"
+      },
+      "album": {
+        "title": "The Papercut Chronicles II",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/48c0176e8c9fb3c8dabfc86dc06b2f78/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2133813,
+      "title": "No Place to Run",
+      "duration": 225,
+      "rank": 31115,
+      "artist": {
+        "name": "Gym Class Heroes"
+      },
+      "album": {
+        "title": "The Quilt",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f668f9a33f872bc21453c70d5ab2a240/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 708026,
+      "title": "Scandalous Scholastics",
+      "duration": 257,
+      "rank": 9983,
+      "artist": {
+        "name": "Gym Class Heroes"
+      },
+      "album": {
+        "title": "As Cruel as School Children",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3c1336089785f66ce4a98ae1e7a67173/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 663622,
+      "title": "Everyday's Forecast",
+      "duration": 261,
+      "rank": 100116,
+      "artist": {
+        "name": "Gym Class Heroes"
+      },
+      "album": {
+        "title": "The Papercut Chronicles",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d75be311f5aba14b534eef0a22b801e4/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 663617,
+      "title": "Petrified Life and the Twice Told Joke (Decrepit Bricks)",
+      "duration": 293,
+      "rank": 108219,
+      "artist": {
+        "name": "Gym Class Heroes"
+      },
+      "album": {
+        "title": "The Papercut Chronicles",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/d75be311f5aba14b534eef0a22b801e4/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2133808,
+      "title": "Live a Little",
+      "duration": 223,
+      "rank": 204622,
+      "artist": {
+        "name": "Gym Class Heroes"
+      },
+      "album": {
+        "title": "The Quilt",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f668f9a33f872bc21453c70d5ab2a240/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2133805,
+      "title": "Blinded by the Sun",
+      "duration": 180,
+      "rank": 160513,
+      "artist": {
+        "name": "Gym Class Heroes"
+      },
+      "album": {
+        "title": "The Quilt",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f668f9a33f872bc21453c70d5ab2a240/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 2133806,
+      "title": "Catch Me If You Can",
+      "duration": 307,
+      "rank": 87130,
+      "artist": {
+        "name": "Gym Class Heroes"
+      },
+      "album": {
+        "title": "The Quilt",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/f668f9a33f872bc21453c70d5ab2a240/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 707741,
+      "title": "Shoot Down the Stars",
+      "duration": 218,
+      "rank": 185477,
+      "artist": {
+        "name": "Gym Class Heroes"
+      },
+      "album": {
+        "title": "As Cruel as School Children",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/3c1336089785f66ce4a98ae1e7a67173/250x250-000000-80-0-0.jpg"
+      }
+    },
+    {
+      "id": 14495566,
+      "title": "Holy Horseshit, Batman!",
+      "duration": 221,
+      "rank": 118133,
+      "artist": {
+        "name": "Gym Class Heroes"
+      },
+      "album": {
+        "title": "The Papercut Chronicles II",
+        "cover_medium": "https://cdn-images.dzcdn.net/images/cover/48c0176e8c9fb3c8dabfc86dc06b2f78/250x250-000000-80-0-0.jpg"
       }
     }
   ]
