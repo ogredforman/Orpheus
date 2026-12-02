@@ -112,8 +112,7 @@ func (p *plays) gate(ctx context.Context, guild *snowflake.ID, m *discord.Resolv
 	if command == "" || guild == nil || m == nil || isAdmin(m) {
 		return true
 	}
-	typed := strings.TrimSpace(command + " " + sub)
-	msg := "You can't use /" + typed + " in this server. A server admin can change that with /settings permissions."
+	var msg string
 	if command == "settings" {
 		msg = "Only server admins (Administrator or Manage Server) can change Orpheus's settings."
 	} else {
@@ -130,6 +129,8 @@ func (p *plays) gate(ctx context.Context, guild *snowflake.ID, m *discord.Resolv
 		if permits(rules, ruleName(command, sub), m.User.ID, append(slices.Clone(m.RoleIDs), *guild)) {
 			return true
 		}
+		typed := strings.TrimSpace(command + " " + sub)
+		msg = "You can't use /" + typed + " in this server. A server admin can change that with /settings permissions."
 	}
 	p.respond(answer(ephemeral(colorError, msg)))
 	return false
