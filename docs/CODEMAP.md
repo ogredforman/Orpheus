@@ -20,6 +20,8 @@ Signatures here are summaries; `go doc ./internal/<pkg>` gives the exact ones.
 `orpheus version` (checked first in `main`) prints `version`, set by `-ldflags "-X main.version=<v>"` (default `dev`); also on the "Starting Orpheus." log line.
 Release build: `scripts/build.{sh,ps1}` (6 stripped `CGO_ENABLED=0` binaries into `dist/`, version from `$VERSION` or `git describe`). `scripts/release.{sh,ps1} <tag>` (clean tree + `gh` required): build, archive each with README/LICENSE (`.zip` Windows, `.tar.gz` others), `dist/SHA256SUMS`, `gh release create`. `scripts/docker-push.{sh,ps1} <tag>` (the `v*` tag must be on the remote and on HEAD, Docker running): buildx amd64+arm64 image, pushes `ghcr.io/ogredforman/orpheus:<tag>` and `:latest`. Docker: `Dockerfile` (multi-stage; `--build-arg VERSION` stamps `main.version`; ffmpeg via apt, Deno from `denoland/deno:bin`, checksum-verified yt-dlp in `ORPHEUS_TOOLS_DIR=/opt/orpheus/tools` so `UpdateLoop` updates it; `ORPHEUS_DATA_DIR=/data`, non-root), `docker-compose.yml` (`image: ghcr.io/ogredforman/orpheus:latest`, `env_file: orpheus.env`, `orpheus-data:/data` volume), `.dockerignore` (keeps `orpheus.env` out).
 
+User docs: `README.md` (intro, quick starts, commands; shipped in release archives) links to `docs/SELF-HOSTING.md` (Setup, Troubleshooting, Configuration, Last.fm key, building and releasing) by full GitHub URL, since archives ship only the README; images in `docs/images/`.
+
 ## Packages / modules
 
 - **cmd/orpheus**: entry point. `main`, `run`; `runSearch(ctx, args, w)`, `realSearcher(ctx)`, `searchAndPrint`, `printResult` (the `search` subcommand, tested in `search_test.go` on the Daft Punk fixture).

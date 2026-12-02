@@ -142,7 +142,7 @@ func run(ctx context.Context, cfg config.Config, logger *slog.Logger) error {
 }
 
 // noTokenMessage explains what to do when no token is configured and there's no terminal for the wizard (SPEC §7.5 step 2).
-const noTokenMessage = "Orpheus needs a Discord bot token. Put DISCORD_TOKEN=<your token> in orpheus.env next to the program, or with Docker pass -e DISCORD_TOKEN=<your token>. The README's setup section shows how to get a token."
+const noTokenMessage = "Orpheus needs a Discord bot token. Put DISCORD_TOKEN=<your token> in orpheus.env next to the program, or with Docker pass -e DISCORD_TOKEN=<your token>. The setup guide at https://github.com/ogredforman/Orpheus/blob/main/docs/SELF-HOSTING.md#setup shows how to get a token."
 
 // readSecret reads a hidden line. Ctrl+C restores the terminal first, since ReadPassword's own
 // cleanup is skipped when the process exits mid-read and the shell would be left without echo.

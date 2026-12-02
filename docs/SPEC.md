@@ -125,7 +125,7 @@ Guild 1─* PermissionRule
 ### 7.5 First run and startup
 
 1. Load config from environment variables, then `orpheus.env` in the working directory. Environment variables win.
-2. If no token is set and stdin is a terminal, run the setup wizard (7.6). If no token is set and stdin is not a terminal (Docker), exit with a message pointing to the README setup section.
+2. If no token is set and stdin is a terminal, run the setup wizard (7.6). If no token is set and stdin is not a terminal (Docker), exit with a message pointing to the setup section of the self-hosting guide (`docs/SELF-HOSTING.md`).
 3. Ensure the helper tools: use ffmpeg and Deno from PATH if present. Otherwise download them into the tools dir, verify checksums, and mark them executable. yt-dlp is always the verified copy in the tools dir, even when PATH has one, because YouTube breaks old yt-dlp often and only that copy is updated (step 4); a PATH yt-dlp is used, with a warning, only when that download fails.
 4. Check for yt-dlp updates at startup and every 24 h, applying them without restarting the process.
 5. Open SQLite and run migrations, connect to the gateway, and register slash commands globally.
@@ -180,7 +180,8 @@ Guild 1─* PermissionRule
 - [M] Last.fm key supplied by the user via `ORPHEUS_LASTFM_KEY` (no built-in key ships); without one, search ranks on Deezer alone.
 - [M] Dockerfile and docker-compose example with ffmpeg, yt-dlp, and Deno bundled, and a `/data` volume.
 - [M] Build script producing Windows, Linux, and macOS binaries for amd64 and arm64 locally.
-- [M] README: quick start (exe and Docker), Developer Portal walkthrough with screenshots for Docker users, and getting your own Last.fm key.
+- [M] README: what Orpheus is, quick start (exe and Docker), how to use it, and links to the self-hosting guide.
+- [M] Self-hosting guide (`docs/SELF-HOSTING.md`): Developer Portal walkthrough with screenshots for Docker users, troubleshooting, configuration, getting your own Last.fm key, and building from source.
 - [M] Optional CI that runs gofmt, vet, and tests on PRs and pushes to main (never required to release).
 
 **Persistence**
