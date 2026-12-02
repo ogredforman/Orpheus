@@ -341,3 +341,18 @@ func TestUpdateLoop(t *testing.T) {
 		t.Errorf("loop kept running after cancel")
 	}
 }
+
+func TestEnsureCancelledSkipsPathYtDlp(t *testing.T) {
+	_, srv := newRelease(t, "linux")
+	inst := newInstaller(t, srv, "linux")
+	inst.LookPath = func(name string) (string, error) { return "/usr/bin/" + name, nil }
+	ctx, cancel := context.WithCancel(context.Background())
+	cancel()
+	tools, err := inst.Ensure(ctx)
+	if !errors.Is(err, context.Canceled) {
+		t.Fatalf("err = %v, want context.Canceled", err)
+	}
+	if tools.YtDlp != "" {
+		t.Errorf("YtDlp = %q, want no PATH fallback after cancel", tools.YtDlp)
+	}
+}

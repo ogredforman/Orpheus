@@ -187,7 +187,7 @@ func (i *Installer) ensureOne(ctx context.Context, tool string) (string, error) 
 		}
 	}
 	p, err := i.ensureManaged(ctx, tool)
-	if err != nil && tool == "yt-dlp" {
+	if err != nil && tool == "yt-dlp" && ctx.Err() == nil { // a cancelled download is not a failed one
 		if pp, lerr := i.LookPath(tool); lerr == nil {
 			i.Log.Warn("could not download yt-dlp; using the copy on PATH, which Orpheus won't update", "err", err, "path", pp)
 			return pp, nil
