@@ -197,24 +197,37 @@ func TestEnsureDownloads(t *testing.T) {
 func TestEnsurePrefersPath(t *testing.T) {
 	s, srv := newRelease(t, "linux")
 	inst := newInstaller(t, srv, "linux")
-	inst.LookPath = func(name string) (string, error) {
-		if name == "ffmpeg" {
-			return "/usr/bin/ffmpeg", nil
-		}
-		return "", errors.New("not found")
-	}
+	inst.LookPath = func(name string) (string, error) { return "/usr/bin/" + name, nil }
 	tools, err := inst.Ensure(context.Background())
 	if err != nil {
 		t.Fatal(err)
 	}
-	if tools.FFmpeg != "/usr/bin/ffmpeg" {
-		t.Errorf("FFmpeg = %q, want PATH copy", tools.FFmpeg)
+	if tools.FFmpeg != "/usr/bin/ffmpeg" || tools.Deno != "/usr/bin/deno" {
+		t.Errorf("FFmpeg, Deno = %q, %q, want PATH copies", tools.FFmpeg, tools.Deno)
 	}
 	if tools.YtDlp != inst.binPath("yt-dlp") {
-		t.Errorf("YtDlp = %q, want downloaded", tools.YtDlp)
+		t.Errorf("YtDlp = %q, want managed copy despite PATH", tools.YtDlp)
 	}
-	if s.count() != 4 { // sums + asset for yt-dlp and deno only
-		t.Errorf("requests = %d, want 4", s.count())
+	if s.count() != 2 { // sums + asset for yt-dlp only
+		t.Errorf("requests = %d, want 2", s.count())
+	}
+}
+
+func TestEnsureYtDlpFallsBackToPath(t *testing.T) {
+	s, srv := newRelease(t, "linux")
+	yt, _ := assetFor("yt-dlp", "linux", "amd64")
+	s.set("/yt-dlp/yt-dlp"+dl+"SHA2-256SUMS", []byte(sum([]byte("tampered"))+"  "+yt.name+"\n"))
+	inst := newInstaller(t, srv, "linux")
+	inst.LookPath = func(name string) (string, error) { return "/usr/bin/" + name, nil }
+	tools, err := inst.Ensure(context.Background())
+	if err != nil {
+		t.Fatal(err)
+	}
+	if tools.YtDlp != "/usr/bin/yt-dlp" {
+		t.Errorf("YtDlp = %q, want PATH copy after failed download", tools.YtDlp)
+	}
+	if _, err := os.Stat(inst.binPath("yt-dlp")); !os.IsNotExist(err) {
+		t.Errorf("unverified yt-dlp installed: %v", err)
 	}
 }
 
@@ -326,19 +339,5 @@ func TestUpdateLoop(t *testing.T) {
 	fc.Advance(2 * UpdateInterval)
 	if s.count() != n {
 		t.Errorf("loop kept running after cancel")
-	}
-}
-
-func TestUpdateLoopSkipsPathYtDlp(t *testing.T) {
-	s, srv := newRelease(t, "linux")
-	inst := newInstaller(t, srv, "linux")
-	inst.LookPath = func(name string) (string, error) { return "/usr/bin/" + name, nil }
-	if _, err := inst.Ensure(context.Background()); err != nil {
-		t.Fatal(err)
-	}
-	inst.UpdateLoop(context.Background())
-	inst.Clock.(*clock.Fake).Advance(UpdateInterval)
-	if s.count() != 0 {
-		t.Errorf("requests = %d, want 0 for a PATH yt-dlp", s.count())
 	}
 }

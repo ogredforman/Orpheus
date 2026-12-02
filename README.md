@@ -193,9 +193,8 @@ on YouTube Music matched it. Try a different search, or paste a link to the song
 causes:
 
 - **yt-dlp is out of date.** YouTube changes often and yt-dlp keeps up. Orpheus updates the
-  yt-dlp it downloaded at startup and once a day, so restarting Orpheus usually fixes it. If you
-  installed yt-dlp yourself, Orpheus uses yours and leaves it alone: update it with
-  `yt-dlp -U` or your package manager.
+  yt-dlp it downloaded at startup and once a day, so restarting Orpheus usually fixes it. Orpheus
+  uses its own copy even if you installed yt-dlp yourself, so yours doesn't need updating.
 - **The video is blocked** where Orpheus runs, for example by region or age. Pick another match
   with **Not this one?**.
 - **YouTube is blocking your server.** YouTube often refuses servers in data centers (cloud hosts

@@ -126,7 +126,7 @@ Guild 1─* PermissionRule
 
 1. Load config from environment variables, then `orpheus.env` in the working directory. Environment variables win.
 2. If no token is set and stdin is a terminal, run the setup wizard (7.6). If no token is set and stdin is not a terminal (Docker), exit with a message pointing to the README setup section.
-3. Ensure the helper tools: use yt-dlp, ffmpeg, and Deno from PATH if present. Otherwise download them into the tools dir, verify checksums, and mark them executable.
+3. Ensure the helper tools: use ffmpeg and Deno from PATH if present. Otherwise download them into the tools dir, verify checksums, and mark them executable. yt-dlp is always the verified copy in the tools dir, even when PATH has one, because YouTube breaks old yt-dlp often and only that copy is updated (step 4); a PATH yt-dlp is used, with a warning, only when that download fails.
 4. Check for yt-dlp updates at startup and every 24 h, applying them without restarting the process.
 5. Open SQLite and run migrations, connect to the gateway, and register slash commands globally.
 6. On SIGINT/SIGTERM: stop workers, leave voice, close the DB, exit within 10 s.
@@ -176,7 +176,7 @@ Guild 1─* PermissionRule
 **Setup and distribution**
 - [M] Config from env vars and `orpheus.env` (7.5 step 1).
 - [M] Setup wizard (7.6).
-- [M] Automatic download and checksum verification of yt-dlp, ffmpeg, and Deno, preferring PATH; yt-dlp auto-update.
+- [M] Automatic download and checksum verification of yt-dlp, ffmpeg, and Deno, preferring PATH for ffmpeg and Deno (yt-dlp is always the managed copy); yt-dlp auto-update.
 - [M] Last.fm key supplied by the user via `ORPHEUS_LASTFM_KEY` (no built-in key ships); without one, search ranks on Deezer alone.
 - [M] Dockerfile and docker-compose example with ffmpeg, yt-dlp, and Deno bundled, and a `/data` volume.
 - [M] Build script producing Windows, Linux, and macOS binaries for amd64 and arm64 locally.
@@ -197,7 +197,7 @@ Guild 1─* PermissionRule
 - **Shutdown:** SIGINT/SIGTERM exits cleanly within 10 s.
 - **Secrets:** the token is never logged, at any log level, and neither are the voice gateway's session token and encryption key (disgo's Debug payload dumps pass `config.Redact`). `orpheus.env` is written with owner-only permissions where the OS supports it.
 - **Logs:** stdout and `<data dir>/orpheus.log` (owner-only, moved to `orpheus.log.1` at 5 MB, one old file kept; ADR 0003). A voice drop or reconnect logs one Warn line with guild, channel, the error (with the gateway close code), track, position, and time since joining and since the last packet.
-- **Supply chain:** downloaded tool binaries are checksum-verified before use.
+- **Supply chain:** downloaded tool binaries are checksum-verified before use. yt-dlp is always such a download (7.5 step 3), so updates to it are verified too.
 - **Data portability:** all state is in one SQLite file in the data dir.
 
 ## 10. Architecture

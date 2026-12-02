@@ -31,8 +31,9 @@ const (
 	RetryInterval  = time.Hour
 )
 
-// Installer is the real ToolInstaller. It prefers tools on PATH and otherwise downloads
-// checksum-verified release builds into Dir (SPEC §7.5 steps 3–4, §9 Supply chain).
+// Installer is the real ToolInstaller. It prefers ffmpeg and Deno on PATH and otherwise
+// downloads checksum-verified release builds into Dir; yt-dlp always comes from Dir so
+// UpdateLoop can keep it current (SPEC §7.5 steps 3–4, §9 Supply chain).
 // Zero-value fields other than Dir get working defaults.
 type Installer struct {
 	Dir      string                       // tools dir; created if missing
@@ -144,8 +145,10 @@ func (i *Installer) binPath(tool string) string {
 	return filepath.Join(i.Dir, tool)
 }
 
-// Ensure returns paths to yt-dlp, ffmpeg, and Deno: from PATH if present, else from Dir,
-// downloading and verifying any that are missing.
+// Ensure returns paths to yt-dlp, ffmpeg, and Deno: ffmpeg and Deno from PATH if present,
+// else from Dir, downloading and verifying any that are missing. yt-dlp always comes from
+// Dir (YouTube breaks old yt-dlp often, and only that copy is updated); a PATH yt-dlp is
+// used only when that download fails.
 func (i *Installer) Ensure(ctx context.Context) (Tools, error) {
 	i.defaults()
 	dir, err := filepath.Abs(i.Dir)
@@ -178,9 +181,23 @@ func (i *Installer) Ensure(ctx context.Context) (Tools, error) {
 }
 
 func (i *Installer) ensureOne(ctx context.Context, tool string) (string, error) {
-	if p, err := i.LookPath(tool); err == nil {
-		return p, nil
+	if tool != "yt-dlp" {
+		if p, err := i.LookPath(tool); err == nil {
+			return p, nil
+		}
 	}
+	p, err := i.ensureManaged(ctx, tool)
+	if err != nil && tool == "yt-dlp" {
+		if pp, lerr := i.LookPath(tool); lerr == nil {
+			i.Log.Warn("could not download yt-dlp; using the copy on PATH, which Orpheus won't update", "err", err, "path", pp)
+			return pp, nil
+		}
+	}
+	return p, err
+}
+
+// ensureManaged returns tool's path in Dir, downloading and verifying it if missing.
+func (i *Installer) ensureManaged(ctx context.Context, tool string) (string, error) {
 	dst := i.binPath(tool)
 	if st, err := os.Stat(dst); err == nil && st.Mode().IsRegular() {
 		return dst, nil // only verified downloads are ever renamed into place
@@ -385,8 +402,8 @@ func extract(f *os.File, kind, binName string, out io.Writer) error {
 }
 
 // UpdateLoop checks for a new yt-dlp now and every UpdateInterval until ctx is done,
-// replacing a downloaded yt-dlp in place (SPEC §7.5 step 4). A yt-dlp from PATH is the
-// user's to manage and is left alone. Failures are logged and retried after RetryInterval.
+// replacing the downloaded yt-dlp in place (SPEC §7.5 step 4). A PATH yt-dlp that Ensure
+// fell back to is left alone. Failures are logged and retried after RetryInterval.
 // It returns immediately; checks run on the Clock. Call it after Ensure.
 func (i *Installer) UpdateLoop(ctx context.Context) {
 	i.defaults()
@@ -409,7 +426,7 @@ func (i *Installer) UpdateLoop(ctx context.Context) {
 func (i *Installer) updateYtDlp(ctx context.Context) error {
 	dst := i.binPath("yt-dlp")
 	if _, err := os.Stat(dst); err != nil {
-		return nil // not downloaded by us (PATH or not installed)
+		return nil // Ensure fell back to PATH or never ran
 	}
 	a, err := assetFor("yt-dlp", i.GOOS, i.GOARCH)
 	if err != nil {
