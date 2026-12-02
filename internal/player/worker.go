@@ -175,6 +175,16 @@ func (w *Worker) Remove(ctx context.Context, pos int) (QueueEntry, error) {
 	return e, err
 }
 
+// Clear empties the queue (not the playing entry) and returns how many entries it removed.
+func (w *Worker) Clear(ctx context.Context) (int, error) {
+	var n int
+	err := w.do(ctx, func(_ context.Context, g *guildPlayer) error {
+		n, g.queue = len(g.queue), nil
+		return nil
+	})
+	return n, err
+}
+
 // Pause stops sending nowPlaying's audio where it is; ErrNotPlaying if nothing is playing.
 // The stream waits; if its source times out meanwhile, the usual retry resumes it.
 func (w *Worker) Pause(ctx context.Context) error {

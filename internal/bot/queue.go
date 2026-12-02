@@ -141,6 +141,21 @@ func (p *plays) remove(ctx context.Context, guild snowflake.ID, pos int) reply {
 	return note("Something went wrong. Try again in a moment.")
 }
 
+// clear runs /queue clear on guild's queue, saying how many songs it removed.
+func (p *plays) clear(ctx context.Context, guild snowflake.ID) reply {
+	n, err := p.workers.get(guild).Clear(ctx)
+	switch {
+	case err != nil:
+		p.log.Warn("Changing the queue failed.", "guild", guild, "command", "clear", "error", err)
+		return note("Something went wrong. Try again in a moment.")
+	case n == 0:
+		return note("The queue is already empty, so there's nothing to clear.")
+	case n == 1:
+		return reply{msg: textMsg(colorSuccess, "Cleared 1 song from the queue.")}
+	}
+	return reply{msg: textMsg(colorSuccess, fmt.Sprintf("Cleared %d songs from the queue.", n))}
+}
+
 // positionNote explains that spot bad isn't in queue q, for the queue command verb.
 func positionNote(q []player.QueueEntry, bad int, verb string) reply {
 	if len(q) == 0 {
@@ -155,7 +170,7 @@ func positionNote(q []player.QueueEntry, bad int, verb string) reply {
 
 func title(e player.QueueEntry) string { return or(e.Track.Title, "Unknown song") }
 
-// onQueue answers /queue show, move, swap, and remove. Anyone may look; only people in the bot's voice
+// onQueue answers /queue show, move, swap, remove, and clear. Anyone may look; only people in the bot's voice
 // channel may change it.
 func (p *plays) onQueue(e *events.ApplicationCommandInteractionCreate) {
 	if e.GuildID() == nil {
@@ -178,6 +193,8 @@ func (p *plays) onQueue(e *events.ApplicationCommandInteractionCreate) {
 			res = p.showQueue(ctx, g, 1)
 		case "remove":
 			res = p.remove(ctx, g, data.Int("position"))
+		case "clear":
+			res = p.clear(ctx, g)
 		default:
 			first, second := "from", "to"
 			if sub == "swap" {

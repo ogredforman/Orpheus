@@ -122,3 +122,21 @@ func TestRemove(t *testing.T) {
 		t.Errorf("showQueue footer = %q", (*res.msg.Embeds)[0].Footer.Text)
 	}
 }
+
+func TestClear(t *testing.T) {
+	h := newPlays(t, sharedFixtures)
+	ctx := context.Background()
+	if res := h.p.clear(ctx, guild); !res.ephemeral || !strings.Contains(body(res.msg), "already empty") {
+		t.Errorf("empty queue: %q", body(res.msg))
+	}
+	for range 3 { // one playing, two waiting
+		h.p.play(ctx, req(alice), hbfs)
+	}
+	if res := h.p.clear(ctx, guild); res.ephemeral || !strings.Contains(body(res.msg), "Cleared 2 songs") {
+		t.Errorf("clear: %q (ephemeral %v)", body(res.msg), res.ephemeral)
+	}
+	now, q, err := h.p.workers.get(guild).Queue(ctx)
+	if err != nil || now == nil || len(q) != 0 {
+		t.Errorf("after clear: playing %v, %d waiting, err %v; want playing, 0 waiting", now != nil, len(q), err)
+	}
+}

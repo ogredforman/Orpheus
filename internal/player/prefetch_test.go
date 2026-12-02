@@ -88,6 +88,11 @@ func TestWorkerDropsStalePrepared(t *testing.T) {
 		eventually(t, st.name+" closes the old stream", func() bool { return s.closeCount() == opens-2 })
 	}
 
+	if n, err := h.w.Clear(ctx); err != nil || n != 1 {
+		t.Fatalf("Clear = %d, %v; want 1", n, err)
+	}
+	eventually(t, "clear closes the prepared stream", func() bool { return s.closeCount() == opens-1 })
+
 	if err := h.w.Stop(ctx); err != nil {
 		t.Fatal(err)
 	}
