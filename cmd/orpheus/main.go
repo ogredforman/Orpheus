@@ -60,15 +60,12 @@ func main() {
 		}
 		stop() // while the wizard waits on stdin, Ctrl+C must quit right away
 		w := &setup.Wizard{
-			In:        bufio.NewReader(os.Stdin),
-			Out:       os.Stdout,
-			Validator: setup.DiscordValidator{},
-			ReadSecret: func() (string, error) {
-				b, err := term.ReadPassword(int(os.Stdin.Fd()))
-				return string(b), err
-			},
-			OpenURL: setup.OpenBrowser,
-			EnvPath: "orpheus.env",
+			In:         bufio.NewReader(os.Stdin),
+			Out:        os.Stdout,
+			Validator:  setup.DiscordValidator{},
+			ReadSecret: readSecret,
+			OpenURL:    setup.OpenBrowser,
+			EnvPath:    "orpheus.env",
 		}
 		token, key, err := w.Run(context.Background())
 		if err != nil {
@@ -146,3 +143,26 @@ func run(ctx context.Context, cfg config.Config, logger *slog.Logger) error {
 
 // noTokenMessage explains what to do when no token is configured and there's no terminal for the wizard (SPEC §7.5 step 2).
 const noTokenMessage = "Orpheus needs a Discord bot token. Put DISCORD_TOKEN=<your token> in orpheus.env next to the program, or with Docker pass -e DISCORD_TOKEN=<your token>. The README's setup section shows how to get a token."
+
+// readSecret reads a hidden line. Ctrl+C restores the terminal first, since ReadPassword's own
+// cleanup is skipped when the process exits mid-read and the shell would be left without echo.
+func readSecret() (string, error) {
+	fd := int(os.Stdin.Fd())
+	if old, err := term.GetState(fd); err == nil {
+		sig := make(chan os.Signal, 1)
+		signal.Notify(sig, os.Interrupt)
+		done := make(chan struct{})
+		defer func() { signal.Stop(sig); close(done) }()
+		go func() {
+			select {
+			case <-sig:
+				_ = term.Restore(fd, old)
+				fmt.Println()
+				os.Exit(130)
+			case <-done:
+			}
+		}()
+	}
+	b, err := term.ReadPassword(fd)
+	return string(b), err
+}
