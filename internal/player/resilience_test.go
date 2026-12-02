@@ -170,6 +170,8 @@ func TestWorkerTimeouts(t *testing.T) {
 			if err := h.w.SetAlone(context.Background(), tt.alone); err != nil {
 				t.Fatal(err)
 			}
+			// do replies before the step's updateTimers runs; sync so the timer is armed before the clock moves.
+			h.sync(t)
 
 			h.clk.Advance(tt.after - time.Second)
 			h.sync(t)
@@ -194,8 +196,10 @@ func TestWorkerAloneCancelled(t *testing.T) {
 	h.eventLog(t, 2) // started, finished
 	ctx := context.Background()
 	h.w.SetAlone(ctx, true)
+	h.sync(t) // arm the alone timer before the clock moves (see TestWorkerTimeouts)
 	h.clk.Advance(time.Minute)
 	h.w.SetAlone(ctx, false)
+	h.sync(t)
 	h.clk.Advance(2 * time.Minute) // past the alone deadline, before the idle one
 	h.sync(t)
 	h.sync(t)
