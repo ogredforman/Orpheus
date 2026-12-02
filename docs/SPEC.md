@@ -93,7 +93,7 @@ Guild 1─* PermissionRule
    1. Search YouTube Music "Songs" for "artist title". The top 5 results are checked (the right song can sit below a "feat." version): InnerTube returns them in one request, and only the yt-dlp fallback pays about 2 s of extraction per result (§9 Latency). The duration tolerance stays 3 s, or 5 s when the result's title and artist match the catalog track exactly (Deezer and YouTube Music can disagree by a few seconds on the same release).
    2. Pick the first result with duration within ±3 s (±5 s for an exact title and artist match) and a title/artist match.
    3. If none matches, search regular YouTube with the same query, apply the same duration and match checks, and apply the variant penalty to video titles.
-   4. If still none, try the next candidate (up to 3; a later version of the same song only if its qualifier is plainly studio, e.g. a remaster or feat., never an unnamed one like "(from One Night In Malibu)"), then fail with "couldn't find audio".
+   4. If still none, try the next candidate (up to 3), but only another version of the same song by the same artist, and only if its qualifier is plainly studio, e.g. a remaster or feat., never an unnamed one like "(from One Night In Malibu)" and never another artist's song of the same name. If none has audio, show the remaining candidates (minus those known to have no audio) as choices; fail with "couldn't find audio" only when none remain.
 9. URL path: resolve metadata through yt-dlp into an AudioRef. Unsupported or failing URLs return a user-facing error.
 10. Catalog-miss fallback: search YouTube directly, rank by text score with the variant penalty on titles, and always return non-confident (show choices).
 

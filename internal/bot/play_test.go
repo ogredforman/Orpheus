@@ -40,6 +40,11 @@ var ambiguous = map[string]string{
 		{"id":1,"title":"Song D","duration":200,"rank":500000,"artist":{"name":"Artist"},"album":{"title":"First"}},
 		{"id":2,"title":"Song E","duration":3725,"rank":500000,"artist":{"name":"Artist"}}]}`,
 	"ytdlp/songs/" + search.FixtureKey("Artist Song E") + ".jsonl": `{"title":"Song E","uploader":"Artist","duration":3725,"webpage_url":"https://yt/e"}`,
+	// A clear match with no audio; only another artist's song of that name has audio (PLAN 5.3).
+	"deezer/" + search.FixtureKey("artist song y") + ".json": `{"data":[
+		{"id":7,"title":"Song Y","duration":200,"rank":900000,"artist":{"name":"Artist"}},
+		{"id":8,"title":"Song Y","duration":200,"rank":100000,"artist":{"name":"Other Band"}}]}`,
+	"ytdlp/songs/" + search.FixtureKey("Other Band Song Y") + ".jsonl": `{"title":"Song Y","uploader":"Other Band","duration":200,"webpage_url":"https://yt/y-other"}`,
 	// One clear match with no audio anywhere.
 	"deezer/" + search.FixtureKey("artist song z") + ".json": `{"data":[{"id":9,"title":"Song Z","duration":200,"rank":900000,"artist":{"name":"Artist"}}]}`,
 }
@@ -313,6 +318,17 @@ func TestPlayConfident(t *testing.T) {
 	}
 	if len(h.voice.joins) != 1 || h.voice.joins[0] != voiceCh {
 		t.Errorf("joins = %v, want one join of %d", h.voice.joins, voiceCh)
+	}
+}
+
+func TestPlayNoAudioChoices(t *testing.T) {
+	h := newPlays(t, writeFixtures(t, ambiguous))
+	r := h.p.play(context.Background(), req(alice), "artist song y")
+	if r.msg.Content == nil || !strings.Contains(*r.msg.Content, "couldn't find audio") {
+		t.Fatalf("want the no-audio menu, got %+v", r)
+	}
+	if opts := options(r.msg); len(opts) != 1 || opts[0].Label != "Song Y — Other Band (3:20)" {
+		t.Fatalf("options = %+v", opts)
 	}
 }
 

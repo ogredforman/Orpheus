@@ -122,7 +122,11 @@ func (p *plays) play(ctx context.Context, r request, query string) reply {
 	p.next++
 	id := pickPrefix + strconv.FormatUint(p.next, 10)
 	p.open(id, &choice{user: r.user, token: r.token, cands: res.Candidates})
-	return reply{msg: menu(id, res.Candidates, choiceCount, "I'm not sure which song you meant. Pick one:")}
+	text := "I'm not sure which song you meant. Pick one:"
+	if res.Confident { // the song was found but had no audio (SPEC §7.1 step 8.4)
+		text = "I found that song but couldn't find audio for it. Pick another version:"
+	}
+	return reply{msg: menu(id, res.Candidates, choiceCount, text)}
 }
 
 // suggest is /play's autocomplete list for user: "Title — Artist (m:ss)" entries valued

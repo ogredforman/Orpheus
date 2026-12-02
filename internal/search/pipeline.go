@@ -421,21 +421,24 @@ func SameArtist(a, b string) bool {
 	return slices.Equal(trim(a), trim(b))
 }
 
-// skipRetry reports whether c must not stand in for first when first has no audio: a variant
+// skipRetry reports whether c must not stand in for first when first has no audio: only the same
+// song by the same artist may (never another artist's "Apologize"), a variant
 // penalty means a missing studio track never plays a live one, and when first is the studio
 // version, a later version of the same song whose qualifier isn't plainly studio is skipped too
 // ("(from One Night In Malibu)" is a live concert). A variant pick ("(Live)") may still retry
 // into another version of itself ("(Live at Wembley)").
 func skipRetry(c, first Candidate) bool {
-	if c.VariantPenalty > 0 {
+	if c.VariantPenalty > 0 || songKey(c.Track) != songKey(first.Track) {
 		return true
 	}
-	return studioQualifier(first.Track.Title) && songKey(c.Track) == songKey(first.Track) &&
-		!studioQualifier(c.Track.Title)
+	return studioQualifier(first.Track.Title) && !studioQualifier(c.Track.Title)
 }
 
 // pick finds audio for the best candidate, then the next ones (SPEC §7.1 step 8.4), and points
-// res.Chosen at the one that plays. Later candidates that skipRetry rejects are skipped.
+// res.Chosen at the one that plays. Later candidates that skipRetry rejects are skipped. When
+// none plays, the Track is nil and res.Candidates keeps only those not known to lack audio, so
+// the caller shows them as choices (res stays Confident: the song was found, its audio wasn't).
+// ErrNoAudio only when no candidate is left.
 func (s *Searcher) pick(ctx context.Context, res *SearchResult) (*Track, error) {
 	cands := res.Candidates
 	tries := 0
@@ -469,7 +472,17 @@ func (s *Searcher) pick(ctx context.Context, res *SearchResult) (*Track, error) 
 			Catalog: &ct, Alternatives: alts,
 		}, nil
 	}
-	return nil, ErrNoAudio
+	var left []Candidate
+	for i, c := range cands {
+		if !noAudio[i] {
+			left = append(left, c)
+		}
+	}
+	if len(left) == 0 {
+		return nil, ErrNoAudio
+	}
+	res.Candidates, res.Chosen = left, nil
+	return nil, nil
 }
 
 // fallback ranks YouTube videos for q when the catalog has nothing (SPEC §7.1 step 10). The

@@ -96,6 +96,14 @@ func TestSearch(t *testing.T) {
 			{"id":2,"title":"Apologize (from One Night In Malibu)","duration":192,"rank":220057,"artist":{"name":"OneRepublic"},"album":{"title":"One Night In Malibu"}}]}`,
 		songsFile("OneRepublic Apologize (from One Night In Malibu)"): `{"title":"Apologize (from One Night In Malibu)","uploader":"OneRepublic","duration":192,"webpage_url":"https://yt/ap-malibu"}`,
 	}
+	// The studio "Apologize" has no audio; another artist's plain "Apologize" does (PLAN 5.3). It
+	// must not auto-play, only be offered as a choice.
+	otherArtist := map[string]string{
+		deezerFile("apologize onerepublic"): `{"data":[
+			{"id":1,"title":"Apologize","duration":208,"rank":900000,"artist":{"name":"OneRepublic"}},
+			{"id":5,"title":"Apologize","duration":200,"rank":100000,"artist":{"name":"Twinkle Twinkle Little Rock Star"}}]}`,
+		songsFile("Twinkle Twinkle Little Rock Star Apologize"): `{"title":"Apologize","uploader":"Twinkle Twinkle Little Rock Star","duration":200,"webpage_url":"https://yt/ap-twinkle"}`,
+	}
 	featSingle := map[string]string{
 		deezerFile("onerepublic apologize"): `{"data":[
 			{"id":1,"title":"Apologize","duration":208,"rank":900000,"artist":{"name":"OneRepublic"}},
@@ -153,6 +161,7 @@ func TestSearch(t *testing.T) {
 		wantCatalog string   // played catalog id; "" for none
 		wantAlts    int      // -1: at least one (shared recorded fixtures)
 		wantChoices []string // choices, in order, when there is no track
+		noAudio     bool     // choices because the confident pick had no audio (res stays Confident)
 		wantErr     error
 	}{
 		{name: "confident, YouTube Music song", input: hbfs,
@@ -170,8 +179,15 @@ func TestSearch(t *testing.T) {
 			wantAudio: "https://yt/b2", wantCatalog: "2", wantAlts: 0},
 		{name: "variant word in artist name", files: variantArtist, input: "live lightning crashes",
 			wantAudio: "https://yt/lc", wantCatalog: "9"},
-		{name: "never retries into a variant", files: noStudio, input: "artist song c", wantErr: search.ErrNoAudio},
-		{name: "never retries into an unnamed live recording", files: liveAlbum, input: "apologize onerepublic", wantErr: search.ErrNoAudio},
+		{name: "never retries into a variant", files: noStudio, input: "artist song c",
+			noAudio: true, wantChoices: []string{"Song C (Live)"}},
+		{name: "never retries into an unnamed live recording", files: liveAlbum, input: "apologize onerepublic",
+			noAudio: true, wantChoices: []string{"Apologize (from One Night In Malibu)"}},
+		{name: "never retries into another artist's version", files: otherArtist, input: "apologize onerepublic",
+			noAudio: true, wantChoices: []string{"Apologize"}},
+		{name: "no candidate has audio", files: map[string]string{
+			deezerFile("artist song z"): `{"data":[{"id":9,"title":"Song Z","duration":200,"rank":900000,"artist":{"name":"Artist"}}]}`,
+		}, input: "artist song z", wantErr: search.ErrNoAudio},
 		{name: "retries into a feat. version", files: featSingle, input: "onerepublic apologize",
 			wantAudio: "https://yt/ap-feat", wantCatalog: "3", wantAlts: 0},
 		{name: "retries into another live version", files: liveRetry, input: "apologize live",
@@ -204,8 +220,8 @@ func TestSearch(t *testing.T) {
 				return
 			}
 			if tt.wantChoices != nil {
-				if track != nil || res.Confident || res.Chosen != nil {
-					t.Fatalf("got track %+v, confident %v; want choices", track, res.Confident)
+				if track != nil || res.Confident != tt.noAudio || res.Chosen != nil {
+					t.Fatalf("got track %+v, confident %v; want choices (confident %v)", track, res.Confident, tt.noAudio)
 				}
 				got := []string{}
 				for _, c := range res.Candidates {
