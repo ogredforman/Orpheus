@@ -80,7 +80,9 @@ func (s *Searcher) Search(ctx context.Context, input string) (*Track, SearchResu
 	if ctx.Err() != nil {
 		return nil, SearchResult{}, ctx.Err()
 	}
-	// shortcut: a Deezer error is dropped, not logged (no logger here yet), add slog when search is wired in main.
+	if err != nil {
+		cmp.Or(s.Log, slog.Default()).Warn("deezer search failed, falling back to youtube", "query", input, "err", err)
+	}
 	if err != nil || len(tracks) == 0 {
 		res, err := s.fallback(ctx, q, w)
 		return nil, res, err
