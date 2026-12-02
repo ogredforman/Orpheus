@@ -25,7 +25,7 @@ func ruleCommand() discord.ApplicationCommandOptionString {
 	for i, t := range ruleTargets {
 		choices[i] = discord.ApplicationCommandOptionChoiceString{Name: t, Value: t}
 	}
-	return discord.ApplicationCommandOptionString{Name: "command", Description: "A command, controls (pause, resume, skip, stop), or all", Required: true, Choices: choices}
+	return discord.ApplicationCommandOptionString{Name: "command", Description: "A command, or a group: controls (pause, resume, skip, stop, loop), queue (view and change), all", Required: true, Choices: choices}
 }
 
 // commands is the full MVP command set (SPEC §8 Commands [M]), registered globally at startup.

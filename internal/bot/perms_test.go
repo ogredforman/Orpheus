@@ -55,6 +55,14 @@ func TestPermits(t *testing.T) {
 		{"all allow-list applies", []store.PermissionRule{rule("all", store.AllowRole, dj)}, "history", alice, nil, false},
 		{"allow @everyone", []store.PermissionRule{rule("play", store.AllowRole, permGuild)}, "play", alice, []snowflake.ID{permGuild}, true},
 		{"several allowed roles", []store.PermissionRule{rule("play", store.AllowRole, dj), rule("play", store.AllowRole, mod)}, "play", alice, []snowflake.ID{mod}, true},
+		{"old queue rule still limits viewing", []store.PermissionRule{rule("queue", store.AllowRole, dj)}, "queue view", alice, nil, false},
+		{"old queue rule still limits changing", []store.PermissionRule{rule("queue", store.AllowRole, dj)}, "queue change", alice, nil, false},
+		{"everyone views, DJ changes: view", []store.PermissionRule{rule("queue", store.AllowRole, dj), rule("queue view", store.AllowRole, permGuild)}, "queue view", alice, []snowflake.ID{permGuild}, true},
+		{"everyone views, DJ changes: change", []store.PermissionRule{rule("queue", store.AllowRole, dj), rule("queue view", store.AllowRole, permGuild)}, "queue change", alice, []snowflake.ID{permGuild}, false},
+		{"queue change rule covers shuffle", []store.PermissionRule{rule("queue change", store.DenyUser, alice)}, "shuffle", alice, nil, false},
+		{"queue change rule leaves viewing", []store.PermissionRule{rule("queue change", store.DenyUser, alice)}, "queue view", alice, nil, true},
+		{"queue group covers shuffle", []store.PermissionRule{rule("queue", store.AllowRole, dj)}, "shuffle", alice, []snowflake.ID{dj}, true},
+		{"controls covers loop", []store.PermissionRule{rule("controls", store.DenyRole, muted)}, "loop", alice, []snowflake.ID{muted}, false},
 	}
 	for _, tt := range tests {
 		t.Run(tt.name, func(t *testing.T) {
@@ -232,6 +240,29 @@ func TestRulesNilStore(t *testing.T) {
 	}
 }
 
+func TestRuleName(t *testing.T) {
+	for _, tt := range []struct{ name, sub, want string }{
+		{"queue", "show", "queue view"},
+		{"queue", "move", "queue change"},
+		{"queue", "clear", "queue change"},
+		{"shuffle", "", "shuffle"},
+		{"skip", "", "skip"},
+	} {
+		if got := ruleName(tt.name, tt.sub); got != tt.want {
+			t.Errorf("ruleName(%q, %q) = %q, want %q", tt.name, tt.sub, got, tt.want)
+		}
+	}
+}
+
+func TestScopes(t *testing.T) {
+	if got, want := scopes("shuffle"), []string{"shuffle", "queue change", "queue", "all"}; !slices.Equal(got, want) {
+		t.Errorf("scopes(shuffle) = %v, want %v", got, want)
+	}
+	if got, want := scopes("play"), []string{"play", "all"}; !slices.Equal(got, want) {
+		t.Errorf("scopes(play) = %v, want %v", got, want)
+	}
+}
+
 func TestRuleChoicesCoverGroups(t *testing.T) {
 	for c := range groups {
 		if !slices.Contains(ruleTargets, c) || !slices.Contains(ruleTargets, groups[c]) {
@@ -252,24 +283,27 @@ func TestGate(t *testing.T) {
 		guild   *snowflake.ID
 		m       *discord.ResolvedMember
 		command string
+		sub     string
 		want    string // "" = allowed; else a word the private reply contains
 	}{
-		{"settings, member", nil, &g, member(0), "settings", "admins"},
-		{"settings, manage server", nil, &g, member(discord.PermissionManageGuild), "settings", ""},
-		{"settings, administrator", nil, &g, member(discord.PermissionAdministrator), "settings", ""},
-		{"denied by a rule", denyAlice, &g, member(0), "skip", "/skip"},
-		{"admins ignore rules", denyAlice, &g, member(discord.PermissionManageGuild), "skip", ""},
-		{"paging is never gated", denyAlice, &g, member(0), "", ""},
-		{"no rule store", nil, &g, member(0), "skip", ""},
-		{"rules unreadable", fakeRules{err: errors.New("disk")}, &g, member(0), "skip", ""},
-		{"roles come from the member", fakeRules{rules: []store.PermissionRule{rule("play", store.AllowRole, dj)}}, &g, member(0, dj), "play", ""},
-		{"@everyone is every member's role", fakeRules{rules: []store.PermissionRule{rule("play", store.DenyRole, permGuild)}}, &g, member(0, dj), "play", "/play"},
+		{"settings, member", nil, &g, member(0), "settings", "", "admins"},
+		{"settings, manage server", nil, &g, member(discord.PermissionManageGuild), "settings", "", ""},
+		{"settings, administrator", nil, &g, member(discord.PermissionAdministrator), "settings", "", ""},
+		{"denied by a rule", denyAlice, &g, member(0), "skip", "", "/skip"},
+		{"admins ignore rules", denyAlice, &g, member(discord.PermissionManageGuild), "skip", "", ""},
+		{"paging is never gated", denyAlice, &g, member(0), "", "", ""},
+		{"no rule store", nil, &g, member(0), "skip", "", ""},
+		{"rules unreadable", fakeRules{err: errors.New("disk")}, &g, member(0), "skip", "", ""},
+		{"roles come from the member", fakeRules{rules: []store.PermissionRule{rule("play", store.AllowRole, dj)}}, &g, member(0, dj), "play", "", ""},
+		{"@everyone is every member's role", fakeRules{rules: []store.PermissionRule{rule("play", store.DenyRole, permGuild)}}, &g, member(0, dj), "play", "", "/play"},
+		{"queue change names the subcommand", fakeRules{rules: []store.PermissionRule{rule("queue change", store.DenyUser, alice)}}, &g, member(0), "queue", "move", "/queue move"},
+		{"queue view stays open", fakeRules{rules: []store.PermissionRule{rule("queue change", store.DenyUser, alice)}}, &g, member(0), "queue", "show", ""},
 	}
 	for _, tt := range tests {
 		t.Run(tt.name, func(t *testing.T) {
 			p := &plays{rules: tt.rules, clock: clock.NewFake(time.Unix(0, 0)), log: slog.New(slog.NewTextHandler(io.Discard, nil))}
 			var got []discord.MessageCreate
-			ok := p.gate(context.Background(), tt.guild, tt.m, tt.command, func(m discord.MessageCreate) error {
+			ok := p.gate(context.Background(), tt.guild, tt.m, tt.command, tt.sub, func(m discord.MessageCreate) error {
 				got = append(got, m)
 				return nil
 			})
@@ -309,7 +343,7 @@ func TestGateRulesTimeout(t *testing.T) {
 	m := &discord.ResolvedMember{Member: discord.Member{User: discord.User{ID: 100}}}
 	done := make(chan bool)
 	go func() {
-		done <- p.gate(context.Background(), &g, m, "skip", func(discord.MessageCreate) error {
+		done <- p.gate(context.Background(), &g, m, "skip", "", func(discord.MessageCreate) error {
 			t.Error("answered while allowing")
 			return nil
 		})

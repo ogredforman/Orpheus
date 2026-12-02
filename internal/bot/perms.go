@@ -21,21 +21,39 @@ type RuleStore interface {
 
 // ruleTargets are the commands and groups a rule can name (ADR 0002), in the order /settings
 // permissions offers them.
-var ruleTargets = []string{"play", "pause", "resume", "skip", "stop", "queue", "shuffle", "loop", "history", "controls", "all"}
+var ruleTargets = []string{"play", "pause", "resume", "skip", "stop", "queue view", "queue change", "shuffle", "loop", "history", "controls", "queue", "all"}
 
 // rulesTimeout bounds the rules lookup so a wedged database can't stall the listener; on timeout
 // the command is allowed, like any unreadable rules.
 const rulesTimeout = time.Second
 
-// groups maps a command to the group its rules also come from; every command is in "all" too.
-var groups = map[string]string{"pause": "controls", "resume": "controls", "skip": "controls", "stop": "controls"}
+// groups maps a rule target to the group its rules also come from, followed up the chain; every
+// command is in "all" too. "queue" covers both queue targets, so rules saved before the split keep
+// their meaning; /shuffle changes the queue and /loop is a playback control (ADR 0002).
+var groups = map[string]string{
+	"pause": "controls", "resume": "controls", "skip": "controls", "stop": "controls", "loop": "controls",
+	"shuffle": "queue change", "queue change": "queue", "queue view": "queue",
+}
 
 // scopes lists where a command's rules come from, most specific first.
 func scopes(command string) []string {
-	if g, ok := groups[command]; ok {
-		return []string{command, g, "all"}
+	sc := []string{command}
+	for g, ok := groups[command]; ok; g, ok = groups[g] {
+		sc = append(sc, g)
 	}
-	return []string{command, "all"}
+	return append(sc, "all")
+}
+
+// ruleName is the rule target a slash command and its subcommand are checked against: /queue show
+// is "queue view", the rest of /queue is "queue change", and any other command is its own name.
+func ruleName(name, sub string) string {
+	switch {
+	case name != "queue":
+		return name
+	case sub == "show":
+		return "queue view"
+	}
+	return "queue change"
 }
 
 // permits applies the guild's rules to a non-admin member (ADR 0002): a user deny or role deny in
@@ -86,14 +104,16 @@ func componentCommand(id string) string {
 	return ""
 }
 
-// gate reports whether the member may use command in guild, answering them privately when not.
-// /settings needs an admin; other commands follow the guild's rules, which never bind admins.
-// If the rules can't be read the command is allowed, so a database error locks nobody out.
-func (p *plays) gate(ctx context.Context, guild *snowflake.ID, m *discord.ResolvedMember, command string, answer func(discord.MessageCreate) error) bool {
+// gate reports whether the member may use command (with subcommand sub, if any) in guild,
+// answering them privately when not. /settings needs an admin; other commands follow the guild's
+// rules for ruleName, which never bind admins. If the rules can't be read the command is allowed,
+// so a database error locks nobody out.
+func (p *plays) gate(ctx context.Context, guild *snowflake.ID, m *discord.ResolvedMember, command, sub string, answer func(discord.MessageCreate) error) bool {
 	if command == "" || guild == nil || m == nil || isAdmin(m) {
 		return true
 	}
-	msg := "You can't use /" + command + " in this server. A server admin can change that with /settings permissions."
+	typed := strings.TrimSpace(command + " " + sub)
+	msg := "You can't use /" + typed + " in this server. A server admin can change that with /settings permissions."
 	if command == "settings" {
 		msg = "Only server admins (Administrator or Manage Server) can change Orpheus's settings."
 	} else {
@@ -107,7 +127,7 @@ func (p *plays) gate(ctx context.Context, guild *snowflake.ID, m *discord.Resolv
 			p.log.Warn("Could not read command permissions; allowing the command.", "guild", *guild, "error", err)
 			return true
 		}
-		if permits(rules, command, m.User.ID, append(slices.Clone(m.RoleIDs), *guild)) {
+		if permits(rules, ruleName(command, sub), m.User.ID, append(slices.Clone(m.RoleIDs), *guild)) {
 			return true
 		}
 	}

@@ -106,7 +106,7 @@ func Run(ctx context.Context, token string, d Deps) error {
 			if d, ok := e.Data.(discord.SlashCommandInteractionData); ok && d.SubCommandName != nil {
 				sub = *d.SubCommandName
 			}
-			if !p.gate(workerCtx, e.GuildID(), e.Member(), name, answer) ||
+			if !p.gate(workerCtx, e.GuildID(), e.Member(), name, sub, answer) ||
 				!p.inChannel(e.GenericEvent, e.GuildID(), e.User().ID, e.ApplicationID(), commandVoice(name, sub), answer) {
 				return
 			}
@@ -134,7 +134,7 @@ func Run(ctx context.Context, token string, d Deps) error {
 		}),
 		bot.NewListenerFunc(func(e *events.ComponentInteractionCreate) {
 			id := e.Data.CustomID()
-			if !p.gate(workerCtx, e.GuildID(), e.Member(), componentCommand(id), p.private(e)) ||
+			if !p.gate(workerCtx, e.GuildID(), e.Member(), componentCommand(id), "", p.private(e)) ||
 				!p.inChannel(e.GenericEvent, e.GuildID(), e.User().ID, e.ApplicationID(), componentVoice(id), p.private(e)) {
 				return
 			}

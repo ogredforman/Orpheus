@@ -20,14 +20,15 @@ reply, and must never lock out the people who manage the bot.
 
 ## Decision
 
-Option 2. A rule names a command (`play`, `pause`, `resume`, `skip`, `stop`, `queue`, `shuffle`, `history`) or a
-group (`controls` = pause/resume/skip/stop, `all`), and is one of: allow a role, deny a role, deny a
+Option 2. A rule names a command (`play`, `pause`, `resume`, `skip`, `stop`, `queue view`, `queue change`,
+`shuffle`, `loop`, `history`) or a group (`controls` = pause/resume/skip/stop/loop, `queue` = queue view and
+queue change, `all`), and is one of: allow a role, deny a role, deny a
 user. For a member using a command:
 
 1. Administrator or Manage Server: always allowed. `/settings` needs one of them.
 2. A user deny in the command, its group, or `all`: refused.
 3. A role deny there for any of the member's roles: refused (a deny beats an allow).
-4. Otherwise the most specific scope with an allow-list (command, then group, then `all`) decides:
+4. Otherwise the most specific scope with an allow-list (command, then its groups, then `all`) decides:
    the member needs one of its roles. With no allow-list anywhere, allowed.
 
 The guild id counts as the `@everyone` role. Buttons and menus count as the command they act as
@@ -37,6 +38,11 @@ page buttons are not checked. If the rules can't be read, the command is allowed
 ## Consequences
 
 - Admins can't lock themselves out, and a database error never blocks playback.
-- All of `/queue` is one target, so viewing and reordering can't be split yet (Parked).
+- `/queue show` is `queue view`; `/queue move|swap|remove|clear` and `/shuffle` are `queue change`
+  (6.4). Scopes follow the group chain, so `/shuffle` checks `shuffle`, `queue change`, `queue`, `all`.
+  `queue` became the group over both, so rules saved before the split keep their meaning. To let
+  everyone view while limiting changes: `queue view` allow @everyone plus `queue` allow the DJ role.
+  `/shuffle` reorders the queue, so it sits under `queue change`; `/loop` is a playback mode, so it
+  joins `controls`. Both were unreleased when grouped, so no saved rule changed meaning.
 - Adding a command means deciding its group in `internal/bot/perms.go` `groups` and adding it to the
   `/settings permissions` command choices (3.11b).

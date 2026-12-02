@@ -64,7 +64,7 @@ The design must not preclude:
 | GuildPlayer | Per-guild playback state, owned by one worker | guild id, voice channel id, now playing, queue, paused, loop mode (off, track, queue; reset on leave), idle timers |
 | HistoryEntry | A completed or skipped play | guild id, title, artist, source URL, catalog id, requested by, played at |
 | GuildSettings | Per-guild overrides | guild id, alone-timeout, idle-timeout |
-| PermissionRule | Who may use a command in a guild (ADR 0002) | guild id, command or group (`controls`, `all`), kind (allow role, deny role, deny user), role or user id |
+| PermissionRule | Who may use a command in a guild (ADR 0002) | guild id, command or group (`controls`, `queue`, `all`), kind (allow role, deny role, deny user), role or user id |
 | Config | Process-wide settings | bot token, Last.fm key, data dir, tools dir, log level |
 
 ### 6.2 Relationships
@@ -171,7 +171,7 @@ Guild 1─* PermissionRule
 - [M] `/history` shows the last 500 plays per guild, 10 per page, with a select menu to re-queue an entry.
 - [M] A now-playing message with Pause/Resume, Skip, and Stop buttons, updated on track change and kept at the bottom of its channel.
 - [M] Users not in the bot's voice channel get an ephemeral error for playback-changing commands.
-- [M] Command permissions (ADR 0002): `/settings` only for Administrator or Manage Server; admins can limit a command or group to chosen roles, or take it from chosen roles or users, with `/settings permissions`. Buttons and menus follow the command they act as.
+- [M] Command permissions (ADR 0002): `/settings` only for Administrator or Manage Server; admins can limit a command or group to chosen roles, or take it from chosen roles or users, with `/settings permissions`. Viewing the queue and changing it are separate targets. Buttons and menus follow the command they act as.
 - [L] Optional prefix commands (default off, configurable prefix) mapping to the same command logic.
 - [M] `/loop <off|track|queue>` until the bot leaves voice: track repeats the playing song (`/skip` moves on and repeats the next one), queue puts each song at the back when it ends or is skipped. Each repeat is a history entry, and the now-playing message shows the mode.
 
